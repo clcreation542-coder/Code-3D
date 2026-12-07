@@ -144,6 +144,26 @@ try {
 function kzPost(msg) {
   try { window.parent.postMessage(msg, KZ_PARENT_ORIGIN || '*'); } catch (e) {}
 }
+// KZ_PRENOMS v1 — texte d'une zone à l'écran, et zone « prénom » telle
+// qu'elle sera dessinée (police, couleur et contour réellement utilisés).
+function kzpEstZonePrenom(zone) { return !!(state.kzPrenoms && zone && zone.id === state.kzPrenoms.zoneId); }
+function kzpTexteEcran(zone) {
+  if (kzpEstZonePrenom(zone)) {
+    const p = state.kzPrenoms, n = p.noms.length ? p.noms[Math.min(p.idx, p.noms.length - 1)] : '';
+    return n || 'Prénom';
+  }
+  return state.texts[zone.id] !== undefined ? state.texts[zone.id] : (zone.placeholder || '');
+}
+function kzpZoneEffective() {
+  const z = state.kzPrenoms && (CFG.text_zones || []).find(t => t.id === state.kzPrenoms.zoneId);
+  if (!z) return null;
+  const o = JSON.parse(JSON.stringify(z));
+  o.color = z._colorOverride || z.color || '#7a5c2e';
+  delete o._colorOverride; delete o.placeholder;
+  o.stroke_print = (z.stroke_print !== undefined ? z.stroke_print : 2.5);
+  o.tex_w = TEX_W; o.tex_h = TEX_H; o.layout_version = KZ_LAYOUT_VERSION;
+  return o;
+}
 // ══════════════════════════════════════════════════════════════════
 //  KZ_MODELES v1 — MODÈLES 3D DISPONIBLES
 //  ⚠️ Bloc MIROIR de celui de kuztomadmin (KZ_STUDIO). Toute modif ici
@@ -182,6 +202,16 @@ function modele3DCourant() {
 // Valeurs par défaut = gobelet 25/33 ; ajustées par appliquerFormatTexture().
 let TEX_W = 1970, TEX_H = 1140;
 
+// KZ_PRINT_2800 v1 — FICHIER IMPRIMEUR DU GOBELET EN 2800 × 1615 px.
+// Le repère de travail (zones des designs, écran, admin) reste 1970 × 1140 ;
+// seul le PNG imprimeur du gobelet 25/33 est fabriqué plus grand, par mise à
+// l'échelle de TOUT le dessin (même zone imprimée : 197 × 114 mm chez Wobz).
+// Verres à vin / flûtes (autres formats) : PNG inchangé, au format du repère.
+const PRINT_W = 2800, PRINT_H = 1615;
+function kzTaillePrint(w, h) {
+  return (w === 1970 && h === 1140) ? { w: PRINT_W, h: PRINT_H } : { w: w, h: h };
+}
+
 function getSize() {
   var w = window.innerWidth || 375;
   return { w: w, h: w };
@@ -203,6 +233,8 @@ const state = {
   gobeletColor: '#f5f0eb',
   designImage: null,
   fontsReady: false,
+  kzMention: false,
+  kzPrenoms: null,   // KZ_PRENOMS v1 : { zoneId, noms:[], idx }
 };
 
 const textureCanvas  = document.createElement('canvas');
@@ -227,32 +259,60 @@ function appliquerFormatTexture() {
 
 function parseHexColor(c) { return (c && c.startsWith('#')) ? c : '#ffffff'; }
 
-// ══════════════════════════════════════════════════════════════════
-//  KZ_LAYOUT v1 — SOURCE DE VÉRITÉ UNIQUE
-//  ⚠️ Bloc DUPLIQUÉ À L'IDENTIQUE dans :
-//       kuztom-admin.html · configurateur-viewer.html · configurateur-3d.liquid
-//     Toute modif doit être reportée dans les trois + KZ_LAYOUT_VERSION incrémentée.
+// ═══════════════════════════════════════════════════════════════════
+//  KZ_LAYOUT v6 – MISE EN PAGE DU TEXTE – SOURCE DE VÉRITÉ UNIQUE
+//  ⚠️ BLOC MIROIR, IDENTIQUE À L'OCTET PRÈS dans :
+//       kuztom-admin : workers/admin/public/kz35-principal.js (admin des designs)
+//                      workers/admin/public/commandes.html   (atelier des commandes)
+//       Code-3D      : configurateur-viewer.html · configurateur-viewer-360.html
+//       thème        : configurateur-3d.liquid (s'il contient ce bloc)
+//     Toute modification doit être reportée partout, et KZ_LAYOUT_VERSION
+//     incrémentée. C'est ce qui garantit que l'admin, l'atelier, l'écran du
+//     client et le PNG imprimeur dessinent exactement la même chose.
 //
-//  AVANT : la mesure additionnait les pixels réellement allumés (totalH += b.h)
-//  alors que le dessin empile n × fs × lh. Deux définitions différentes de
-//  « hauteur totale » → le texte sortait de sa boîte sans que rien ne l'arrête.
-//  Ici la mesure reproduit la GÉOMÉTRIE EXACTE du dessin : centre de la 1re
-//  ligne à -totalH/2 + lineH/2, moins l'ascendante réelle, plus la descendante
-//  de la dernière, plus la moitié du contour.
-//  Bonus : plus de getImageData sur 2000×800 (qui coupait les grandes polices
-//  et coûtait des millions de lectures de pixels à chaque frappe).
-// ══════════════════════════════════════════════════════════════════
-const KZ_LAYOUT_VERSION = 5;
-const KZ_FS_MIN = 8;
+//  v1 : la mesure suit la géométrie exacte du dessin (n × fs × lh).
+//  v3 : COURBURE (zone.curve, −100 → +100, 0 = droit).
+//  v4 : mesure sur l'ENCRE + dichotomie.
+//  v5 : zone ovale/ronde = vraie ellipse (KZ_fits).
+//  v6 : (02/11/2026, commande #2257) le SITE et le PNG imprimeur dessinent
+//       enfin la courbure, avec la fonction de l'admin (avant : texte droit
+//       chez le client et à l'impression, courbé seulement dans l'admin et
+//       l'atelier). Ajouts :
+//       · KZ_fontSize renvoie la taille du texte COURBÉ (celle du dessin) ;
+//       · zone.letter_spacing facultatif (défaut 0) : espacement des
+//         lettres en % de la taille de police (−10 → +50).
+//       · un émoji composé reste entier dans une zone courbée ou espacée.
+//  curve 0 (ou absent) ET letter_spacing 0 (ou absent) : rendu STRICTEMENT
+//  identique à la v5, au pixel près.
+// ═══════════════════════════════════════════════════════════════════
+const KZ_LAYOUT_VERSION = 6;
+const KZ_FS_MIN  = 8;     // plancher commun
 const KZ_FS_STEP = 2;
-const _kzMeasureCtx = document.createElement('canvas').getContext('2d');
+var   KZ_INK_CENTER = true;
+var   KZ_INK_SW     = 3;  // marge réservée au contour
+const KZ_CURVE_MIN   = 0.75;     // flèche en px sous laquelle le texte est rendu droit
+const KZ_CURVE_SWEEP = Math.PI;  // ouverture maximale d'une ligne : 180°
+const KZ_LS_MIN = -10, KZ_LS_MAX = 50;   // espacement des lettres, en % de la police
 
-// ── v4 : mesure sur l'ENCRE + dichotomie ────────────────────────────
-// Le test de hauteur se faisait autour d'un ancrage figé (milieu du
-// cadratin). L'encre n'étant pas symétrique autour de cet ancrage, le
-// texte butait en haut de la boîte alors qu'il restait du vide en bas.
-var KZ_INK_CENTER = true;    // ⚠️ MÊME VALEUR dans l'admin et le liquid
-var KZ_INK_SW     = 3;
+// Espacement des lettres en pixels pour une taille de police donnée.
+function KZ_lsPx(zone, fs) {
+  var v = Number(zone && zone.letter_spacing) || 0;
+  if (!v) return 0;
+  if (v < KZ_LS_MIN) v = KZ_LS_MIN;
+  if (v > KZ_LS_MAX) v = KZ_LS_MAX;
+  return v / 100 * fs;
+}
+
+// Lettres d'une ligne. Un émoji composé (👨‍👩‍👧, 👍🏽, drapeaux) reste UN seul
+// caractère (avant : Array.from le coupait en morceaux qui sortaient de la zone).
+var KZ_segmenter = null;
+try { if (typeof Intl !== 'undefined' && Intl.Segmenter) KZ_segmenter = new Intl.Segmenter('fr', { granularity: 'grapheme' }); } catch (e) {}
+function KZ_graphemes(s) {
+  s = String(s == null ? '' : s);
+  if (!KZ_segmenter) return Array.from(s);
+  var out = []; for (var it of KZ_segmenter.segment(s)) out.push(it.segment);
+  return out;
+}
 
 function KZ_ink(ctx, zone, text, fs) {
   var lines = String(text == null ? '' : text).split('\n');
@@ -265,28 +325,28 @@ function KZ_ink(ctx, zone, text, fs) {
   var mL = ctx.measureText(lines[lines.length - 1] || ' ');
   var asc  = (mF.actualBoundingBoxAscent  !== undefined) ? mF.actualBoundingBoxAscent  : fs * 0.35;
   var desc = (mL.actualBoundingBoxDescent !== undefined) ? mL.actualBoundingBoxDescent : fs * 0.35;
+  var ls = KZ_lsPx(zone, fs);
   var w = 0;
   for (var i = 0; i < lines.length; i++) {
     var m  = ctx.measureText(lines[i] || ' ');
     var lw = (m.actualBoundingBoxLeft !== undefined && m.actualBoundingBoxRight !== undefined)
            ? (Math.abs(m.actualBoundingBoxLeft) + Math.abs(m.actualBoundingBoxRight)) : m.width;
+    if (ls) lw += Math.max(0, KZ_graphemes(lines[i]).length - 1) * ls;
     if (lw > w) w = lw;
   }
   return { w: w, h: asc + (lines.length - 1) * lineH + desc, asc: asc, desc: desc };
 }
 
+// Décalage vertical à appliquer au dessin pour centrer sur l'encre.
 function KZ_inkShift(ctx, zone, text, fs) {
   if (!KZ_INK_CENTER) return 0;
-  var pf = ctx.font, pb = ctx.textBaseline, pa = ctx.textAlign;
+  var prevF = ctx.font, prevB = ctx.textBaseline, prevA = ctx.textAlign;
   var k = KZ_ink(ctx, zone, text, fs);
-  ctx.font = pf; ctx.textBaseline = pb; ctx.textAlign = pa;
+  ctx.font = prevF; ctx.textBaseline = prevB; ctx.textAlign = prevA;
   return (k.asc - k.desc) / 2;
 }
 
-// v5 : un bloc centre w x h tient dans une ellipse W x H si
-// (w/W)^2 + (h/H)^2 <= 1. L'ancien x 0,707 sur les DEUX cotes supposait un
-// bloc carre ; sur une ligne large et basse il bridait la police de 29 %
-// en largeur pour rien. Bloc carre : identique. Rectangle : identique.
+// Un bloc centré w × h tient dans une ellipse W × H si (w/W)² + (h/H)² ≤ 1.
 function KZ_fits(shape, W, H, w, h) {
   if (W <= 0 || H <= 0) return false;
   if (shape !== 'oval' && shape !== 'circle') return (w <= W && h <= H);
@@ -294,22 +354,304 @@ function KZ_fits(shape, W, H, w, h) {
   return (u * u + v * v) <= 1;
 }
 
-function KZ_fontSize(ctx, zone, text, boxW, boxH) {
+// Taille de police d'un texte DROIT (dichotomie sur l'encre). C'est la v5.
+function KZ_fontSizeDroit(ctx, zone, text, boxW, boxH) {
   var shape = zone.shape || 'rectangle';
   var cap   = Math.max(KZ_FS_MIN, zone.font_size || 48);
   var lines = String(text == null ? '' : text).split('\n');
   if (!lines.some(function (l) { return l.trim(); })) return cap;
-  var pb = ctx.textBaseline, pa = ctx.textAlign, pf = ctx.font;
+  var prevBaseline = ctx.textBaseline, prevAlign = ctx.textAlign, prevFont = ctx.font;
   var lo = KZ_FS_MIN, hi = cap, best = KZ_FS_MIN;
   while (lo <= hi) {
     var mid = (lo + hi) >> 1;
-    var k = KZ_ink(ctx, zone, text, mid);
+    var k   = KZ_ink(ctx, zone, text, mid);
     if (KZ_fits(shape, boxW, boxH, k.w + KZ_INK_SW, k.h + KZ_INK_SW)) { best = mid; lo = mid + 1; }
     else hi = mid - 1;
   }
-  ctx.textBaseline = pb; ctx.textAlign = pa; ctx.font = pf;
+  ctx.textBaseline = prevBaseline; ctx.textAlign = prevAlign; ctx.font = prevFont;
   return best;
 }
+
+// Zone courbée ? (même seuil que le dessin)
+function KZ_isCurved(zone) { return KZ_curveSagitta(zone) >= KZ_CURVE_MIN; }
+
+// Taille de police RÉELLEMENT dessinée. Zone courbée : celle du texte courbé.
+function KZ_fontSize(ctx, zone, text, boxW, boxH) {
+  if (KZ_isCurved(zone)) {
+    var zb = (boxW === zone.width && boxH === zone.height) ? zone
+           : Object.assign({}, zone, { width: boxW, height: boxH });
+    var lines = String(text == null ? '' : text).split('\n');
+    if (!lines.some(function (l) { return l.trim(); })) return Math.max(KZ_FS_MIN, zone.font_size || 48);
+    return KZ_textLayout(ctx, zb, text).fs;
+  }
+  return KZ_fontSizeDroit(ctx, zone, text, boxW, boxH);
+}
+
+// Plus grande taille possible, plafond ignoré (indication « la zone se remplit à … px »).
+function KZ_fontSizeMax(ctx, zone, text) {
+  var lines = String(text == null ? '' : text).split('\n');
+  if (!lines.some(function (l) { return l.trim(); })) return zone.font_size || 48;
+  return KZ_fontSize(ctx, Object.assign({}, zone, { font_size: 4000 }), text, zone.width, zone.height);
+}
+
+// ── COURBURE ────────────────────────────────────────────────────────
+//  La zone reste un RECTANGLE (x, y, width, height, rotation). zone.curve
+//  courbe le texte À L'INTÉRIEUR : > 0 arc bombé (arc-en-ciel), < 0 arc
+//  creusé (sourire). La flèche de l'arc vaut |curve|/100 × hauteur/2.
+function KZ_curveSagitta(zone) {
+  var curve = Number(zone && zone.curve) || 0;
+  if (!curve) return 0;
+  if (curve >  100) curve =  100;
+  if (curve < -100) curve = -100;
+  return Math.abs(curve) / 100 * (Math.max(1, zone.height || 1) / 2);
+}
+
+// Rayon dont l'arc, parcouru sur une longueur L, a exactement la flèche s.
+function KZ_solveRadius(L, s) {
+  var lo = L / KZ_CURVE_SWEEP;
+  if (!(s < lo)) return lo;
+  var f  = function (R) { return R * (1 - Math.cos(L / (2 * R))) - s; };
+  var hi = Math.max(lo * 2, L * 20);
+  var guard = 0;
+  while (f(hi) > 0 && guard++ < 60) hi *= 2;
+  for (var i = 0; i < 60; i++) {
+    var mid = (lo + hi) / 2;
+    if (f(mid) > 0) lo = mid; else hi = mid;
+  }
+  return (lo + hi) / 2;
+}
+
+// Géométrie de l'arc pour une longueur de texte donnée. null = rendu droit.
+function KZ_curveGeom(zone, arcLen, totalH) {
+  var sWanted = KZ_curveSagitta(zone);
+  if (sWanted < KZ_CURVE_MIN) return null;
+  var L = Math.max(1, arcLen || 0);
+  var Rmin = L / KZ_CURVE_SWEEP + Math.max(0, totalH || 0) / 2;
+  var sMax = Rmin * (1 - Math.cos(L / (2 * Rmin)));
+  var s = Math.min(sWanted, sMax);
+  if (s < KZ_CURVE_MIN) return null;
+  var R = Math.max(Rmin, KZ_solveRadius(L, s));
+  return { sign: (Number(zone.curve) || 0) > 0 ? 1 : -1, s: s, R: R };
+}
+
+// Position et rotation de chaque lettre le long de l'arc, RELATIVES au centre
+// de la zone, recentrées verticalement. Renvoie [{ ch, x, y, rot }].
+// (contexte : police posée, textBaseline 'middle', textAlign 'center')
+function KZ_curvedGlyphs(c, zone, L) {
+  var g  = L.g;
+  var Ox = 0;
+  var Oy = g.sign > 0 ? (-g.s / 2 + g.R) : (g.s / 2 - g.R);
+  var align = zone.align || 'center';
+  var ls = L.ls || 0;
+  var out = [], yMin = Infinity, yMax = -Infinity;
+  out.tight = false;   // vrai si une ligne s'enroule sur plus d'un demi-cercle
+
+  for (var li = 0; li < L.lines.length; li++) {
+    var off = -L.totalH / 2 + L.lineH / 2 + li * L.lineH;   // positif = plus bas
+    var Ri = g.sign > 0 ? (g.R - off) : (g.R + off);
+    if (Ri < 1) { out.tight = true; continue; }
+
+    var chars = KZ_graphemes(L.lines[li]);
+    if (!chars.length) continue;
+    var widths = [], adv = 0;
+    for (var k = 0; k < chars.length; k++) {
+      var w = c.measureText(chars[k]).width;
+      widths.push(w); adv += w;
+    }
+    adv += (chars.length - 1) * ls;
+    if (adv / Ri > KZ_CURVE_SWEEP + 1e-6) out.tight = true;
+    var span = L.arcLen / Ri;      // éventail commun à toutes les lignes
+    var a;
+    if      (align === 'left')  a = -span / 2;
+    else if (align === 'right') a =  span / 2 - adv / Ri;
+    else                        a = -(adv / Ri) / 2;
+
+    for (var j = 0; j < chars.length; j++) {
+      var halfA = widths[j] / (2 * Ri);
+      a += halfA;
+      var px = Ox + Ri * Math.sin(a);
+      var py = g.sign > 0 ? (Oy - Ri * Math.cos(a)) : (Oy + Ri * Math.cos(a));
+      if (py < yMin) yMin = py;
+      if (py > yMax) yMax = py;
+      out.push({ ch: chars[j], x: px, y: py, rot: g.sign > 0 ? a : -a });
+      a += halfA + ls / Ri;
+    }
+  }
+  if (out.length) {
+    var dy = -(yMin + yMax) / 2;
+    for (var q = 0; q < out.length; q++) out[q].y += dy;
+    out.dy = dy;
+    out.originY = Oy + dy;
+  }
+  return out;
+}
+
+// L'encre des lettres tient-elle dans les bornes verticales de la zone ?
+// (baseline 'middle' déjà posée par l'appelant)
+function KZ_glyphsFitVert(c, glyphs, yTop, yBottom) {
+  for (var i = 0; i < glyphs.length; i++) {
+    var m = c.measureText(glyphs[i].ch);
+    var a = (m.actualBoundingBoxAscent  !== undefined) ? m.actualBoundingBoxAscent  : 0;
+    var d = (m.actualBoundingBoxDescent !== undefined) ? m.actualBoundingBoxDescent : 0;
+    if (glyphs[i].y - a < yTop - 0.5)    return false;
+    if (glyphs[i].y + d > yBottom + 0.5) return false;
+  }
+  return true;
+}
+
+// ── CACHE DE MISE EN PAGE ──────────────────────────────────────────
+// La mise en page ne dépend que du texte et de la boîte (pas de la position,
+// de la rotation, de la couleur ni du contour) : on la mémorise.
+var KZ_layoutCache = new Map();
+var KZ_LAYOUT_CACHE_MAX = 400;
+var KZ_fontGen = 0;   // incrémenté quand une police finit de charger
+if (typeof document !== 'undefined' && document.fonts && document.fonts.addEventListener) {
+  document.fonts.addEventListener('loadingdone', function () { KZ_fontGen++; KZ_layoutCache.clear(); });
+}
+function KZ_layoutKey(zone, text) {
+  return [KZ_fontGen, text,
+          zone.font_family || 'Jost', zone.font_size || 48,
+          zone.lineHeight  || 1.3,    zone.align || 'center',
+          zone.shape || 'rectangle',  zone.width, zone.height,
+          Number(zone.curve) || 0,    Number(zone.letter_spacing) || 0,
+          KZ_INK_CENTER ? 1 : 0, KZ_INK_SW
+         ].join('\u0001');
+}
+function KZ_cacheLayout(key, val) {
+  if (KZ_layoutCache.size >= KZ_LAYOUT_CACHE_MAX) {
+    var drop = Math.ceil(KZ_LAYOUT_CACHE_MAX / 2), i = 0;
+    for (var k of KZ_layoutCache.keys()) { KZ_layoutCache.delete(k); if (++i >= drop) break; }
+  }
+  KZ_layoutCache.set(key, val);
+  return val;
+}
+
+// Mise en page complète d'une zone texte : police, lignes et, si la zone est
+// courbée, position finale de chaque lettre. ⚠️ Résultat partagé (cache) :
+// le lire, ne jamais le modifier.
+function KZ_textLayout(c, zone, text) {
+  var str   = (text == null) ? '' : String(text);
+  var key   = KZ_layoutKey(zone, str);
+  var hit   = KZ_layoutCache.get(key);
+  if (hit) return hit;
+  var lines = str.split('\n');
+  var lh    = zone.lineHeight || 1.3;
+  var fam   = zone.font_family || 'Jost';
+  var H     = Math.max(1, zone.height || 1);
+  var sWanted = KZ_curveSagitta(zone);
+  // La flèche mange de la hauteur : la police part de ce qu'il reste.
+  var fs0 = KZ_fontSizeDroit(c, zone, str, zone.width, Math.max(1, H - sWanted));
+
+  var base = { lines: lines, fs: fs0, lineH: fs0 * lh, totalH: lines.length * fs0 * lh,
+               arcLen: 0, ls: KZ_lsPx(zone, fs0), g: null, glyphs: null,
+               inkShift: KZ_inkShift(c, zone, str, fs0) };
+  if (sWanted < KZ_CURVE_MIN) return KZ_cacheLayout(key, base);   // zone droite
+
+  var prevFont = c.font, prevBase = c.textBaseline, prevAlign = c.textAlign;
+  c.textBaseline = 'middle';
+  c.textAlign    = 'center';
+  var res = base, fs = fs0;
+  // Une ligne courbée n'a pas la même flèche selon son rayon : on redescend
+  // la police tant que l'encre dépasse la boîte (algorithme de l'admin).
+  for (var guard = 0; guard < 40; guard++) {
+    c.font = fs + "px '" + fam + "'";
+    var ls = KZ_lsPx(zone, fs), arcLen = 0;
+    for (var i = 0; i < lines.length; i++) {
+      var w = c.measureText(lines[i] || ' ').width;
+      if (ls) w += Math.max(0, KZ_graphemes(lines[i]).length - 1) * ls;
+      if (w > arcLen) arcLen = w;
+    }
+    var cand = { lines: lines, fs: fs, lineH: fs * lh, totalH: lines.length * fs * lh,
+                 arcLen: arcLen, ls: ls, g: null, glyphs: null, inkShift: 0 };
+    cand.g = KZ_curveGeom(zone, arcLen, cand.totalH);
+    if (!cand.g) { res = cand; break; }
+    cand.glyphs = KZ_curvedGlyphs(c, zone, cand);
+    res = cand;
+    if (!cand.glyphs.tight && KZ_glyphsFitVert(c, cand.glyphs, -H / 2, H / 2)) break;
+    if (fs - KZ_FS_STEP < KZ_FS_MIN) break;
+    fs -= KZ_FS_STEP;
+  }
+
+  c.font = prevFont; c.textBaseline = prevBase; c.textAlign = prevAlign;
+  return KZ_cacheLayout(key, res);
+}
+
+// Dessin unique d'une zone texte (droite OU courbée), contour + remplissage.
+// opts = { text, color, strokeWidth, strokeColor }
+function KZ_drawTextZone(c, zone, opts) {
+  var text = (opts && opts.text != null) ? String(opts.text) : '';
+  if (!text.trim()) return;
+  var L   = KZ_textLayout(c, zone, text);
+  var cx  = zone.x + zone.width  / 2;
+  var cy  = zone.y + zone.height / 2;
+  var rot = (zone.rotation || 0) * Math.PI / 180;
+  var strokeW = (opts && opts.strokeWidth != null) ? opts.strokeWidth : 2.5;
+  var color   = (opts && opts.color) || '#7a5c2e';
+
+  c.save();
+  if (rot) { c.translate(cx, cy); c.rotate(rot); c.translate(-cx, -cy); }
+  c.font         = L.fs + "px '" + (zone.font_family || 'Jost') + "'";
+  c.textBaseline = 'middle';
+  c.fillStyle    = color;
+  c.strokeStyle  = (opts && opts.strokeColor) || color;
+  c.lineWidth    = strokeW;
+  c.lineJoin     = 'round';
+
+  if (!L.g) {
+    var tx = zone.align === 'left'  ? zone.x
+           : zone.align === 'right' ? zone.x + zone.width
+           : cx;
+    var startY = cy - L.totalH / 2 + L.lineH / 2 + (L.inkShift || 0);
+    if (!L.ls) {
+      // ── TEXTE DROIT – chemin d'origine, inchangé au pixel près ──
+      c.textAlign = zone.align || 'center';
+      for (var i = 0; i < L.lines.length; i++) {
+        var y = startY + i * L.lineH;
+        if (strokeW) c.strokeText(L.lines[i], tx, y);
+        c.fillText(L.lines[i], tx, y);
+      }
+    } else {
+      // ── TEXTE DROIT ESPACÉ – lettre par lettre ──
+      c.textAlign = 'left';
+      for (var i2 = 0; i2 < L.lines.length; i2++) {
+        var ch = KZ_graphemes(L.lines[i2]);
+        var ws = [], tot = 0;
+        for (var k = 0; k < ch.length; k++) { ws.push(c.measureText(ch[k]).width); tot += ws[k]; }
+        tot += Math.max(0, ch.length - 1) * L.ls;
+        var x = zone.align === 'left' ? tx : zone.align === 'right' ? tx - tot : tx - tot / 2;
+        var y2 = startY + i2 * L.lineH;
+        for (var k2 = 0; k2 < ch.length; k2++) {
+          if (strokeW) c.strokeText(ch[k2], x, y2);
+          c.fillText(ch[k2], x, y2);
+          x += ws[k2] + L.ls;
+        }
+      }
+    }
+    c.restore();
+    return;
+  }
+
+  // ── TEXTE COURBÉ ── (lettres en repère relatif au centre de la zone)
+  c.textAlign = 'center';
+  var glyphs = L.glyphs || KZ_curvedGlyphs(c, zone, L);
+  c.translate(cx, cy);
+  for (var n = 0; n < glyphs.length; n++) {
+    var G = glyphs[n];
+    c.save();
+    c.translate(G.x, G.y);
+    c.rotate(G.rot);
+    if (strokeW) c.strokeText(G.ch, 0, 0);
+    c.fillText(G.ch, 0, 0);
+    c.restore();
+  }
+  c.restore();
+}
+
+// Faut-il passer par KZ_drawTextZone plutôt que par l'ancien dessin droit ?
+// (zone courbée ou lettres espacées). Sinon : chemin historique inchangé.
+function KZ_needsLayout(zone) { return KZ_isCurved(zone) || !!(Number(zone && zone.letter_spacing) || 0); }
+// ══════════════════════ FIN DU BLOC KZ_LAYOUT v6 ══════════════════════
+const _kzMeasureCtx = document.createElement('canvas').getContext('2d');
 
 // 8 formes de zone. AVANT : le viewer clippait TOUJOURS un rectangle, donc un
 // cœur ou une arche créé dans l'admin sortait carré chez le client ET à l'impression.
@@ -353,10 +695,13 @@ function KZ_zonePath(c, zone) {
       break;
     }
     case 'heart': {
-      const cx2=x+w/2, cy2=y+h/2, sz=Math.min(w,h)*0.45;
-      c.moveTo(cx2,cy2+sz*0.9);
-      c.bezierCurveTo(cx2-sz*1.3,cy2+sz*0.3,cx2-sz*1.4,cy2-sz*0.6,cx2,cy2-sz*0.15);
-      c.bezierCurveTo(cx2+sz*1.4,cy2-sz*0.6,cx2+sz*1.3,cy2+sz*0.3,cx2,cy2+sz*0.9);
+      /* 05/11 : vrai cœur qui remplit toute la zone (même tracé que l'admin et le fichier imprimeur) */
+      const cx2=x+w/2;
+      c.moveTo(cx2, y+h*0.2);
+      c.bezierCurveTo(cx2, y-h*0.02, x, y-h*0.02, x, y+h*0.3);
+      c.bezierCurveTo(x, y+h*0.6, x+w*0.32, y+h*0.78, cx2, y+h);
+      c.bezierCurveTo(x+w*0.68, y+h*0.78, x+w, y+h*0.6, x+w, y+h*0.3);
+      c.bezierCurveTo(x+w, y-h*0.02, cx2, y-h*0.02, cx2, y+h*0.2);
       break;
     }
     default:
@@ -382,6 +727,18 @@ function getFontSize(zone, text) {
 
 function drawTextZone(zone, text) {
   if (!text || !text.trim()) return;
+  // KZ_LAYOUT v6 : zone COURBÉE (ou lettres espacées) → le dessin commun à
+  // l'admin, l'atelier et au PNG imprimeur. Avant, le site ignorait zone.curve
+  // et le client voyait son texte DROIT (commande #2257).
+  // Zone droite sans espacement : chemin historique ci-dessous, inchangé.
+  if (KZ_needsLayout(zone)) {
+    KZ_drawTextZone(ctx2d, zone, {
+      text: text,
+      color: zone._colorOverride || zone.color || '#2c2521',
+      strokeWidth: (zone.stroke_preview !== undefined ? zone.stroke_preview : 2.5)
+    });
+    return;
+  }
   const lh     = zone.lineHeight || 1.3;
   const size   = getFontSize(zone, text);
   const lines  = text.split('\n');
@@ -493,6 +850,207 @@ function drawPhotoZone(zone, img) {
   KZ_zoneEnd(ctx2d);
 }
 
+// ══════════════════════════════════════════════════════════════════
+//  KZ_MENTION v1 (16/11/2026) — option « -5 % avec kuztom.fr »
+//  Le client coche une case dans le configurateur du thème ; le thème
+//  envoie SET_KZ_MENTION { value:true }. Tant qu'il ne l'envoie pas,
+//  RIEN ne change : l'aperçu et le PNG imprimeur restent identiques.
+//  Règles d'Allan :
+//    · texte « kuztom.fr », VERTICAL, lu de bas en haut ;
+//    · 40 px de corps (PNG 10 px/mm → 4 mm), police fine mais pas
+//      ultra-fine (Jost 500, validé par Allan le 16/11) ;
+//    · gris moyen lisible sur gobelet clair/translucide, blanc sur foncé ;
+//    · placé automatiquement dans la moitié arrière du PNG, à l'endroit
+//      le PLUS ÉLOIGNÉ de tout pixel du décor et de toute zone texte /
+//      photo ; position forcée possible par design : CFG.kz_mention
+//      = { x, y } (centre, en px du PNG).
+//    · jamais sur un verre à vin ou une flûte (coque dédiée).
+//  Même fonction pour l'écran et pour le PNG imprimeur.
+// ══════════════════════════════════════════════════════════════════
+const KZM_TEXTE = 'kuztom.fr';
+const KZM_FS = 40;
+const KZM_FONT = "500 " + KZM_FS + "px 'Jost'";
+let kzmCache = { cle: null, pos: null };
+(function () {
+  try {
+    if (!document.querySelector('link[data-kzm-font]')) {
+      const l = document.createElement('link');
+      l.rel = 'stylesheet'; l.setAttribute('data-kzm-font', '1');
+      l.href = 'https://fonts.googleapis.com/css2?family=Jost:wght@500&display=swap';
+      document.head.appendChild(l);
+    }
+  } catch (e) {}
+})();
+
+function kzmActive() {
+  if (!state.kzMention) return false;
+  try { if (modele3DCourant().mesh_impression) return false; } catch (e) {}
+  return true;
+}
+
+function kzmCouleur() {
+  const c = parseHexColor(state.gobeletColor || '#f5f0eb');
+  const n = parseInt(c.slice(1, 7), 16);
+  if (isNaN(n)) return '#6b6b6b';
+  const r = (n >> 16) & 255, g = (n >> 8) & 255, b = n & 255;
+  const lum = (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255;
+  return lum < 0.5 ? '#ffffff' : '#6b6b6b';
+}
+
+// Placement : grille de 1 mm (10 px), transformée de distance, puis on
+// cherche dans la moitié gauche (dos) la position du cadre vertical dont
+// la case la plus proche d'un obstacle est la plus éloignée possible.
+function kzmPlace(W, H, longueurTexte) {
+  if (CFG.kz_mention && typeof CFG.kz_mention.x === 'number' && typeof CFG.kz_mention.y === 'number') {
+    return { x: CFG.kz_mention.x, y: CFG.kz_mention.y };
+  }
+  const C = 10;
+  const GW = Math.ceil(W / C), GH = Math.ceil(H / C);
+  const occ = new Uint8Array(GW * GH);
+  function marque(x0, y0, x1, y1) {
+    const a = Math.max(0, Math.floor(x0 / C)), b = Math.min(GW - 1, Math.floor(x1 / C));
+    const c = Math.max(0, Math.floor(y0 / C)), d = Math.min(GH - 1, Math.floor(y1 / C));
+    for (let y = c; y <= d; y++) for (let x = a; x <= b; x++) occ[y * GW + x] = 1;
+  }
+  // 1. Pixels du décor (alpha)
+  if (state.designImage) {
+    try {
+      const k = document.createElement('canvas');
+      k.width = GW * 2; k.height = GH * 2;
+      const kc = k.getContext('2d', { willReadFrequently: true });
+      const d = CFG.design || { x: 0, y: 0 };
+      kc.drawImage(state.designImage, (d.x || 0) * k.width / W, (d.y || 0) * k.height / H, k.width, k.height);
+      const px = kc.getImageData(0, 0, k.width, k.height).data;
+      for (let y = 0; y < k.height; y++) for (let x = 0; x < k.width; x++) {
+        if (px[(y * k.width + x) * 4 + 3] > 6) occ[(y >> 1) * GW + (x >> 1)] = 1;
+      }
+    } catch (e) { /* image non lisible : on se contente des zones */ }
+  }
+  // 2. Zones texte / photo (cadre englobant, rotation comprise)
+  (CFG.text_zones || []).concat(CFG.photo_zones || []).forEach(function (z) {
+    const w = z.width || 0, h = z.height || 0;
+    const a = (z.rotation || 0) * Math.PI / 180;
+    const cw = Math.abs(w * Math.cos(a)) + Math.abs(h * Math.sin(a));
+    const ch = Math.abs(w * Math.sin(a)) + Math.abs(h * Math.cos(a));
+    const cx = (z.x || 0) + w / 2, cy = (z.y || 0) + h / 2;
+    marque(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2);
+  });
+  (CFG.arch_zones || []).forEach(function (z) {
+    const r = (z.radius || 280) + (z.font_size || 60);
+    marque((z.cx || 0) - r, (z.cy || 0) - r, (z.cx || 0) + r, (z.cy || 0) + r);
+  });
+  // 3. Distance (chanfrein 3-4) ; le bord de la zone d'impression compte
+  //    comme un obstacle : la mention reste à distance des bords et des
+  //    soudures.
+  const INF = 1e9;
+  function chanfrein(bord) {
+    const dist = new Float64Array(GW * GH);
+    for (let i = 0; i < GW * GH; i++) dist[i] = occ[i] ? 0 : INF;
+    for (let y = 0; y < GH; y++) for (let x = 0; x < GW; x++) {
+      const i = y * GW + x; let v = Math.min(dist[i], bord(x, y));
+      if (x > 0) v = Math.min(v, dist[i - 1] + 3);
+      if (y > 0) {
+        v = Math.min(v, dist[i - GW] + 3);
+        if (x > 0) v = Math.min(v, dist[i - GW - 1] + 4);
+        if (x < GW - 1) v = Math.min(v, dist[i - GW + 1] + 4);
+      }
+      dist[i] = v;
+    }
+    for (let y = GH - 1; y >= 0; y--) for (let x = GW - 1; x >= 0; x--) {
+      const i = y * GW + x; let v = dist[i];
+      if (x < GW - 1) v = Math.min(v, dist[i + 1] + 3);
+      if (y < GH - 1) {
+        v = Math.min(v, dist[i + GW] + 3);
+        if (x < GW - 1) v = Math.min(v, dist[i + GW + 1] + 4);
+        if (x > 0) v = Math.min(v, dist[i + GW - 1] + 4);
+      }
+      dist[i] = v;
+    }
+    return dist;
+  }
+  // Tous les bords comptent (recherche générale) ; pour la recherche « en
+  // bas », seuls les bords gauche/droit (soudure) comptent.
+  const dist   = chanfrein(function (x, y) { return Math.min(x + 1, y + 1, GW - x, GH - y) * 3; });
+  const distLR = chanfrein(function (x, y) { return Math.min(x + 1, GW - x) * 3; });
+  // 4. Cadre vertical : largeur = hauteur des lettres, hauteur = longueur.
+  const bw = Math.max(1, Math.ceil(KZM_FS * 1.1 / C)), bh = Math.max(1, Math.ceil(longueurTexte / C));
+  const xMax = Math.floor(GW / 2) - bw;           // moitié arrière du PNG
+  // 4a. Règles d'Allan (16/11) : 1) EN BAS, bas du texte à 6 mm du bord
+  //     bas de l'impression ; 2) sinon EN HAUT, haut du texte à 6 mm du
+  //     bord haut ; 3) sinon AU MILIEU de la hauteur. Sur chaque hauteur on
+  //     prend la colonne la plus éloignée du décor, et on n'accepte que si
+  //     la mention reste à au moins 2 mm de tout décor ou zone.
+  {
+    const MARGE = 6;                                 // mm (1 case = 1 mm)
+    const lignes = [GH - MARGE - bh, MARGE, Math.round((GH - bh) / 2)];
+    let basY = null;
+    for (let k = 0; k < lignes.length; k++) {
+      const y = lignes[k];
+      if (y < 0 || y + bh > GH) continue;
+      let bestB = -1, bxB = 0;
+      for (let x = 0; x <= xMax; x++) {
+        let m = INF;
+        for (let yy = y; yy < y + bh && m > bestB; yy++) for (let xx = x; xx < x + bw; xx++) {
+          const v = distLR[yy * GW + xx]; if (v < m) m = v;
+        }
+        if (m > bestB) { bestB = m; bxB = x; }
+      }
+      if (bestB >= 3 * 2) return { x: (bxB + bw / 2) * C, y: (y + bh / 2) * C };
+      if (k === 0) basY = y;
+    }
+    // Aucun espace libre (design qui couvre tout le gobelet, souvent les
+    // designs IA / Canva du client) : on reste EN BAS, à 6 mm du bord.
+    // Décision d'Allan (16/11) : l'étiquette va en bas À GAUCHE du PNG,
+    // près de la jonction du gobelet : bord de l'étiquette à 3 mm de la
+    // jonction (bord gauche du PNG) et à 6 mm du bas de l'impression.
+    if (basY !== null) return {
+      x: 3 * C + KZM_FS * 1.3 / 2,
+      y: H - 6 * C - (longueurTexte + 24) / 2,
+      surDecor: true
+    };
+  }
+  let best = -1, bx = 0, by = 0;
+  for (let y = 0; y + bh <= GH; y++) for (let x = 0; x <= xMax; x++) {
+    let m = INF;
+    for (let yy = y; yy < y + bh && m > best; yy++) for (let xx = x; xx < x + bw; xx++) {
+      const v = dist[yy * GW + xx]; if (v < m) { m = v; if (m <= best) break; }
+    }
+    if (m > best) { best = m; bx = x; by = y; }
+  }
+  return { x: (bx + bw / 2) * C, y: (by + bh / 2) * C };
+}
+
+function KZ_drawMention(c, W, H) {
+  if (!kzmActive()) return;
+  c.save();
+  c.font = KZM_FONT;
+  const L = c.measureText(KZM_TEXTE).width;
+  // La clé suit aussi l'image du décor : un design IA / Canva envoyé par
+  // le client (SET_DESIGN_IMAGE) change l'image sans changer le design.
+  const src = state.designImage ? String(state.designImage.src || '') : '';
+  const cle = (CFG.id || CFG.shopify_handle || '') + '|' + W + 'x' + H + '|' + Object.keys(state.photos || {}).length + '|' + src.length + ':' + src.slice(-48);
+  if (kzmCache.cle !== cle || !kzmCache.pos) kzmCache = { cle: cle, pos: kzmPlace(W, H, L) };
+  const p = kzmCache.pos;
+  c.translate(p.x, p.y);
+  c.rotate(-Math.PI / 2);                          // lu de bas en haut
+  c.textAlign = 'center'; c.textBaseline = 'middle';
+  if (p.surDecor) {
+    // Option B d'Allan (16/11) : design qui couvre tout le gobelet →
+    // petite étiquette blanche arrondie, texte noir, toujours lisible.
+    const pad = 12, h = KZM_FS * 1.3, w = L + pad * 2, r = h / 2;
+    c.fillStyle = '#ffffff';
+    c.beginPath();
+    if (c.roundRect) c.roundRect(-w / 2, -h / 2, w, h, r);
+    else { c.moveTo(-w/2 + r, -h/2); c.arcTo(w/2, -h/2, w/2, h/2, r); c.arcTo(w/2, h/2, -w/2, h/2, r); c.arcTo(-w/2, h/2, -w/2, -h/2, r); c.arcTo(-w/2, -h/2, w/2, -h/2, r); c.closePath(); }
+    c.fill();
+    c.fillStyle = '#1a1a1a';
+  } else {
+    c.fillStyle = kzmCouleur();
+  }
+  c.fillText(KZM_TEXTE, 0, 0);
+  c.restore();
+}
+
 function drawTexture() {
   ctx2d.clearRect(0, 0, TEX_W, TEX_H);
   const op = CFG.gobelet_opacity !== undefined ? CFG.gobelet_opacity : 0.88;
@@ -568,20 +1126,23 @@ function drawTexture() {
   (CFG.photo_zones || []).forEach(zone => {
     const img = state.photos[zone.id];
     if (img) drawPhotoZone(zone, img);
-    else drawPhotoPlaceholder(zone);
+    // Zone au dos (moitié gauche du PNG imprimeur) : rien sur le gobelet
+    // tant que le client n'a pas ajouté sa photo. Face : cadre + appareil photo.
+    else if (zone.x + zone.width / 2 >= TEX_W / 2) drawPhotoPlaceholder(zone);
   });
   if (state.designImage) {
     const d = CFG.design || { x: 0, y: 0, width: TEX_W, height: TEX_H };
     ctx2d.drawImage(state.designImage, d.x||0, d.y||0, TEX_W, TEX_H);
   }
   (CFG.text_zones || []).forEach(zone => {
-    const txt = state.texts[zone.id] !== undefined ? state.texts[zone.id] : (zone.placeholder || '');
+    const txt = kzpTexteEcran(zone);
     drawTextZone(zone, txt);
   });
   (CFG.arch_zones || []).forEach(zone => {
     const txt = state.texts[zone.id] !== undefined ? state.texts[zone.id] : (zone.placeholder || '');
     if (txt && txt.trim()) drawArchZone(zone, txt);
   });
+  KZ_drawMention(ctx2d, TEX_W, TEX_H);
   if (window._gobeletTexture) window._gobeletTexture.needsUpdate = true;
   var zoneInfos = (CFG.text_zones || []).map(function(zone) {
     var txt = state.texts[zone.id] !== undefined ? state.texts[zone.id] : (zone.placeholder || '');
@@ -877,6 +1438,7 @@ function kzAllerNiveau(n) {
 // Interpolation appelée à chaque frame depuis animate().
 function kzAnimerZoom() {
   if (!kzAnimT0 || kzCibZ === null) return;
+  kzActivite(); // KZ_MOBILE v7 : zoom en cours = rendu plein régime
   let t = (kzMaintenant() - kzAnimT0) / KZ_ZOOM_DUREE;
   if (t >= 1) { t = 1; kzAnimT0 = 0; }
   const e = 1 - Math.pow(1 - t, 3);        // ease-out cubique
@@ -913,12 +1475,25 @@ function kzCaptureNeutre(fn) {
   finally { kzCurZ = sZ; kzCurY = sY; kzAppliquerCamera(); }
 }
 
+// KZ_MOBILE v7 (03/11/2026) — résolution plafonnée (2x, 1,5x en mode mini) : moins de chauffe sur mobile.
+function kzRatio() {
+  var dpr = window.devicePixelRatio || 1;
+  var mini = (typeof KZ_MINI !== 'undefined') ? KZ_MINI : /[?&]mini=1/.test(location.search);
+  return Math.min(dpr, mini ? 1.5 : 2);
+}
+// KZ_MOBILE v7 — rendu à la demande : plein régime pendant une activité (doigt, souris, message
+// du thème, zoom, rotation auto), puis 4 images/seconde au repos (les mises à jour de texture
+// restent visibles, la batterie respire).
+var kzDerniereActivite = Date.now(), kzDernierRendu = 0;
+function kzActivite() { kzDerniereActivite = Date.now(); }
+
 function initThree() {
   const container = document.getElementById('canvas-container');
   var size = getSize();
   var w = size.w, h = size.h;
   renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false, preserveDrawingBuffer: true });
-  renderer.setPixelRatio(window.devicePixelRatio);
+  renderer.setClearColor(0xF0F0F0, 1);
+  renderer.setPixelRatio(kzRatio());
   renderer.setSize(w, h);
   renderer.outputEncoding = THREE.sRGBEncoding;
   renderer.shadowMap.enabled = true;
@@ -983,6 +1558,7 @@ function initThree() {
     const t = Math.min((Date.now() - _entryStart) / 1100, 1);
     const ease = 1 - Math.pow(1 - t, 3);
     gobeletGroup.rotation.y = _startY + (_targetY - _startY) * ease;
+    kzActivite();
     if (t < 1) requestAnimationFrame(_animEntry);
   })();
   scene.add(gobeletGroup);
@@ -1126,32 +1702,53 @@ let autoRotate = false, autoRotateSpeed = 0.003, photoEditMode = false, lastInte
 
 function animate() {
   requestAnimationFrame(animate);
-  if (autoRotate && gobeletGroup && !isDragging && !photoEditMode) {
-    if (Date.now() - lastInteraction > 2000) { rotY += autoRotateSpeed; gobeletGroup.rotation.y = rotY; }
+  var maintenant = Date.now();
+  var tourne = autoRotate && gobeletGroup && !isDragging && !photoEditMode;
+  if (tourne) {
+    if (maintenant - lastInteraction > 2000) { rotY += autoRotateSpeed; gobeletGroup.rotation.y = rotY; }
   }
   kzAnimerZoom();
-  renderer.render(scene, camera);
+  var actif = tourne || isDragging || (maintenant - kzDerniereActivite < 1500);
+  if (actif || maintenant - kzDernierRendu > 250) {
+    renderer.render(scene, camera);
+    kzDernierRendu = maintenant;
+  }
 }
 
 function initInteraction() {
   const el = renderer.domElement;
-  el.addEventListener('mousedown', e => { isDragging = true; lastPointerX = e.clientX; lastInteraction = Date.now(); });
+  el.addEventListener('mousedown', e => { isDragging = true; lastPointerX = e.clientX; lastInteraction = Date.now(); kzActivite(); });
   window.addEventListener('mousemove', e => {
     if (!isDragging) return;
     rotY += (e.clientX - lastPointerX) * 0.01; lastPointerX = e.clientX;
-    gobeletGroup.rotation.y = rotY;
+    gobeletGroup.rotation.y = rotY; kzActivite();
   });
   window.addEventListener('mouseup', () => { isDragging = false; });
+  // KZ_MOBILE v7 — le doigt fait tourner le gobelet seulement si le geste est HORIZONTAL.
+  // Un geste vertical laisse défiler la page (avant : le client restait bloqué avant le bouton panier).
+  el.style.touchAction = 'pan-y';
+  var kzDepartX = 0, kzDepartY = 0, kzSens = null; // null = pas encore décidé, 'h' ou 'v'
   el.addEventListener('touchstart', e => {
-    if (e.touches.length !== 1) return;
-    isDragging = true; lastPointerX = e.touches[0].clientX; lastInteraction = Date.now();
+    if (e.touches.length !== 1) { isDragging = false; return; }
+    kzDepartX = lastPointerX = e.touches[0].clientX; kzDepartY = e.touches[0].clientY;
+    kzSens = null; isDragging = false; lastInteraction = Date.now(); kzActivite();
   }, { passive: true });
   el.addEventListener('touchmove', e => {
-    if (!isDragging || e.touches.length !== 1) return;
-    rotY += (e.touches[0].clientX - lastPointerX) * 0.01; lastPointerX = e.touches[0].clientX;
-    gobeletGroup.rotation.y = rotY; e.preventDefault();
+    if (e.touches.length !== 1) return;
+    var x = e.touches[0].clientX, y = e.touches[0].clientY;
+    if (kzSens === null) {
+      var dx = Math.abs(x - kzDepartX), dy = Math.abs(y - kzDepartY);
+      if (dx < 6 && dy < 6) return;               // trop petit pour décider
+      kzSens = dx > dy ? 'h' : 'v';
+      isDragging = (kzSens === 'h');
+    }
+    if (kzSens !== 'h') return;                    // vertical : on laisse la page défiler
+    rotY += (x - lastPointerX) * 0.01; lastPointerX = x;
+    gobeletGroup.rotation.y = rotY; lastInteraction = Date.now(); kzActivite();
+    if (e.cancelable) e.preventDefault();
   }, { passive: false });
-  el.addEventListener('touchend', () => { isDragging = false; });
+  el.addEventListener('touchend', () => { isDragging = false; kzSens = null; kzActivite(); });
+  el.addEventListener('touchcancel', () => { isDragging = false; kzSens = null; });
 }
 
 function onResize() {
@@ -1159,7 +1756,7 @@ function onResize() {
   var size = getSize();
   var w = size.w, h = size.h;
   if (w === 0 || h === 0) return;
-  renderer.setPixelRatio(window.devicePixelRatio);
+  renderer.setPixelRatio(kzRatio());
   renderer.setSize(w, h);
   camera.aspect = w / h;
   // KZ_ZOOM v1 — on ne réécrit plus la position en dur : kzAppliquerCamera()
@@ -1169,6 +1766,7 @@ function onResize() {
 }
 
 window.addEventListener('message', function(e) {
+  kzActivite(); // KZ_MOBILE v7 : tout message du thème relance le rendu plein régime
   // KZ_ORIGINES v1 — P2-08 : tout message d'une origine non autorisée est ignoré.
   if (!kzOrigineAutorisee(e.origin)) return;
   const data = e.data;
@@ -1305,8 +1903,44 @@ window.addEventListener('message', function(e) {
     return;
   }
 
+  // KZ_PRENOMS v1 (16/11/2026) — personnalisation unitaire : le thème
+  // envoie la liste des prénoms et l'index affiché. Le prénom remplace le
+  // texte de la zone du dos À L'ÉCRAN ; le PNG imprimeur laisse cette zone
+  // VIDE (l'admin y pose chaque prénom, une page par gobelet).
+  // { type:'SET_KZ_PRENOMS', zoneId, noms:[...], idx } — zoneId vide = arrêt.
+  if (data.type === 'SET_KZ_PRENOMS') {
+    const z = data.zoneId && (CFG.text_zones || []).find(t => t.id === data.zoneId);
+    const kzpAvant = state.kzPrenoms && state.kzPrenoms.zoneId;
+    if (window.__kzPrinting && kzpAvant !== (z ? z.id : null)) window.__kzPrintPerime = true;
+    state.kzPrenoms = z ? { zoneId: z.id, noms: Array.isArray(data.noms) ? data.noms.map(String) : [], idx: Math.max(0, data.idx | 0) } : null;
+    drawTexture();
+    // dos:true → on tourne le gobelet pour montrer le dos (le prénom).
+    if (z && data.dos && typeof gobeletGroup !== 'undefined' && gobeletGroup) {
+      rotY = ((CFG.rotation_y !== undefined) ? (Math.PI + CFG.rotation_y) : Math.PI) + Math.PI;
+      gobeletGroup.rotation.y = rotY;
+      try { lastInteraction = Date.now(); } catch (e) {}
+      kzActivite();
+    }
+    return;
+  }
+  if (data.type === 'REQUEST_PRENOM_ZONE') {
+    kzPost({ type: 'PRENOM_ZONE', zone: kzpZoneEffective() });
+    return;
+  }
+
+  if (data.type === 'SET_KZ_MENTION') {
+    const v = !!data.value;
+    if (v !== state.kzMention) {
+      state.kzMention = v;
+      if (v) { document.fonts.load(KZM_FONT).then(function () { drawTexture(); }).catch(function () {}); }
+      drawTexture();
+    }
+    return;
+  }
+
   if (data.type === 'REQUEST_PRINT_PNG') {
-    (async function() {
+    if (typeof data.kzMention === 'boolean') state.kzMention = data.kzMention;
+    const kzImprimer = async function(data) {
       // P6-06 : pre=1 → PNG pré-généré par kz-express-guard (durée de vie
       // courte côté proxy tant qu'il n'est pas confirmé). Si une vraie
       // demande (sans pre) arrive pendant une génération pré-générée, le
@@ -1316,11 +1950,18 @@ window.addEventListener('message', function(e) {
       try {
         window.__kzPrinting = true;
         window.__kzPrintConfirmer = false;
-        const W = TEX_W, H = TEX_H;
+        window.__kzPrintPerime = false;   // KZ_PRENOMS : l'option change pendant la fabrication
+        const W = TEX_W, H = TEX_H;            // repère de dessin (zones des designs)
+        const PT = kzTaillePrint(W, H);         // KZ_PRINT_2800 : taille réelle du PNG
         const printCanvas = document.createElement('canvas');
-        printCanvas.width = W; printCanvas.height = H;
+        printCanvas.width = PT.w; printCanvas.height = PT.h;
         const pctx = printCanvas.getContext('2d', {alpha: true});
-        pctx.clearRect(0, 0, W, H);
+        pctx.clearRect(0, 0, PT.w, PT.h);
+        // Tout ce qui suit est dessiné dans le repère W × H, agrandi ici une
+        // fois pour toutes (photos lues depuis leur image d'origine, textes
+        // et contours vectoriels : rien n'est pixelisé).
+        pctx.setTransform(PT.w / W, 0, 0, PT.h / H, 0, 0);
+        pctx.imageSmoothingEnabled = true; pctx.imageSmoothingQuality = 'high';
         (CFG.photo_zones || []).forEach(zone => {
           const img = state.photos[zone.id];
           if (!img) return;
@@ -1367,8 +2008,22 @@ window.addEventListener('message', function(e) {
         document.body.removeChild(fontForcer);
         const STROKE_WIDTH = 2.5;
         (CFG.text_zones||[]).forEach(zone => {
-          const txt = (state.texts[zone.id] !== undefined ? state.texts[zone.id] : (zone.placeholder||'')).trim();
+          if (kzpEstZonePrenom(zone)) return;   // KZ_PRENOMS : chaque prénom est posé par l'admin
+          const brut = (state.texts[zone.id] !== undefined ? state.texts[zone.id] : (zone.placeholder||''));
+          const txt = brut.trim();
           if (!txt) return;
+          // KZ_LAYOUT v6 : zone COURBÉE (ou lettres espacées) → exactement le
+          // dessin de l'écran (même fonction, même texte, même taille). Avant,
+          // le PNG imprimeur sortait DROIT (commande #2257). Seul le contour
+          // suit sa règle habituelle : stroke_print ici, stroke_preview à l'écran.
+          if (KZ_needsLayout(zone)) {
+            KZ_drawTextZone(pctx, zone, {
+              text: brut,
+              color: zone._colorOverride || zone.color || '#7a5c2e',
+              strokeWidth: (zone.stroke_print !== undefined ? zone.stroke_print : STROKE_WIDTH)
+            });
+            return;
+          }
           const lh = zone.lineHeight||1.3;
           const lines = txt.split('\n');
           // KZ_LAYOUT v1 : même fonction que l'écran et que l'admin.
@@ -1437,6 +2092,8 @@ window.addEventListener('message', function(e) {
           }
           pctx.restore();
         });
+        // KZ_MENTION v1 : « kuztom.fr » si le client a coché l'option.
+        if (kzmActive()) { try { await document.fonts.load(KZM_FONT); } catch (e) {} KZ_drawMention(pctx, W, H); }
         // ── PNG en binaire (même qualité, plus léger que le base64) ──
         const blob = await new Promise(function (res) { printCanvas.toBlob(res, 'image/png'); });
         if (!blob) throw new Error('Génération du PNG impossible');
@@ -1481,21 +2138,32 @@ window.addEventListener('message', function(e) {
         // Toujours l'URL du Worker (fini le lien github périmé qui tombait en 404).
         const pngUrl = uploadData.url;
         let kzResteePre = kzPre;
+        // KZ_PRENOMS : PNG pré-généré devenu faux (option prénoms cochée ou
+        // décochée pendant sa fabrication) alors qu'une commande l'attend :
+        // on en refabrique un, à jour, au lieu de le confirmer.
+        if (kzPre && window.__kzPrintConfirmer && window.__kzPrintPerime) {
+          window.__kzPrinting = false; window.__kzPrintConfirmer = false; window.__kzPrintPerime = false;
+          return kzImprimer(Object.assign({}, data, { pre: 0 }));
+        }
         if (kzPre && window.__kzPrintConfirmer) {
           // Une commande attend ce PNG : on le rend permanent tout de suite.
           if (await kzConfirmeFichier(filename)) kzResteePre = false;
         }
         window.__kzPrinting = false;
         window.__kzPrintConfirmer = false;
-        kzPost(kzResteePre ? { type: 'PRINT_PNG_READY', url: pngUrl, pre: true }
-                           : { type: 'PRINT_PNG_READY', url: pngUrl });
+        const kzpZ = kzpZoneEffective();   // KZ_PRENOMS : zone à remplir par l'admin
+        const kzMsg = kzResteePre ? { type: 'PRINT_PNG_READY', url: pngUrl, pre: true }
+                                  : { type: 'PRINT_PNG_READY', url: pngUrl };
+        if (kzpZ) kzMsg.prenomZone = kzpZ;
+        kzPost(kzMsg);
       } catch(e) {
         window.__kzPrinting = false;
         window.__kzPrintConfirmer = false;
         console.error('generatePrintPNG error:', e);
         kzPost({ type: 'PRINT_PNG_ERROR', error: e.message });
       }
-    })();
+    };
+    kzImprimer(data);
     return;
   }
 
@@ -1579,8 +2247,9 @@ function kzConfirmeFichier(cle) {
 //  prendre de bande passante.
 //  Fichier : orders/<inversé>-<rand>-photo-source-<zone>.<jpg|png|webp>
 //  (l'extension suit le vrai format ; un format que le proxy n'accepte
-//  pas — HEIC, GIF… — est réencodé en JPEG). Plafond 8 Mo (limite du
-//  proxy) : au-delà, réencodage JPEG, puis réduction si nécessaire.
+//  pas — HEIC, GIF… — est réencodé en JPEG). Plafond 8 Mo (sous la limite
+//  du proxy, 20 Mo depuis KZ_PRINT_2800) : au-delà, réencodage JPEG, puis
+//  réduction si nécessaire.
 // ══════════════════════════════════════════════════════════════════
 const KZ_PHOTO_MAX = 8 * 1024 * 1024;
 

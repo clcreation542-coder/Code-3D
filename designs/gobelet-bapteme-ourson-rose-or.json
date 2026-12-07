@@ -3,7 +3,7 @@
   "name": "Gobelet Baptême Personnalisé – Ourson Rose & Or",
   "shopify_handle": "gobelet-bapteme-ourson-rose-or",
   "gobelet_color": "#f5f0eb",
-  "gobelet_opacity": 0.88,
+  "gobelet_opacity": 1,
   "model_url": null,
   "rotation_y": 1.5009831567151233,
   "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-ourson-rose-or.webp",
@@ -36,7 +36,15 @@
       "hex": "#121212",
       "opacity": 1,
       "visible": true,
-      "force_text_color": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
       "text_color_override": "#ffffff"
     }
   ],

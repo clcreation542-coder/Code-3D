@@ -3,7 +3,7 @@
   "name": "Gobelet Anniversaire Personnalisé – Ballons Rouge & Noir",
   "shopify_handle": "gobelet-anniversaire-ballons-rouge-noir",
   "gobelet_color": "#f5f0eb",
-  "gobelet_opacity": 0.88,
+  "gobelet_opacity": 1,
   "model_url": null,
   "rotation_y": 5.8643062867009474,
   "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ballons-rouge-noir.webp",
@@ -37,6 +37,14 @@
       "opacity": 1,
       "visible": true,
       "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
       "text_color_override": "#ffffff"
     }
   ],

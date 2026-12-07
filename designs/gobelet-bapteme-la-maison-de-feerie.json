@@ -1,6 +1,6 @@
 {
   "id": "copie-de-gobelet-bapteme-ourson-nuage-rose-mpwlfau63nau",
-  "name": "Gobelet Baptême - La Maison de Féerie",
+  "name": "Gobelet Baptême – La Maison de Féerie",
   "shopify_handle": "gobelet-bapteme-la-maison-de-feerie",
   "gobelet_color": "#f5f0eb",
   "gobelet_opacity": 1,
@@ -34,6 +34,14 @@
     {
       "name": "Noir",
       "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
       "opacity": 1,
       "visible": true,
       "force_text_color": true,

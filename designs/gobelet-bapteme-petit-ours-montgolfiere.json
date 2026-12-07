@@ -1,6 +1,6 @@
 {
   "id": "copie-de-gobelet-bapteme-eucalyptus-dore-mpwlb5i5v1uf",
-  "name": "Gobelet Baptême - Petit Ours Montgolfière",
+  "name": "Gobelet Baptême – Petit Ours Montgolfière",
   "shopify_handle": "gobelet-bapteme-petit-ours-montgolfiere",
   "gobelet_color": "#f5f0eb",
   "gobelet_opacity": 1,
@@ -34,6 +34,14 @@
     {
       "name": "Noir",
       "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
       "opacity": 1,
       "visible": true,
       "force_text_color": true,

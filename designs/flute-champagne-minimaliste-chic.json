@@ -1,9 +1,9 @@
 {
   "id": "brouillon-6-mt77xrb57s0e",
-  "name": "Flûte à Champagne Personnalisée - Minimaliste - chic",
+  "name": "Flûte à Champagne Personnalisée – Minimaliste – chic",
   "shopify_handle": "flute-champagne-minimaliste-chic",
   "gobelet_color": "#f5f0eb",
-  "gobelet_opacity": 0.88,
+  "gobelet_opacity": 1,
   "model_url": "https://clcreation542-coder.github.io/Code-3D/FluteChampagne.glb",
   "rotation_y": 0,
   "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/flute-champagne-minimaliste-chic.webp",
@@ -13,7 +13,7 @@
     "width": 1970,
     "height": 420
   },
-  "active": true,
+  "active": false,
   "variant_colors": [
     {
       "name": "Translucide",
@@ -27,7 +27,7 @@
       "name": "Blanc",
       "hex": "#f0ede6",
       "opacity": 0,
-      "visible": true,
+      "visible": false,
       "force_text_color": false,
       "text_color_override": "#ffffff"
     },

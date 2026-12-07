@@ -3,7 +3,7 @@
   "name": "Gobelet Anniversaire Personnalisé – Western Cowboy",
   "shopify_handle": "gobelet-anniversaire-western-cowboy",
   "gobelet_color": "#f5f0eb",
-  "gobelet_opacity": 0.88,
+  "gobelet_opacity": 1,
   "model_url": null,
   "rotation_y": 1.5009831567151233,
   "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-western-cowboy.webp",
@@ -36,6 +36,14 @@
       "hex": "#121212",
       "opacity": 1,
       "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": true,
       "force_text_color": false,
       "text_color_override": "#ffffff"
     }

@@ -1,6 +1,6 @@
 {
   "id": "copie-de-copie-de-copie-de-copie-de-copie-de-copie-de-copie-de-copie-de-copie-de-copie-de-copie-de-copie-de-copie-de-copie-de-copie-de-copie-de-copie-de-copie-de-copie-de-gobelet-anniversaire-animaux-de-la-foret-mpzkdruergr1",
-  "name": "Gobelet Anniversaire - Black & Beer Panoramique",
+  "name": "Gobelet Anniversaire – Black & Beer Panoramique",
   "shopify_handle": "gobelet-anniversaire-black-and-beer-panoramique",
   "gobelet_color": "#f5f0eb",
   "gobelet_opacity": 1,
@@ -38,18 +38,26 @@
       "visible": false,
       "force_text_color": false,
       "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
     }
   ],
   "text_zones": [
     {
       "lineHeight": 1,
-      "font_size": 100,
+      "font_size": 120,
       "color": "#000000",
       "multiline": false,
       "id": "texte_mpbapgk1g4o2",
       "label": "Zone de texte 1",
       "order": 1,
-      "x": 369,
+      "x": 398,
       "y": 267,
       "width": 554,
       "height": 163,
@@ -70,9 +78,9 @@
       "id": "texte_mpbbehsjclpa",
       "label": "Zone de texte 2",
       "order": 2,
-      "x": 365,
+      "x": 366,
       "y": 430,
-      "width": 558,
+      "width": 617,
       "height": 171,
       "shape": "rectangle",
       "placeholder": "40 ans",

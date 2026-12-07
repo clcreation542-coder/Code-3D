@@ -1,6 +1,6 @@
 {
   "id": "copie-de-gobelet-anniversaire-panda-bambou-mpwn5g4j5kxw",
-  "name": "Gobelet Baptême - Petit Renard d'Automne",
+  "name": "Gobelet Baptême – Petit Renard d'Automne",
   "shopify_handle": "gobelet-bapteme-petit-renard-dautomne",
   "gobelet_color": "#f5f0eb",
   "gobelet_opacity": 1,
@@ -37,6 +37,14 @@
       "opacity": 1,
       "visible": true,
       "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
       "text_color_override": "#ffffff"
     }
   ],

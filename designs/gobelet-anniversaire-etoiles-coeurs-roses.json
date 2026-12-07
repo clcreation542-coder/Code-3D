@@ -3,7 +3,7 @@
   "name": "Gobelet Anniversaire Personnalisé – Étoiles & Cœurs Roses",
   "shopify_handle": "gobelet-anniversaire-etoiles-coeurs-roses",
   "gobelet_color": "#f5f0eb",
-  "gobelet_opacity": 0.88,
+  "gobelet_opacity": 1,
   "model_url": null,
   "rotation_y": 1.4835298641951802,
   "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-etoiles-coeurs-roses.webp",
@@ -38,6 +38,14 @@
       "visible": true,
       "force_text_color": false,
       "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#121212"
     }
   ],
   "text_zones": [

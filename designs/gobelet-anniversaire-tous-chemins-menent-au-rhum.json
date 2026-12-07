@@ -3,7 +3,7 @@
   "name": "Gobelet Anniversaire Personnalisé – Tous les Chemins Mènent au Rhum",
   "shopify_handle": "gobelet-anniversaire-tous-chemins-menent-au-rhum",
   "gobelet_color": "#f5f0eb",
-  "gobelet_opacity": 0.88,
+  "gobelet_opacity": 1,
   "model_url": null,
   "rotation_y": 1.5009831567151233,
   "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-tous-chemins-menent-au-rhum.webp",
@@ -38,6 +38,14 @@
       "visible": false,
       "force_text_color": false,
       "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#121212"
     }
   ],
   "text_zones": [

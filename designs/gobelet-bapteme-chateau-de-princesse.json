@@ -1,6 +1,6 @@
 {
   "id": "copie-de-gobelet-bapteme-citron-bleu-mpwo7p7n5t6g",
-  "name": "Gobelet Baptême - Château de Princesse",
+  "name": "Gobelet Baptême – Château de Princesse",
   "shopify_handle": "gobelet-bapteme-chateau-de-princesse",
   "gobelet_color": "#f5f0eb",
   "gobelet_opacity": 1,
@@ -36,7 +36,15 @@
       "hex": "#121212",
       "opacity": 1,
       "visible": true,
-      "force_text_color": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
       "text_color_override": "#ffffff"
     }
   ],

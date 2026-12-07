@@ -3,7 +3,7 @@
   "name": "Gobelet Anniversaire Personnalisé – Dauphin & Océan Pastel",
   "shopify_handle": "gobelet-anniversaire-dauphin-ocean-pastel",
   "gobelet_color": "#f5f0eb",
-  "gobelet_opacity": 0.88,
+  "gobelet_opacity": 1,
   "model_url": null,
   "rotation_y": 6.19591884457987,
   "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-dauphin-ocean-pastel.webp",
@@ -37,6 +37,14 @@
       "opacity": 1,
       "visible": true,
       "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
       "text_color_override": "#ffffff"
     }
   ],

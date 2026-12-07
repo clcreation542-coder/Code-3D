@@ -1,6 +1,6 @@
 {
   "id": "copie-de-gobelet-bapteme-petit-ours-montgolfiere-mpwld338ew2r",
-  "name": "Gobelet Baptême - Ourson Bohème",
+  "name": "Gobelet Baptême – Ourson Bohème",
   "shopify_handle": "gobelet-bapteme-ourson-boheme",
   "gobelet_color": "#f5f0eb",
   "gobelet_opacity": 1,
@@ -37,6 +37,14 @@
       "opacity": 1,
       "visible": true,
       "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
       "text_color_override": "#ffffff"
     }
   ],

@@ -1,6 +1,6 @@
 {
   "id": "copie-de-gobelet-anniversaire-couronne-azur-photo-mpypu8fgh19e",
-  "name": "Gobelet Anniversaire - Couronne Azur Photo",
+  "name": "Gobelet Anniversaire – Couronne Azur Photo",
   "shopify_handle": "gobelet-anniversaire-couronne-azur-photo",
   "gobelet_color": "#f5f0eb",
   "gobelet_opacity": 1,
@@ -36,7 +36,7 @@
       "hex": "#121212",
       "opacity": 1,
       "visible": true,
-      "force_text_color": false,
+      "force_text_color": true,
       "text_color_override": "#ffffff"
     }
   ],
@@ -64,16 +64,16 @@
     },
     {
       "lineHeight": 1,
-      "font_size": 65,
+      "font_size": 105,
       "color": "#1f3f70",
       "multiline": false,
       "id": "texte_mpzbw0t8ajnj",
       "label": "Zone de texte 1",
       "order": 1,
-      "x": 1373,
-      "y": 91,
-      "width": 525,
-      "height": 82,
+      "x": 1316,
+      "y": 46,
+      "width": 640,
+      "height": 124,
       "shape": "rectangle",
       "placeholder": "1 an Jules",
       "font_family": "Parisienne",
@@ -114,7 +114,12 @@
       "y": 319,
       "width": 317,
       "height": 418,
-      "shape": "rectangle"
+      "shape": "rectangle",
+      "photo_fit": {
+        "scale": 1,
+        "offx": 0,
+        "offy": 0
+      }
     }
   ],
   "arch_zones": []

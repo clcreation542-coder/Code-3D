@@ -3,7 +3,7 @@
   "name": "Gobelet EVJF Personnalisé – Duo de Cocktails",
   "shopify_handle": "gobelet-evjf-duo-de-cocktails",
   "gobelet_color": "#f5f0eb",
-  "gobelet_opacity": 0.88,
+  "gobelet_opacity": 1,
   "model_url": null,
   "rotation_y": 6.178465552059927,
   "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-evjf-duo-de-cocktails.webp",
@@ -37,6 +37,14 @@
       "opacity": 1,
       "visible": true,
       "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
       "text_color_override": "#ffffff"
     }
   ],

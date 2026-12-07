@@ -38,6 +38,14 @@
       "visible": false,
       "force_text_color": false,
       "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
     }
   ],
   "text_zones": [
@@ -112,9 +120,14 @@
       "order": 1,
       "x": 1526,
       "y": 269,
-      "width": 364,
+      "width": 367,
       "height": 493,
-      "shape": "rectangle"
+      "shape": "rectangle",
+      "photo_fit": {
+        "scale": 1,
+        "offx": 0,
+        "offy": 0
+      }
     }
   ],
   "arch_zones": []

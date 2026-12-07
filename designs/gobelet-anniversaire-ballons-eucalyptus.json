@@ -3,7 +3,7 @@
   "name": "Gobelet Anniversaire Personnalisé – Ballons & Eucalyptus",
   "shopify_handle": "gobelet-anniversaire-ballons-eucalyptus",
   "gobelet_color": "#f5f0eb",
-  "gobelet_opacity": 0.88,
+  "gobelet_opacity": 1,
   "model_url": null,
   "rotation_y": 1.2566370614359172,
   "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ballons-eucalyptus.webp",
@@ -34,6 +34,14 @@
     {
       "name": "Noir",
       "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
       "opacity": 1,
       "visible": true,
       "force_text_color": true,

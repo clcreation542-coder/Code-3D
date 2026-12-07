@@ -1,9 +1,9 @@
 {
   "id": "gobelet-mariage-couronne-florale-or-mpban42cc0e6",
-  "name": "Gobelet Mariage - Couronne Florale & Or",
+  "name": "Gobelet Mariage – Couronne Florale & Or",
   "shopify_handle": "gobelet-mariage-couronne-florale-or",
-  "gobelet_color": "#f0ede6",
-  "gobelet_opacity": 0,
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
   "model_url": null,
   "rotation_y": 5.672320068981571,
   "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-couronne-florale-or.webp",
@@ -34,6 +34,14 @@
     {
       "name": "Noir",
       "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
       "opacity": 1,
       "visible": true,
       "force_text_color": true,

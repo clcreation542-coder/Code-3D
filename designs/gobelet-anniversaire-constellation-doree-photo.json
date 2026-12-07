@@ -1,6 +1,6 @@
 {
   "id": "https-kuztom-fr-products-gobelet-anniversaire-constellation-doree-photo-mr9fgcwaz3ea",
-  "name": "Gobelet Anniversaire - Constellation Dorée Photo",
+  "name": "Gobelet Anniversaire – Constellation Dorée Photo",
   "shopify_handle": "gobelet-anniversaire-constellation-doree-photo",
   "gobelet_color": "#f5f0eb",
   "gobelet_opacity": 1,
@@ -38,6 +38,14 @@
       "visible": true,
       "force_text_color": false,
       "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
     }
   ],
   "text_zones": [
@@ -68,11 +76,16 @@
       "id": "photo_mr9fk2r1vlf5",
       "label": "Photo",
       "order": 2,
-      "x": 1227,
+      "x": 1225,
       "y": 227,
       "width": 444,
       "height": 592,
-      "shape": "rectangle"
+      "shape": "rectangle",
+      "photo_fit": {
+        "scale": 1,
+        "offx": 0,
+        "offy": 0
+      }
     }
   ],
   "arch_zones": []
