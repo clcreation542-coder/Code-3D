@@ -202,6 +202,16 @@ function modele3DCourant() {
 // Valeurs par défaut = gobelet 25/33 ; ajustées par appliquerFormatTexture().
 let TEX_W = 1970, TEX_H = 1140;
 
+// KZ_PRINT_2800 v1 — FICHIER IMPRIMEUR DU GOBELET EN 2800 × 1615 px.
+// Le repère de travail (zones des designs, écran, admin) reste 1970 × 1140 ;
+// seul le PNG imprimeur du gobelet 25/33 est fabriqué plus grand, par mise à
+// l'échelle de TOUT le dessin (même zone imprimée : 197 × 114 mm chez Wobz).
+// Verres à vin / flûtes (autres formats) : PNG inchangé, au format du repère.
+const PRINT_W = 2800, PRINT_H = 1615;
+function kzTaillePrint(w, h) {
+  return (w === 1970 && h === 1140) ? { w: PRINT_W, h: PRINT_H } : { w: w, h: h };
+}
+
 function getSize() {
   var w = window.innerWidth || 375;
   return { w: w, h: w };
@@ -1941,11 +1951,17 @@ window.addEventListener('message', function(e) {
         window.__kzPrinting = true;
         window.__kzPrintConfirmer = false;
         window.__kzPrintPerime = false;   // KZ_PRENOMS : l'option change pendant la fabrication
-        const W = TEX_W, H = TEX_H;
+        const W = TEX_W, H = TEX_H;            // repère de dessin (zones des designs)
+        const PT = kzTaillePrint(W, H);         // KZ_PRINT_2800 : taille réelle du PNG
         const printCanvas = document.createElement('canvas');
-        printCanvas.width = W; printCanvas.height = H;
+        printCanvas.width = PT.w; printCanvas.height = PT.h;
         const pctx = printCanvas.getContext('2d', {alpha: true});
-        pctx.clearRect(0, 0, W, H);
+        pctx.clearRect(0, 0, PT.w, PT.h);
+        // Tout ce qui suit est dessiné dans le repère W × H, agrandi ici une
+        // fois pour toutes (photos lues depuis leur image d'origine, textes
+        // et contours vectoriels : rien n'est pixelisé).
+        pctx.setTransform(PT.w / W, 0, 0, PT.h / H, 0, 0);
+        pctx.imageSmoothingEnabled = true; pctx.imageSmoothingQuality = 'high';
         (CFG.photo_zones || []).forEach(zone => {
           const img = state.photos[zone.id];
           if (!img) return;
@@ -2231,8 +2247,9 @@ function kzConfirmeFichier(cle) {
 //  prendre de bande passante.
 //  Fichier : orders/<inversé>-<rand>-photo-source-<zone>.<jpg|png|webp>
 //  (l'extension suit le vrai format ; un format que le proxy n'accepte
-//  pas — HEIC, GIF… — est réencodé en JPEG). Plafond 8 Mo (limite du
-//  proxy) : au-delà, réencodage JPEG, puis réduction si nécessaire.
+//  pas — HEIC, GIF… — est réencodé en JPEG). Plafond 8 Mo (sous la limite
+//  du proxy, 20 Mo depuis KZ_PRINT_2800) : au-delà, réencodage JPEG, puis
+//  réduction si nécessaire.
 // ══════════════════════════════════════════════════════════════════
 const KZ_PHOTO_MAX = 8 * 1024 * 1024;
 
