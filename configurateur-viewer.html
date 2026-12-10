@@ -1257,7 +1257,7 @@ function loadDesignImage() {
     const img = new Image();
     const isDataUrl = CFG.design_url.startsWith('data:');
     if (!isDataUrl) img.crossOrigin = 'anonymous';
-    img.onload  = () => { state.designImage = img; resolve(); };
+    img.onload  = () => { state.designImage = img; state.kzDecorCatalogue = img; resolve(); };
     img.onerror = () => {
       if (!isDataUrl && img.crossOrigin) {
         const retry = new Image();
@@ -1274,6 +1274,79 @@ function loadDesignImage() {
       img.src = url;
     }
   });
+}
+
+// ══════════════════════════════════════════════════════════════════
+//  KZ_DECOR_HD v1 (10/12/2026) — DÉCOR HAUTE DÉFINITION POUR L'IMPRIMEUR
+//  Le gobelet 3D garde le décor léger (designs/<nom>.webp, 1970 × 1140).
+//  Le décor HD (designs-hd/<nom>.webp, 2800 × 1615) n'est chargé qu'au
+//  moment de fabriquer le fichier imprimeur, pour le gobelet 25/33 seul.
+//
+//  Sécurité « vieux HD » : designs-hd/index.json donne, pour chaque nom,
+//  l'empreinte SHA-256 du décor léger dont le HD est tiré (leger) et celle
+//  du HD (hd). Si le décor léger a changé depuis, les empreintes diffèrent :
+//  le HD est ignoré. Index refait par designs-hd/faire-index.py.
+//
+//  Au moindre souci (absent, réseau, trop lent, mauvaise taille…) : null,
+//  et le fichier imprimeur est fabriqué avec le décor léger, comme avant.
+// ══════════════════════════════════════════════════════════════════
+const KZ_HD_DELAI = 5000;   // ms, tout compris
+
+async function kzEmpreinte(octets) {
+  const h = await crypto.subtle.digest('SHA-256', octets);
+  return Array.from(new Uint8Array(h), function (o) { return o.toString(16).padStart(2, '0'); }).join('');
+}
+
+// Nom du décor (sans extension) si un HD est envisageable, sinon ''.
+function kzDecorHDPossible() {
+  if (kzTaillePrint(TEX_W, TEX_H).w !== PRINT_W || modele3DCourant().url) return '';   // gobelet 25/33 seulement
+  // Image du client (IA, Canva : SET_DESIGN_IMAGE) ou décor illisible : pas de HD.
+  if (!state.designImage || state.designImage !== state.kzDecorCatalogue) return '';
+  if (!(window.crypto && crypto.subtle)) return '';
+  const m = /\/designs\/([A-Za-z0-9._-]+)\.(?:webp|png|jpe?g)$/i.exec(CFG.design_url || '');
+  return m ? m[1] : '';
+}
+
+async function kzChargeDecorHD(signal) {
+  const nom = kzDecorHDPossible();
+  if (!nom) return null;
+  const base = new URL('designs-hd/', window.location.href);
+  const ri = await fetch(new URL('index.json', base).href, { cache: 'no-cache', signal: signal });
+  if (!ri.ok) return null;
+  const idx = await ri.json();
+  const e = Object.prototype.hasOwnProperty.call(idx, nom) ? idx[nom] : null;
+  if (!e || !e.leger || !e.hd) return null;
+  // Le décor léger affiché (relu dans le cache du navigateur) est-il bien celui du HD ?
+  const rs = await Promise.all([
+    fetch(state.kzDecorCatalogue.src, { cache: 'force-cache', signal: signal }),
+    fetch(new URL(nom + '.webp', base).href + '?v=' + e.hd.slice(0, 12), { signal: signal })
+  ]);
+  if (!rs[0].ok || !rs[1].ok) return null;
+  const octets = await Promise.all([rs[0].arrayBuffer(), rs[1].arrayBuffer()]);
+  if (await kzEmpreinte(octets[0]) !== e.leger) return null;
+  if (await kzEmpreinte(octets[1]) !== e.hd) return null;
+  // Image lue depuis un blob local : le canvas ne peut pas être « taché ».
+  const u = URL.createObjectURL(new Blob([octets[1]], { type: 'image/webp' }));
+  try {
+    const img = new Image();
+    img.src = u;
+    await img.decode();
+    return (img.naturalWidth === PRINT_W && img.naturalHeight === PRINT_H) ? img : null;
+  } finally { URL.revokeObjectURL(u); }
+}
+
+// Ne rejette jamais et répond toujours en KZ_HD_DELAI au plus.
+function kzDecorHD() {
+  const coupe = window.AbortController ? new AbortController() : null;
+  let t;
+  const delai = new Promise(function (res) {
+    t = setTimeout(function () { if (coupe) coupe.abort(); res(null); }, KZ_HD_DELAI);
+  });
+  const charge = kzChargeDecorHD(coupe ? coupe.signal : undefined).catch(function (e) {
+    try { console.warn('[kuztom] décor HD ignoré :', e && e.message); } catch (_) {}
+    return null;
+  });
+  return Promise.race([charge, delai]).then(function (r) { clearTimeout(t); return r; });
 }
 
 let renderer, scene, camera, gobeletGroup, bodyMaterial;
@@ -1962,6 +2035,9 @@ window.addEventListener('message', function(e) {
         // et contours vectoriels : rien n'est pixelisé).
         pctx.setTransform(PT.w / W, 0, 0, PT.h / H, 0, 0);
         pctx.imageSmoothingEnabled = true; pctx.imageSmoothingQuality = 'high';
+        // KZ_DECOR_HD : chargé pendant la préparation des polices (0,6 s déjà attendues)
+        const kzDecorLeger = state.designImage;
+        const kzHD = kzPre ? null : kzDecorHD();   // pré-génération (avant le clic) : pas de HD
         (CFG.photo_zones || []).forEach(zone => {
           const img = state.photos[zone.id];
           if (!img) return;
@@ -1977,10 +2053,6 @@ window.addEventListener('message', function(e) {
           pctx.drawImage(img, ox, oy, sw, sh);
           KZ_zoneEnd(pctx);
         });
-        if (state.designImage) {
-          const d = CFG.design || {x:0,y:0,width:W,height:H};
-          pctx.drawImage(state.designImage, d.x||0, d.y||0, W, H);
-        }
         const families = [...new Set([
           ...(CFG.text_zones||[]).map(z=>z.font_family),
           ...(CFG.arch_zones||[]).map(z=>z.font_family)
@@ -2006,6 +2078,12 @@ window.addEventListener('message', function(e) {
         }
         await new Promise(r => setTimeout(r, 600));
         document.body.removeChild(fontForcer);
+        // Décor posé sur les photos et sous les textes : le HD s'il est là, sinon le léger.
+        const kzDecor = (await kzHD) || kzDecorLeger;
+        if (kzDecor) {
+          const d = CFG.design || {x:0,y:0,width:W,height:H};
+          pctx.drawImage(kzDecor, d.x||0, d.y||0, W, H);
+        }
         const STROKE_WIDTH = 2.5;
         (CFG.text_zones||[]).forEach(zone => {
           if (kzpEstZonePrenom(zone)) return;   // KZ_PRENOMS : chaque prénom est posé par l'admin
@@ -2094,6 +2172,11 @@ window.addEventListener('message', function(e) {
         });
         // KZ_MENTION v1 : « kuztom.fr » si le client a coché l'option.
         if (kzmActive()) { try { await document.fonts.load(KZM_FONT); } catch (e) {} KZ_drawMention(pctx, W, H); }
+        // Le client a cliqué pendant une pré-génération : on refait le fichier avec le HD.
+        if (kzPre && window.__kzPrintConfirmer && kzDecorHDPossible()) {
+          window.__kzPrinting = false; window.__kzPrintConfirmer = false;
+          return kzImprimer(Object.assign({}, data, { pre: 0 }));
+        }
         // ── PNG en binaire (même qualité, plus léger que le base64) ──
         const blob = await new Promise(function (res) { printCanvas.toBlob(res, 'image/png'); });
         if (!blob) throw new Error('Génération du PNG impossible');
