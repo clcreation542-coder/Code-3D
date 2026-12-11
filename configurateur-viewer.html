@@ -1062,14 +1062,14 @@ function KZ_drawMention(c, W, H) {
 //  pour tenir dans la zone imprimable, et centrée : le centre de l'image
 //  reste au centre de la zone (même face du gobelet qu'avant). Les côtés
 //  (ou le haut et le bas) restent TRANSPARENTS (rien d'imprimé).
-//  Image déjà à la bonne forme (à 1 % près : 2800×1615, 1970×1140…) :
+//  Image déjà à la bonne forme (à 3,5 % près : 2800×1615, 1970×1140, 16:9, Gemini…) :
 //  elle remplit tout, exactement comme avant.
 //  Le calcul est fait dans le repère où l'on dessine : 1970×1140 pour le
 //  gobelet 3D, 2800×1615 (pixels réels) pour le PNG imprimeur.
 //  Sans fit:'contain' (décors du catalogue, parcours pro / texte,
 //  exemple de la fiche) : comportement historique, inchangé.
 // ══════════════════════════════════════════════════════════════════
-const KZ_CONTAIN_TOL = 0.01;
+const KZ_CONTAIN_TOL = 0.035;   // 11/12/2026 (Allan) : jusqu’à 3,5 % d’écart (16:9, Gemini 1376×768), l’image remplit tout le gobelet (étirement invisible)
 const KZ_CONTAIN_ROT = Math.PI / 2;   // quart de tour : centre de la zone face au client
 function kzDecorContain() {
   return state.designFit === 'contain' && !!state.designImage && state.designImage !== state.kzDecorCatalogue;
