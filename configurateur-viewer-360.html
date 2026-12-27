@@ -2131,6 +2131,7 @@ window.addEventListener('message', function(e) {
         var tmp  = document.createElement('canvas');
         tmp.width = kzSize; tmp.height = kzSize;
         var tctx = tmp.getContext('2d');
+        kzSrcW = renderer.domElement.width; kzSrcH = renderer.domElement.height; kzMax = Math.max(kzSrcW, kzSrcH) || 512;   // cadre carré pendant la capture
         var scale = kzSize / kzMax;
         var dw = kzSrcW * scale, dh = kzSrcH * scale;
         var dx = (kzSize - dw) / 2, dy = (kzSize - dh) / 2;
