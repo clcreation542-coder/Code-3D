@@ -1,0 +1,198 @@
+{
+  "id": "gobelet-anniversaire-personnalise-medailles-rubans-my65hlyqy1b8",
+  "name": "Gobelet Anniversaire Personnalisé – Médailles & Rubans",
+  "shopify_handle": "gobelet-anniversaire-medailles-rubans",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-medailles-rubans.webp",
+  "design": {
+    "x": 0,
+    "y": 0,
+    "width": 1970,
+    "height": 1140
+  },
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.05,
+      "multiline": false,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#b3202c",
+      "font_family": "Playfair Display",
+      "font_size": 104,
+      "id": "my65hlyqy1b8t0",
+      "label": "Texte au-dessus de la photo",
+      "order": 1,
+      "x": 1157,
+      "y": 88,
+      "width": 640,
+      "height": 125,
+      "placeholder": "Marion"
+    },
+    {
+      "lineHeight": 1.05,
+      "multiline": false,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#b3202c",
+      "font_family": "Playfair Display",
+      "font_size": 84,
+      "id": "my65hlyqy1b8t1",
+      "label": "Texte sous la photo",
+      "order": 2,
+      "x": 1157,
+      "y": 886,
+      "width": 640,
+      "height": 145,
+      "placeholder": "35 ans"
+    },
+    {
+      "lineHeight": 1.05,
+      "multiline": true,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#b3202c",
+      "font_family": "Playfair Display",
+      "font_size": 95,
+      "id": "my65hlyqy1b8t2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 172,
+      "y": 305,
+      "width": 640,
+      "height": 500,
+      "placeholder": ""
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "my65hlyqy1b8p0",
+      "label": "Photo dans le cadre",
+      "order": 1,
+      "x": 1250,
+      "y": 227,
+      "width": 459,
+      "height": 637,
+      "shape": "rectangle",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false,
+      "photo": "/img/1798394233282-44cb35830a3f154d8bc891b2.webp",
+      "photo_fit": {
+        "scale": 1,
+        "offx": 0,
+        "offy": 0
+      }
+    },
+    {
+      "id": "my65hlyqy1b8p1",
+      "label": "Photo au dos",
+      "order": 2,
+      "x": 217,
+      "y": 280,
+      "width": 550,
+      "height": 550,
+      "shape": "circle",
+      "rotation": 0,
+      "locked": false
+    }
+  ],
+  "arch_zones": []
+}

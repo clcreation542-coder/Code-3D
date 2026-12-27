@@ -1,0 +1,198 @@
+{
+  "id": "gobelet-mariage-personnalise-couronne-citrons-fleurs-blanches-my62uuhl8vip",
+  "name": "Gobelet Mariage Personnalisé – Couronne Citrons & Fleurs Blanches",
+  "shopify_handle": "gobelet-mariage-couronne-citrons-fleurs-blanches",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-couronne-citrons-fleurs-blanches.webp",
+  "design": {
+    "x": 0,
+    "y": 0,
+    "width": 1970,
+    "height": 1140
+  },
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.05,
+      "multiline": false,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#4f6f1c",
+      "font_family": "Satisfy",
+      "font_size": 85,
+      "id": "my62uuhll7z622l",
+      "label": "Texte au-dessus de la photo",
+      "order": 1,
+      "x": 1157,
+      "y": 90,
+      "width": 640,
+      "height": 125,
+      "placeholder": "10 juillet 2027"
+    },
+    {
+      "lineHeight": 1.05,
+      "multiline": false,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#4f6f1c",
+      "font_family": "Satisfy",
+      "font_size": 95,
+      "id": "my62uuhlpt3h21d",
+      "label": "Texte sous la photo",
+      "order": 2,
+      "x": 1157,
+      "y": 884,
+      "width": 640,
+      "height": 145,
+      "placeholder": "Chiara & Matteo"
+    },
+    {
+      "lineHeight": 1.05,
+      "multiline": true,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#4f6f1c",
+      "font_family": "Satisfy",
+      "font_size": 95,
+      "id": "my62uuhlw0d8ycd",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 182,
+      "y": 295,
+      "width": 620,
+      "height": 520,
+      "placeholder": ""
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "my62uuhlx6v4wsg",
+      "label": "Photo dans le cadre",
+      "order": 1,
+      "x": 1170,
+      "y": 210,
+      "width": 622,
+      "height": 622,
+      "shape": "circle",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false,
+      "photo": "/img/1798389845080-3d5bfdd5e3ffd1809c9d0f98.jpg",
+      "photo_fit": {
+        "scale": 1,
+        "offx": 0,
+        "offy": 0
+      }
+    },
+    {
+      "id": "my62uuhlmb48z2b",
+      "label": "Photo au dos",
+      "order": 2,
+      "x": 212,
+      "y": 275,
+      "width": 560,
+      "height": 560,
+      "shape": "circle",
+      "rotation": 0,
+      "locked": false
+    }
+  ],
+  "arch_zones": []
+}
