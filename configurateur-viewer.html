@@ -968,8 +968,14 @@ function drawPhotoZone(zone, img) {
 //  Même fonction pour l'écran et pour le PNG imprimeur.
 // ══════════════════════════════════════════════════════════════════
 const KZM_TEXTE = 'kuztom.fr';
-const KZM_FS = 40;
-const KZM_FONT = "500 " + KZM_FS + "px 'Jost'";
+let KZM_FS = 40;
+let KZM_FONT = "500 " + KZM_FS + "px 'Jost'";
+// 27/12/2026 (Allan : 4 mm minimum partout) : la bande du 12/18 est plus courte,
+// il faut 49 px au lieu de 40 pour garder 4 mm imprimés. 25/33 et 50/60 : 40, inchangé.
+function kzmReglerTaille() {
+  KZM_FS = kzContCourante() && kzContenance === '12-18' ? 49 : 40;
+  KZM_FONT = "500 " + KZM_FS + "px 'Jost'";
+}
 let kzmCache = { cle: null, pos: null };
 (function () {
   try {
@@ -1124,13 +1130,14 @@ function kzmPlace(W, H, longueurTexte) {
 
 function KZ_drawMention(c, W, H) {
   if (!kzmActive()) return;
+  kzmReglerTaille();
   c.save();
   c.font = KZM_FONT;
   const L = c.measureText(KZM_TEXTE).width;
   // La clé suit aussi l'image du décor : un design IA / Canva envoyé par
   // le client (SET_DESIGN_IMAGE) change l'image sans changer le design.
   const src = state.designImage ? String(state.designImage.src || '') : '';
-  const cle = (CFG.id || CFG.shopify_handle || '') + '|' + W + 'x' + H + '|' + Object.keys(state.photos || {}).length + '|' + src.length + ':' + src.slice(-48) + '|' + (state.designFit || '');
+  const cle = (CFG.id || CFG.shopify_handle || '') + '|' + W + 'x' + H + '|' + kzContenance + '|' + Object.keys(state.photos || {}).length + '|' + src.length + ':' + src.slice(-48) + '|' + (state.designFit || '');
   if (kzmCache.cle !== cle || !kzmCache.pos) kzmCache = { cle: cle, pos: kzmPlace(W, H, L) };
   const p = kzmCache.pos;
   c.translate(p.x, p.y);
