@@ -42,6 +42,13 @@
     #kz-zoom button:disabled { opacity: 0.34; cursor: default; }
     #kz-zoom button:focus-visible { outline: 2px solid #c4a882; outline-offset: 2px; }
     #kz-zoom svg { display: block; }
+    /* KZ_LOUPE_5060 : au-dessus de l'étiquette de taille ; flèches visibles seulement loupe ouverte */
+    #kz-zoom.kz-pinte { bottom: 54px; right: 10px; gap: 7px; }
+    #kz-zoom.kz-pinte button { width: 40px; height: 40px; }
+    #kz-zoom .kz-fleche { display: none; }
+    #kz-zoom.kz-pinte.kz-ouverte .kz-fleche { display: flex; }
+    #kz-zoom.kz-pinte.kz-ouverte #kz-zoom-bas { margin-bottom: 7px; }
+    #kz-zoom.kz-pinte:not(.kz-ouverte) #kz-zoom-moins { display: none; }
     @media (prefers-reduced-motion: reduce) {
       #kz-zoom button { transition: none; }
     }
@@ -61,6 +68,12 @@
   </div>
   <!-- KZ_ZOOM v1 — masqué par défaut, activé seulement pour la verrerie -->
   <div id="kz-zoom">
+    <button id="kz-zoom-haut" class="kz-fleche" type="button" aria-label="Voir plus haut" title="Voir plus haut">
+      <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 15 12 8.5 18.5 15"></path></svg>
+    </button>
+    <button id="kz-zoom-bas" class="kz-fleche" type="button" aria-label="Voir plus bas" title="Voir plus bas">
+      <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 9 12 15.5 18.5 9"></path></svg>
+    </button>
     <button id="kz-zoom-plus" type="button" aria-label="Zoomer sur la personnalisation" title="Zoomer">
       <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
         <circle cx="10.5" cy="10.5" r="6.6"></circle>
@@ -1542,6 +1555,31 @@ function kzEstVerrerie() {
   try { return !!modele3DCourant().mesh_impression; } catch (e) { return false; }
 }
 
+// ── KZ_LOUPE_5060 v1 (27/12/2026, Allan) — loupe sur le gobelet 50/60 seulement ──
+//  Simple vue : ne touche ni au design, ni au fichier imprimeur, ni aux aperçus.
+//  Loupe ouverte : haut/bas au doigt (ou souris) et par les 2 flèches ; gauche-droite tourne toujours.
+//  Loupe fermée : le doigt fait défiler la page, comme avant.
+const KZ_LOUPE_CRANS = [1, 0.62, 0.40];
+let kzPinteDemi = 0;                       // demi-hauteur du gobelet à l'écran, en unités de la scène
+function kzPinte() { return kzContenance === '50-60' && !!kzContCourante() && !KZ_MINI; }
+function kzLoupeOuverte() { return kzPinte() && kzZoomNiveau > 0; }
+function kzDemiVue(z) { return z * Math.tan(camera.fov * Math.PI / 360); }
+function kzBorneY(y, z) {
+  const v = kzDemiVue(z), t = getSize(), cache = Math.max(0, 1 - (window.innerHeight || t.h) / t.h);   // bas du canvas hors du cadre (téléphone)
+  const maxi = Math.max(0, kzPinteDemi + 0.06 - v), mini = -Math.max(0, kzPinteDemi + 0.06 - v + 2 * v * cache);
+  return Math.max(mini, Math.min(maxi, y));
+}
+function kzMonter(dy, anime) {             // dy en unités de la scène, positif = vers le haut du gobelet
+  if (!kzLoupeOuverte()) return;
+  const z = kzCibZ, y = kzBorneY((anime ? kzCibY : kzCurY) + dy, z);
+  lastInteraction = Date.now(); kzActivite();
+  kzCibY = y;
+  if (anime && !kzSansAnimation()) { kzAnimZ0 = kzCurZ; kzAnimY0 = kzCurY; kzAnimT0 = kzMaintenant(); }
+  else { kzAnimT0 = 0; kzCurZ = z; kzCurY = y; kzAppliquerCamera(); }
+  kzMajBoutons();
+}
+function kzGlisser(px) { kzMonter(px * 2 * kzDemiVue(kzCibZ) / getSize().h, false); }
+
 // Boîte englobante des SEULS meshes qui portent le décor, en coordonnées
 // monde, une fois le groupe cadré. Donne la hauteur du bandeau et son
 // centre : c'est la cible du zoom.
@@ -1573,6 +1611,12 @@ function kzZoomInit() {
   kzZoomY = [0];
   kzZoomNiveau = 0; kzZoomNiveauMax = 0;
   kzCurZ = storedCameraZ; kzCurY = 0; kzCibZ = storedCameraZ; kzCibY = 0; kzAnimT0 = 0;
+  if (kzPinte() && camera && gobeletGroup) {
+    kzPinteDemi = new THREE.Box3().setFromObject(gobeletGroup).getSize(new THREE.Vector3()).y / 2;
+    KZ_LOUPE_CRANS.forEach((c, i) => { kzZoomZ[i] = storedCameraZ * c; kzZoomY[i] = 0; });
+    kzZoomNiveauMax = KZ_LOUPE_CRANS.length - 1;
+    kzMajBoutons(); return;
+  }
   if (!kzDecorOK || !camera) { kzMajBoutons(); return; }
   const fov = camera.fov * Math.PI / 180;
   const asp = camera.aspect || 1;
@@ -1608,7 +1652,7 @@ function kzAllerNiveau(n) {
   n = Math.max(0, Math.min(kzZoomNiveauMax, n));
   kzZoomNiveau = n;
   if (kzCurZ === null) { kzCurZ = storedCameraZ; kzCurY = 0; }
-  kzCibZ = kzZoomZ[n]; kzCibY = kzZoomY[n];
+  kzCibZ = kzZoomZ[n]; kzCibY = (kzPinte() && n > 0) ? kzBorneY(kzCibY, kzZoomZ[n]) : kzZoomY[n];
   if (kzSansAnimation()) {
     kzAnimT0 = 0; kzCurZ = kzCibZ; kzCurY = kzCibY; kzAppliquerCamera();
   } else {
@@ -1633,7 +1677,12 @@ function kzAnimerZoom() {
 function kzMajBoutons() {
   const ui = document.getElementById('kz-zoom');
   if (!ui) return;
-  ui.style.display = (!KZ_MINI && kzEstVerrerie() && kzZoomNiveauMax > 0) ? 'flex' : 'none';
+  ui.style.display = (!KZ_MINI && (kzEstVerrerie() || kzPinte()) && kzZoomNiveauMax > 0) ? 'flex' : 'none';
+  const ouverte = kzLoupeOuverte();
+  ui.classList.toggle('kz-pinte', kzPinte()); ui.classList.toggle('kz-ouverte', ouverte);
+  if (renderer) renderer.domElement.style.touchAction = ouverte ? 'none' : 'pan-y';
+  const bh = document.getElementById('kz-zoom-haut'), bb = document.getElementById('kz-zoom-bas');
+  if (ouverte && bh && bb) { bh.disabled = kzCibY >= kzBorneY(99, kzCibZ) - 0.001; bb.disabled = kzCibY <= kzBorneY(-99, kzCibZ) + 0.001; }
   const bp = document.getElementById('kz-zoom-plus');
   const bm = document.getElementById('kz-zoom-moins');
   if (bp) bp.disabled = kzZoomNiveau >= kzZoomNiveauMax;
@@ -1645,6 +1694,8 @@ function kzInitBoutons() {
   const bm = document.getElementById('kz-zoom-moins');
   if (bp) bp.addEventListener('click', e => { e.preventDefault(); kzAllerNiveau(kzZoomNiveau + 1); });
   if (bm) bm.addEventListener('click', e => { e.preventDefault(); kzAllerNiveau(kzZoomNiveau - 1); });
+  [['kz-zoom-haut', 1], ['kz-zoom-bas', -1]].forEach(b => { const e = document.getElementById(b[0]);
+    if (e) e.addEventListener('click', ev => { ev.preventDefault(); kzMonter(b[1] * kzDemiVue(kzCibZ) * 0.7, true); }); });
   kzMajBoutons();
 }
 
@@ -1905,11 +1956,14 @@ function animate() {
 
 function initInteraction() {
   const el = renderer.domElement;
-  el.addEventListener('mousedown', e => { isDragging = true; lastPointerX = e.clientX; lastInteraction = Date.now(); kzActivite(); });
+  let kzSourisY = 0, kzDoigtY = 0;
+  el.addEventListener('mousedown', e => { isDragging = true; lastPointerX = e.clientX; kzSourisY = e.clientY; lastInteraction = Date.now(); kzActivite(); });
   window.addEventListener('mousemove', e => {
     if (!isDragging) return;
     rotY += (e.clientX - lastPointerX) * 0.01; lastPointerX = e.clientX;
     gobeletGroup.rotation.y = rotY; kzActivite();
+    if (kzLoupeOuverte()) kzGlisser(e.clientY - kzSourisY);
+    kzSourisY = e.clientY;
   });
   window.addEventListener('mouseup', () => { isDragging = false; });
   // KZ_MOBILE v7 — le doigt fait tourner le gobelet seulement si le geste est HORIZONTAL.
@@ -1918,7 +1972,7 @@ function initInteraction() {
   var kzDepartX = 0, kzDepartY = 0, kzSens = null; // null = pas encore décidé, 'h' ou 'v'
   el.addEventListener('touchstart', e => {
     if (e.touches.length !== 1) { isDragging = false; return; }
-    kzDepartX = lastPointerX = e.touches[0].clientX; kzDepartY = e.touches[0].clientY;
+    kzDepartX = lastPointerX = e.touches[0].clientX; kzDepartY = kzDoigtY = e.touches[0].clientY;
     kzSens = null; isDragging = false; lastInteraction = Date.now(); kzActivite();
   }, { passive: true });
   el.addEventListener('touchmove', e => {
@@ -1930,6 +1984,7 @@ function initInteraction() {
       kzSens = dx > dy ? 'h' : 'v';
       isDragging = (kzSens === 'h');
     }
+    if (kzSens === 'v' && kzLoupeOuverte()) { kzGlisser(y - kzDoigtY); kzDoigtY = y; if (e.cancelable) e.preventDefault(); return; }   // KZ_LOUPE_5060
     if (kzSens !== 'h') return;                    // vertical : on laisse la page défiler
     rotY += (x - lastPointerX) * 0.01; lastPointerX = x;
     gobeletGroup.rotation.y = rotY; lastInteraction = Date.now(); kzActivite();
@@ -1947,6 +2002,7 @@ function onResize() {
   renderer.setPixelRatio(kzRatio());
   renderer.setSize(w, h);
   camera.aspect = w / h;
+  if (kzLoupeOuverte()) { kzCibY = kzBorneY(kzCibY, kzCibZ); kzCurY = kzBorneY(kzCurY, kzCurZ); }
   // KZ_ZOOM v1 — on ne réécrit plus la position en dur : kzAppliquerCamera()
   // respecte le niveau de zoom en cours. Sans ça, tourner le téléphone
   // annulait le zoom.
