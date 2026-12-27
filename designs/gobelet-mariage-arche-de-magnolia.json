@@ -1,0 +1,198 @@
+{
+  "id": "gobelet-mariage-personnalise-arche-de-magnolia-my66b7563ki7",
+  "name": "Gobelet Mariage Personnalisé – Arche de Magnolia",
+  "shopify_handle": "gobelet-mariage-arche-de-magnolia",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-arche-de-magnolia.webp",
+  "design": {
+    "x": 0,
+    "y": 0,
+    "width": 1970,
+    "height": 1140
+  },
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.05,
+      "multiline": false,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#8a5a1a",
+      "font_family": "Great Vibes",
+      "font_size": 74,
+      "id": "k161397xt0",
+      "label": "Texte au-dessus de la photo",
+      "order": 1,
+      "x": 1157,
+      "y": 126,
+      "width": 640,
+      "height": 125,
+      "placeholder": "Juliette & Maxime"
+    },
+    {
+      "lineHeight": 1.05,
+      "multiline": false,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#8a5a1a",
+      "font_family": "Great Vibes",
+      "font_size": 100,
+      "id": "k161397xt1",
+      "label": "Texte sous la photo",
+      "order": 2,
+      "x": 1157,
+      "y": 848,
+      "width": 640,
+      "height": 145,
+      "placeholder": "1er mai 2027"
+    },
+    {
+      "lineHeight": 1.05,
+      "multiline": true,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#8a5a1a",
+      "font_family": "Great Vibes",
+      "font_size": 95,
+      "id": "k161397xt2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 172,
+      "y": 305,
+      "width": 640,
+      "height": 500,
+      "placeholder": ""
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "k161397xp0",
+      "label": "Photo dans le cadre",
+      "order": 1,
+      "x": 1308,
+      "y": 271,
+      "width": 481,
+      "height": 568,
+      "shape": "arch",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false,
+      "photo": "/img/1798397034170-935f901f865179c16d42d506.webp",
+      "photo_fit": {
+        "scale": 1,
+        "offx": 0,
+        "offy": 0
+      }
+    },
+    {
+      "id": "k161397xpd",
+      "label": "Photo au dos",
+      "order": 2,
+      "x": 277,
+      "y": 275,
+      "width": 430,
+      "height": 560,
+      "shape": "arch",
+      "rotation": 0,
+      "locked": false
+    }
+  ],
+  "arch_zones": []
+}

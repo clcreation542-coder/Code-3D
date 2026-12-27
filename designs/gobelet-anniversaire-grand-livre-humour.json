@@ -1,0 +1,200 @@
+{
+  "id": "gobelet-anniversaire-personnalise-le-grand-livre-humour-my60a8ybr5to",
+  "name": "Gobelet Anniversaire Personnalisé – Le Grand Livre Humour",
+  "shopify_handle": "gobelet-anniversaire-grand-livre-humour",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-grand-livre-humour.webp",
+  "design": {
+    "x": 0,
+    "y": 0,
+    "width": 1970,
+    "height": 1140
+  },
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.05,
+      "multiline": false,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#2f6fbf",
+      "font_family": "Playfair Display",
+      "font_size": 50,
+      "id": "my60abew9ial",
+      "label": "Titre du livre",
+      "order": 1,
+      "x": 1290,
+      "y": 318,
+      "width": 366,
+      "height": 80,
+      "placeholder": "Le grand livre de"
+    },
+    {
+      "lineHeight": 1.05,
+      "multiline": false,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#2f6fbf",
+      "font_family": "Great Vibes",
+      "font_size": 108,
+      "id": "my60abewjuu0",
+      "label": "Prénom",
+      "order": 2,
+      "x": 1290,
+      "y": 400,
+      "width": 366,
+      "height": 150,
+      "placeholder": "Bernard"
+    },
+    {
+      "lineHeight": 1.15,
+      "multiline": true,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#2f6fbf",
+      "font_family": "Playfair Display",
+      "font_size": 78,
+      "id": "my60abew3nsl",
+      "label": "Âge et tome",
+      "order": 3,
+      "x": 1290,
+      "y": 560,
+      "width": 366,
+      "height": 195,
+      "placeholder": "60 ans\nTome 6"
+    },
+    {
+      "lineHeight": 1.05,
+      "multiline": true,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#2f6fbf",
+      "font_family": "Great Vibes",
+      "font_size": 95,
+      "id": "my60abewuxff",
+      "label": "Texte au dos",
+      "order": 4,
+      "x": 192,
+      "y": 275,
+      "width": 600,
+      "height": 560,
+      "placeholder": ""
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "my60abewp4vy",
+      "label": "Photo au dos",
+      "order": 1,
+      "x": 262,
+      "y": 255,
+      "width": 460,
+      "height": 600,
+      "shape": "rounded",
+      "rotation": 0,
+      "locked": false
+    }
+  ],
+  "arch_zones": []
+}
