@@ -1,0 +1,198 @@
+{
+  "id": "gobelet-anniversaire-personnalise-lettre-par-avion-my65hlyoy4ix",
+  "name": "Gobelet Anniversaire Personnalisé – Lettre par Avion",
+  "shopify_handle": "gobelet-anniversaire-lettre-par-avion",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-lettre-par-avion.webp",
+  "design": {
+    "x": 0,
+    "y": 0,
+    "width": 1970,
+    "height": 1140
+  },
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.05,
+      "multiline": false,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#2c5a8c",
+      "font_family": "Parisienne",
+      "font_size": 124,
+      "id": "my65hlyoy4ixt0",
+      "label": "Texte au-dessus de la photo",
+      "order": 1,
+      "x": 1157,
+      "y": 88,
+      "width": 640,
+      "height": 125,
+      "placeholder": "Leïla"
+    },
+    {
+      "lineHeight": 1.05,
+      "multiline": false,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#2c5a8c",
+      "font_family": "Parisienne",
+      "font_size": 104,
+      "id": "my65hlyoy4ixt1",
+      "label": "Texte sous la photo",
+      "order": 2,
+      "x": 1157,
+      "y": 886,
+      "width": 640,
+      "height": 145,
+      "placeholder": "40 ans"
+    },
+    {
+      "lineHeight": 1.05,
+      "multiline": true,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#2c5a8c",
+      "font_family": "Parisienne",
+      "font_size": 95,
+      "id": "my65hlyoy4ixt2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 172,
+      "y": 305,
+      "width": 640,
+      "height": 500,
+      "placeholder": ""
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "my65hlyoy4ixp0",
+      "label": "Photo dans le cadre",
+      "order": 1,
+      "x": 1272,
+      "y": 226,
+      "width": 410,
+      "height": 640,
+      "shape": "rectangle",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false,
+      "photo": "/img/1798394232822-4c920a5a692dfd8bb2d6c3ff.webp",
+      "photo_fit": {
+        "scale": 1,
+        "offx": 0,
+        "offy": 0
+      }
+    },
+    {
+      "id": "my65hlyoy4ixp1",
+      "label": "Photo au dos",
+      "order": 2,
+      "x": 257,
+      "y": 255,
+      "width": 470,
+      "height": 600,
+      "shape": "rectangle",
+      "rotation": 0,
+      "locked": false
+    }
+  ],
+  "arch_zones": []
+}

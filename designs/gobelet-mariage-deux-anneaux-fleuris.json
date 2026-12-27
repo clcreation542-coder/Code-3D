@@ -1,0 +1,217 @@
+{
+  "id": "gobelet-mariage-personnalise-deux-anneaux-fleuris-my64gakwhzt5",
+  "name": "Gobelet Mariage Personnalisé – Deux Anneaux Fleuris",
+  "shopify_handle": "gobelet-mariage-deux-anneaux-fleuris",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-deux-anneaux-fleuris.webp",
+  "design": {
+    "x": 0,
+    "y": 0,
+    "width": 1970,
+    "height": 1140
+  },
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.05,
+      "multiline": false,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#a8752a",
+      "font_family": "Parisienne",
+      "font_size": 74,
+      "id": "my64gakwhzt5t0",
+      "label": "Texte au-dessus de la photo",
+      "order": 1,
+      "x": 1157,
+      "y": 88,
+      "width": 640,
+      "height": 125,
+      "placeholder": "Ingrid & Steven"
+    },
+    {
+      "lineHeight": 1.05,
+      "multiline": false,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#a8752a",
+      "font_family": "Parisienne",
+      "font_size": 95,
+      "id": "my64gakwhzt5t1",
+      "label": "Texte sous la photo",
+      "order": 2,
+      "x": 1157,
+      "y": 886,
+      "width": 640,
+      "height": 145,
+      "placeholder": "8 mai 2027"
+    },
+    {
+      "lineHeight": 1.05,
+      "multiline": true,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#a8752a",
+      "font_family": "Parisienne",
+      "font_size": 95,
+      "id": "my64gakwhzt5t2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 172,
+      "y": 305,
+      "width": 640,
+      "height": 500,
+      "placeholder": ""
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "my64gakwhzt5p0",
+      "label": "Photo 1",
+      "order": 1,
+      "x": 1214,
+      "y": 280,
+      "width": 305,
+      "height": 305,
+      "shape": "circle",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false,
+      "photo": "/img/1798392492217-5987aab4a3e9f447173c1177.webp",
+      "photo_fit": {
+        "scale": 1,
+        "offx": 0,
+        "offy": 0
+      }
+    },
+    {
+      "id": "my64gakwhzt5p1",
+      "label": "Photo 2",
+      "order": 2,
+      "x": 1441,
+      "y": 468,
+      "width": 324,
+      "height": 324,
+      "shape": "circle",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false,
+      "photo": "/img/1798393160961-6e0a8586aebf91a602e6f65c.webp",
+      "photo_fit": {
+        "scale": 1,
+        "offx": 0,
+        "offy": 0
+      }
+    },
+    {
+      "id": "my64gakwhzt5pd",
+      "label": "Photo au dos",
+      "order": 3,
+      "x": 197,
+      "y": 290,
+      "width": 590,
+      "height": 530,
+      "shape": "heart",
+      "rotation": 0,
+      "locked": false
+    }
+  ],
+  "arch_zones": []
+}

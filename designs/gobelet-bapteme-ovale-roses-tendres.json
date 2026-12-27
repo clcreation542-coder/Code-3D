@@ -1,0 +1,198 @@
+{
+  "id": "gobelet-bapteme-personnalise-ovale-roses-tendres-my64galhtq68",
+  "name": "Gobelet Baptême Personnalisé – Ovale Roses Tendres",
+  "shopify_handle": "gobelet-bapteme-ovale-roses-tendres",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-ovale-roses-tendres.webp",
+  "design": {
+    "x": 0,
+    "y": 0,
+    "width": 1970,
+    "height": 1140
+  },
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.05,
+      "multiline": false,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#c45a72",
+      "font_family": "Rouge Script",
+      "font_size": 150,
+      "id": "my64galhtq68t0",
+      "label": "Texte au-dessus de la photo",
+      "order": 1,
+      "x": 1157,
+      "y": 88,
+      "width": 640,
+      "height": 125,
+      "placeholder": "Hana"
+    },
+    {
+      "lineHeight": 1.05,
+      "multiline": false,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#c45a72",
+      "font_family": "Rouge Script",
+      "font_size": 112,
+      "id": "my64galhtq68t1",
+      "label": "Texte sous la photo",
+      "order": 2,
+      "x": 1157,
+      "y": 886,
+      "width": 640,
+      "height": 145,
+      "placeholder": "27 juin 2027"
+    },
+    {
+      "lineHeight": 1.05,
+      "multiline": true,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#c45a72",
+      "font_family": "Rouge Script",
+      "font_size": 95,
+      "id": "my64galhtq68t2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 172,
+      "y": 305,
+      "width": 640,
+      "height": 500,
+      "placeholder": ""
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "my64galhtq68p0",
+      "label": "Photo dans le cadre",
+      "order": 1,
+      "x": 1267,
+      "y": 256,
+      "width": 427,
+      "height": 580,
+      "shape": "oval",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false,
+      "photo": "/img/1798392594040-6ac1e47453dec8996954ddc2.webp",
+      "photo_fit": {
+        "scale": 1,
+        "offx": 0,
+        "offy": 0
+      }
+    },
+    {
+      "id": "my64galhtq68pd",
+      "label": "Photo au dos",
+      "order": 2,
+      "x": 197,
+      "y": 290,
+      "width": 590,
+      "height": 530,
+      "shape": "heart",
+      "rotation": 0,
+      "locked": false
+    }
+  ],
+  "arch_zones": []
+}
