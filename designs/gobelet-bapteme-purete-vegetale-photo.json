@@ -144,5 +144,48 @@
       }
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-purete-vegetale-photo-50-60.webp",
+      "zones": {
+        "texte_mpzbz81jdair": {
+          "x": 1158,
+          "y": 963,
+          "width": 640,
+          "height": 170,
+          "font_size": 102
+        },
+        "photo_muhpaqsvdlt3": {
+          "x": 1314,
+          "y": 304,
+          "width": 328,
+          "height": 443
+        },
+        "texte_mpzbw0t8ajnj": {
+          "x": 1261,
+          "y": 89,
+          "width": 299,
+          "height": 72,
+          "font_size": 71
+        },
+        "texte_mpzfj3v4w31e": {
+          "x": 1295,
+          "y": 169,
+          "width": 195,
+          "height": 71,
+          "font_size": 61
+        },
+        "texte_mpzauz28ez1k": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 135
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

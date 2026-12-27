@@ -94,5 +94,27 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-confettis-or-noir-50-60.webp",
+      "zones": {
+        "mubock3vgqsc": {
+          "x": 658,
+          "y": 210,
+          "width": 660,
+          "height": 420,
+          "font_size": 640
+        },
+        "texte_muboff14rjnn": {
+          "x": 688,
+          "y": 665,
+          "width": 600,
+          "height": 210,
+          "font_size": 205
+        }
+      }
+    }
+  }
 }

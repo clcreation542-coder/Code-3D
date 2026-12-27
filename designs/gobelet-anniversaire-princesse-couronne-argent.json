@@ -106,5 +106,35 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-princesse-couronne-argent-50-60.webp",
+      "zones": {
+        "texte_mpbapgk1g4o2": {
+          "x": 1107,
+          "y": 451,
+          "width": 742,
+          "height": 296,
+          "font_size": 520
+        },
+        "texte_mpbbehsjclpa": {
+          "x": 1205,
+          "y": 747,
+          "width": 546,
+          "height": 202,
+          "font_size": 215
+        },
+        "texte_mppguavyfv0j": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 120
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

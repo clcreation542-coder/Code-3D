@@ -122,5 +122,41 @@
       }
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-doux-ourson-photo-50-60.webp",
+      "zones": {
+        "texte_mpzauz28ez1k": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 130
+        },
+        "texte_mpzbw0t8ajnj": {
+          "x": 1168,
+          "y": 28,
+          "width": 620,
+          "height": 130,
+          "font_size": 125
+        },
+        "texte_mpzbz81jdair": {
+          "x": 1295,
+          "y": 965,
+          "width": 300,
+          "height": 95,
+          "font_size": 100
+        },
+        "photo_mq17b8396p93": {
+          "x": 1249,
+          "y": 417,
+          "width": 458,
+          "height": 548
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

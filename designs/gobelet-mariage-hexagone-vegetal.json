@@ -127,5 +127,42 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-hexagone-vegetal-50-60.webp",
+      "zones": {
+        "texte_mpbbehsjclpa": {
+          "x": 1158,
+          "y": 938,
+          "width": 640,
+          "height": 140,
+          "font_size": 100
+        },
+        "texte_mpbapgk1g4o2": {
+          "x": 1316,
+          "y": 327,
+          "width": 350,
+          "height": 65,
+          "font_size": 88
+        },
+        "texte_mppj2siuzf37": {
+          "x": 1348,
+          "y": 414,
+          "width": 273,
+          "height": 257,
+          "font_size": 88
+        },
+        "texte_mppgu4277c7u": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 135
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

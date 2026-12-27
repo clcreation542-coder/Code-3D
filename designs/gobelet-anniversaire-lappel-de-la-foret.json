@@ -127,5 +127,42 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-lappel-de-la-foret-50-60.webp",
+      "zones": {
+        "texte_mpzplc0xeikt": {
+          "x": 1158,
+          "y": 51,
+          "width": 640,
+          "height": 150,
+          "font_size": 115
+        },
+        "texte_mpbbehsjclpa": {
+          "x": 1158,
+          "y": 996,
+          "width": 640,
+          "height": 130,
+          "font_size": 100
+        },
+        "texte_mpbapgk1g4o2": {
+          "x": 1324,
+          "y": 348,
+          "width": 310,
+          "height": 215,
+          "font_size": 129
+        },
+        "texte_mppguavyfv0j": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 135
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }
