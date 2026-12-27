@@ -247,10 +247,26 @@ function kzAjusteCanvas() {
   textureCanvas.height = h;
   if (window._gobeletTexture) { window._gobeletTexture.dispose(); window._gobeletTexture.needsUpdate = true; }
 }
+// KZ_TAILLES v1 (27/12/2026) — RÉGLAGES D'UN DESIGN PROPRES À UNE TAILLE.
+//  design.tailles = { '12-18': { x, design_url, zones: { <id>: { x, y, width, height, font_size… } } } }
+//  Absent : le design du 25/33 sert tel quel. Retour au 25/33 : valeurs d'origine.
+function kzAppliqueTaille() {
+  if (!CFG || !CFG.tailles || CFG.model_url) return;
+  if (!CFG._kzBase) CFG._kzBase = JSON.parse(JSON.stringify({ design: CFG.design || null, design_url: CFG.design_url || null, zones: CFG.text_zones || [] }));
+  const b = CFG._kzBase, t = CFG.tailles[kzContenance] || {}, urlAvant = CFG.design_url;
+  CFG.design = Object.assign({}, b.design, t.x !== undefined ? { x: t.x } : {});
+  CFG.design_url = t.design_url || b.design_url;
+  (CFG.text_zones || []).forEach(z => { const o = b.zones.find(y => y.id === z.id); if (o) { Object.keys(z).forEach(k => { if (!(k in o)) delete z[k]; }); Object.assign(z, JSON.parse(JSON.stringify(o)), (t.zones || {})[z.id] || {}); } });
+  if (CFG.design_url !== urlAvant && state.designImage && state.designImage === state.kzDecorCatalogue) {
+    const voulu = CFG.design_url;
+    loadDesignImage().then(() => { if (CFG.design_url !== voulu) return; if (window.__kzPrinting) window.__kzPrintPerime = true; drawTexture(); if (window._gobeletTexture) window._gobeletTexture.needsUpdate = true; kzActivite(); });
+  }
+}
 function kzChangeContenance(v) {
   const c = kzLitContenance(v);
   if (c === kzContenance || (CFG && CFG.model_url)) return;
   kzContenance = c;
+  kzAppliqueTaille();
   if (window.__kzPrinting) window.__kzPrintPerime = true;   // un fichier en cours de fabrication n'est plus à la bonne taille
   if (!gobeletGroup) return;                                // pas encore démarré : init() s'en charge
   kzAjusteCanvas(); drawTexture(); loadGobelet();
@@ -1306,6 +1322,7 @@ async function loadDesignConfig() {
     CFG = data;
     appliquerFormatTexture();   // le format du canvas suit le modèle 3D du design
     if (!CFG.design) CFG.design = { x: 0, y: 0, width: TEX_W, height: TEX_H };
+    kzAppliqueTaille();   // KZ_TAILLES v1
     state.gobeletColor = CFG.gobelet_color || '#f5f0eb';
     (CFG.text_zones || []).forEach(z => { state.texts[z.id] = z.placeholder || ''; });
     (CFG.arch_zones || []).forEach(z => { state.texts[z.id] = ''; });

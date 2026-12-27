@@ -15,17 +15,19 @@ idx, refus = {}, []
 for d in json.load(open('designs.json')):
     if d.get('model_url'):
         continue                                    # verres à vin, flûtes
-    f = (d.get('design_url') or '').split('/designs/')[-1]
-    n = os.path.splitext(f)[0]
-    hd, leger = f'designs-hd/{n}.webp', 'designs/' + f
-    if not (n and os.path.exists(hd) and os.path.exists(leger)):
-        continue
-    if Image.open(hd).size != (2800, 1615):
-        refus.append(n + ' (taille)'); continue
-    e = {'leger': sha(leger), 'hd': sha(hd)}
-    a = avant.get(n)
-    if a and a['hd'] == e['hd'] and a['leger'] != e['leger'] and '--forcer' not in sys.argv:
-        refus.append(n + ' (décor modifié, HD périmé)'); continue
-    idx[n] = e
+    # KZ_TAILLES : décors propres à une taille (12/18…), en plus du décor du 25/33
+    urls = [d.get('design_url')] + [t.get('design_url') for t in (d.get('tailles') or {}).values()]
+    for f in [(u or '').split('/designs/')[-1] for u in urls]:
+        n = os.path.splitext(f)[0]
+        hd, leger = f'designs-hd/{n}.webp', 'designs/' + f
+        if not (n and os.path.exists(hd) and os.path.exists(leger)):
+            continue
+        if Image.open(hd).size != (2800, 1615):
+            refus.append(n + ' (taille)'); continue
+        e = {'leger': sha(leger), 'hd': sha(hd)}
+        a = avant.get(n)
+        if a and a['hd'] == e['hd'] and a['leger'] != e['leger'] and '--forcer' not in sys.argv:
+            refus.append(n + ' (décor modifié, HD périmé)'); continue
+        idx[n] = e
 json.dump(idx, open(cible, 'w'), indent=0, sort_keys=True)
 print(len(idx), 'décors HD indexés ;', len(refus), 'refusés', refus)
