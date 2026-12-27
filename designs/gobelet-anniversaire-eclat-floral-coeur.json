@@ -85,5 +85,27 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-eclat-floral-coeur-50-60.webp",
+      "zones": {
+        "texte_mpbapgk1g4o2": {
+          "x": 655,
+          "y": 300,
+          "width": 660,
+          "height": 440,
+          "font_size": 150
+        },
+        "texte_mpbbehsjclpa": {
+          "x": 665,
+          "y": 1030,
+          "width": 640,
+          "height": 120,
+          "font_size": 100
+        }
+      }
+    }
+  }
 }
