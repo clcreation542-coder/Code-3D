@@ -1721,9 +1721,17 @@ function kzInitBoutons() {
 function kzCaptureNeutre(fn) {
   const sZ = kzCurZ, sY = kzCurY;
   const neutre = kzZoomZ.length ? kzZoomZ[0] : storedCameraZ;
-  kzCurZ = neutre; kzCurY = 0; kzAppliquerCamera();
+  kzCurZ = neutre; kzCurY = 0;
+  // Cadre d'ordinateur moins haut que large : la vignette reste CARRÉE (récapitulatif, panier, admin), sinon bandes noires.
+  const t = getSize(), large = t.h < t.w, asp = camera.aspect;
+  if (large) { renderer.setSize(t.h, t.h, false); camera.aspect = 1; }
+  kzAppliquerCamera();
   try { return fn(); }
-  finally { kzCurZ = sZ; kzCurY = sY; kzAppliquerCamera(); }
+  finally {
+    if (large) { renderer.setSize(t.w, t.h, false); camera.aspect = asp; }
+    kzCurZ = sZ; kzCurY = sY; kzAppliquerCamera();
+    if (large) renderer.render(scene, camera);
+  }
 }
 
 // KZ_MOBILE v7 (03/11/2026) — résolution plafonnée (2x, 1,5x en mode mini) : moins de chauffe sur mobile.
