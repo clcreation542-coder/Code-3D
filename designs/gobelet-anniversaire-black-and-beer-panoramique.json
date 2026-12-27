@@ -93,5 +93,28 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-black-and-beer-panoramique-50-60.webp",
+      "zones": {
+        "texte_mpbapgk1g4o2": {
+          "x": 133,
+          "y": 340,
+          "width": 720,
+          "height": 210,
+          "font_size": 160
+        },
+        "texte_mpbbehsjclpa": {
+          "x": 103,
+          "y": 556,
+          "width": 780,
+          "height": 250,
+          "font_size": 250
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

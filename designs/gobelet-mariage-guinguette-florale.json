@@ -85,5 +85,28 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guinguette-florale-50-60.webp",
+      "zones": {
+        "texte_mpbapgk1g4o2": {
+          "x": 1311,
+          "y": 281,
+          "width": 356,
+          "height": 407,
+          "font_size": 91
+        },
+        "texte_mpbbehsjclpa": {
+          "x": 1178,
+          "y": 921,
+          "width": 600,
+          "height": 130,
+          "font_size": 108
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

@@ -127,5 +127,42 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-as-du-guidon-50-60.webp",
+      "zones": {
+        "texte_mpbapgk1g4o2": {
+          "x": 1248,
+          "y": 37,
+          "width": 460,
+          "height": 250,
+          "font_size": 265
+        },
+        "texte_mpbbehsjclpa": {
+          "x": 1269,
+          "y": 371,
+          "width": 408,
+          "height": 84,
+          "font_size": 142
+        },
+        "texte_mppguavyfv0j": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 130
+        },
+        "texte_mpzp8cx661yk": {
+          "x": 1168,
+          "y": 1040,
+          "width": 620,
+          "height": 105,
+          "font_size": 105
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }
