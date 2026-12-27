@@ -279,7 +279,9 @@ function kzTaillePrint(w, h) {
 }
 
 function getSize() {
-  var w = window.innerWidth || 375;
+  var w = window.innerWidth || 375, ih = window.innerHeight || w;
+  // Ordinateur, cadre moins haut que large (boutons de taille visibles dès l'arrivée) : gobelet entier au lieu d'être coupé en bas.
+  if (w >= 500 && ih >= 300 && ih < w - 8) return { w: w, h: ih };
   return { w: w, h: w };
 }
 
