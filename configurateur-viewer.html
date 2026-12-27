@@ -176,7 +176,9 @@ function kzpZoneEffective() {
   o.color = z._colorOverride || z.color || '#7a5c2e';
   delete o._colorOverride; delete o.placeholder;
   o.stroke_print = (z.stroke_print !== undefined ? z.stroke_print : 2.5);
-  o.tex_w = TEX_W; o.tex_h = TEX_H; o.layout_version = KZ_LAYOUT_VERSION;
+  // KZ_CONTENANCE : coordonnées dans le cadre IMPRIMÉ (50/60 : 1970 × 1621, le design y est descendu de oy).
+  const kzK = kzCadre(); o.y = (o.y || 0) + kzK.oy; if (kzContenance) o.contenance = kzContenance;
+  o.tex_w = TEX_W; o.tex_h = kzK.h; o.layout_version = KZ_LAYOUT_VERSION;
   return o;
 }
 // ══════════════════════════════════════════════════════════════════
