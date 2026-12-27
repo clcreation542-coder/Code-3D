@@ -265,13 +265,29 @@ function kzAjusteCanvas() {
 // KZ_TAILLES v1 (27/12/2026) — RÉGLAGES D'UN DESIGN PROPRES À UNE TAILLE.
 //  design.tailles = { '12-18': { x, design_url, zones: { <id>: { x, y, width, height, font_size… } } } }
 //  Absent : le design du 25/33 sert tel quel. Retour au 25/33 : valeurs d'origine.
+//  KZ_PLEIN v1 — design.tailles['50-60'] = { plein:true, rotation_y, design_url, zones }
+//   • décor dessiné sur TOUTE la hauteur du cadre : léger 1970 × 1621, HD 3029 × 2493 ;
+//   • les zones (textes ET photos) restent dans le repère 1970 × 1140 centré :
+//     y va de −240 (haut du gobelet) à 1381 (bas). Rien d'autre à changer ailleurs.
+function kzRectDecor(img) {
+  const d = CFG.design || {}, x = d.x || 0, y = d.y || 0, K = kzCadre();
+  const iw = (img && (img.naturalWidth || img.width)) || 1, ih = (img && (img.naturalHeight || img.height)) || 0;
+  // La forme de l'image est vérifiée : pendant le changement de taille, l'ancien décor n'est jamais étiré.
+  if ((CFG.kzPlein || img !== state.kzDecorCatalogue) && K.h > TEX_H && Math.abs((iw / ih) / (TEX_W / K.h) - 1) < 0.01) return { x: 0, y: -K.oy, w: TEX_W, h: K.h };
+  return { x: x, y: y, w: TEX_W, h: TEX_H };
+}
 function kzAppliqueTaille() {
   if (!CFG || !CFG.tailles || CFG.model_url) return;
-  if (!CFG._kzBase) CFG._kzBase = JSON.parse(JSON.stringify({ design: CFG.design || null, design_url: CFG.design_url || null, zones: CFG.text_zones || [] }));
+  if (!CFG._kzBase) CFG._kzBase = JSON.parse(JSON.stringify({ design: CFG.design || null, design_url: CFG.design_url || null, zones: (CFG.text_zones || []).concat(CFG.photo_zones || []), rot: CFG.rotation_y }));
   const b = CFG._kzBase, t = CFG.tailles[kzContenance] || {}, urlAvant = CFG.design_url;
   CFG.design = Object.assign({}, b.design, t.x !== undefined ? { x: t.x } : {});
   CFG.design_url = t.design_url || b.design_url;
-  (CFG.text_zones || []).forEach(z => { const o = b.zones.find(y => y.id === z.id); if (o) { Object.keys(z).forEach(k => { if (!(k in o)) delete z[k]; }); Object.assign(z, JSON.parse(JSON.stringify(o)), (t.zones || {})[z.id] || {}); } });
+  CFG.kzPlein = !!t.plein;   // KZ_PLEIN v1
+  (CFG.text_zones || []).concat(CFG.photo_zones || []).forEach(z => { const o = b.zones.find(y => y.id === z.id); if (o) { Object.keys(z).forEach(k => { if (!(k in o)) delete z[k]; }); Object.assign(z, JSON.parse(JSON.stringify(o)), (t.zones || {})[z.id] || {}); if (o.width && z.width !== o.width) z.kzR = z.width / o.width; } });
+  // Face du gobelet propre à cette taille (le décor a pu être recentré) : on tourne d'autant.
+  const rot = t.rotation_y !== undefined ? t.rotation_y : b.rot, dRot = (rot || 0) - (CFG.rotation_y || 0);
+  CFG.rotation_y = rot;
+  if (dRot && gobeletGroup) { rotY += dRot; gobeletGroup.rotation.y = rotY; }
   if (CFG.design_url !== urlAvant && state.designImage && state.designImage === state.kzDecorCatalogue) {
     const voulu = CFG.design_url;
     loadDesignImage().then(() => { if (CFG.design_url !== voulu) return; if (window.__kzPrinting) window.__kzPrintPerime = true; drawTexture(); if (window._gobeletTexture) window._gobeletTexture.needsUpdate = true; kzActivite(); });
@@ -926,8 +942,8 @@ function drawPhotoZone(zone, img) {
   const baseScale = Math.max(zw / iw, zh / ih);
   const scale = baseScale * crop.zoom;
   const sw = iw * scale, sh = ih * scale;
-  const ox = zx + (zw - sw) / 2 + crop.offsetX;
-  const oy = zy + (zh - sh) / 2 + crop.offsetY;
+  const ox = zx + (zw - sw) / 2 + crop.offsetX * (zone.kzR || 1);
+  const oy = zy + (zh - sh) / 2 + crop.offsetY * (zone.kzR || 1);
   KZ_zoneBegin(ctx2d, zone);
   KZ_zonePath(ctx2d, zone); ctx2d.clip();
   ctx2d.drawImage(img, ox, oy, sw, sh);
@@ -1002,11 +1018,10 @@ function kzmPlace(W, H, longueurTexte) {
       const k = document.createElement('canvas');
       k.width = GW * 2; k.height = GH * 2;
       const kc = k.getContext('2d', { willReadFrequently: true });
-      const d = CFG.design || { x: 0, y: 0 };
       if (kzDecorContain()) {   // KZ_CONTAIN v1 : même place que le dessin
         const r = kzRectContain(state.designImage, W, H);
         kc.drawImage(state.designImage, r.x * k.width / W, r.y * k.height / H, r.w * k.width / W, r.h * k.height / H);
-      } else kc.drawImage(state.designImage, (d.x || 0) * k.width / W, (d.y || 0) * k.height / H, k.width, k.height);
+      } else { const r = kzRectDecor(state.designImage), q = k.width / W, v = k.height / H; kc.drawImage(state.designImage, r.x * q, r.y * v, r.w * q, r.h * v); }
       const px = kc.getImageData(0, 0, k.width, k.height).data;
       for (let y = 0; y < k.height; y++) for (let x = 0; x < k.width; x++) {
         if (px[(y * k.width + x) * 4 + 3] > 6) occ[(y >> 1) * GW + (x >> 1)] = 1;
@@ -1249,13 +1264,12 @@ function drawTexture() {
     else if (zone.x + zone.width / 2 >= TEX_W / 2) drawPhotoPlaceholder(zone);
   });
   if (state.designImage) {
-    const d = CFG.design || { x: 0, y: 0, width: TEX_W, height: TEX_H };
     if (kzDecorContain()) {   // KZ_CONTAIN v1
       const r = kzRectContain(state.designImage, TEX_W, K.h);
       ctx2d.save(); ctx2d.imageSmoothingEnabled = true; ctx2d.imageSmoothingQuality = 'high';
       ctx2d.drawImage(state.designImage, r.x, r.y - K.oy, r.w, r.h);
       ctx2d.restore();
-    } else ctx2d.drawImage(state.designImage, d.x||0, d.y||0, TEX_W, TEX_H);
+    } else { const r = kzRectDecor(state.designImage); ctx2d.drawImage(state.designImage, r.x, r.y, r.w, r.h); }
   }
   (CFG.text_zones || []).forEach(zone => {
     const txt = kzpTexteEcran(zone);
@@ -1456,7 +1470,8 @@ async function kzChargeDecorHD(signal) {
     const img = new Image();
     img.src = u;
     await img.decode();
-    return (img.naturalWidth === PRINT_W && img.naturalHeight === PRINT_H) ? img : null;
+    const c = CFG.kzPlein && kzContCourante();   // KZ_PLEIN : HD à la taille du fichier imprimeur
+    return (img.naturalWidth === (c ? c.print_w : PRINT_W) && img.naturalHeight === (c ? c.print_h : PRINT_H)) ? img : null;
   } finally { URL.revokeObjectURL(u); }
 }
 
@@ -2242,7 +2257,7 @@ window.addEventListener('message', function(e) {
           const baseScale = Math.max(zw/iw, zh/ih);
           const scale = baseScale * crop.zoom;
           const sw=iw*scale, sh=ih*scale;
-          const ox=zx+(zw-sw)/2+crop.offsetX, oy=zy+(zh-sh)/2+crop.offsetY;
+          const ox=zx+(zw-sw)/2+crop.offsetX*(zone.kzR||1), oy=zy+(zh-sh)/2+crop.offsetY*(zone.kzR||1);
           KZ_zoneBegin(pctx, zone);
           KZ_zonePath(pctx, zone); pctx.clip();
           pctx.drawImage(img, ox, oy, sw, sh);
@@ -2276,7 +2291,6 @@ window.addEventListener('message', function(e) {
         // Décor posé sur les photos et sous les textes : le HD s'il est là, sinon le léger.
         const kzDecor = (await kzHD) || kzDecorLeger;
         if (kzDecor) {
-          const d = CFG.design || {x:0,y:0,width:W,height:H};
           if (kzDecor === kzDecorLeger && kzDecorContain()) {
             // KZ_CONTAIN v1 : calcul en pixels RÉELS du fichier (2800 × 1615),
             // sans l'agrandissement 1970→2800 qui n'est pas tout à fait le
@@ -2287,7 +2301,7 @@ window.addEventListener('message', function(e) {
             pctx.imageSmoothingEnabled = true; pctx.imageSmoothingQuality = 'high';
             pctx.drawImage(kzDecor, r.x, r.y, r.w, r.h);
             pctx.restore();
-          } else pctx.drawImage(kzDecor, d.x||0, d.y||0, W, H);
+          } else { const r = kzRectDecor(kzDecor); pctx.drawImage(kzDecor, r.x, r.y, r.w, r.h); }
         }
         const STROKE_WIDTH = 2.5;
         (CFG.text_zones||[]).forEach(zone => {

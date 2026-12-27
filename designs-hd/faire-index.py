@@ -22,7 +22,7 @@ for d in json.load(open('designs.json')):
         hd, leger = f'designs-hd/{n}.webp', 'designs/' + f
         if not (n and os.path.exists(hd) and os.path.exists(leger)):
             continue
-        if Image.open(hd).size != (2800, 1615):
+        if Image.open(hd).size != ((3029, 2493) if n.endswith('-50-60') else (2800, 1615)):
             refus.append(n + ' (taille)'); continue
         e = {'leger': sha(leger), 'hd': sha(hd)}
         a = avant.get(n)
