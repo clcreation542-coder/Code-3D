@@ -210,7 +210,55 @@ let TEX_W = 1970, TEX_H = 1140;
 // l'échelle de TOUT le dessin (même zone imprimée : 197 × 114 mm chez Wobz).
 // Verres à vin / flûtes (autres formats) : PNG inchangé, au format du repère.
 const PRINT_W = 2800, PRINT_H = 1615;
+
+// ══════════════════════════════════════════════════════════════════
+//  KZ_CONTENANCE v1 (27/12/2026) — GOBELETS 12/18 ET 50/60
+//  Le thème envoie { type:'SET_CONTENANCE', value:'12 / 18 cl' } quand le
+//  client change de contenance (ou ?contenance=12-18 dans l'adresse).
+//  Changent : le modèle 3D et la taille du fichier imprimeur (gabarits
+//  Wobz : 12/18 = 162 × 94 mm, 50/60 = 213,7 × 175,9 mm, à 360 dpi).
+//  Ne changent PAS : les designs, leurs zones et leur repère 1970 × 1140.
+//   • 12/18 : même forme de zone que le 25/33 (à 0,3 % près) → tel quel.
+//   • 50/60 : zone plus haute → le design garde ses proportions, toute la
+//     largeur, centré en hauteur ; le reste (haut et bas) n'est pas imprimé.
+//  Sans message, ou pour un verre / une flûte : rien ne change.
+// ══════════════════════════════════════════════════════════════════
+const KZ_CONTENANCES = {
+  '12-18': { glb: 'Gobelet 12 18.glb', print_w: 2296, print_h: 1332, cadre_h: 1140 },
+  '50-60': { glb: 'Gobelet 50 60.glb', print_w: 3029, print_h: 2493, cadre_h: 1621 },
+};
+let kzContenance = '';   // '' = 25/33 (défaut)
+function kzLitContenance(v) {
+  const m = /(12|50)\s*[\/_-]\s*(18|60)/.exec(String(v || ''));
+  const c = m ? m[1] + '-' + m[2] : '';
+  return KZ_CONTENANCES[c] ? c : '';
+}
+function kzContCourante() {
+  return (typeof CFG !== 'undefined' && CFG && CFG.model_url) ? null : (KZ_CONTENANCES[kzContenance] || null);
+}
+// Hauteur du cadre imprimé dans le repère du design, et décalage du design dedans.
+function kzCadre() {
+  const c = kzContCourante(), h = c ? c.cadre_h : TEX_H;
+  return { h: h, oy: Math.floor((h - TEX_H) / 2) };
+}
+function kzAjusteCanvas() {
+  const h = kzCadre().h;
+  if (textureCanvas.height === h) return;
+  textureCanvas.height = h;
+  if (window._gobeletTexture) { window._gobeletTexture.dispose(); window._gobeletTexture.needsUpdate = true; }
+}
+function kzChangeContenance(v) {
+  const c = kzLitContenance(v);
+  if (c === kzContenance || (CFG && CFG.model_url)) return;
+  kzContenance = c;
+  if (window.__kzPrinting) window.__kzPrintPerime = true;   // un fichier en cours de fabrication n'est plus à la bonne taille
+  if (!gobeletGroup) return;                                // pas encore démarré : init() s'en charge
+  kzAjusteCanvas(); drawTexture(); loadGobelet();
+}
+
 function kzTaillePrint(w, h) {
+  const c = kzContCourante();
+  if (c) return { w: c.print_w, h: c.print_h };
   return (w === 1970 && h === 1140) ? { w: PRINT_W, h: PRINT_H } : { w: w, h: h };
 }
 
@@ -1086,7 +1134,9 @@ function kzRectContain(img, W, H) {
 }
 
 function drawTexture() {
-  ctx2d.clearRect(0, 0, TEX_W, TEX_H);
+  const K = kzCadre();   // KZ_CONTENANCE
+  ctx2d.setTransform(1, 0, 0, 1, 0, 0);
+  ctx2d.clearRect(0, 0, TEX_W, K.h);
   const op = CFG.gobelet_opacity !== undefined ? CFG.gobelet_opacity : 0.88;
   const isSolid = (op === 0);
   // Coque dédiée : le corps du verre porte déjà sa propre matière, l'encre
@@ -1105,7 +1155,7 @@ function drawTexture() {
     if (!coqueDediee) {
       ctx2d.globalAlpha = 1;
       ctx2d.fillStyle   = parseHexColor(state.gobeletColor);
-      ctx2d.fillRect(0, 0, TEX_W, TEX_H);
+      ctx2d.fillRect(0, 0, TEX_W, K.h);
     }
     /* CORRECTIF (aligné sur l'admin) : sur une coque dédiée — verre à vin,
        flûte — la texture n'est PAS la paroi entière, c'est un bandeau au
@@ -1127,7 +1177,7 @@ function drawTexture() {
     if (!coqueDediee) {
       ctx2d.globalAlpha = op;
       ctx2d.fillStyle   = parseHexColor(state.gobeletColor);
-      ctx2d.fillRect(0, 0, TEX_W, TEX_H);
+      ctx2d.fillRect(0, 0, TEX_W, K.h);
     }
     matsDecor().forEach(function (m) {
       m.transparent = true;
@@ -1157,6 +1207,7 @@ function drawTexture() {
   }
   ctx2d.globalAlpha = 1.0;
   ctx2d.globalCompositeOperation = 'source-over';
+  ctx2d.setTransform(1, 0, 0, 1, 0, K.oy);   // KZ_CONTENANCE : design centré en hauteur
   (CFG.photo_zones || []).forEach(zone => {
     const img = state.photos[zone.id];
     if (img) drawPhotoZone(zone, img);
@@ -1167,9 +1218,9 @@ function drawTexture() {
   if (state.designImage) {
     const d = CFG.design || { x: 0, y: 0, width: TEX_W, height: TEX_H };
     if (kzDecorContain()) {   // KZ_CONTAIN v1
-      const r = kzRectContain(state.designImage, TEX_W, TEX_H);
+      const r = kzRectContain(state.designImage, TEX_W, K.h);
       ctx2d.save(); ctx2d.imageSmoothingEnabled = true; ctx2d.imageSmoothingQuality = 'high';
-      ctx2d.drawImage(state.designImage, r.x, r.y, r.w, r.h);
+      ctx2d.drawImage(state.designImage, r.x, r.y - K.oy, r.w, r.h);
       ctx2d.restore();
     } else ctx2d.drawImage(state.designImage, d.x||0, d.y||0, TEX_W, TEX_H);
   }
@@ -1182,6 +1233,7 @@ function drawTexture() {
     if (txt && txt.trim()) drawArchZone(zone, txt);
   });
   KZ_drawMention(ctx2d, TEX_W, TEX_H);
+  ctx2d.setTransform(1, 0, 0, 1, 0, 0);
   if (window._gobeletTexture) window._gobeletTexture.needsUpdate = true;
   var zoneInfos = (CFG.text_zones || []).map(function(zone) {
     var txt = state.texts[zone.id] !== undefined ? state.texts[zone.id] : (zone.placeholder || '');
@@ -1338,7 +1390,7 @@ async function kzEmpreinte(octets) {
 
 // Nom du décor (sans extension) si un HD est envisageable, sinon ''.
 function kzDecorHDPossible() {
-  if (kzTaillePrint(TEX_W, TEX_H).w !== PRINT_W || modele3DCourant().url) return '';   // gobelet 25/33 seulement
+  if (TEX_W !== 1970 || TEX_H !== 1140 || modele3DCourant().url) return '';   // gobelets seulement (toutes contenances)
   // Image du client (IA, Canva : SET_DESIGN_IMAGE) ou décor illisible : pas de HD.
   if (!state.designImage || state.designImage !== state.kzDecorCatalogue) return '';
   if (!(window.crypto && crypto.subtle)) return '';
@@ -1682,8 +1734,10 @@ function initThree() {
   animate();
 }
 
+let kzTourModele = 0;   // KZ_CONTENANCE : seul le dernier modèle demandé s'affiche
 function loadGobelet() {
-  const url = CFG.model_url || `${REPO_BASE}/Gobelet 25 33.glb`;
+  const tour = ++kzTourModele, kzC = kzContCourante();
+  const url = kzC ? new URL(kzC.glb, window.location.href).href : (CFG.model_url || `${REPO_BASE}/Gobelet 25 33.glb`);
   if (typeof THREE.GLTFLoader === 'undefined') { fallbackGeometry(); return; }
   const loader = new THREE.GLTFLoader();
   if (typeof THREE.DRACOLoader !== 'undefined') {
@@ -1692,6 +1746,9 @@ function loadGobelet() {
     loader.setDRACOLoader(draco);
   }
   loader.load(url, gltf => {
+    if (tour !== kzTourModele) return;
+    while (gobeletGroup.children.length) gobeletGroup.remove(gobeletGroup.children[0]);
+    gobeletGroup.position.set(0, 0, 0); gobeletGroup.scale.setScalar(1); gobeletGroup.rotation.x = 0.035;
     const meshImpr = modele3DCourant().mesh_impression;
     const fantomes = [];
     decorMats = []; corpsMats = []; echoObjs = []; kzDecorMeshes = [];
@@ -1791,7 +1848,7 @@ function loadGobelet() {
     drawTexture();
     requestAnimationFrame(() => { if (window._gobeletTexture) window._gobeletTexture.needsUpdate = true; });
     hideLoading();
-  }, null, () => fallbackGeometry());
+  }, null, () => { if (tour === kzTourModele && !gobeletGroup.children.length) fallbackGeometry(); });
 }
 
 function fallbackGeometry() {
@@ -2014,7 +2071,7 @@ window.addEventListener('message', function(e) {
       // KZ_CONTAIN v1 : le thème n'affiche son message « centrée, sans être
       // déformée » qu'après cette réponse (un ancien viewer ne répond pas).
       if (kzFit) {
-        const r = kzRectContain(img, TEX_W, TEX_H);
+        const r = kzRectContain(img, TEX_W, kzCadre().h);
         kzPost({ type: 'DESIGN_FIT', fit: kzFit, plein: r.plein, w: img.naturalWidth, h: img.naturalHeight });
         // À l'ouverture, le gobelet montre le 3/4 droit de la zone (la « face »
         // des gabarits 2 faces) : le centre de la zone est sur le côté. Une
@@ -2059,6 +2116,8 @@ window.addEventListener('message', function(e) {
     return;
   }
 
+  if (data.type === 'SET_CONTENANCE') { kzChangeContenance(data.value); return; }   // KZ_CONTENANCE v1
+
   if (data.type === 'SET_KZ_MENTION') {
     const v = !!data.value;
     if (v !== state.kzMention) {
@@ -2084,6 +2143,7 @@ window.addEventListener('message', function(e) {
         window.__kzPrintPerime = false;   // KZ_PRENOMS : l'option change pendant la fabrication
         const W = TEX_W, H = TEX_H;            // repère de dessin (zones des designs)
         const PT = kzTaillePrint(W, H);         // KZ_PRINT_2800 : taille réelle du PNG
+        const K = kzCadre(), kzContPrint = kzContenance;   // KZ_CONTENANCE
         const printCanvas = document.createElement('canvas');
         printCanvas.width = PT.w; printCanvas.height = PT.h;
         const pctx = printCanvas.getContext('2d', {alpha: true});
@@ -2091,7 +2151,7 @@ window.addEventListener('message', function(e) {
         // Tout ce qui suit est dessiné dans le repère W × H, agrandi ici une
         // fois pour toutes (photos lues depuis leur image d'origine, textes
         // et contours vectoriels : rien n'est pixelisé).
-        pctx.setTransform(PT.w / W, 0, 0, PT.h / H, 0, 0);
+        pctx.setTransform(PT.w / W, 0, 0, PT.h / K.h, 0, K.oy * PT.h / K.h);
         pctx.imageSmoothingEnabled = true; pctx.imageSmoothingQuality = 'high';
         // KZ_DECOR_HD : chargé pendant la préparation des polices (0,6 s déjà attendues)
         const kzDecorLeger = state.designImage;
@@ -2306,6 +2366,7 @@ window.addEventListener('message', function(e) {
         const kzMsg = kzResteePre ? { type: 'PRINT_PNG_READY', url: pngUrl, pre: true }
                                   : { type: 'PRINT_PNG_READY', url: pngUrl };
         if (kzpZ) kzMsg.prenomZone = kzpZ;
+        if (kzContPrint) kzMsg.contenance = kzContPrint;   // KZ_CONTENANCE
         kzPost(kzMsg);
       } catch(e) {
         window.__kzPrinting = false;
@@ -2510,6 +2571,8 @@ function showError(msg) {
 
 async function init() {
   await loadDesignConfig();
+  if (params.get('contenance')) kzContenance = kzLitContenance(params.get('contenance'));
+  kzAjusteCanvas();
   await Promise.all([loadFonts(), loadDesignImage()]);
   drawTexture();
   initThree();
