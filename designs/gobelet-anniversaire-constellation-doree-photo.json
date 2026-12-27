@@ -88,5 +88,27 @@
       }
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-constellation-doree-photo-50-60.webp",
+      "zones": {
+        "texte_mr9fhkimfk2n": {
+          "x": 188,
+          "y": 230,
+          "width": 600,
+          "height": 680,
+          "font_size": 205
+        },
+        "photo_mr9fk2r1vlf5": {
+          "x": 1177,
+          "y": 210,
+          "width": 540,
+          "height": 720
+        }
+      },
+      "rotation_y": -0.05
+    }
+  }
 }
