@@ -51744,5 +51744,260 @@
     ],
     "photo_zones": [],
     "arch_zones": []
+  },
+  {
+    "id": "gobelet-anniversaire-personnalise-pellicule-de-cinema-my60937xc9l7",
+    "name": "Gobelet Anniversaire Personnalisé – Pellicule de Cinéma",
+    "shopify_handle": "gobelet-anniversaire-pellicule-cinema",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-pellicule-cinema.webp",
+    "design": {
+      "x": 0,
+      "y": 0,
+      "width": 1970,
+      "height": 1140
+    },
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.05,
+        "multiline": false,
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5,
+        "shape": "rectangle",
+        "color": "#4a3324",
+        "font_family": "Cinzel",
+        "font_size": 95,
+        "id": "my60abewha5r",
+        "label": "Texte au-dessus de la photo",
+        "order": 1,
+        "x": 1157,
+        "y": 88,
+        "width": 640,
+        "height": 125,
+        "placeholder": "50 ans"
+      },
+      {
+        "lineHeight": 1.05,
+        "multiline": false,
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5,
+        "shape": "rectangle",
+        "color": "#4a3324",
+        "font_family": "Cinzel",
+        "font_size": 80,
+        "id": "my60abewe6it",
+        "label": "Texte sous la photo",
+        "order": 2,
+        "x": 1157,
+        "y": 886,
+        "width": 640,
+        "height": 145,
+        "placeholder": "Laurent"
+      },
+      {
+        "lineHeight": 1.05,
+        "multiline": true,
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5,
+        "shape": "rectangle",
+        "color": "#4a3324",
+        "font_family": "Cinzel",
+        "font_size": 95,
+        "id": "my60abew7jbn",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 172,
+        "y": 325,
+        "width": 640,
+        "height": 460,
+        "placeholder": ""
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "my60abew0jtl",
+        "label": "Photo dans le cadre",
+        "order": 1,
+        "x": 1246,
+        "y": 222,
+        "width": 444,
+        "height": 656,
+        "shape": "rectangle",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false,
+        "photo": "/img/1798387193033-fe6c6d0b00678fc3d1df7133.jpg",
+        "photo_fit": {
+          "scale": 1,
+          "offx": 0,
+          "offy": 0
+        }
+      },
+      {
+        "id": "my60abew41sg",
+        "label": "Petite photo 1",
+        "order": 2,
+        "x": 1564,
+        "y": 318,
+        "width": 126,
+        "height": 141,
+        "shape": "rectangle",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false,
+        "photo": "/img/1798387192675-fe66ebcb8114980febe00b17.jpg",
+        "photo_fit": {
+          "scale": 1,
+          "offx": 0,
+          "offy": 0
+        }
+      },
+      {
+        "id": "my60abew6y55",
+        "label": "Petite photo 2",
+        "order": 3,
+        "x": 1553,
+        "y": 460,
+        "width": 111,
+        "height": 142,
+        "shape": "rectangle",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false,
+        "photo": "/img/1798387192774-fb80d6c9cb00d80383cf1348.jpg",
+        "photo_fit": {
+          "scale": 1,
+          "offx": 0,
+          "offy": 0
+        }
+      },
+      {
+        "id": "my60abewwvn5",
+        "label": "Petite photo 3",
+        "order": 4,
+        "x": 1555,
+        "y": 607,
+        "width": 125,
+        "height": 144,
+        "shape": "rectangle",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false,
+        "photo": "/img/1798387192901-70e3e942d5cdcb9bf1d6400c.jpg",
+        "photo_fit": {
+          "scale": 1,
+          "offx": 0,
+          "offy": 0
+        }
+      },
+      {
+        "id": "my60abewtlf2",
+        "label": "Photo au dos",
+        "order": 5,
+        "x": 182,
+        "y": 335,
+        "width": 620,
+        "height": 440,
+        "shape": "rectangle",
+        "rotation": 0,
+        "locked": false
+      }
+    ],
+    "arch_zones": []
   }
 ]
