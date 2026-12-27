@@ -114,5 +114,35 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-marguerite-50-60.webp",
+      "zones": {
+        "texte_mpbapgk1g4o2": {
+          "x": 1178,
+          "y": 110,
+          "width": 600,
+          "height": 430,
+          "font_size": 165
+        },
+        "texte_mpbbehsjclpa": {
+          "x": 1178,
+          "y": 750,
+          "width": 600,
+          "height": 180,
+          "font_size": 140
+        },
+        "texte_mppguavyfv0j": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 130
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

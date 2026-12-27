@@ -94,5 +94,27 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-roses-coquelicots-50-60.webp",
+      "zones": {
+        "mu1konos5q87": {
+          "x": 100,
+          "y": 280,
+          "width": 788,
+          "height": 600,
+          "font_size": 230
+        },
+        "texte_mu1kq8vki8g4": {
+          "x": 1090,
+          "y": 457,
+          "width": 780,
+          "height": 330,
+          "font_size": 130
+        }
+      }
+    }
+  }
 }

@@ -106,5 +106,35 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-la-demande-50-60.webp",
+      "zones": {
+        "texte_mpbapgk1g4o2": {
+          "x": 1200,
+          "y": 69,
+          "width": 332,
+          "height": 114,
+          "font_size": 105
+        },
+        "texte_mpp4yuwhknei": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 130
+        },
+        "texte_mpbbehsjclpa": {
+          "x": 1128,
+          "y": 1019,
+          "width": 700,
+          "height": 150,
+          "font_size": 71
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

@@ -106,5 +106,35 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-double-celebration-florale-50-60.webp",
+      "zones": {
+        "texte_mpbapgk1g4o2": {
+          "x": 1189,
+          "y": 329,
+          "width": 565,
+          "height": 332,
+          "font_size": 92
+        },
+        "texte_mpbbehsjclpa": {
+          "x": 1229,
+          "y": 651,
+          "width": 341,
+          "height": 98,
+          "font_size": 76
+        },
+        "texte_mppguavyfv0j": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 130
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }
