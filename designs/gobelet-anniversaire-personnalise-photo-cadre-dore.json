@@ -130,5 +130,41 @@
       }
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-personnalise-photo-cadre-dore-50-60.webp",
+      "zones": {
+        "texte_mpbapgk1g4o2": {
+          "x": 1218,
+          "y": -135,
+          "width": 520,
+          "height": 360,
+          "font_size": 430
+        },
+        "texte_mpbbehsjclpa": {
+          "x": 1273,
+          "y": 988,
+          "width": 428,
+          "height": 116,
+          "font_size": 100
+        },
+        "texte_mppguavyfv0j": {
+          "x": 103,
+          "y": 240,
+          "width": 780,
+          "height": 640,
+          "font_size": 140
+        },
+        "photo_mrmqeyzb1ril": {
+          "x": 1203,
+          "y": 235,
+          "width": 550,
+          "height": 740
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

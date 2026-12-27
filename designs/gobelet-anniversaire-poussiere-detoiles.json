@@ -93,5 +93,28 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-poussiere-detoiles-50-60.webp",
+      "zones": {
+        "texte_mpbapgk1g4o2": {
+          "x": 1188,
+          "y": 240,
+          "width": 580,
+          "height": 660,
+          "font_size": 230
+        },
+        "texte_mppguavyfv0j": {
+          "x": 118,
+          "y": 240,
+          "width": 780,
+          "height": 660,
+          "font_size": 140
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

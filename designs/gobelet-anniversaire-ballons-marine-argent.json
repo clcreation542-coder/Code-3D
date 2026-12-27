@@ -115,5 +115,34 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ballons-marine-argent-50-60.webp",
+      "zones": {
+        "mszab46c67ow": {
+          "x": 686,
+          "y": 120,
+          "width": 600,
+          "height": 450,
+          "font_size": 760
+        },
+        "mszab46c7m0u": {
+          "x": 651,
+          "y": 590,
+          "width": 670,
+          "height": 135,
+          "font_size": 125
+        },
+        "texte_mt03jcbgjm1m": {
+          "x": 666,
+          "y": 820,
+          "width": 640,
+          "height": 135,
+          "font_size": 125
+        }
+      }
+    }
+  }
 }
