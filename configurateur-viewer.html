@@ -951,6 +951,8 @@ function drawArchZone(zone, text) {
 function kzMontreEmplacement(zone) {
   const c = zone.x + zone.width / 2;
   if (c >= TEX_W / 2) return true;
+  // Au dos : un texte OU une photo. Tant qu'un texte est affiché au même endroit, pas de repère « Votre photo ».
+  if ((CFG.text_zones || []).some(z => z.x < c && z.x + z.width > c && z.y < zone.y + zone.height / 2 && z.y + z.height > zone.y + zone.height / 2 && String(kzpTexteEcran(z) || '').trim())) return false;
   if (/photo|duo-romantique/i.test(String(CFG.shopify_handle || '') + ' ' + String(CFG.name || ''))) return true;
   if (typeof CFG.rotation_y !== 'number') return false;
   const T = 2 * Math.PI, a = ((CFG.rotation_y + 0.153 + Math.PI) % T + T) % T - Math.PI;
