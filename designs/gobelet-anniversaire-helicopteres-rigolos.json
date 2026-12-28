@@ -115,16 +115,16 @@
     },
     {
       "lineHeight": 1.08,
-      "font_size": 84,
+      "font_size": 170,
       "color": "#c2500f",
       "multiline": true,
       "id": "my6f3n7o4xnd",
       "label": "Texte au dos",
       "order": 2,
-      "x": 172,
-      "y": 775,
-      "width": 640,
-      "height": 275,
+      "x": 192,
+      "y": 350,
+      "width": 600,
+      "height": 600,
       "shape": "rectangle",
       "placeholder": "Merci\nl’équipage",
       "font_family": "Montserrat",
@@ -140,10 +140,10 @@
       "id": "pz1056dos",
       "label": "Photo au dos",
       "order": 3,
-      "x": 207,
-      "y": 341,
-      "width": 570,
-      "height": 420,
+      "x": 192,
+      "y": 350,
+      "width": 600,
+      "height": 600,
       "shape": "rectangle",
       "rotation": 0,
       "locked": false
@@ -163,17 +163,17 @@
           "font_size": 109
         },
         "pz1056dos": {
-          "x": 151,
+          "x": 216,
           "y": 293,
-          "width": 684,
-          "height": 504
+          "width": 555,
+          "height": 555
         },
         "my6f3n7o4xnd": {
-          "x": 123,
-          "y": 837,
-          "width": 740,
-          "height": 277,
-          "font_size": 97
+          "x": 193,
+          "y": 156,
+          "width": 600,
+          "height": 829,
+          "font_size": 170
         }
       },
       "rotation_y": 6.14

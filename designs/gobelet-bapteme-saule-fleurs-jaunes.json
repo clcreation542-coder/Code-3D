@@ -115,16 +115,16 @@
     },
     {
       "lineHeight": 1.12,
-      "font_size": 97,
+      "font_size": 170,
       "color": "#5a6420",
       "multiline": true,
       "id": "my6f3iv48qvc",
       "label": "Texte au dos",
       "order": 2,
-      "x": 172,
-      "y": 719,
-      "width": 640,
-      "height": 331,
+      "x": 192,
+      "y": 283,
+      "width": 600,
+      "height": 600,
       "shape": "rectangle",
       "placeholder": "Merci d’être\nparmi nous",
       "font_family": "Satisfy",
@@ -140,10 +140,10 @@
       "id": "pz285dos",
       "label": "Photo au dos",
       "order": 3,
-      "x": 222,
-      "y": 285,
-      "width": 540,
-      "height": 420,
+      "x": 192,
+      "y": 283,
+      "width": 600,
+      "height": 600,
       "shape": "rounded",
       "rotation": 0,
       "locked": false
@@ -163,17 +163,17 @@
           "font_size": 181
         },
         "pz285dos": {
-          "x": 169,
-          "y": 208,
-          "width": 648,
-          "height": 504
+          "x": 216,
+          "y": 293,
+          "width": 555,
+          "height": 555
         },
         "my6f3iv48qvc": {
-          "x": 123,
-          "y": 752,
-          "width": 740,
-          "height": 311,
-          "font_size": 112
+          "x": 193,
+          "y": 136,
+          "width": 600,
+          "height": 869,
+          "font_size": 170
         }
       }
     }

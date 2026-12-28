@@ -150,14 +150,14 @@
       "shape": "rectangle",
       "color": "#7a4318",
       "font_family": "Dancing Script",
-      "font_size": 95,
+      "font_size": 170,
       "id": "k161017xt2",
       "label": "Texte au dos",
       "order": 3,
-      "x": 172,
-      "y": 305,
-      "width": 640,
-      "height": 500,
+      "x": 192,
+      "y": 35,
+      "width": 600,
+      "height": 1070,
       "placeholder": ""
     }
   ],
@@ -185,11 +185,11 @@
       "id": "k161017xpd",
       "label": "Photo au dos",
       "order": 2,
-      "x": 242,
-      "y": 305,
-      "width": 500,
-      "height": 500,
-      "shape": "circle",
+      "x": 250,
+      "y": 298,
+      "width": 484,
+      "height": 544,
+      "shape": "oval",
       "rotation": 0,
       "locked": false
     }
@@ -221,17 +221,17 @@
           "font_size": 124
         },
         "k161017xpd": {
-          "x": 193,
-          "y": 270,
-          "width": 600,
-          "height": 600
+          "x": 241,
+          "y": 288,
+          "width": 503,
+          "height": 565
         },
         "k161017xt2": {
-          "x": 109,
-          "y": 270,
-          "width": 768,
-          "height": 600,
-          "font_size": 109
+          "x": 193,
+          "y": -202,
+          "width": 600,
+          "height": 1545,
+          "font_size": 170
         }
       },
       "rotation_y": 6.14,

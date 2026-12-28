@@ -150,14 +150,14 @@
       "shape": "rectangle",
       "color": "#8a5a0c",
       "font_family": "Allura",
-      "font_size": 95,
+      "font_size": 170,
       "id": "k16973xt2",
       "label": "Texte au dos",
       "order": 3,
-      "x": 172,
-      "y": 305,
-      "width": 640,
-      "height": 500,
+      "x": 191,
+      "y": 35,
+      "width": 600,
+      "height": 1070,
       "placeholder": ""
     }
   ],
@@ -242,11 +242,11 @@
       "id": "k16973xpd",
       "label": "Photo au dos",
       "order": 5,
-      "x": 182,
-      "y": 335,
-      "width": 620,
-      "height": 440,
-      "shape": "rounded",
+      "x": 270,
+      "y": 242,
+      "width": 443,
+      "height": 656,
+      "shape": "rectangle",
       "rotation": 0,
       "locked": false
     }
@@ -284,7 +284,7 @@
         },
         "k16973xp3": {
           "x": 1587.1,
-          "y": 192.0,
+          "y": 192,
           "width": 139,
           "height": 131
         },
@@ -296,17 +296,17 @@
           "font_size": 147
         },
         "k16973xpd": {
-          "x": 121,
-          "y": 306,
-          "width": 744,
-          "height": 528
+          "x": 273,
+          "y": 246,
+          "width": 438,
+          "height": 648
         },
         "k16973xt2": {
-          "x": 109,
-          "y": 270,
-          "width": 768,
-          "height": 600,
-          "font_size": 109
+          "x": 192,
+          "y": -202,
+          "width": 600,
+          "height": 1545,
+          "font_size": 170
         }
       },
       "rotation_y": 6.14

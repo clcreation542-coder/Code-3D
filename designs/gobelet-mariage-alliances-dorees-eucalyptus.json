@@ -149,13 +149,13 @@
       "stroke_print": 2.5,
       "shape": "rectangle",
       "id": "mw3r2cnq98nz",
-      "label": "Zone de texte 2",
+      "label": "Texte au dos",
       "order": 2,
-      "x": 206,
-      "y": 250,
-      "width": 572,
-      "height": 572,
-      "font_size": 110,
+      "x": 192,
+      "y": 35,
+      "width": 600,
+      "height": 1070,
+      "font_size": 170,
       "color": "#2f4a3a",
       "font_family": "Great Vibes",
       "placeholder": ""
@@ -164,14 +164,15 @@
   "photo_zones": [
     {
       "id": "mw3r2cnqv7i4",
-      "label": "Photo",
+      "label": "Photo au dos",
       "order": 1,
-      "x": 206,
-      "y": 250,
-      "width": 572,
-      "height": 572,
+      "x": 192,
+      "y": 270,
+      "width": 600,
+      "height": 600,
       "shape": "circle",
-      "photo_dessus": false
+      "photo_dessus": false,
+      "rotation": 0
     }
   ],
   "arch_zones": [],
@@ -195,17 +196,17 @@
           "font_size": 86
         },
         "mw3r2cnq98nz": {
-          "x": 163,
-          "y": 240,
-          "width": 660,
-          "height": 660,
-          "font_size": 140
+          "x": 193,
+          "y": -202,
+          "width": 600,
+          "height": 1545,
+          "font_size": 170
         },
         "mw3r2cnqv7i4": {
-          "x": 163,
-          "y": 240,
-          "width": 660,
-          "height": 660
+          "x": 216,
+          "y": 293,
+          "width": 555,
+          "height": 555
         }
       },
       "choix": true

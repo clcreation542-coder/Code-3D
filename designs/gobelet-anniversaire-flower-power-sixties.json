@@ -81,24 +81,23 @@
     },
     {
       "lineHeight": 1.1,
-      "font_size": 120,
-      "color": "#333333",
+      "font_size": 170,
+      "color": "#e8601c",
       "multiline": false,
       "id": "mw45p85nydi9",
-      "label": "Texte sur photo (dos)",
+      "label": "Texte au dos",
       "order": 3,
-      "x": 247,
-      "y": 340,
-      "width": 490,
-      "height": 460,
+      "x": 192,
+      "y": 291,
+      "width": 600,
+      "height": 553,
       "shape": "rectangle",
       "placeholder": "",
-      "font_family": "Parisienne",
+      "font_family": "Pacifico",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
       "locked": false,
-      "curve": 0,
       "stroke_preview": 1.5,
       "stroke_print": 2.5
     }
@@ -106,12 +105,12 @@
   "photo_zones": [
     {
       "id": "mw45p85n73ll",
-      "label": "Photo",
+      "label": "Photo au dos",
       "order": 1,
-      "x": 247,
-      "y": 340,
-      "width": 490,
-      "height": 460,
+      "x": 192,
+      "y": 291,
+      "width": 600,
+      "height": 553,
       "shape": "rounded",
       "rotation": 0,
       "locked": false
@@ -138,17 +137,17 @@
           "font_size": 176
         },
         "mw45p85nydi9": {
-          "x": 162,
-          "y": 260,
-          "width": 662,
-          "height": 620,
-          "font_size": 140
+          "x": 193,
+          "y": 96,
+          "width": 600,
+          "height": 945,
+          "font_size": 170
         },
         "mw45p85n73ll": {
-          "x": 162,
-          "y": 260,
-          "width": 662,
-          "height": 620
+          "x": 216,
+          "y": 313,
+          "width": 555,
+          "height": 512
         }
       },
       "rotation_y": -0.153

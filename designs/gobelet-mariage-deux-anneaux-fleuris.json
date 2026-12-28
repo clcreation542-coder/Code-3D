@@ -150,14 +150,14 @@
       "shape": "rectangle",
       "color": "#a8752a",
       "font_family": "Parisienne",
-      "font_size": 95,
+      "font_size": 170,
       "id": "my64gakwhzt5t2",
       "label": "Texte au dos",
       "order": 3,
-      "x": 172,
-      "y": 305,
-      "width": 640,
-      "height": 500,
+      "x": 196,
+      "y": 35,
+      "width": 600,
+      "height": 1070,
       "placeholder": ""
     }
   ],
@@ -204,11 +204,11 @@
       "id": "my64gakwhzt5pd",
       "label": "Photo au dos",
       "order": 3,
-      "x": 197,
-      "y": 290,
-      "width": 590,
-      "height": 530,
-      "shape": "heart",
+      "x": 334,
+      "y": 408,
+      "width": 324,
+      "height": 324,
+      "shape": "circle",
       "rotation": 0,
       "locked": false
     }
@@ -246,17 +246,17 @@
           "font_size": 107
         },
         "my64gakwhzt5pd": {
-          "x": 139,
-          "y": 252,
-          "width": 708,
-          "height": 636
+          "x": 325,
+          "y": 399,
+          "width": 343,
+          "height": 343
         },
         "my64gakwhzt5t2": {
-          "x": 109,
-          "y": 270,
-          "width": 768,
-          "height": 600,
-          "font_size": 109
+          "x": 197,
+          "y": -202,
+          "width": 600,
+          "height": 1545,
+          "font_size": 170
         }
       },
       "rotation_y": 6.14,

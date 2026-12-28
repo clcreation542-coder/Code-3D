@@ -115,16 +115,16 @@
     },
     {
       "lineHeight": 1.08,
-      "font_size": 66,
+      "font_size": 170,
       "color": "#8a6420",
       "multiline": true,
       "id": "my6f3jsdoxyg",
       "label": "Texte au dos",
       "order": 2,
-      "x": 172,
-      "y": 717,
-      "width": 640,
-      "height": 333,
+      "x": 192,
+      "y": 288,
+      "width": 600,
+      "height": 600,
       "shape": "rectangle",
       "placeholder": "Merci\nd’être venus",
       "font_family": "Cinzel",
@@ -140,10 +140,10 @@
       "id": "pz521dos",
       "label": "Photo au dos",
       "order": 3,
-      "x": 277,
-      "y": 273,
-      "width": 430,
-      "height": 430,
+      "x": 192,
+      "y": 288,
+      "width": 600,
+      "height": 600,
       "shape": "circle",
       "rotation": 0,
       "locked": false
@@ -163,17 +163,17 @@
           "font_size": 150
         },
         "pz521dos": {
-          "x": 235,
-          "y": 238,
-          "width": 516,
-          "height": 516
+          "x": 216,
+          "y": 293,
+          "width": 555,
+          "height": 555
         },
         "my6f3jsdoxyg": {
-          "x": 123,
-          "y": 794,
-          "width": 740,
-          "height": 230,
-          "font_size": 76
+          "x": 193,
+          "y": 104,
+          "width": 600,
+          "height": 933,
+          "font_size": 170
         }
       },
       "rotation_y": 6.14

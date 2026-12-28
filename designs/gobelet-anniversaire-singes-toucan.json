@@ -115,16 +115,16 @@
     },
     {
       "lineHeight": 1.12,
-      "font_size": 92,
+      "font_size": 170,
       "color": "#2f6a35",
       "multiline": true,
       "id": "my6fblq0jbig",
       "label": "Texte au dos",
       "order": 2,
-      "x": 172,
-      "y": 809,
-      "width": 640,
-      "height": 241,
+      "x": 192,
+      "y": 358,
+      "width": 600,
+      "height": 600,
       "shape": "rectangle",
       "placeholder": "Merci la\ntribu",
       "font_family": "Dancing Script",
@@ -140,10 +140,10 @@
       "id": "pz1039dos",
       "label": "Photo au dos",
       "order": 3,
-      "x": 277,
-      "y": 365,
-      "width": 430,
-      "height": 430,
+      "x": 192,
+      "y": 358,
+      "width": 600,
+      "height": 600,
       "shape": "circle",
       "rotation": 0,
       "locked": false
@@ -163,17 +163,17 @@
           "font_size": 234
         },
         "pz1039dos": {
-          "x": 235,
-          "y": 211,
-          "width": 516,
-          "height": 516
+          "x": 216,
+          "y": 293,
+          "width": 555,
+          "height": 555
         },
         "my6fblq0jbig": {
-          "x": 123,
-          "y": 767,
-          "width": 740,
-          "height": 297,
-          "font_size": 106
+          "x": 193,
+          "y": 139,
+          "width": 600,
+          "height": 863,
+          "font_size": 170
         }
       },
       "rotation_y": 6.14

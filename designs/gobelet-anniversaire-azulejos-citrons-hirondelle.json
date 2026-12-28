@@ -115,16 +115,16 @@
     },
     {
       "lineHeight": 1.08,
-      "font_size": 94,
+      "font_size": 170,
       "color": "#1f3f8f",
       "multiline": true,
       "id": "my6f3lr4vv8o",
       "label": "Texte au dos",
       "order": 2,
-      "x": 172,
-      "y": 773,
-      "width": 640,
-      "height": 277,
+      "x": 192,
+      "y": 338,
+      "width": 600,
+      "height": 600,
       "shape": "rectangle",
       "placeholder": "Obrigada !",
       "font_family": "Playfair Display",
@@ -140,10 +140,10 @@
       "id": "pz899dos",
       "label": "Photo au dos",
       "order": 3,
-      "x": 207,
-      "y": 339,
-      "width": 570,
-      "height": 420,
+      "x": 192,
+      "y": 338,
+      "width": 600,
+      "height": 600,
       "shape": "rectangle",
       "rotation": 0,
       "locked": false
@@ -163,17 +163,17 @@
           "font_size": 133
         },
         "pz899dos": {
-          "x": 151,
-          "y": 297,
-          "width": 684,
-          "height": 504
+          "x": 216,
+          "y": 293,
+          "width": 555,
+          "height": 555
         },
         "my6f3lr4vv8o": {
-          "x": 123,
-          "y": 841,
-          "width": 740,
-          "height": 181,
-          "font_size": 108
+          "x": 193,
+          "y": 167,
+          "width": 600,
+          "height": 807,
+          "font_size": 170
         }
       },
       "rotation_y": 6.14

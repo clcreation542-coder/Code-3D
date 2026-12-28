@@ -89,16 +89,16 @@
     },
     {
       "lineHeight": 1.1,
-      "font_size": 120,
-      "color": "#333333",
+      "font_size": 170,
+      "color": "#e0703a",
       "multiline": false,
       "id": "mw47nk86fs0p",
-      "label": "Texte sur photo (dos)",
+      "label": "Texte au dos",
       "order": 3,
-      "x": 247,
-      "y": 340,
-      "width": 490,
-      "height": 460,
+      "x": 192,
+      "y": 318,
+      "width": 600,
+      "height": 504,
       "shape": "rectangle",
       "placeholder": "",
       "font_family": "Graduate",
@@ -106,7 +106,6 @@
       "rotation": 0,
       "max_chars": 0,
       "locked": false,
-      "curve": 0,
       "stroke_preview": 1.5,
       "stroke_print": 2.5
     }
@@ -114,12 +113,12 @@
   "photo_zones": [
     {
       "id": "mw47nk86qnse",
-      "label": "Photo",
+      "label": "Photo au dos",
       "order": 1,
-      "x": 247,
-      "y": 340,
-      "width": 490,
-      "height": 460,
+      "x": 224,
+      "y": 318,
+      "width": 537,
+      "height": 504,
       "shape": "oval",
       "rotation": 0,
       "locked": false
@@ -146,17 +145,17 @@
           "font_size": 235
         },
         "mw47nk86fs0p": {
-          "x": 179,
-          "y": 274,
-          "width": 628,
-          "height": 588,
-          "font_size": 135
+          "x": 193,
+          "y": 150,
+          "width": 600,
+          "height": 841,
+          "font_size": 170
         },
         "mw47nk86qnse": {
-          "x": 179,
-          "y": 274,
-          "width": 628,
-          "height": 588
+          "x": 245,
+          "y": 337,
+          "width": 497,
+          "height": 466
         }
       },
       "rotation_y": -0.153

@@ -115,16 +115,16 @@
     },
     {
       "lineHeight": 1.08,
-      "font_size": 93,
+      "font_size": 170,
       "color": "#7a1f45",
       "multiline": true,
       "id": "my6fblviiwj8",
       "label": "Texte au dos",
       "order": 2,
-      "x": 172,
-      "y": 802,
-      "width": 640,
-      "height": 248,
+      "x": 192,
+      "y": 373,
+      "width": 600,
+      "height": 645,
       "shape": "rectangle",
       "placeholder": "Merci,\nSa Majesté",
       "font_family": "Playfair Display",
@@ -140,10 +140,10 @@
       "id": "pz1117dos",
       "label": "Photo au dos",
       "order": 3,
-      "x": 292,
-      "y": 358,
-      "width": 400,
-      "height": 430,
+      "x": 192,
+      "y": 373,
+      "width": 600,
+      "height": 645,
       "shape": "oval",
       "rotation": 0,
       "locked": false
@@ -163,17 +163,17 @@
           "font_size": 172
         },
         "pz1117dos": {
-          "x": 253,
-          "y": 262,
-          "width": 480,
-          "height": 516
+          "x": 216,
+          "y": 272,
+          "width": 555,
+          "height": 597
         },
         "my6fblviiwj8": {
-          "x": 123,
-          "y": 818,
-          "width": 740,
-          "height": 300,
-          "font_size": 107
+          "x": 193,
+          "y": 203,
+          "width": 600,
+          "height": 735,
+          "font_size": 170
         }
       },
       "rotation_y": 6.14

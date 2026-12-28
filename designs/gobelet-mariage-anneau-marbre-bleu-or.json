@@ -129,14 +129,14 @@
       "shape": "rectangle",
       "color": "#1f3f6b",
       "font_family": "Playfair Display",
-      "font_size": 122,
+      "font_size": 170,
       "id": "my70dchq26nm",
       "label": "Texte au dos",
       "order": 2,
-      "x": 182,
-      "y": 315,
-      "width": 620,
-      "height": 480,
+      "x": 208,
+      "y": 35,
+      "width": 600,
+      "height": 1070,
       "placeholder": ""
     }
   ],
@@ -145,11 +145,11 @@
       "id": "my70dchqb484",
       "label": "Photo au dos",
       "order": 1,
-      "x": 257,
-      "y": 255,
-      "width": 470,
+      "x": 208,
+      "y": 270,
+      "width": 600,
       "height": 600,
-      "shape": "rounded",
+      "shape": "circle",
       "rotation": 0,
       "locked": false,
       "photo": ""
@@ -169,17 +169,17 @@
           "font_size": 92
         },
         "my70dchqb484": {
-          "x": 211,
-          "y": 210,
-          "width": 564,
-          "height": 720
+          "x": 216,
+          "y": 293,
+          "width": 555,
+          "height": 555
         },
         "my70dchq26nm": {
-          "x": 121,
-          "y": 282,
-          "width": 744,
-          "height": 576,
-          "font_size": 140
+          "x": 193,
+          "y": -202,
+          "width": 600,
+          "height": 1545,
+          "font_size": 170
         }
       },
       "rotation_y": 6.14,

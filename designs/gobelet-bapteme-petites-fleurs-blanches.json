@@ -112,6 +112,27 @@
       "max_chars": 0,
       "stroke_preview": 1.5,
       "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 170,
+      "color": "#5c7350",
+      "multiline": true,
+      "id": "txdosmy7dr4ploszznu",
+      "label": "Texte au dos",
+      "order": 8,
+      "x": 192,
+      "y": 313,
+      "width": 600,
+      "height": 514,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Allura",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
     }
   ],
   "photo_zones": [
@@ -119,10 +140,10 @@
       "id": "pz302dos",
       "label": "Photo au dos",
       "order": 3,
-      "x": 288,
-      "y": 348,
-      "width": 409,
-      "height": 440,
+      "x": 253,
+      "y": 313,
+      "width": 478,
+      "height": 514,
       "shape": "oval",
       "rotation": 0,
       "locked": false

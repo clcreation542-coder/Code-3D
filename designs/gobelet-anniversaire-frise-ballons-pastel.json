@@ -170,13 +170,13 @@
       "stroke_print": 2.5,
       "shape": "rectangle",
       "id": "mw3h74iw8dz5",
-      "label": "Zone de texte 4",
+      "label": "Texte au dos",
       "order": 4,
-      "x": 262,
-      "y": 330,
-      "width": 460,
-      "height": 530,
-      "font_size": 110,
+      "x": 193,
+      "y": 315,
+      "width": 600,
+      "height": 691,
+      "font_size": 170,
       "color": "#6fa58c",
       "font_family": "Dancing Script",
       "placeholder": ""
@@ -185,14 +185,15 @@
   "photo_zones": [
     {
       "id": "mw3h74iw3nse",
-      "label": "Photo",
+      "label": "Photo au dos",
       "order": 5,
-      "x": 262,
-      "y": 330,
-      "width": 460,
-      "height": 530,
+      "x": 193,
+      "y": 315,
+      "width": 600,
+      "height": 691,
       "shape": "rounded",
-      "photo_dessus": false
+      "photo_dessus": false,
+      "rotation": 0
     }
   ],
   "arch_zones": [],
@@ -223,17 +224,17 @@
           "font_size": 125
         },
         "mw3h74iw8dz5": {
-          "x": 217,
-          "y": 232,
-          "width": 552,
-          "height": 636,
-          "font_size": 130
+          "x": 193,
+          "y": 146,
+          "width": 600,
+          "height": 849,
+          "font_size": 170
         },
         "mw3h74iw3nse": {
-          "x": 217,
-          "y": 232,
-          "width": 552,
-          "height": 636
+          "x": 216,
+          "y": 251,
+          "width": 555,
+          "height": 639
         }
       },
       "rotation_y": -0.12748452667135193

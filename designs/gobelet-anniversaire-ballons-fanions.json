@@ -150,14 +150,14 @@
       "shape": "rectangle",
       "color": "#a8432a",
       "font_family": "Satisfy",
-      "font_size": 95,
+      "font_size": 170,
       "id": "k16993xt2",
       "label": "Texte au dos",
       "order": 3,
-      "x": 172,
-      "y": 305,
-      "width": 640,
-      "height": 500,
+      "x": 204,
+      "y": 35,
+      "width": 600,
+      "height": 1070,
       "placeholder": ""
     }
   ],
@@ -185,11 +185,11 @@
       "id": "k16993xpd",
       "label": "Photo au dos",
       "order": 2,
-      "x": 252,
-      "y": 285,
-      "width": 480,
-      "height": 540,
-      "shape": "oval",
+      "x": 284,
+      "y": 248,
+      "width": 439,
+      "height": 643,
+      "shape": "rectangle",
       "rotation": 0,
       "locked": false
     }
@@ -221,17 +221,17 @@
           "font_size": 124
         },
         "k16993xpd": {
-          "x": 205,
+          "x": 285,
           "y": 246,
-          "width": 576,
+          "width": 442,
           "height": 648
         },
         "k16993xt2": {
-          "x": 109,
-          "y": 270,
-          "width": 768,
-          "height": 600,
-          "font_size": 109
+          "x": 206,
+          "y": -202,
+          "width": 600,
+          "height": 1545,
+          "font_size": 170
         }
       },
       "rotation_y": 6.14,

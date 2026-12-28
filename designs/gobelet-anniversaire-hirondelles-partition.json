@@ -115,16 +115,16 @@
     },
     {
       "lineHeight": 1.12,
-      "font_size": 100,
+      "font_size": 170,
       "color": "#3f4a2a",
       "multiline": true,
       "id": "my6f3m7l9d22",
       "label": "Texte au dos",
       "order": 2,
-      "x": 172,
-      "y": 763,
-      "width": 640,
-      "height": 287,
+      "x": 192,
+      "y": 344,
+      "width": 600,
+      "height": 600,
       "shape": "rectangle",
       "placeholder": "Merci pour\nla musique",
       "font_family": "Italianno",
@@ -140,10 +140,10 @@
       "id": "pz962dos",
       "label": "Photo au dos",
       "order": 3,
-      "x": 222,
-      "y": 329,
-      "width": 540,
-      "height": 420,
+      "x": 192,
+      "y": 344,
+      "width": 600,
+      "height": 600,
       "shape": "rounded",
       "rotation": 0,
       "locked": false
@@ -163,17 +163,17 @@
           "font_size": 213
         },
         "pz962dos": {
-          "x": 169,
-          "y": 212,
-          "width": 648,
-          "height": 504
+          "x": 216,
+          "y": 293,
+          "width": 555,
+          "height": 555
         },
         "my6f3m7l9d22": {
-          "x": 123,
-          "y": 756,
-          "width": 740,
-          "height": 318,
-          "font_size": 115
+          "x": 193,
+          "y": 152,
+          "width": 600,
+          "height": 837,
+          "font_size": 170
         }
       },
       "rotation_y": 6.14
