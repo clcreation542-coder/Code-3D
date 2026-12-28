@@ -914,6 +914,21 @@ function drawArchZone(zone, text) {
   ctx2d.restore();
 }
 
+// 28/12/2026 (Allan) — l'appareil photo « Votre photo » se voit :
+//  • sur la moitié avant du décor (comme avant) ;
+//  • sur la face que le client voit en arrivant, même si c'est l'autre moitié
+//    (Prairie Céleste, Toques & Étoiles Dorées) ;
+//  • au dos, si le design s'appelle « … Photo » (la photo est alors le sujet).
+function kzMontreEmplacement(zone) {
+  const c = zone.x + zone.width / 2;
+  if (c >= TEX_W / 2) return true;
+  if (/photo|duo-romantique/i.test(String(CFG.shopify_handle || '') + ' ' + String(CFG.name || ''))) return true;
+  if (typeof CFG.rotation_y !== 'number') return false;
+  const T = 2 * Math.PI, a = ((CFG.rotation_y + 0.153 + Math.PI) % T + T) % T - Math.PI;
+  let e = c - (1478 - a * TEX_W / T); e -= Math.round(e / TEX_W) * TEX_W;
+  return Math.abs(e) < TEX_W * 0.15;
+}
+
 function drawPhotoPlaceholder(zone) {
   const zx = zone.x, zy = zone.y, zw = zone.width, zh = zone.height;
   KZ_zoneBegin(ctx2d, zone);
@@ -1268,7 +1283,7 @@ function drawTexture() {
     if (img) drawPhotoZone(zone, img);
     // Zone au dos (moitié gauche du PNG imprimeur) : rien sur le gobelet
     // tant que le client n'a pas ajouté sa photo. Face : cadre + appareil photo.
-    else if (zone.x + zone.width / 2 >= TEX_W / 2) drawPhotoPlaceholder(zone);
+    else if (kzMontreEmplacement(zone)) drawPhotoPlaceholder(zone);
   });
   if (state.designImage) {
     if (kzDecorContain()) {   // KZ_CONTAIN v1
