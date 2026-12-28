@@ -115,5 +115,35 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-tous-chemins-menent-au-rhum-50-60.webp",
+      "zones": {
+        "mt0329o9iz58": {
+          "x": 746,
+          "y": 707,
+          "width": 491,
+          "height": 130,
+          "font_size": 101
+        },
+        "mt0329o9l7oa": {
+          "x": 745,
+          "y": 881,
+          "width": 495,
+          "height": 110,
+          "font_size": 101
+        },
+        "texte_mt036edufogz": {
+          "x": 1382,
+          "y": 234,
+          "width": 570,
+          "height": 120,
+          "font_size": 108
+        }
+      },
+      "rotation_y": 1.4193910438779371
+    }
+  }
 }

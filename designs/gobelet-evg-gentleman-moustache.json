@@ -114,5 +114,35 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-evg-gentleman-moustache-50-60.webp",
+      "zones": {
+        "mt7n1otx82lb": {
+          "x": 1138,
+          "y": -10,
+          "width": 680,
+          "height": 160,
+          "font_size": 108
+        },
+        "mt7n1otx72ma": {
+          "x": 1158,
+          "y": 992,
+          "width": 640,
+          "height": 130,
+          "font_size": 102
+        },
+        "mt7n1otx7c0y": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 100
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

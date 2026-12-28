@@ -112,5 +112,34 @@
       "rotation": 0
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-couronne-rosee-eucalyptus-50-60.webp",
+      "zones": {
+        "photo_muu3wl6gz3gd": {
+          "x": 1204,
+          "y": 221,
+          "width": 547,
+          "height": 547
+        },
+        "muu3q3xvcffq": {
+          "x": 352,
+          "y": 198,
+          "width": 358,
+          "height": 467,
+          "font_size": 108
+        },
+        "texte_muu3vf9k4mkd": {
+          "x": 103,
+          "y": 901,
+          "width": 780,
+          "height": 170,
+          "font_size": 125
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

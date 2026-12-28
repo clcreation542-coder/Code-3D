@@ -116,5 +116,34 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-couronne-princesse-rose-50-60.webp",
+      "zones": {
+        "muh3l4nyw3lu": {
+          "x": 695,
+          "y": 261,
+          "width": 560,
+          "height": 300,
+          "font_size": 345
+        },
+        "texte_muh3mjlx3fzm": {
+          "x": 570,
+          "y": 582,
+          "width": 830,
+          "height": 260,
+          "font_size": 265
+        },
+        "texte_muh3ohyrdwp6": {
+          "x": 665,
+          "y": 874,
+          "width": 640,
+          "height": 150,
+          "font_size": 108
+        }
+      }
+    }
+  }
 }

@@ -118,5 +118,34 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-western-cowboy-50-60.webp",
+      "zones": {
+        "mtwxas6w7gpy": {
+          "x": 779,
+          "y": 439,
+          "width": 408,
+          "height": 240,
+          "font_size": 540
+        },
+        "texte_mtwxngnbmeq6": {
+          "x": 374,
+          "y": 760,
+          "width": 1225,
+          "height": 279,
+          "font_size": 432
+        },
+        "texte_mtwxowh1nxnl": {
+          "x": 709,
+          "y": 1150,
+          "width": 555,
+          "height": 135,
+          "font_size": 130
+        }
+      }
+    }
+  }
 }

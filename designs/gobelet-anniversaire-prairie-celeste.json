@@ -112,5 +112,33 @@
       "rotation": 0
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-prairie-celeste-50-60.webp",
+      "zones": {
+        "muu4fcnctb6i": {
+          "x": 605,
+          "y": 5,
+          "width": 760,
+          "height": 150,
+          "font_size": 132
+        },
+        "texte_muu4gyxyp3aq": {
+          "x": 685,
+          "y": 968,
+          "width": 600,
+          "height": 115,
+          "font_size": 94
+        },
+        "photo_muu4jukm3n82": {
+          "x": 683,
+          "y": 259,
+          "width": 604,
+          "height": 602
+        }
+      }
+    }
+  }
 }
