@@ -215,7 +215,7 @@ function kzFlute40(d) {
 // Un décor dessiné pour l'ancienne zone (2091 × 413) est posé au centre, jamais étiré ; un décor 2091 × 472 remplit toute la zone.
 function kzPoseFlute(img) {
   const iw = (img && (img.naturalWidth || img.width)) || 0, ih = (img && (img.naturalHeight || img.height)) || 0;
-  if (TEX_W === 2091 && TEX_H === 472 && ih && Math.abs(iw / ih / (2091 / 413) - 1) < 0.02) return { y: 29.5, h: 413 };
+  if (TEX_W === 2091 && TEX_H === 472 && ih && iw / ih > 4.74) return { y: 29.5, h: 413 };
   return { y: 0, h: TEX_H };
 }
 function modele3DCourant() {
