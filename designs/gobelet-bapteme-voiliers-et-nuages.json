@@ -128,5 +128,28 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-voiliers-et-nuages-50-60.webp",
+      "zones": {
+        "tzmy6o42jgdhm8": {
+          "x": 1088,
+          "y": -15,
+          "width": 780,
+          "height": 1069,
+          "font_size": 114,
+          "lineHeight": 1.43
+        },
+        "pz274dos": {
+          "x": 133,
+          "y": 229,
+          "width": 720,
+          "height": 556
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

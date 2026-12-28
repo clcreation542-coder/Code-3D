@@ -149,5 +149,34 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-prairie-de-marguerites-50-60.webp",
+      "zones": {
+        "tzmy6nc6yyzpbn": {
+          "x": 1088,
+          "y": -4,
+          "width": 780,
+          "height": 946,
+          "font_size": 188
+        },
+        "pz225dos": {
+          "x": 235,
+          "y": 31,
+          "width": 516,
+          "height": 516
+        },
+        "tzmy6nc6yyprf8": {
+          "x": 123,
+          "y": 587,
+          "width": 740,
+          "height": 331,
+          "font_size": 121
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

@@ -149,5 +149,34 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-laurier-rose-50-60.webp",
+      "zones": {
+        "tzmy6nc7ti8d0y": {
+          "x": 1088,
+          "y": 25,
+          "width": 780,
+          "height": 1040,
+          "font_size": 194
+        },
+        "pz254dos": {
+          "x": 253,
+          "y": 91,
+          "width": 480,
+          "height": 516
+        },
+        "tzmy6nc7tiby8o": {
+          "x": 123,
+          "y": 647,
+          "width": 740,
+          "height": 331,
+          "font_size": 121
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }
