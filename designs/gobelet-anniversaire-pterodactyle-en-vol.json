@@ -149,5 +149,34 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-pterodactyle-en-vol-50-60.webp",
+      "zones": {
+        "my6fbkvgzhhi": {
+          "x": 1088,
+          "y": 176,
+          "width": 780,
+          "height": 1110,
+          "font_size": 217
+        },
+        "pz1024dos": {
+          "x": 151,
+          "y": 319,
+          "width": 684,
+          "height": 504
+        },
+        "my6fbkvgefds": {
+          "x": 123,
+          "y": 863,
+          "width": 740,
+          "height": 318,
+          "font_size": 115
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

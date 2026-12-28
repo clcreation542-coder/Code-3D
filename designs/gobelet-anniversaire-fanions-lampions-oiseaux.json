@@ -149,5 +149,34 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-fanions-lampions-oiseaux-50-60.webp",
+      "zones": {
+        "my6f3mhz7du1": {
+          "x": 1088,
+          "y": 168,
+          "width": 780,
+          "height": 1118,
+          "font_size": 148
+        },
+        "pz1001dos": {
+          "x": 169,
+          "y": 313,
+          "width": 648,
+          "height": 504
+        },
+        "my6f3mhztkgm": {
+          "x": 123,
+          "y": 857,
+          "width": 740,
+          "height": 313,
+          "font_size": 113
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

@@ -194,5 +194,47 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-communion-cadre-epis-de-ble-50-60.webp",
+      "zones": {
+        "my64galc6iqyt0": {
+          "x": 1133,
+          "y": -16,
+          "width": 690,
+          "height": 200,
+          "font_size": 154
+        },
+        "my64galc6iqyp0": {
+          "x": 1248.2,
+          "y": 259.7,
+          "width": 464,
+          "height": 650
+        },
+        "my64galc6iqyt1": {
+          "x": 1133,
+          "y": 972,
+          "width": 690,
+          "height": 200,
+          "font_size": 113
+        },
+        "my64galc6iqypd": {
+          "x": 211,
+          "y": 210,
+          "width": 564,
+          "height": 720
+        },
+        "my64galc6iqyt2": {
+          "x": 109,
+          "y": 270,
+          "width": 768,
+          "height": 600,
+          "font_size": 109
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }
