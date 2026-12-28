@@ -1,0 +1,181 @@
+{
+  "id": "gobelet-bapteme-personnalise-cygnes-et-nenuphars-my6nqyny7ak1",
+  "name": "Gobelet Baptême Personnalisé – Cygnes & Nénuphars",
+  "shopify_handle": "gobelet-bapteme-cygnes-et-nenuphars",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-cygnes-et-nenuphars.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#121212"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.12,
+      "font_size": 190,
+      "color": "#4f7d8c",
+      "multiline": true,
+      "id": "tzmy6nqyt2loyy",
+      "label": "Texte devant",
+      "order": 1,
+      "x": 1127,
+      "y": 96,
+      "width": 700,
+      "height": 741,
+      "shape": "rectangle",
+      "placeholder": "Baptême de\nNinon\n29 mai 2027",
+      "font_family": "Italianno",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 105,
+      "color": "#4f7d8c",
+      "multiline": true,
+      "id": "tzmy6nqyt2mit4",
+      "label": "Texte au dos",
+      "order": 2,
+      "x": 172,
+      "y": 540,
+      "width": 640,
+      "height": 297,
+      "shape": "rectangle",
+      "placeholder": "Tout en douceur",
+      "font_family": "Italianno",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "pz272dos",
+      "label": "Photo au dos",
+      "order": 3,
+      "x": 247,
+      "y": 96,
+      "width": 490,
+      "height": 430,
+      "shape": "heart",
+      "rotation": 0,
+      "locked": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-cygnes-et-nenuphars-50-60.webp",
+      "zones": {
+        "tzmy6nqyt2loyy": {
+          "x": 1108,
+          "y": -180,
+          "width": 740,
+          "height": 1234,
+          "font_size": 238
+        },
+        "pz272dos": {
+          "x": 175,
+          "y": 41,
+          "width": 636,
+          "height": 560
+        },
+        "tzmy6nqyt2mit4": {
+          "x": 123,
+          "y": 663,
+          "width": 740,
+          "height": 186,
+          "font_size": 131
+        }
+      }
+    }
+  }
+}

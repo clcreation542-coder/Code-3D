@@ -1,0 +1,182 @@
+{
+  "id": "gobelet-mariage-personnalise-tulipes-blanches-my6nc79hdfm1",
+  "name": "Gobelet Mariage Personnalisé – Tulipes Blanches",
+  "shopify_handle": "gobelet-mariage-tulipes-blanches",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-tulipes-blanches.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#121212"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.12,
+      "font_size": 190,
+      "color": "#5a7340",
+      "multiline": true,
+      "id": "tzmy6nc7d3wmlo",
+      "label": "Texte devant",
+      "order": 1,
+      "x": 1127,
+      "y": 96,
+      "width": 700,
+      "height": 751,
+      "shape": "rectangle",
+      "placeholder": "Inès\n& Quentin\n24.04.27",
+      "font_family": "Italianno",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 105,
+      "color": "#5a7340",
+      "multiline": true,
+      "id": "tzmy6nc7d35u1f",
+      "label": "Texte au dos",
+      "order": 2,
+      "x": 172,
+      "y": 540,
+      "width": 640,
+      "height": 307,
+      "shape": "rectangle",
+      "placeholder": "Avec amour",
+      "font_family": "Italianno",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "pz231dos",
+      "label": "Photo au dos",
+      "order": 3,
+      "x": 292,
+      "y": 96,
+      "width": 400,
+      "height": 430,
+      "shape": "arch",
+      "rotation": 0,
+      "locked": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-tulipes-blanches-50-60.webp",
+      "zones": {
+        "tzmy6nc7d3wmlo": {
+          "x": 1088,
+          "y": 0,
+          "width": 780,
+          "height": 956,
+          "font_size": 217
+        },
+        "pz231dos": {
+          "x": 253,
+          "y": 130,
+          "width": 480,
+          "height": 516
+        },
+        "tzmy6nc7d35u1f": {
+          "x": 123,
+          "y": 686,
+          "width": 740,
+          "height": 196,
+          "font_size": 121
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "id": "gobelet-anniversaire-personnalise-famille-herisson-my6nrb4usxi8",
+  "name": "Gobelet Anniversaire Personnalisé – Famille Hérisson",
+  "shopify_handle": "gobelet-anniversaire-famille-herisson",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-famille-herisson.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#121212"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.12,
+      "font_size": 190,
+      "color": "#7c421b",
+      "multiline": true,
+      "id": "tzmy6nrb8x9wq0",
+      "label": "Texte devant",
+      "order": 1,
+      "x": 1127,
+      "y": 96,
+      "width": 700,
+      "height": 708,
+      "shape": "rectangle",
+      "placeholder": "Emmy\n4 ans",
+      "font_family": "Pacifico",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 99,
+      "color": "#7c421b",
+      "multiline": true,
+      "id": "tzmy6nrb8xypg4",
+      "label": "Texte au dos",
+      "order": 2,
+      "x": 172,
+      "y": 530,
+      "width": 640,
+      "height": 274,
+      "shape": "rectangle",
+      "placeholder": "Gros bisous\nqui piquent",
+      "font_family": "Pacifico",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "pz1100dos",
+      "label": "Photo au dos",
+      "order": 3,
+      "x": 222,
+      "y": 96,
+      "width": 540,
+      "height": 420,
+      "shape": "rounded",
+      "rotation": 0,
+      "locked": false
+    }
+  ],
+  "arch_zones": []
+}

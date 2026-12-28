@@ -1,0 +1,182 @@
+{
+  "id": "gobelet-mariage-personnalise-hortensias-bleus-renoncules-my6nc6gphk1j",
+  "name": "Gobelet Mariage Personnalisé – Hortensias Bleus & Renoncules",
+  "shopify_handle": "gobelet-mariage-hortensias-bleus-renoncules",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-hortensias-bleus-renoncules.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#121212"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.12,
+      "font_size": 143,
+      "color": "#3f659f",
+      "multiline": true,
+      "id": "tzmy6nc6k4dfmc",
+      "label": "Texte devant",
+      "order": 1,
+      "x": 1127,
+      "y": 96,
+      "width": 700,
+      "height": 762,
+      "shape": "rectangle",
+      "placeholder": "Lisa\n& Lancelot\n18.09.27",
+      "font_family": "Parisienne",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 105,
+      "color": "#3f659f",
+      "multiline": true,
+      "id": "tzmy6nc6k4zhbz",
+      "label": "Texte au dos",
+      "order": 2,
+      "x": 172,
+      "y": 540,
+      "width": 640,
+      "height": 318,
+      "shape": "rectangle",
+      "placeholder": "Avec tout\nnotre amour",
+      "font_family": "Parisienne",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "pz202dos",
+      "label": "Photo au dos",
+      "order": 3,
+      "x": 292,
+      "y": 96,
+      "width": 400,
+      "height": 430,
+      "shape": "arch",
+      "rotation": 0,
+      "locked": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-hortensias-bleus-renoncules-50-60.webp",
+      "zones": {
+        "tzmy6nc6k4dfmc": {
+          "x": 1088,
+          "y": 21,
+          "width": 780,
+          "height": 999,
+          "font_size": 163
+        },
+        "pz202dos": {
+          "x": 253,
+          "y": 88,
+          "width": 480,
+          "height": 516
+        },
+        "tzmy6nc6k4zhbz": {
+          "x": 123,
+          "y": 644,
+          "width": 740,
+          "height": 331,
+          "font_size": 121
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
+}
