@@ -149,5 +149,34 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-lanternes-orientales-50-60.webp",
+      "zones": {
+        "my6f3lvr3rwb": {
+          "x": 1088,
+          "y": 213,
+          "width": 780,
+          "height": 905,
+          "font_size": 136
+        },
+        "pz900dos": {
+          "x": 253,
+          "y": 243,
+          "width": 480,
+          "height": 516
+        },
+        "my6f3lvrwrzt": {
+          "x": 123,
+          "y": 789,
+          "width": 740,
+          "height": 318,
+          "font_size": 115
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

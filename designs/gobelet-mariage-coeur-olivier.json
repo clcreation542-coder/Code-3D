@@ -155,5 +155,34 @@
       "photo": ""
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-coeur-olivier-50-60.webp",
+      "zones": {
+        "my70dbi2sbhl": {
+          "x": 1260,
+          "y": 344,
+          "width": 420,
+          "height": 330,
+          "font_size": 79
+        },
+        "my70dbi2zen1": {
+          "x": 133,
+          "y": 300,
+          "width": 720,
+          "height": 540
+        },
+        "my70dbi2j04k": {
+          "x": 121,
+          "y": 282,
+          "width": 744,
+          "height": 576,
+          "font_size": 99
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }
