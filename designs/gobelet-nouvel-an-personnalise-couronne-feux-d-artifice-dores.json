@@ -174,5 +174,41 @@
       "rotation": 0
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-personnalise-couronne-feux-d-artifice-dores-50-60.webp",
+      "zones": {
+        "mw3b2z1yann8": {
+          "x": 1300,
+          "y": 432,
+          "width": 354,
+          "height": 100,
+          "font_size": 86
+        },
+        "mw3b2z1yvmla": {
+          "x": 1306,
+          "y": 535,
+          "width": 342,
+          "height": 159,
+          "font_size": 149
+        },
+        "mw3b2z1yxiul": {
+          "x": 193,
+          "y": 270,
+          "width": 600,
+          "height": 600,
+          "font_size": 140
+        },
+        "mw3b2z1yypu1": {
+          "x": 193,
+          "y": 270,
+          "width": 600,
+          "height": 600
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

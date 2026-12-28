@@ -108,5 +108,35 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-carte-du-monde-50-60.webp",
+      "zones": {
+        "muvmexksusgf": {
+          "x": 726,
+          "y": 319,
+          "width": 518,
+          "height": 107,
+          "font_size": 100
+        },
+        "texte_muvmhufy028y": {
+          "x": 636,
+          "y": 426,
+          "width": 698,
+          "height": 135,
+          "font_size": 120
+        },
+        "texte_muvmikjgt7f5": {
+          "x": 726,
+          "y": 561,
+          "width": 510,
+          "height": 108,
+          "font_size": 80
+        }
+      },
+      "rotation_y": 1.4193910438779371
+    }
+  }
 }

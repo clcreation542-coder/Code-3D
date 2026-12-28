@@ -130,5 +130,35 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ronde-des-dinosaures-50-60.webp",
+      "zones": {
+        "mv5vxffnk3qj": {
+          "x": 1267,
+          "y": 397,
+          "width": 421,
+          "height": 381,
+          "font_size": 283
+        },
+        "mv5vxffnef5g": {
+          "x": 1158,
+          "y": 942,
+          "width": 640,
+          "height": 115,
+          "font_size": 112
+        },
+        "mv5vxffni6ob": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 110
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

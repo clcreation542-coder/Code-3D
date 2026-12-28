@@ -174,5 +174,41 @@
       "rotation": 0
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-noel-personnalise-rennes-sapins-scandinaves-50-60.webp",
+      "zones": {
+        "mw3bj1nisteg": {
+          "x": 1158,
+          "y": 395,
+          "width": 640,
+          "height": 150,
+          "font_size": 100
+        },
+        "mw3bj1nilrof": {
+          "x": 1128,
+          "y": 530,
+          "width": 700,
+          "height": 240,
+          "font_size": 152
+        },
+        "mw3bj1niin65": {
+          "x": 183,
+          "y": 280,
+          "width": 620,
+          "height": 582,
+          "font_size": 135
+        },
+        "mw3bj1nirkbp": {
+          "x": 183,
+          "y": 280,
+          "width": 620,
+          "height": 582
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

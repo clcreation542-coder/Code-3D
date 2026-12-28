@@ -174,5 +174,41 @@
       "rotation": 0
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-personnalise-confettis-dores-argentes-50-60.webp",
+      "zones": {
+        "mw3as7shst3l": {
+          "x": 1088,
+          "y": 320,
+          "width": 780,
+          "height": 210,
+          "font_size": 142
+        },
+        "mw3as7sh7wxl": {
+          "x": 1148,
+          "y": 480,
+          "width": 660,
+          "height": 320,
+          "font_size": 250
+        },
+        "mw3as7shjrmv": {
+          "x": 193,
+          "y": 260,
+          "width": 600,
+          "height": 600,
+          "font_size": 140
+        },
+        "mw3as7shxvqp": {
+          "x": 193,
+          "y": 260,
+          "width": 600,
+          "height": 600
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

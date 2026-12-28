@@ -185,5 +185,42 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-diplome-couronne-laurier-doree-50-60.webp",
+      "zones": {
+        "mv7vp6lqc91c": {
+          "x": 1138,
+          "y": 36,
+          "width": 680,
+          "height": 170,
+          "font_size": 140
+        },
+        "mv7vp6lqq348": {
+          "x": 1250,
+          "y": 345,
+          "width": 457,
+          "height": 436,
+          "font_size": 210
+        },
+        "texte_mv7vt2qdyqij": {
+          "x": 1158,
+          "y": 944,
+          "width": 640,
+          "height": 160,
+          "font_size": 150
+        },
+        "texte_mv7vusibzt54": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 110
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

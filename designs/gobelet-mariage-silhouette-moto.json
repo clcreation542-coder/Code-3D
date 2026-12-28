@@ -109,5 +109,35 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-silhouette-moto-50-60.webp",
+      "zones": {
+        "texte_muvl05jgmyhb": {
+          "x": 1128,
+          "y": 59,
+          "width": 700,
+          "height": 160,
+          "font_size": 112
+        },
+        "texte_muvl1gcu7v04": {
+          "x": 1158,
+          "y": 924,
+          "width": 640,
+          "height": 150,
+          "font_size": 96
+        },
+        "texte_muvl25vswx0k": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 110
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

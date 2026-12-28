@@ -114,5 +114,35 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-couronne-rock-n-roll-50-60.webp",
+      "zones": {
+        "mv6dzps3vgew": {
+          "x": 1256,
+          "y": 242,
+          "width": 425,
+          "height": 414,
+          "font_size": 452
+        },
+        "mv6dzps34yo0": {
+          "x": 1148,
+          "y": 887,
+          "width": 660,
+          "height": 175,
+          "font_size": 212
+        },
+        "mv6dzps31gcm": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 130
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }
