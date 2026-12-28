@@ -127,5 +127,42 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-elegance-vegetale-50-60.webp",
+      "zones": {
+        "texte_mpbapgk1g4o2": {
+          "x": 1168,
+          "y": 189,
+          "width": 620,
+          "height": 110,
+          "font_size": 78
+        },
+        "texte_mppuo5abk95c": {
+          "x": 1168,
+          "y": 312,
+          "width": 620,
+          "height": 520,
+          "font_size": 128
+        },
+        "texte_mpqyyoeqwk4b": {
+          "x": 1168,
+          "y": 844,
+          "width": 620,
+          "height": 110,
+          "font_size": 74
+        },
+        "texte_mppgu4277c7u": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 130
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

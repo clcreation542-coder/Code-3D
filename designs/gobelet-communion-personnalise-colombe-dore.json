@@ -127,5 +127,42 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-communion-personnalise-colombe-dore-50-60.webp",
+      "zones": {
+        "texte_mpbapgk1g4o2": {
+          "x": 1128,
+          "y": 35,
+          "width": 700,
+          "height": 150,
+          "font_size": 104
+        },
+        "texte_mrmrl3zm0szb": {
+          "x": 1293,
+          "y": 358,
+          "width": 371,
+          "height": 127,
+          "font_size": 108
+        },
+        "texte_mpbbehsjclpa": {
+          "x": 1158,
+          "y": 970,
+          "width": 640,
+          "height": 140,
+          "font_size": 104
+        },
+        "texte_mppguavyfv0j": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 130
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

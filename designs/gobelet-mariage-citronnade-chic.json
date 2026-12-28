@@ -106,5 +106,35 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-citronnade-chic-50-60.webp",
+      "zones": {
+        "texte_mpbapgk1g4o2": {
+          "x": 1255,
+          "y": 361,
+          "width": 446,
+          "height": 253,
+          "font_size": 92
+        },
+        "texte_mppuo5abk95c": {
+          "x": 1148,
+          "y": 942,
+          "width": 660,
+          "height": 140,
+          "font_size": 86
+        },
+        "texte_mppgu4277c7u": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 130
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

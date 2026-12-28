@@ -109,5 +109,34 @@
       }
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-souvenir-boheme-50-60.webp",
+      "zones": {
+        "photo_mrppobn0wzyx": {
+          "x": 1241,
+          "y": 164,
+          "width": 475,
+          "height": 639
+        },
+        "texte_mpbbehsjclpa": {
+          "x": 1168,
+          "y": 932,
+          "width": 620,
+          "height": 140,
+          "font_size": 108
+        },
+        "texte_mppguavyfv0j": {
+          "x": 103,
+          "y": 240,
+          "width": 780,
+          "height": 600,
+          "font_size": 130
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

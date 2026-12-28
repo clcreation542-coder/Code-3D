@@ -116,5 +116,35 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-etoiles-coeurs-roses-50-60.webp",
+      "zones": {
+        "mtrlc9zjg8j9": {
+          "x": 585,
+          "y": 210,
+          "width": 800,
+          "height": 310,
+          "font_size": 275
+        },
+        "texte_mtrlfucm44os": {
+          "x": 600,
+          "y": 560,
+          "width": 510,
+          "height": 280,
+          "font_size": 262
+        },
+        "texte_mtrlgo65dkar": {
+          "x": 560,
+          "y": 880,
+          "width": 850,
+          "height": 165,
+          "font_size": 128
+        }
+      },
+      "rotation_y": 1.4835298641951802
+    }
+  }
 }

@@ -85,5 +85,28 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-automne-enchante-50-60.webp",
+      "zones": {
+        "texte_mpqruvs9iajb": {
+          "x": 780,
+          "y": 228,
+          "width": 422,
+          "height": 444,
+          "font_size": 167
+        },
+        "texte_mpqrxxl9y4ug": {
+          "x": 685,
+          "y": 977,
+          "width": 600,
+          "height": 130,
+          "font_size": 108
+        }
+      },
+      "rotation_y": 1.5
+    }
+  }
 }
