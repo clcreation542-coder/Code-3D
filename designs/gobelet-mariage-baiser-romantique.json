@@ -42,17 +42,17 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.5,
-      "font_size": 84,
+      "lineHeight": 1.3,
+      "font_size": 64,
       "color": "#000000",
       "multiline": false,
       "id": "texte_mppgu4277c7u",
       "label": "Zone de texte",
       "order": 1,
-      "x": 205,
-      "y": 283,
-      "width": 780,
-      "height": 459,
+      "x": 296,
+      "y": 624,
+      "width": 598,
+      "height": 230,
       "shape": "rectangle",
       "placeholder": "Terry & Emilie\n06 juin 2027",
       "font_family": "Parisienne",
@@ -63,6 +63,19 @@
       "stroke_print": 2.5
     }
   ],
-  "photo_zones": [],
+  "photo_zones": [
+    {
+      "id": "pzdosmy6l5suh86e1",
+      "label": "Photo au dos",
+      "order": 9,
+      "x": 316,
+      "y": 170,
+      "width": 558,
+      "height": 440,
+      "shape": "rounded",
+      "rotation": 0,
+      "locked": false
+    }
+  ],
   "arch_zones": []
 }

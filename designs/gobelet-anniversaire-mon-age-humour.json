@@ -64,16 +64,16 @@
     },
     {
       "lineHeight": 1.3,
-      "font_size": 150,
+      "font_size": 92,
       "color": "#000000",
       "multiline": false,
       "id": "texte_mtrmlbof4ktw",
       "label": "Zone de texte 2",
       "order": 2,
-      "x": 197,
-      "y": 345,
-      "width": 709,
-      "height": 226,
+      "x": 252,
+      "y": 634,
+      "width": 598,
+      "height": 144,
       "shape": "rectangle",
       "placeholder": "50 ANS DE JULES",
       "font_family": "Alegreya",
@@ -86,16 +86,16 @@
     },
     {
       "lineHeight": 1.3,
-      "font_size": 150,
+      "font_size": 63,
       "color": "#000000",
       "multiline": false,
       "id": "texte_mtrmtge39uzt",
       "label": "Zone de texte 3",
       "order": 3,
-      "x": 349,
-      "y": 570,
-      "width": 406,
-      "height": 155,
+      "x": 252,
+      "y": 786,
+      "width": 598,
+      "height": 98,
       "shape": "rectangle",
       "placeholder": "20.12.2027",
       "font_family": "Alegreya",
@@ -107,6 +107,19 @@
       "stroke_print": 2.5
     }
   ],
-  "photo_zones": [],
+  "photo_zones": [
+    {
+      "id": "pzdosmy6jpgz12b96",
+      "label": "Photo au dos",
+      "order": 9,
+      "x": 272,
+      "y": 180,
+      "width": 558,
+      "height": 440,
+      "shape": "rounded",
+      "rotation": 0,
+      "locked": false
+    }
+  ],
   "arch_zones": []
 }

@@ -64,16 +64,16 @@
     },
     {
       "lineHeight": 1.3,
-      "font_size": 100,
+      "font_size": 82,
       "color": "#ce5f8b",
       "multiline": false,
       "id": "texte_mu1lh4zeps1c",
       "label": "Zone de texte 2",
       "order": 2,
-      "x": 1083,
-      "y": 148,
-      "width": 780,
-      "height": 771,
+      "x": 1153,
+      "y": 658,
+      "width": 640,
+      "height": 200,
       "shape": "rectangle",
       "placeholder": "29 juin 2027",
       "font_family": "Dancing Script",
@@ -85,6 +85,19 @@
       "stroke_print": 2.5
     }
   ],
-  "photo_zones": [],
+  "photo_zones": [
+    {
+      "id": "pzdosmy6l28kgi2o8",
+      "label": "Photo au dos",
+      "order": 9,
+      "x": 1194,
+      "y": 204,
+      "width": 558,
+      "height": 440,
+      "shape": "rounded",
+      "rotation": 0,
+      "locked": false
+    }
+  ],
   "arch_zones": []
 }

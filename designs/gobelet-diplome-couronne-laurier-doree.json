@@ -163,16 +163,16 @@
     },
     {
       "lineHeight": 1.3,
-      "font_size": 100,
+      "font_size": 90,
       "color": "#7a5c2e",
       "multiline": false,
       "id": "texte_mv7vusibzt54",
       "label": "Zone de texte 4",
       "order": 4,
-      "x": 197,
-      "y": 256,
-      "width": 592,
-      "height": 629,
+      "x": 213,
+      "y": 684,
+      "width": 560,
+      "height": 230,
       "shape": "rectangle",
       "placeholder": "",
       "font_family": "Dancing Script",
@@ -184,6 +184,19 @@
       "stroke_print": 2.5
     }
   ],
-  "photo_zones": [],
+  "photo_zones": [
+    {
+      "id": "pzdosmy6jpgz2yo16",
+      "label": "Photo au dos",
+      "order": 9,
+      "x": 273,
+      "y": 230,
+      "width": 440,
+      "height": 440,
+      "shape": "circle",
+      "rotation": 0,
+      "locked": false
+    }
+  ],
   "arch_zones": []
 }

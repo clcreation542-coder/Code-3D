@@ -86,16 +86,16 @@
     },
     {
       "lineHeight": 1.3,
-      "font_size": 150,
+      "font_size": 148,
       "color": "#000000",
       "multiline": false,
       "id": "texte_mtx15gc186uv",
       "label": "Zone de texte 3",
       "order": 3,
-      "x": 495,
-      "y": 154,
-      "width": 472,
-      "height": 833,
+      "x": 451,
+      "y": 684,
+      "width": 560,
+      "height": 230,
       "shape": "rectangle",
       "placeholder": "Joyeux anniversaire",
       "font_family": "Advent Pro",
@@ -107,6 +107,19 @@
       "stroke_print": 2.5
     }
   ],
-  "photo_zones": [],
+  "photo_zones": [
+    {
+      "id": "pzdosmy6l2rjwpqf9",
+      "label": "Photo au dos",
+      "order": 9,
+      "x": 452,
+      "y": 230,
+      "width": 558,
+      "height": 440,
+      "shape": "rounded",
+      "rotation": 0,
+      "locked": false
+    }
+  ],
   "arch_zones": []
 }

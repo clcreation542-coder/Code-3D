@@ -94,16 +94,16 @@
     },
     {
       "lineHeight": 1.3,
-      "font_size": 100,
+      "font_size": 90,
       "color": "#a2406a",
       "multiline": false,
       "id": "texte_mubnrapm5km2",
       "label": "Zone de texte 3",
       "order": 3,
-      "x": 246,
-      "y": 350,
-      "width": 765,
-      "height": 439,
+      "x": 348,
+      "y": 684,
+      "width": 560,
+      "height": 230,
       "shape": "rectangle",
       "placeholder": "",
       "font_family": "Parisienne",
@@ -115,6 +115,19 @@
       "stroke_preview": 1.5
     }
   ],
-  "photo_zones": [],
+  "photo_zones": [
+    {
+      "id": "pzdosmy6l1m6ambnb",
+      "label": "Photo au dos",
+      "order": 9,
+      "x": 408,
+      "y": 230,
+      "width": 440,
+      "height": 440,
+      "shape": "circle",
+      "rotation": 0,
+      "locked": false
+    }
+  ],
   "arch_zones": []
 }

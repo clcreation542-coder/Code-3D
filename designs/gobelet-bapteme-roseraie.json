@@ -72,16 +72,16 @@
     },
     {
       "lineHeight": 1.2,
-      "font_size": 98,
+      "font_size": 90,
       "color": "#d55a7f",
       "multiline": false,
       "id": "texte_mppguavyfv0j",
       "label": "Zone de texte 3",
       "order": 3,
-      "x": 301,
-      "y": 266,
-      "width": 780,
-      "height": 459,
+      "x": 411,
+      "y": 604,
+      "width": 560,
+      "height": 230,
       "shape": "rectangle",
       "placeholder": "",
       "font_family": "Allura",
@@ -113,6 +113,19 @@
       "stroke_print": 2.5
     }
   ],
-  "photo_zones": [],
+  "photo_zones": [
+    {
+      "id": "pzdosmy6l4vggke15",
+      "label": "Photo au dos",
+      "order": 9,
+      "x": 471,
+      "y": 150,
+      "width": 440,
+      "height": 440,
+      "shape": "circle",
+      "rotation": 0,
+      "locked": false
+    }
+  ],
   "arch_zones": []
 }

@@ -131,10 +131,10 @@
       "label": "Zone de texte 2",
       "order": 3,
       "x": 212,
-      "y": 378,
+      "y": 714,
       "width": 560,
-      "height": 560,
-      "font_size": 110,
+      "height": 230,
+      "font_size": 90,
       "color": "#a8862c",
       "font_family": "Tangerine",
       "placeholder": ""
@@ -152,6 +152,18 @@
       "shape": "circle",
       "photo_dessus": false,
       "photo": "/img/1793900177903-bcce89c41502dea613688e92.jpg"
+    },
+    {
+      "id": "pzdosmy6jpgz2l6fo",
+      "label": "Photo au dos",
+      "order": 9,
+      "x": 272,
+      "y": 260,
+      "width": 440,
+      "height": 440,
+      "shape": "circle",
+      "rotation": 0,
+      "locked": false
     }
   ],
   "arch_zones": []
