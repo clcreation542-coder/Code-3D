@@ -50,40 +50,19 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1,
-      "font_size": 99,
+      "lineHeight": 1.12,
+      "font_size": 134,
       "color": "#000000",
-      "multiline": false,
+      "multiline": true,
       "id": "texte_mpbapgk1g4o2",
-      "label": "Zone de texte 1",
+      "label": "Texte au dos",
       "order": 1,
-      "x": 376,
-      "y": 584,
-      "width": 598,
-      "height": 118,
+      "x": 355,
+      "y": 36,
+      "width": 600,
+      "height": 1068,
       "shape": "rectangle",
-      "placeholder": "Johan",
-      "font_family": "Alegreya",
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5
-    },
-    {
-      "lineHeight": 1,
-      "font_size": 104,
-      "color": "#000000",
-      "multiline": false,
-      "id": "texte_mpbbehsjclpa",
-      "label": "Zone de texte 2",
-      "order": 2,
-      "x": 376,
-      "y": 710,
-      "width": 598,
-      "height": 124,
-      "shape": "rectangle",
-      "placeholder": "40 ans",
+      "placeholder": "Johan\n40 ans",
       "font_family": "Alegreya",
       "align": "center",
       "rotation": 0,
@@ -97,10 +76,10 @@
       "id": "pzdosmy6jpgywfrja",
       "label": "Photo au dos",
       "order": 9,
-      "x": 396,
-      "y": 130,
-      "width": 558,
-      "height": 440,
+      "x": 355,
+      "y": 270,
+      "width": 600,
+      "height": 600,
       "shape": "rounded",
       "rotation": 0,
       "locked": false
@@ -111,7 +90,20 @@
     "50-60": {
       "plein": true,
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-black-and-beer-panoramique-50-60.webp",
-      "zones": {},
+      "zones": {
+        "texte_mpbapgk1g4o2": {
+          "x": 355,
+          "y": -204,
+          "width": 600,
+          "height": 1549
+        },
+        "pzdosmy6jpgywfrja": {
+          "x": 355,
+          "y": 293,
+          "width": 600,
+          "height": 555
+        }
+      },
       "rotation_y": -0.153,
       "choix": true
     }

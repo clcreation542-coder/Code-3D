@@ -5,8 +5,8 @@
   "gobelet_color": "#f5f0eb",
   "gobelet_opacity": 1,
   "model_url": null,
-  "rotation_y": 3.0543261909900763,
-  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-algerie.webp",
+  "rotation_y": 6.19591884457987,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-algerie-r2.webp",
   "design": {
     "x": 0,
     "y": 0,
@@ -49,7 +49,7 @@
       "id": "mu1my5h0ne3x",
       "label": "Zone de texte 1",
       "order": 1,
-      "x": 100,
+      "x": 1085,
       "y": 285,
       "width": 788,
       "height": 361,
@@ -64,18 +64,18 @@
     },
     {
       "lineHeight": 1.3,
-      "font_size": 81,
+      "font_size": 200,
       "color": "#d8001c",
       "multiline": false,
-      "id": "texte_mu1n0hkphx7q",
-      "label": "Zone de texte 3",
-      "order": 2,
-      "x": 1154,
-      "y": 706,
-      "width": 640,
-      "height": 200,
+      "id": "texte_mublg4pm68vj",
+      "label": "Zone de texte 2",
+      "order": 3,
+      "x": 1090,
+      "y": 646,
+      "width": 778,
+      "height": 236,
       "shape": "rectangle",
-      "placeholder": "10 juillet 2027",
+      "placeholder": "Karim",
       "font_family": "Cinzel Decorative",
       "align": "center",
       "rotation": 0,
@@ -85,19 +85,19 @@
       "stroke_print": 2.5
     },
     {
-      "lineHeight": 1.3,
-      "font_size": 200,
+      "lineHeight": 1.12,
+      "font_size": 111,
       "color": "#d8001c",
-      "multiline": false,
-      "id": "texte_mublg4pm68vj",
-      "label": "Zone de texte 2",
-      "order": 3,
-      "x": 105,
-      "y": 646,
-      "width": 778,
-      "height": 236,
+      "multiline": true,
+      "id": "texte_mu1n0hkphx7q",
+      "label": "Texte au dos",
+      "order": 2,
+      "x": 193,
+      "y": 275,
+      "width": 600,
+      "height": 590,
       "shape": "rectangle",
-      "placeholder": "Karim",
+      "placeholder": "10 juillet 2027",
       "font_family": "Cinzel Decorative",
       "align": "center",
       "rotation": 0,
@@ -112,10 +112,10 @@
       "id": "pzdosmy6l1a6fmc8a",
       "label": "Photo au dos",
       "order": 9,
-      "x": 1194,
-      "y": 252,
-      "width": 558,
-      "height": 440,
+      "x": 193,
+      "y": 275,
+      "width": 600,
+      "height": 600,
       "shape": "rounded",
       "rotation": 0,
       "locked": false
@@ -125,23 +125,36 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-algerie-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-algerie-r2-50-60.webp",
       "zones": {
         "mu1my5h0ne3x": {
-          "x": 94,
+          "x": 1079,
           "y": 235,
           "width": 800,
           "height": 430,
           "font_size": 480
         },
         "texte_mublg4pm68vj": {
-          "x": 134,
+          "x": 1119,
           "y": 645,
           "width": 720,
           "height": 250,
           "font_size": 215
+        },
+        "texte_mu1n0hkphx7q": {
+          "x": 193,
+          "y": 205,
+          "width": 600,
+          "height": 731
+        },
+        "pzdosmy6l1a6fmc8a": {
+          "x": 193,
+          "y": 293,
+          "width": 600,
+          "height": 555
         }
-      }
+      },
+      "rotation_y": 6.19591884457987
     }
   }
 }

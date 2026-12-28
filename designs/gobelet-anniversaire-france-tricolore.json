@@ -5,8 +5,8 @@
   "gobelet_color": "#f5f0eb",
   "gobelet_opacity": 1,
   "model_url": null,
-  "rotation_y": 3.01941960595019,
-  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-france-tricolore.webp",
+  "rotation_y": 6.161012259539984,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-france-tricolore-r2.webp",
   "design": {
     "x": 0,
     "y": 0,
@@ -47,9 +47,9 @@
       "color": "#252364",
       "multiline": false,
       "id": "mu1mgapjhffp",
-      "label": "Texte au dos",
+      "label": "Texte devant",
       "order": 1,
-      "x": 192,
+      "x": 1177,
       "y": 289,
       "width": 600,
       "height": 345,
@@ -63,17 +63,17 @@
       "stroke_print": 2.5
     },
     {
-      "lineHeight": 1.3,
-      "font_size": 120,
+      "lineHeight": 1.12,
+      "font_size": 150,
       "color": "#252364",
-      "multiline": false,
+      "multiline": true,
       "id": "texte_mu1mhy0tzyiw",
-      "label": "Zone de texte 2",
+      "label": "Texte au dos",
       "order": 2,
-      "x": 1172,
-      "y": 480,
-      "width": 609,
-      "height": 188,
+      "x": 308,
+      "y": 443,
+      "width": 370,
+      "height": 243,
       "shape": "rectangle",
       "placeholder": "10 octobre 2027",
       "font_family": "EB Garamond",
@@ -90,24 +90,23 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-france-tricolore-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-france-tricolore-r2-50-60.webp",
       "zones": {
         "mu1mgapjhffp": {
-          "x": 191,
+          "x": 1176,
           "y": 113,
           "width": 600,
           "height": 718,
           "font_size": 170
         },
         "texte_mu1mhy0tzyiw": {
-          "x": 1126,
-          "y": 457,
-          "width": 700,
-          "height": 190,
-          "font_size": 130
+          "x": 193,
+          "y": 373,
+          "width": 600,
+          "height": 395
         }
       },
-      "rotation_y": 3.01941960595019
+      "rotation_y": 6.161012259539984
     }
   }
 }

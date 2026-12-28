@@ -5,8 +5,8 @@
   "gobelet_color": "#f5f0eb",
   "gobelet_opacity": 1,
   "model_url": null,
-  "rotation_y": 1.3439035240356338,
-  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-personnalise-houx-or-1.webp",
+  "rotation_y": 6.258821573966467,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-personnalise-houx-or-1-r2.webp",
   "design": {
     "x": 0,
     "y": 0,
@@ -57,7 +57,7 @@
       "id": "texte_mpbapgk1g4o2",
       "label": "Zone de texte 1",
       "order": 1,
-      "x": 706,
+      "x": 1135,
       "y": 326,
       "width": 648,
       "height": 154,
@@ -78,12 +78,33 @@
       "id": "texte_mpbbehsjclpa",
       "label": "Zone de texte 2",
       "order": 2,
-      "x": 753,
+      "x": 1182,
       "y": 486,
       "width": 554,
       "height": 168,
       "shape": "rectangle",
       "placeholder": "28 novembre 2027",
+      "font_family": "Parisienne",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 170,
+      "color": "#c3b050",
+      "multiline": true,
+      "id": "txdosracmsu6q9zz72",
+      "label": "Texte au dos",
+      "order": 8,
+      "x": 129,
+      "y": 253,
+      "width": 600,
+      "height": 316,
+      "shape": "rectangle",
+      "placeholder": "",
       "font_family": "Parisienne",
       "align": "center",
       "rotation": 0,
@@ -97,24 +118,30 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-personnalise-houx-or-1-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-personnalise-houx-or-1-r2-50-60.webp",
       "zones": {
         "texte_mpbapgk1g4o2": {
-          "x": 664,
+          "x": 1093,
           "y": 154,
           "width": 690,
           "height": 170,
           "font_size": 118
         },
         "texte_mpbbehsjclpa": {
-          "x": 709,
+          "x": 1138,
           "y": 409,
           "width": 600,
           "height": 150,
           "font_size": 112
+        },
+        "txdosracmsu6q9zz72": {
+          "x": 219,
+          "y": 432,
+          "width": 420,
+          "height": 277
         }
       },
-      "rotation_y": 1.3439035240356338
+      "rotation_y": 6.258821573966467
     }
   }
 }

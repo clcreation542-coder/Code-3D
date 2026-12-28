@@ -5,8 +5,8 @@
   "gobelet_color": "#f5f0eb",
   "gobelet_opacity": 1,
   "model_url": null,
-  "rotation_y": 1.4486232791552935,
-  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-baby-shower-chaussons-fil-a-linge.webp",
+  "rotation_y": 5.96167262415992,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-baby-shower-chaussons-fil-a-linge-r2.webp",
   "design": {
     "x": 0,
     "y": 0,
@@ -49,7 +49,7 @@
       "id": "mt7mihpsklmn",
       "label": "Zone de texte 1",
       "order": 1,
-      "x": 791,
+      "x": 1346,
       "y": 935,
       "width": 389,
       "height": 159,
@@ -61,24 +61,70 @@
       "max_chars": 15,
       "stroke_preview": 1.5,
       "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 170,
+      "color": "#4e4436",
+      "multiline": true,
+      "id": "txdosrac7mihpsowhd",
+      "label": "Texte au dos",
+      "order": 8,
+      "x": 255,
+      "y": 541,
+      "width": 600,
+      "height": 563,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Parisienne",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
     }
   ],
-  "photo_zones": [],
+  "photo_zones": [
+    {
+      "id": "pzdosrac7mihpsowhd",
+      "order": 9,
+      "rotation": 0,
+      "locked": false,
+      "label": "Photo au dos",
+      "shape": "rounded",
+      "x": 255,
+      "y": 541,
+      "width": 600,
+      "height": 563
+    }
+  ],
   "arch_zones": [],
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-baby-shower-chaussons-fil-a-linge-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-baby-shower-chaussons-fil-a-linge-r2-50-60.webp",
       "zones": {
         "mt7mihpsklmn": {
-          "x": 665,
+          "x": 1220,
           "y": 947,
           "width": 640,
           "height": 170,
           "font_size": 128
+        },
+        "txdosrac7mihpsowhd": {
+          "x": 255,
+          "y": 300,
+          "width": 600,
+          "height": 541
+        },
+        "pzdosrac7mihpsowhd": {
+          "x": 255,
+          "y": 300,
+          "width": 600,
+          "height": 555
         }
       },
-      "rotation_y": 1.4193910438779371
+      "rotation_y": 5.932440388882563
     }
   }
 }

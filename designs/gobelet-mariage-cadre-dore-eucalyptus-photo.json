@@ -98,7 +98,7 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.15,
+      "lineHeight": 1.12,
       "multiline": true,
       "align": "center",
       "rotation": 0,
@@ -107,37 +107,16 @@
       "stroke_print": 2.5,
       "shape": "rectangle",
       "id": "mw3r2cnrci0q",
-      "label": "Zone de texte 1",
+      "label": "Texte au dos",
       "order": 1,
-      "x": 255,
-      "y": 164,
-      "width": 476,
-      "height": 636,
-      "font_size": 177,
+      "x": 193,
+      "y": 36,
+      "width": 600,
+      "height": 1068,
+      "font_size": 170,
       "color": "#2f4a3a",
       "font_family": "Parisienne",
-      "placeholder": "Anaïs\n&\nPierre"
-    },
-    {
-      "lineHeight": 1,
-      "multiline": false,
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5,
-      "shape": "rectangle",
-      "id": "mw3r2cnry94g",
-      "label": "Zone de texte 2",
-      "order": 2,
-      "x": 170,
-      "y": 812,
-      "width": 645,
-      "height": 170,
-      "font_size": 120,
-      "color": "#9a7b3c",
-      "font_family": "Cinzel",
-      "placeholder": "02 . 10 . 2027"
+      "placeholder": "Anaïs\n&\nPierre\n2.10.27"
     }
   ],
   "photo_zones": [
@@ -152,6 +131,18 @@
       "shape": "rounded",
       "photo_dessus": false,
       "photo": "/img/1793895915590-18e451c76b22f7974283e561.jpg"
+    },
+    {
+      "id": "pzdosrac3r2cnrly60",
+      "order": 9,
+      "rotation": 0,
+      "locked": false,
+      "label": "Photo au dos",
+      "shape": "rounded",
+      "x": 212,
+      "y": 220,
+      "width": 561,
+      "height": 700
     }
   ],
   "arch_zones": [],
@@ -167,18 +158,16 @@
           "height": 817
         },
         "mw3r2cnrci0q": {
-          "x": 213,
-          "y": 100,
-          "width": 560,
-          "height": 731,
-          "font_size": 204
+          "x": 193,
+          "y": -204,
+          "width": 600,
+          "height": 1549
         },
-        "mw3r2cnry94g": {
-          "x": 103,
-          "y": 846,
-          "width": 780,
-          "height": 195,
-          "font_size": 120
+        "pzdosrac3r2cnrly60": {
+          "x": 233,
+          "y": 246,
+          "width": 519,
+          "height": 648
         }
       },
       "choix": true

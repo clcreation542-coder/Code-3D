@@ -5,8 +5,8 @@
   "gobelet_color": "#f5f0eb",
   "gobelet_opacity": 1,
   "model_url": null,
-  "rotation_y": 1.2217304763960306,
-  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-pivoine-romantique.webp",
+  "rotation_y": 5.958040213026328,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-pivoine-romantique-r2.webp",
   "design": {
     "x": 0,
     "y": 0,
@@ -57,7 +57,7 @@
       "id": "texte_mpbapgk1g4o2",
       "label": "Zone de texte 1",
       "order": 1,
-      "x": 766,
+      "x": 1251,
       "y": 389,
       "width": 638,
       "height": 152,
@@ -78,7 +78,7 @@
       "id": "texte_mpbbehsjclpa",
       "label": "Zone de texte 2",
       "order": 2,
-      "x": 877,
+      "x": 1362,
       "y": 541,
       "width": 416,
       "height": 104,
@@ -90,31 +90,77 @@
       "max_chars": 0,
       "stroke_preview": 1.5,
       "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 170,
+      "color": "#000000",
+      "multiline": true,
+      "id": "txdosracmsu6q9y3tr",
+      "label": "Texte au dos",
+      "order": 8,
+      "x": 185,
+      "y": 444,
+      "width": 600,
+      "height": 252,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Parisienne",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
     }
   ],
-  "photo_zones": [],
+  "photo_zones": [
+    {
+      "id": "pzdosracmsu6q9y3tr",
+      "order": 9,
+      "rotation": 0,
+      "locked": false,
+      "label": "Photo au dos",
+      "shape": "rounded",
+      "x": 219,
+      "y": 444,
+      "width": 532,
+      "height": 394
+    }
+  ],
   "arch_zones": [],
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-pivoine-romantique-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-pivoine-romantique-r2-50-60.webp",
       "zones": {
         "texte_mpbapgk1g4o2": {
-          "x": 740,
+          "x": 1225,
           "y": 420,
           "width": 690,
           "height": 200,
           "font_size": 130
         },
         "texte_mpbbehsjclpa": {
-          "x": 825,
+          "x": 1310,
           "y": 615,
           "width": 520,
           "height": 130,
           "font_size": 98
+        },
+        "txdosracmsu6q9y3tr": {
+          "x": 185,
+          "y": 247,
+          "width": 600,
+          "height": 647
+        },
+        "pzdosracmsu6q9y3tr": {
+          "x": 185,
+          "y": 293,
+          "width": 600,
+          "height": 555
         }
       },
-      "rotation_y": 1.2217304763960306
+      "rotation_y": 5.958040213026328
     }
   }
 }

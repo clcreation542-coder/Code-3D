@@ -5,8 +5,8 @@
   "gobelet_color": "#f5f0eb",
   "gobelet_opacity": 1,
   "model_url": null,
-  "rotation_y": 1.4,
-  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-sirene-enchantee.webp",
+  "rotation_y": 6.002353501654895,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-sirene-enchantee-r2.webp",
   "design": {
     "x": 0,
     "y": 0,
@@ -57,7 +57,7 @@
       "id": "texte_mpbapgk1g4o2",
       "label": "Zone de texte 1",
       "order": 1,
-      "x": 749,
+      "x": 1276,
       "y": 259,
       "width": 473,
       "height": 89,
@@ -78,12 +78,33 @@
       "id": "texte_mpbbehsjclpa",
       "label": "Zone de texte 2",
       "order": 2,
-      "x": 768,
+      "x": 1295,
       "y": 874,
       "width": 498,
       "height": 90,
       "shape": "rectangle",
       "placeholder": "27 Septembre 2027",
+      "font_family": "Parisienne",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 170,
+      "color": "#e671e0",
+      "multiline": true,
+      "id": "txdosracwnozc1x993",
+      "label": "Texte au dos",
+      "order": 8,
+      "x": 227,
+      "y": 318,
+      "width": 600,
+      "height": 368,
+      "shape": "rectangle",
+      "placeholder": "",
       "font_family": "Parisienne",
       "align": "center",
       "rotation": 0,
@@ -97,24 +118,30 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-sirene-enchantee-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-sirene-enchantee-r2-50-60.webp",
       "zones": {
         "texte_mpbapgk1g4o2": {
-          "x": 631,
+          "x": 1158,
           "y": 104,
           "width": 720,
           "height": 140,
           "font_size": 108
         },
         "texte_mpbbehsjclpa": {
-          "x": 711,
+          "x": 1238,
           "y": 1015,
           "width": 560,
           "height": 130,
           "font_size": 100
+        },
+        "txdosracwnozc1x993": {
+          "x": 287,
+          "y": 730,
+          "width": 480,
+          "height": 264
         }
       },
-      "rotation_y": 1.4
+      "rotation_y": 6.002353501654895
     }
   }
 }

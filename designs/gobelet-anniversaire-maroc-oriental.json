@@ -5,8 +5,8 @@
   "gobelet_color": "#f5f0eb",
   "gobelet_opacity": 1,
   "model_url": null,
-  "rotation_y": 1.4486232791552935,
-  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-maroc-oriental.webp",
+  "rotation_y": 6.159417542456943,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-maroc-oriental-r2.webp",
   "design": {
     "x": 0,
     "y": 0,
@@ -57,7 +57,7 @@
       "id": "mu1mpytr2xjw",
       "label": "Zone de texte 1",
       "order": 1,
-      "x": 591,
+      "x": 1084,
       "y": 152,
       "width": 788,
       "height": 120,
@@ -78,7 +78,7 @@
       "id": "texte_mu1mrqimlmrf",
       "label": "Zone de texte 2",
       "order": 2,
-      "x": 594,
+      "x": 1087,
       "y": 951,
       "width": 782,
       "height": 123,
@@ -91,31 +91,77 @@
       "locked": false,
       "stroke_preview": 1.5,
       "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 170,
+      "color": "#5a191f",
+      "multiline": true,
+      "id": "txdosrac1mpytq6qek",
+      "label": "Texte au dos",
+      "order": 8,
+      "x": 193,
+      "y": 36,
+      "width": 600,
+      "height": 1068,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Sacramento",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
     }
   ],
-  "photo_zones": [],
+  "photo_zones": [
+    {
+      "id": "pzdosrac1mpytq6qek",
+      "order": 9,
+      "rotation": 0,
+      "locked": false,
+      "label": "Photo au dos",
+      "shape": "rounded",
+      "x": 193,
+      "y": 270,
+      "width": 600,
+      "height": 600
+    }
+  ],
   "arch_zones": [],
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-maroc-oriental-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-maroc-oriental-r2-50-60.webp",
       "zones": {
         "mu1mpytr2xjw": {
-          "x": 605,
+          "x": 1098,
           "y": 69,
           "width": 760,
           "height": 150,
           "font_size": 122
         },
         "texte_mu1mrqimlmrf": {
-          "x": 605,
+          "x": 1098,
           "y": 922,
           "width": 760,
           "height": 150,
           "font_size": 118
+        },
+        "txdosrac1mpytq6qek": {
+          "x": 193,
+          "y": -204,
+          "width": 600,
+          "height": 1549
+        },
+        "pzdosrac1mpytq6qek": {
+          "x": 193,
+          "y": 293,
+          "width": 600,
+          "height": 555
         }
       },
-      "rotation_y": 1.4193910438779371,
+      "rotation_y": 6.130185307179586,
       "choix": true
     }
   }

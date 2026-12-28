@@ -5,8 +5,8 @@
   "gobelet_color": "#f5f0eb",
   "gobelet_opacity": 1,
   "model_url": null,
-  "rotation_y": 3.543018381548489,
-  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-citrons-damalfi.webp",
+  "rotation_y": 0.4014257279586957,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-citrons-damalfi-r2.webp",
   "design": {
     "x": 0,
     "y": 0,
@@ -55,9 +55,9 @@
       "color": "#56703e",
       "multiline": false,
       "id": "texte_mqhaa1w0z8cz",
-      "label": "Texte au dos",
+      "label": "Texte devant",
       "order": 1,
-      "x": 30,
+      "x": 1015,
       "y": 197,
       "width": 600,
       "height": 746,
@@ -71,17 +71,17 @@
       "stroke_print": 2.5
     },
     {
-      "lineHeight": 1.1,
-      "font_size": 59,
+      "lineHeight": 1.12,
+      "font_size": 89,
       "color": "#56703e",
-      "multiline": false,
+      "multiline": true,
       "id": "texte_mqhae2rhnbcn",
-      "label": "Zone de texte 2",
+      "label": "Texte au dos",
       "order": 2,
-      "x": 985,
-      "y": 646,
-      "width": 637,
-      "height": 300,
+      "x": 193,
+      "y": 198,
+      "width": 600,
+      "height": 744,
       "shape": "rectangle",
       "placeholder": "Baptême de\nGiorgia\net\nAlessio",
       "font_family": "Great Vibes",
@@ -97,47 +97,48 @@
       "id": "pzdosmy6l63qa1e92",
       "label": "Photo au dos",
       "order": 9,
-      "x": 1024,
-      "y": 192,
-      "width": 558,
-      "height": 440,
+      "x": 193,
+      "y": 270,
+      "width": 600,
+      "height": 600,
       "shape": "rounded",
       "rotation": 0,
       "locked": false
-    },
-    {
-      "id": "pzdosmy7epxm0zrpdhn",
-      "label": "Photo au dos",
-      "order": 9,
-      "rotation": 0,
-      "locked": false,
-      "x": 51,
-      "y": 350,
-      "width": 558,
-      "height": 440,
-      "shape": "rounded"
     }
   ],
   "arch_zones": [],
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-citrons-damalfi-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-citrons-damalfi-r2-50-60.webp",
       "zones": {
         "texte_mqhaa1w0z8cz": {
-          "x": 30,
+          "x": 1015,
           "y": 12,
           "width": 600,
           "height": 1105,
           "font_size": 170
         },
         "pzdosmy7epxm0zrpdhn": {
-          "x": 52,
+          "x": 1037,
           "y": 346,
           "width": 555,
           "height": 438
+        },
+        "texte_mqhae2rhnbcn": {
+          "x": 193,
+          "y": 22,
+          "width": 600,
+          "height": 1097
+        },
+        "pzdosmy6l63qa1e92": {
+          "x": 193,
+          "y": 293,
+          "width": 600,
+          "height": 555
         }
-      }
+      },
+      "rotation_y": 0.4014257279586957
     }
   }
 }

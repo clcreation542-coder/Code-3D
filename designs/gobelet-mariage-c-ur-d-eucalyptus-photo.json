@@ -98,7 +98,7 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.05,
+      "lineHeight": 1.12,
       "multiline": true,
       "align": "center",
       "rotation": 0,
@@ -107,37 +107,16 @@
       "stroke_print": 2.5,
       "shape": "rectangle",
       "id": "mw3r2cnrcy5j",
-      "label": "Zone de texte 1",
+      "label": "Texte au dos",
       "order": 1,
-      "x": 120,
-      "y": 170,
-      "width": 745,
-      "height": 520,
+      "x": 192,
+      "y": 36,
+      "width": 600,
+      "height": 1068,
       "font_size": 170,
       "color": "#2f4a3a",
       "font_family": "Pinyon Script",
-      "placeholder": "Margaux\n&\nBastien"
-    },
-    {
-      "lineHeight": 1,
-      "multiline": false,
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5,
-      "shape": "rectangle",
-      "id": "mw3r2cnreiue",
-      "label": "Zone de texte 2",
-      "order": 2,
-      "x": 170,
-      "y": 720,
-      "width": 645,
-      "height": 170,
-      "font_size": 120,
-      "color": "#6b7f5e",
-      "font_family": "Cormorant Garamond",
-      "placeholder": "09 . 10 . 2027"
+      "placeholder": "Margaux\n&\nBastien\n9.10.27"
     }
   ],
   "photo_zones": [
@@ -157,6 +136,18 @@
         "offx": 0,
         "offy": 0.1
       }
+    },
+    {
+      "id": "pzdosrac3r2cnruk9r",
+      "order": 9,
+      "rotation": 0,
+      "locked": false,
+      "label": "Photo au dos",
+      "shape": "heart",
+      "x": 192,
+      "y": 319,
+      "width": 600,
+      "height": 503
     }
   ],
   "arch_zones": [],
@@ -172,18 +163,16 @@
           "height": 576
         },
         "mw3r2cnrcy5j": {
-          "x": 103,
-          "y": 180,
-          "width": 780,
-          "height": 600,
-          "font_size": 180
+          "x": 192,
+          "y": -204,
+          "width": 600,
+          "height": 1549
         },
-        "mw3r2cnreiue": {
-          "x": 133,
-          "y": 820,
-          "width": 720,
-          "height": 180,
-          "font_size": 135
+        "pzdosrac3r2cnruk9r": {
+          "x": 215,
+          "y": 338,
+          "width": 555,
+          "height": 465
         }
       },
       "rotation_y": -0.153,

@@ -5,8 +5,8 @@
   "gobelet_color": "#f5f0eb",
   "gobelet_opacity": 1,
   "model_url": null,
-  "rotation_y": 1.5,
-  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-automne-enchante.webp",
+  "rotation_y": 6.060890857495842,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-automne-enchante-r2.webp",
   "design": {
     "x": 0,
     "y": 0,
@@ -49,7 +49,7 @@
       "id": "texte_mpqruvs9iajb",
       "label": "Zone de texte 1",
       "order": 1,
-      "x": 794,
+      "x": 1334,
       "y": 296,
       "width": 398,
       "height": 419,
@@ -70,7 +70,7 @@
       "id": "texte_mpqrxxl9y4ug",
       "label": "Zone de texte 2",
       "order": 2,
-      "x": 715,
+      "x": 1255,
       "y": 938,
       "width": 541,
       "height": 82,
@@ -82,6 +82,27 @@
       "max_chars": 30,
       "stroke_preview": 1.5,
       "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 170,
+      "color": "#da500a",
+      "multiline": true,
+      "id": "txdosracwfi5tjl4kw",
+      "label": "Texte au dos",
+      "order": 8,
+      "x": 240,
+      "y": 629,
+      "width": 600,
+      "height": 286,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Allura",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
     }
   ],
   "photo_zones": [],
@@ -89,24 +110,30 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-automne-enchante-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-automne-enchante-r2-50-60.webp",
       "zones": {
         "texte_mpqruvs9iajb": {
-          "x": 780,
+          "x": 1320,
           "y": 228,
           "width": 422,
           "height": 444,
           "font_size": 167
         },
         "texte_mpqrxxl9y4ug": {
-          "x": 685,
+          "x": 1225,
           "y": 977,
           "width": 600,
           "height": 130,
           "font_size": 108
+        },
+        "txdosracwfi5tjl4kw": {
+          "x": 355,
+          "y": 761,
+          "width": 370,
+          "height": 247
         }
       },
-      "rotation_y": 1.5
+      "rotation_y": 6.060890857495842
     }
   }
 }
