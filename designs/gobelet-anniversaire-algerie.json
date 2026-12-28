@@ -108,5 +108,34 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-algerie-50-60.webp",
+      "zones": {
+        "mu1my5h0ne3x": {
+          "x": 94,
+          "y": 235,
+          "width": 800,
+          "height": 430,
+          "font_size": 480
+        },
+        "texte_mublg4pm68vj": {
+          "x": 134,
+          "y": 645,
+          "width": 720,
+          "height": 250,
+          "font_size": 215
+        },
+        "texte_mu1n0hkphx7q": {
+          "x": 1079,
+          "y": 270,
+          "width": 800,
+          "height": 600,
+          "font_size": 102
+        }
+      }
+    }
+  }
 }

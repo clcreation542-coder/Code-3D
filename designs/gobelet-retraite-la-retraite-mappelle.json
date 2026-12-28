@@ -85,5 +85,28 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-la-retraite-mappelle-50-60.webp",
+      "zones": {
+        "mt06z3ggsni8": {
+          "x": 675,
+          "y": 110,
+          "width": 620,
+          "height": 170,
+          "font_size": 135
+        },
+        "mt06z3ggkhb6": {
+          "x": 685,
+          "y": 860,
+          "width": 600,
+          "height": 150,
+          "font_size": 118
+        }
+      },
+      "rotation_y": 1.464391043877937
+    }
+  }
 }

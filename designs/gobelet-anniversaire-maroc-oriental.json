@@ -94,5 +94,28 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-maroc-oriental-50-60.webp",
+      "zones": {
+        "mu1mpytr2xjw": {
+          "x": 605,
+          "y": 69,
+          "width": 760,
+          "height": 150,
+          "font_size": 122
+        },
+        "texte_mu1mrqimlmrf": {
+          "x": 605,
+          "y": 922,
+          "width": 760,
+          "height": 150,
+          "font_size": 118
+        }
+      },
+      "rotation_y": 1.4193910438779371
+    }
+  }
 }

@@ -117,5 +117,35 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-quad-50-60.webp",
+      "zones": {
+        "texte_mu1lqrgf6vnr": {
+          "x": 1118,
+          "y": 45,
+          "width": 720,
+          "height": 170,
+          "font_size": 150
+        },
+        "texte_mu1ltbv2tva8": {
+          "x": 1138,
+          "y": 964,
+          "width": 680,
+          "height": 140,
+          "font_size": 112
+        },
+        "texte_mu1loimbxmyx": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 230
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }
