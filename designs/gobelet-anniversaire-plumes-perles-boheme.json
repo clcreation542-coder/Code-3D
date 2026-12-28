@@ -155,5 +155,34 @@
       "photo": ""
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-plumes-perles-boheme-50-60.webp",
+      "zones": {
+        "my70dhc0ibcu": {
+          "x": 1322,
+          "y": 407,
+          "width": 346,
+          "height": 266,
+          "font_size": 120
+        },
+        "my70dhc0ksjd": {
+          "x": 169,
+          "y": 246,
+          "width": 648,
+          "height": 648
+        },
+        "my70dhc0639o": {
+          "x": 121,
+          "y": 282,
+          "width": 744,
+          "height": 576,
+          "font_size": 136
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

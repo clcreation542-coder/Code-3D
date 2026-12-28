@@ -155,5 +155,34 @@
       "photo": ""
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-lune-planetes-etoiles-50-60.webp",
+      "zones": {
+        "my70dg4rw62r": {
+          "x": 1300,
+          "y": 416,
+          "width": 373,
+          "height": 293,
+          "font_size": 132
+        },
+        "my70dg4r2wk2": {
+          "x": 133,
+          "y": 300,
+          "width": 720,
+          "height": 540
+        },
+        "my70dg4rh153": {
+          "x": 121,
+          "y": 282,
+          "width": 744,
+          "height": 576,
+          "font_size": 150
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

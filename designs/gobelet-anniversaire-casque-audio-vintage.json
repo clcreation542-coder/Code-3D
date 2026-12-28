@@ -176,5 +176,41 @@
       "photo": ""
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-casque-audio-vintage-50-60.webp",
+      "zones": {
+        "my70dg0xulb7": {
+          "x": 1297,
+          "y": 426,
+          "width": 416,
+          "height": 106,
+          "font_size": 95
+        },
+        "my73xh7mvlem": {
+          "x": 1389,
+          "y": 532,
+          "width": 232,
+          "height": 67,
+          "font_size": 59
+        },
+        "my70dg0xyzlh": {
+          "x": 211,
+          "y": 210,
+          "width": 564,
+          "height": 720
+        },
+        "my70dg0xzjzy": {
+          "x": 121,
+          "y": 282,
+          "width": 744,
+          "height": 576,
+          "font_size": 108
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

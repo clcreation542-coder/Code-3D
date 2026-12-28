@@ -176,5 +176,41 @@
       "photo": ""
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-panda-couronne-bambous-50-60.webp",
+      "zones": {
+        "my70dgjmel0e": {
+          "x": 1275,
+          "y": 388,
+          "width": 324,
+          "height": 171,
+          "font_size": 152
+        },
+        "my73xhilp8sm": {
+          "x": 1304,
+          "y": 558,
+          "width": 265,
+          "height": 107,
+          "font_size": 94
+        },
+        "my70dgjm1qhe": {
+          "x": 211,
+          "y": 210,
+          "width": 564,
+          "height": 720
+        },
+        "my70dgjmlpvt": {
+          "x": 121,
+          "y": 282,
+          "width": 744,
+          "height": 576,
+          "font_size": 150
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }
