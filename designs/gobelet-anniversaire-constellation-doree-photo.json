@@ -51,16 +51,16 @@
   "text_zones": [
     {
       "lineHeight": 1,
-      "font_size": 150,
+      "font_size": 170,
       "color": "#c49c27",
       "multiline": false,
       "id": "texte_mr9fhkimfk2n",
-      "label": "Zone de texte",
+      "label": "Texte au dos",
       "order": 1,
-      "x": 206,
-      "y": 227,
-      "width": 564,
-      "height": 574,
+      "x": 162,
+      "y": 264,
+      "width": 600,
+      "height": 594,
       "shape": "rectangle",
       "placeholder": "18 ans\nClémence",
       "font_family": "Dancing Script",
@@ -86,6 +86,18 @@
         "offx": 0,
         "offy": 0
       }
+    },
+    {
+      "id": "pzdosmy7ej4hiln8xnr",
+      "label": "Photo au dos",
+      "order": 9,
+      "rotation": 0,
+      "locked": false,
+      "x": 240,
+      "y": 265,
+      "width": 444,
+      "height": 592,
+      "shape": "rectangle"
     }
   ],
   "arch_zones": [],
@@ -95,17 +107,23 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-constellation-doree-photo-50-60.webp",
       "zones": {
         "texte_mr9fhkimfk2n": {
-          "x": 188,
-          "y": 230,
+          "x": 162,
+          "y": 215,
           "width": 600,
-          "height": 680,
-          "font_size": 205
+          "height": 711,
+          "font_size": 170
         },
         "photo_mr9fk2r1vlf5": {
           "x": 1177,
           "y": 210,
           "width": 540,
           "height": 720
+        },
+        "pzdosmy7ej4hiln8xnr": {
+          "x": 219,
+          "y": 246,
+          "width": 486,
+          "height": 648
         }
       },
       "rotation_y": -0.05

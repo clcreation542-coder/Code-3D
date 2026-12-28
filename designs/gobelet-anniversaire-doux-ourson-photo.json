@@ -43,16 +43,16 @@
   "text_zones": [
     {
       "lineHeight": 1.3,
-      "font_size": 90,
+      "font_size": 170,
       "color": "#ba9071",
       "multiline": false,
       "id": "texte_mpzauz28ez1k",
-      "label": "Zone de texte 3",
+      "label": "Texte au dos",
       "order": 3,
-      "x": 395,
-      "y": 594,
-      "width": 598,
-      "height": 230,
+      "x": 353,
+      "y": 35,
+      "width": 600,
+      "height": 1070,
       "shape": "rectangle",
       "placeholder": "",
       "font_family": "Italianno",
@@ -125,11 +125,11 @@
       "id": "pzdosmy6l20yghi6e",
       "label": "Photo au dos",
       "order": 9,
-      "x": 415,
-      "y": 140,
-      "width": 558,
-      "height": 440,
-      "shape": "rounded",
+      "x": 458,
+      "y": 336,
+      "width": 391,
+      "height": 468,
+      "shape": "rectangle",
       "rotation": 0,
       "locked": false
     }
@@ -157,6 +157,19 @@
         "photo_mq17b8396p93": {
           "x": 1249,
           "y": 417,
+          "width": 458,
+          "height": 548
+        },
+        "texte_mpzauz28ez1k": {
+          "x": 182,
+          "y": -202,
+          "width": 600,
+          "height": 1545,
+          "font_size": 170
+        },
+        "pzdosmy6l20yghi6e": {
+          "x": 253,
+          "y": 296,
           "width": 458,
           "height": 548
         }

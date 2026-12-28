@@ -64,16 +64,16 @@
     },
     {
       "lineHeight": 1.3,
-      "font_size": 85,
+      "font_size": 170,
       "color": "#7b5300",
       "multiline": false,
       "id": "texte_mppguavyfv0j",
-      "label": "Zone de texte 2",
+      "label": "Texte au dos",
       "order": 2,
-      "x": 413,
-      "y": 614,
-      "width": 560,
-      "height": 230,
+      "x": 355,
+      "y": 35,
+      "width": 600,
+      "height": 1070,
       "shape": "rectangle",
       "placeholder": "",
       "font_family": "Parisienne",
@@ -89,10 +89,10 @@
       "id": "pzdosmy6l72939t1i",
       "label": "Photo au dos",
       "order": 9,
-      "x": 473,
-      "y": 160,
-      "width": 440,
-      "height": 440,
+      "x": 355,
+      "y": 270,
+      "width": 600,
+      "height": 600,
       "shape": "circle",
       "rotation": 0,
       "locked": false
@@ -110,6 +110,19 @@
           "width": 504,
           "height": 242,
           "font_size": 97
+        },
+        "texte_mppguavyfv0j": {
+          "x": 193,
+          "y": -202,
+          "width": 600,
+          "height": 1545,
+          "font_size": 170
+        },
+        "pzdosmy6l72939t1i": {
+          "x": 216,
+          "y": 293,
+          "width": 555,
+          "height": 555
         }
       },
       "rotation_y": -0.153,

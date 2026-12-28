@@ -51,16 +51,16 @@
   "text_zones": [
     {
       "lineHeight": 1.3,
-      "font_size": 131,
+      "font_size": 170,
       "color": "#56703e",
       "multiline": false,
       "id": "texte_mqhaa1w0z8cz",
-      "label": "Zone de texte 1",
+      "label": "Texte au dos",
       "order": 1,
-      "x": 0,
-      "y": 170,
-      "width": 637,
-      "height": 800,
+      "x": 30,
+      "y": 197,
+      "width": 600,
+      "height": 746,
       "shape": "rectangle",
       "placeholder": "Mariage de\nMelissa\net \nPierre",
       "font_family": "Great Vibes",
@@ -104,6 +104,18 @@
       "shape": "rounded",
       "rotation": 0,
       "locked": false
+    },
+    {
+      "id": "pzdosmy7epxm0zrpdhn",
+      "label": "Photo au dos",
+      "order": 9,
+      "rotation": 0,
+      "locked": false,
+      "x": 51,
+      "y": 350,
+      "width": 558,
+      "height": 440,
+      "shape": "rounded"
     }
   ],
   "arch_zones": [],
@@ -113,11 +125,17 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-citrons-damalfi-50-60.webp",
       "zones": {
         "texte_mqhaa1w0z8cz": {
-          "x": 0,
-          "y": 60,
-          "width": 636,
-          "height": 1020,
-          "font_size": 160
+          "x": 30,
+          "y": 12,
+          "width": 600,
+          "height": 1105,
+          "font_size": 170
+        },
+        "pzdosmy7epxm0zrpdhn": {
+          "x": 52,
+          "y": 346,
+          "width": 555,
+          "height": 438
         }
       }
     }

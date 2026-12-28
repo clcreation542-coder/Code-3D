@@ -51,16 +51,16 @@
   "text_zones": [
     {
       "lineHeight": 1.3,
-      "font_size": 148,
+      "font_size": 170,
       "color": "#c32418",
       "multiline": false,
       "id": "texte_mu1loimbxmyx",
-      "label": "Zone de texte 1",
+      "label": "Texte au dos",
       "order": 1,
-      "x": 417,
-      "y": 664,
-      "width": 568,
-      "height": 230,
+      "x": 355,
+      "y": 35,
+      "width": 600,
+      "height": 1070,
       "shape": "rectangle",
       "placeholder": "40 ANS",
       "font_family": "Cinzel Decorative",
@@ -121,10 +121,10 @@
       "id": "pzdosmy6l3bkum64p",
       "label": "Photo au dos",
       "order": 9,
-      "x": 422,
-      "y": 210,
-      "width": 558,
-      "height": 440,
+      "x": 355,
+      "y": 270,
+      "width": 600,
+      "height": 600,
       "shape": "rounded",
       "rotation": 0,
       "locked": false
@@ -149,6 +149,19 @@
           "width": 680,
           "height": 140,
           "font_size": 112
+        },
+        "texte_mu1loimbxmyx": {
+          "x": 193,
+          "y": -202,
+          "width": 600,
+          "height": 1545,
+          "font_size": 170
+        },
+        "pzdosmy6l3bkum64p": {
+          "x": 216,
+          "y": 293,
+          "width": 555,
+          "height": 555
         }
       },
       "rotation_y": -0.153,

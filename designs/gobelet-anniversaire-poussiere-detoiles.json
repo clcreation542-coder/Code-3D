@@ -72,16 +72,16 @@
     },
     {
       "lineHeight": 1.2,
-      "font_size": 90,
+      "font_size": 170,
       "color": "#bc9c22",
       "multiline": false,
       "id": "texte_mppguavyfv0j",
-      "label": "Zone de texte 2",
+      "label": "Texte au dos",
       "order": 2,
-      "x": 368,
-      "y": 694,
-      "width": 586,
-      "height": 180,
+      "x": 355,
+      "y": 264,
+      "width": 600,
+      "height": 594,
       "shape": "rectangle",
       "placeholder": "",
       "font_family": "Dancing Script",
@@ -97,10 +97,10 @@
       "id": "pzdosmy6l38oibp4e",
       "label": "Photo au dos",
       "order": 9,
-      "x": 388,
-      "y": 250,
-      "width": 546,
-      "height": 430,
+      "x": 355,
+      "y": 325,
+      "width": 600,
+      "height": 473,
       "shape": "rounded",
       "rotation": 0,
       "locked": false
@@ -118,6 +118,19 @@
           "width": 580,
           "height": 660,
           "font_size": 230
+        },
+        "texte_mppguavyfv0j": {
+          "x": 193,
+          "y": 219,
+          "width": 600,
+          "height": 702,
+          "font_size": 170
+        },
+        "pzdosmy6l38oibp4e": {
+          "x": 216,
+          "y": 351,
+          "width": 555,
+          "height": 438
         }
       },
       "rotation_y": -0.153
