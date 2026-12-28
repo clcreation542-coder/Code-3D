@@ -174,5 +174,41 @@
       "photo_dessus": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-prairie-champetre-eucalyptus-50-60.webp",
+      "zones": {
+        "mw3r2cnqz8ej": {
+          "x": 1128,
+          "y": 123,
+          "width": 700,
+          "height": 560,
+          "font_size": 168
+        },
+        "mw3r2cnqinoq": {
+          "x": 1138,
+          "y": 769,
+          "width": 680,
+          "height": 120,
+          "font_size": 78
+        },
+        "mw3r2cnqla52": {
+          "x": 194,
+          "y": -17,
+          "width": 598,
+          "height": 674,
+          "font_size": 140
+        },
+        "mw3r2cnqr14h": {
+          "x": 194,
+          "y": -17,
+          "width": 598,
+          "height": 674
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

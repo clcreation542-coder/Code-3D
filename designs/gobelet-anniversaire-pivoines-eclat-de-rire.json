@@ -117,5 +117,41 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-pivoines-eclat-de-rire-50-60.webp",
+      "zones": {
+        "mw47rpkk71hd": {
+          "x": 1098,
+          "y": 7,
+          "width": 760,
+          "height": 290,
+          "font_size": 262
+        },
+        "mw47rpkkq006": {
+          "x": 1158,
+          "y": 963,
+          "width": 640,
+          "height": 190,
+          "font_size": 150
+        },
+        "mw47rpkk5u5b": {
+          "x": 175,
+          "y": 272,
+          "width": 636,
+          "height": 598,
+          "font_size": 135
+        },
+        "mw47rpkkl0ol": {
+          "x": 175,
+          "y": 272,
+          "width": 636,
+          "height": 598
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

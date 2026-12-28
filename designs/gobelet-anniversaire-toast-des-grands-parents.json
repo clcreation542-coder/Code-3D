@@ -117,5 +117,41 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-toast-des-grands-parents-50-60.webp",
+      "zones": {
+        "mw47rpkky1d6": {
+          "x": 1088,
+          "y": 192,
+          "width": 780,
+          "height": 280,
+          "font_size": 215
+        },
+        "mw47rpkk0cnd": {
+          "x": 1128,
+          "y": 555,
+          "width": 700,
+          "height": 270,
+          "font_size": 215
+        },
+        "mw47rpkkd600": {
+          "x": 175,
+          "y": 1,
+          "width": 636,
+          "height": 598,
+          "font_size": 140
+        },
+        "mw47rpkkqyhx": {
+          "x": 175,
+          "y": 1,
+          "width": 636,
+          "height": 598
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

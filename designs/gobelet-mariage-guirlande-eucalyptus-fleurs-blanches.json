@@ -174,5 +174,41 @@
       "photo_dessus": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlande-eucalyptus-fleurs-blanches-50-60.webp",
+      "zones": {
+        "mw3r2cnqvaas": {
+          "x": 1198,
+          "y": 169,
+          "width": 560,
+          "height": 590,
+          "font_size": 172
+        },
+        "mw3r2cnqxym9": {
+          "x": 1128,
+          "y": 823,
+          "width": 700,
+          "height": 130,
+          "font_size": 88
+        },
+        "mw3r2cnq3784": {
+          "x": 217,
+          "y": 210,
+          "width": 552,
+          "height": 720,
+          "font_size": 135
+        },
+        "mw3r2cnqkpwu": {
+          "x": 217,
+          "y": 210,
+          "width": 552,
+          "height": 720
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

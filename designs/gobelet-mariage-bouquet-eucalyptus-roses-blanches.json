@@ -174,5 +174,40 @@
       "photo_dessus": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-bouquet-eucalyptus-roses-blanches-50-60.webp",
+      "zones": {
+        "mw3r2cnqjj4l": {
+          "x": 1108,
+          "y": 30,
+          "width": 740,
+          "height": 210,
+          "font_size": 150
+        },
+        "mw3r2cnq3smw": {
+          "x": 1168,
+          "y": 972,
+          "width": 620,
+          "height": 110,
+          "font_size": 72
+        },
+        "mw3r2cnqcopd": {
+          "x": 202,
+          "y": 228,
+          "width": 582,
+          "height": 684,
+          "font_size": 140
+        },
+        "mw3r2cnqfty8": {
+          "x": 202,
+          "y": 228,
+          "width": 582,
+          "height": 684
+        }
+      }
+    }
+  }
 }
