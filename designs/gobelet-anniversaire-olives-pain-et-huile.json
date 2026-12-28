@@ -128,5 +128,28 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-olives-pain-et-huile-50-60.webp",
+      "zones": {
+        "tzmy6o45wl3xd1": {
+          "x": 1088,
+          "y": 165,
+          "width": 780,
+          "height": 895,
+          "font_size": 199,
+          "lineHeight": 1.43
+        },
+        "pz799dos": {
+          "x": 133,
+          "y": 329,
+          "width": 720,
+          "height": 556
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

@@ -149,5 +149,34 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-vagues-seventies-50-60.webp",
+      "zones": {
+        "tzmy6nr7wrioqg": {
+          "x": 1088,
+          "y": -145,
+          "width": 780,
+          "height": 1124,
+          "font_size": 217
+        },
+        "pz865dos": {
+          "x": 235,
+          "y": -12,
+          "width": 516,
+          "height": 516
+        },
+        "tzmy6nr7wr5j0k": {
+          "x": 123,
+          "y": 544,
+          "width": 740,
+          "height": 331,
+          "font_size": 121
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

@@ -149,5 +149,34 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-feuillage-noir-et-ambre-50-60.webp",
+      "zones": {
+        "tzmy6nr9b7ce48": {
+          "x": 1088,
+          "y": 30,
+          "width": 780,
+          "height": 955,
+          "font_size": 140
+        },
+        "pz990dos": {
+          "x": 151,
+          "y": 166,
+          "width": 684,
+          "height": 504
+        },
+        "tzmy6nr9b75ahe": {
+          "x": 123,
+          "y": 710,
+          "width": 740,
+          "height": 196,
+          "font_size": 121
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }
