@@ -128,5 +128,28 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-papillons-roses-50-60.webp",
+      "zones": {
+        "tzmy6o42fs0erg": {
+          "x": 1088,
+          "y": 83,
+          "width": 780,
+          "height": 957,
+          "font_size": 160,
+          "lineHeight": 1.43
+        },
+        "pz268dos": {
+          "x": 196,
+          "y": 290,
+          "width": 594,
+          "height": 594
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

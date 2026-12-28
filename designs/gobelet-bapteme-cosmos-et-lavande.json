@@ -149,5 +149,34 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-cosmos-et-lavande-50-60.webp",
+      "zones": {
+        "tzmy6nc809aqo0": {
+          "x": 1088,
+          "y": 13,
+          "width": 780,
+          "height": 1046,
+          "font_size": 148
+        },
+        "pz271dos": {
+          "x": 235,
+          "y": 153,
+          "width": 516,
+          "height": 516
+        },
+        "tzmy6nc809gohf": {
+          "x": 123,
+          "y": 709,
+          "width": 740,
+          "height": 235,
+          "font_size": 78
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

@@ -128,5 +128,28 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-petites-fleurs-blanches-50-60.webp",
+      "zones": {
+        "tzmy6o43i4snmx": {
+          "x": 1088,
+          "y": 74,
+          "width": 780,
+          "height": 945,
+          "font_size": 146,
+          "lineHeight": 1.43
+        },
+        "pz302dos": {
+          "x": 217,
+          "y": 267,
+          "width": 552,
+          "height": 594
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }
