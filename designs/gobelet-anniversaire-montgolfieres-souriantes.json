@@ -149,5 +149,34 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-montgolfieres-souriantes-50-60.webp",
+      "zones": {
+        "my6fbmrm785j": {
+          "x": 1088,
+          "y": 150,
+          "width": 780,
+          "height": 1075,
+          "font_size": 173
+        },
+        "pz1054dos": {
+          "x": 235,
+          "y": 244,
+          "width": 516,
+          "height": 516
+        },
+        "my6fbmrmgdin": {
+          "x": 123,
+          "y": 800,
+          "width": 740,
+          "height": 286,
+          "font_size": 101
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

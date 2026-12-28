@@ -194,5 +194,47 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-fusee-etoiles-50-60.webp",
+      "zones": {
+        "k161010xt0": {
+          "x": 1133,
+          "y": 32,
+          "width": 690,
+          "height": 200,
+          "font_size": 113
+        },
+        "k161010xp0": {
+          "x": 1251,
+          "y": 379,
+          "width": 469,
+          "height": 406
+        },
+        "k161010xt1": {
+          "x": 1133,
+          "y": 920,
+          "width": 690,
+          "height": 200,
+          "font_size": 107
+        },
+        "k161010xpd": {
+          "x": 133,
+          "y": 300,
+          "width": 720,
+          "height": 540
+        },
+        "k161010xt2": {
+          "x": 109,
+          "y": 270,
+          "width": 768,
+          "height": 600,
+          "font_size": 109
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

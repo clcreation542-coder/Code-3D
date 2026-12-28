@@ -194,5 +194,47 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-platine-vinyle-50-60.webp",
+      "zones": {
+        "k16955xt0": {
+          "x": 1133,
+          "y": -81,
+          "width": 690,
+          "height": 200,
+          "font_size": 81
+        },
+        "k16955xp0": {
+          "x": 1202.4,
+          "y": 220.5,
+          "width": 554,
+          "height": 705
+        },
+        "k16955xt1": {
+          "x": 1133,
+          "y": 1010,
+          "width": 690,
+          "height": 200,
+          "font_size": 113
+        },
+        "k16955xpd": {
+          "x": 157,
+          "y": 282,
+          "width": 672,
+          "height": 576
+        },
+        "k16955xt2": {
+          "x": 109,
+          "y": 270,
+          "width": 768,
+          "height": 600,
+          "font_size": 109
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

@@ -176,5 +176,41 @@
       "photo": ""
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-cercle-monstera-50-60.webp",
+      "zones": {
+        "my70df35vn3k": {
+          "x": 1254,
+          "y": 444,
+          "width": 443,
+          "height": 152,
+          "font_size": 136
+        },
+        "my73xfufnm88": {
+          "x": 1330,
+          "y": 596,
+          "width": 292,
+          "height": 96,
+          "font_size": 84
+        },
+        "my70df35fafr": {
+          "x": 211,
+          "y": 210,
+          "width": 564,
+          "height": 720
+        },
+        "my70df3507pg": {
+          "x": 121,
+          "y": 282,
+          "width": 744,
+          "height": 576,
+          "font_size": 150
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

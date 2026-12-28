@@ -155,5 +155,34 @@
       "photo": ""
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-enseigne-retro-etoilee-50-60.webp",
+      "zones": {
+        "my70dfb6esuv": {
+          "x": 1235,
+          "y": 443,
+          "width": 486,
+          "height": 296,
+          "font_size": 133
+        },
+        "my70dfb6j0ai": {
+          "x": 205,
+          "y": 210,
+          "width": 576,
+          "height": 720
+        },
+        "my70dfb6tnrd": {
+          "x": 121,
+          "y": 282,
+          "width": 744,
+          "height": 576,
+          "font_size": 150
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

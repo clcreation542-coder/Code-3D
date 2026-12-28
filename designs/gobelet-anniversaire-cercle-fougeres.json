@@ -176,5 +176,41 @@
       "photo": ""
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-cercle-fougeres-50-60.webp",
+      "zones": {
+        "my70deynczmy": {
+          "x": 1258,
+          "y": 408,
+          "width": 429,
+          "height": 188,
+          "font_size": 161
+        },
+        "my73xfq5y9v7": {
+          "x": 1343,
+          "y": 596,
+          "width": 258,
+          "height": 118,
+          "font_size": 100
+        },
+        "my70deyntdqi": {
+          "x": 169,
+          "y": 246,
+          "width": 648,
+          "height": 648
+        },
+        "my70deynt3jn": {
+          "x": 121,
+          "y": 282,
+          "width": 744,
+          "height": 576,
+          "font_size": 150
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }
