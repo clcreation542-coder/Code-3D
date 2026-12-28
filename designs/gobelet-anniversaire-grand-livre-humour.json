@@ -196,5 +196,48 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-grand-livre-humour-50-60.webp",
+      "zones": {
+        "my60abew9ial": {
+          "x": 1201,
+          "y": 234,
+          "width": 542,
+          "height": 118,
+          "font_size": 74
+        },
+        "my60abewjuu0": {
+          "x": 1201,
+          "y": 356,
+          "width": 542,
+          "height": 222,
+          "font_size": 160
+        },
+        "my60abew3nsl": {
+          "x": 1201,
+          "y": 592,
+          "width": 542,
+          "height": 289,
+          "font_size": 115
+        },
+        "my60abewp4vy": {
+          "x": 217,
+          "y": 210,
+          "width": 552,
+          "height": 720
+        },
+        "my60abewuxff": {
+          "x": 133,
+          "y": 234,
+          "width": 720,
+          "height": 672,
+          "font_size": 109
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }
