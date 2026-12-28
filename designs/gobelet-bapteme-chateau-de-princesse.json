@@ -114,5 +114,35 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-chateau-de-princesse-50-60.webp",
+      "zones": {
+        "texte_mpbapgk1g4o2": {
+          "x": 1138,
+          "y": 25,
+          "width": 680,
+          "height": 140,
+          "font_size": 104
+        },
+        "texte_mpbbehsjclpa": {
+          "x": 1158,
+          "y": 984,
+          "width": 640,
+          "height": 140,
+          "font_size": 94
+        },
+        "texte_mppguavyfv0j": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 130
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

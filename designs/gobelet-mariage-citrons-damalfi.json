@@ -93,5 +93,27 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-citrons-damalfi-50-60.webp",
+      "zones": {
+        "texte_mqhaa1w0z8cz": {
+          "x": 0,
+          "y": 60,
+          "width": 636,
+          "height": 1020,
+          "font_size": 160
+        },
+        "texte_mqhae2rhnbcn": {
+          "x": 985,
+          "y": 60,
+          "width": 636,
+          "height": 1020,
+          "font_size": 160
+        }
+      }
+    }
+  }
 }

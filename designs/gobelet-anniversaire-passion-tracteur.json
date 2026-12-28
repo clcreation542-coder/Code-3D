@@ -106,5 +106,35 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-passion-tracteur-50-60.webp",
+      "zones": {
+        "texte_mpbapgk1g4o2": {
+          "x": 1195,
+          "y": 514,
+          "width": 552,
+          "height": 227,
+          "font_size": 126
+        },
+        "texte_mppguavyfv0j": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 130
+        },
+        "texte_mpzq2za21m2v": {
+          "x": 1158,
+          "y": 972,
+          "width": 640,
+          "height": 110,
+          "font_size": 97
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

@@ -122,5 +122,41 @@
       }
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-couronne-azur-photo-50-60.webp",
+      "zones": {
+        "texte_mpzbw0t8ajnj": {
+          "x": 1118,
+          "y": 33,
+          "width": 720,
+          "height": 150,
+          "font_size": 118
+        },
+        "photo_mpypuln3byb0": {
+          "x": 1311,
+          "y": 393,
+          "width": 333,
+          "height": 439
+        },
+        "texte_mpzbz81jdair": {
+          "x": 1320,
+          "y": 832,
+          "width": 265,
+          "height": 64,
+          "font_size": 60
+        },
+        "texte_mpzauz28ez1k": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 130
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

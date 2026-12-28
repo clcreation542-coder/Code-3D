@@ -127,5 +127,42 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-alliances-or-pur-50-60.webp",
+      "zones": {
+        "texte_mppux5xii2ik": {
+          "x": 1108,
+          "y": -8,
+          "width": 740,
+          "height": 120,
+          "font_size": 72
+        },
+        "texte_mpbapgk1g4o2": {
+          "x": 1158,
+          "y": 173,
+          "width": 640,
+          "height": 200,
+          "font_size": 165
+        },
+        "texte_mpbbehsjclpa": {
+          "x": 1128,
+          "y": 674,
+          "width": 700,
+          "height": 120,
+          "font_size": 72
+        },
+        "texte_mppgu4277c7u": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 130
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

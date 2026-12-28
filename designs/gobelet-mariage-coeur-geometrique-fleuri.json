@@ -114,5 +114,35 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-coeur-geometrique-fleuri-50-60.webp",
+      "zones": {
+        "texte_mpbapgk1g4o2": {
+          "x": 1286,
+          "y": 381,
+          "width": 381,
+          "height": 342,
+          "font_size": 92
+        },
+        "texte_mpqwll75w4qe": {
+          "x": 123,
+          "y": 352,
+          "width": 740,
+          "height": 125,
+          "font_size": 108
+        },
+        "texte_mq49u2fjgw1z": {
+          "x": 108,
+          "y": 630,
+          "width": 770,
+          "height": 180,
+          "font_size": 122
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

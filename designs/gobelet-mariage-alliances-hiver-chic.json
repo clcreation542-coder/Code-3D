@@ -106,5 +106,35 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-alliances-hiver-chic-50-60.webp",
+      "zones": {
+        "texte_mpbapgk1g4o2": {
+          "x": 1251,
+          "y": 268,
+          "width": 435,
+          "height": 325,
+          "font_size": 96
+        },
+        "texte_mpbbehsjclpa": {
+          "x": 1292,
+          "y": 740,
+          "width": 336,
+          "height": 92,
+          "font_size": 55
+        },
+        "texte_mppguavyfv0j": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 130
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }
