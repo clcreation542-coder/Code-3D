@@ -127,5 +127,42 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-douceur-royale-50-60.webp",
+      "zones": {
+        "texte_mpbapgk1g4o2": {
+          "x": 1195,
+          "y": 294,
+          "width": 568,
+          "height": 150,
+          "font_size": 103
+        },
+        "texte_mpbbehsjclpa": {
+          "x": 1262,
+          "y": 520,
+          "width": 380,
+          "height": 114,
+          "font_size": 148
+        },
+        "texte_mpx0ottwlztn": {
+          "x": 1158,
+          "y": 954,
+          "width": 640,
+          "height": 140,
+          "font_size": 105
+        },
+        "texte_mppguavyfv0j": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 130
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

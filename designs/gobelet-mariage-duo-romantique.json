@@ -80,5 +80,27 @@
       }
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-duo-romantique-50-60.webp",
+      "zones": {
+        "texte_mpbapgk1g4o2": {
+          "x": 1273,
+          "y": 279,
+          "width": 398,
+          "height": 580,
+          "font_size": 116
+        },
+        "photo_mrpom37goq14": {
+          "x": 244,
+          "y": 240,
+          "width": 497,
+          "height": 662
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }
