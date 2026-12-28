@@ -2020,6 +2020,15 @@ function hideLoading() {
   kzPost({ type: 'kuztom_ready', contain: true });   // KZ_CONTAIN v1 : le thème sait que fit:'contain' est compris
 }
 
+// Angle du gobelet qui montre la moitié du décor où se trouve x (repère TEX_W) :
+// la vue d'ouverture si x est du côté du devant, le demi-tour sinon.
+function kzAngleCote(x) {
+  const r = (CFG.rotation_y !== undefined) ? Number(CFG.rotation_y) : 0;
+  const devant = TEX_W * 0.75 - (r + 0.153) * TEX_W / (2 * Math.PI);
+  let e = (x - devant) % TEX_W; if (e < 0) e += TEX_W; if (e > TEX_W / 2) e -= TEX_W;
+  return Math.PI + r + (Math.abs(e) <= TEX_W / 4 ? 0 : Math.PI);
+}
+
 let autoRotate = false, autoRotateSpeed = 0.003, photoEditMode = false, lastInteraction = 0;
 
 function animate() {
@@ -2255,6 +2264,23 @@ window.addEventListener('message', function(e) {
   // texte de la zone du dos À L'ÉCRAN ; le PNG imprimeur laisse cette zone
   // VIDE (l'admin y pose chaque prénom, une page par gobelet).
   // { type:'SET_KZ_PRENOMS', zoneId, noms:[...], idx } — zoneId vide = arrêt.
+  // KZ_VUE v1 (28/12/2026) — le client revient sur le texte ou la photo de
+  // devant : le gobelet se remet de face s'il montrait le dos. S'il est déjà
+  // à peu près de face, on ne touche pas à l'angle choisi par le client.
+  if (data.type === 'KZ_VUE') {
+    if (data.cote === 'face' && typeof gobeletGroup !== 'undefined' && gobeletGroup) {
+      const but = kzAngleCote(TEX_W * 0.75);
+      const ecart = Math.atan2(Math.sin(rotY - but), Math.cos(rotY - but));
+      if (Math.abs(ecart) > Math.PI / 3) {
+        rotY = but;
+        gobeletGroup.rotation.y = rotY;
+        try { lastInteraction = Date.now(); } catch (e) {}
+        kzActivite();
+      }
+    }
+    return;
+  }
+
   if (data.type === 'SET_KZ_PRENOMS') {
     const z = data.zoneId && (CFG.text_zones || []).find(t => t.id === data.zoneId);
     const kzpAvant = state.kzPrenoms && state.kzPrenoms.zoneId;
@@ -2263,7 +2289,7 @@ window.addEventListener('message', function(e) {
     drawTexture();
     // dos:true → on tourne le gobelet pour montrer le dos (le prénom).
     if (z && data.dos && typeof gobeletGroup !== 'undefined' && gobeletGroup) {
-      rotY = ((CFG.rotation_y !== undefined) ? (Math.PI + CFG.rotation_y) : Math.PI) + Math.PI;
+      rotY = kzAngleCote(Number(z.x) + Number(z.width) / 2);
       gobeletGroup.rotation.y = rotY;
       try { lastInteraction = Date.now(); } catch (e) {}
       kzActivite();
