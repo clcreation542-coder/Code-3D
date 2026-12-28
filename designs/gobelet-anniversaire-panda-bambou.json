@@ -93,5 +93,28 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-panda-bambou-50-60.webp",
+      "zones": {
+        "texte_mpbapgk1g4o2": {
+          "x": 675,
+          "y": 18,
+          "width": 620,
+          "height": 270,
+          "font_size": 118
+        },
+        "texte_mpbbehsjclpa": {
+          "x": 685,
+          "y": 983,
+          "width": 600,
+          "height": 150,
+          "font_size": 108
+        }
+      },
+      "rotation_y": 1.4193910438779371
+    }
+  }
 }

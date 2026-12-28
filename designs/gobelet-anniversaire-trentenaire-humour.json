@@ -94,5 +94,28 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-trentenaire-humour-50-60.webp",
+      "zones": {
+        "mtrm54bagsql": {
+          "x": 235,
+          "y": 562,
+          "width": 540,
+          "height": 87,
+          "font_size": 95
+        },
+        "texte_mtrm6wz9jfvx": {
+          "x": 1128,
+          "y": 71,
+          "width": 700,
+          "height": 1000,
+          "font_size": 175
+        }
+      },
+      "rotation_y": 0
+    }
+  }
 }

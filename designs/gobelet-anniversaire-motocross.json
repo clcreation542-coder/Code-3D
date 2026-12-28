@@ -108,5 +108,35 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-motocross-50-60.webp",
+      "zones": {
+        "mtx128yxs5at": {
+          "x": 1108,
+          "y": 40,
+          "width": 740,
+          "height": 180,
+          "font_size": 122
+        },
+        "texte_mtx146it7irv": {
+          "x": 1128,
+          "y": 934,
+          "width": 700,
+          "height": 180,
+          "font_size": 122
+        },
+        "texte_mtx15gc186uv": {
+          "x": 183,
+          "y": 260,
+          "width": 620,
+          "height": 620,
+          "font_size": 130
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }
