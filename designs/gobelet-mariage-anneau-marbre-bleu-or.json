@@ -51,8 +51,8 @@
       "name": "Bleu",
       "hex": "#144dbb",
       "opacity": 1,
-      "visible": false,
-      "force_text_color": false,
+      "visible": true,
+      "force_text_color": true,
       "text_color_override": "#ffffff"
     },
     {
@@ -155,5 +155,34 @@
       "photo": ""
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-anneau-marbre-bleu-or-50-60.webp",
+      "zones": {
+        "my70dchqdsbs": {
+          "x": 1238,
+          "y": 385,
+          "width": 480,
+          "height": 370,
+          "font_size": 92
+        },
+        "my70dchqb484": {
+          "x": 211,
+          "y": 210,
+          "width": 564,
+          "height": 720
+        },
+        "my70dchq26nm": {
+          "x": 121,
+          "y": 282,
+          "width": 744,
+          "height": 576,
+          "font_size": 140
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

@@ -149,5 +149,34 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-l-ampoule-en-trop-50-60.webp",
+      "zones": {
+        "my6fbl8111ib": {
+          "x": 1088,
+          "y": 134,
+          "width": 780,
+          "height": 1152,
+          "font_size": 231
+        },
+        "pz945dos": {
+          "x": 235,
+          "y": 302,
+          "width": 516,
+          "height": 516
+        },
+        "my6fbl81dhkz": {
+          "x": 123,
+          "y": 858,
+          "width": 740,
+          "height": 302,
+          "font_size": 108
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

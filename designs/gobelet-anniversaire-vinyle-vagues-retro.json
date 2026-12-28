@@ -59,16 +59,16 @@
       "name": "Turquoise",
       "hex": "#0da0e0",
       "opacity": 1,
-      "visible": false,
-      "force_text_color": false,
+      "visible": true,
+      "force_text_color": true,
       "text_color_override": "#ffffff"
     },
     {
       "name": "Vert",
       "hex": "#078630",
       "opacity": 1,
-      "visible": false,
-      "force_text_color": false,
+      "visible": true,
+      "force_text_color": true,
       "text_color_override": "#ffffff"
     },
     {
@@ -176,5 +176,41 @@
       "photo": ""
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-vinyle-vagues-retro-50-60.webp",
+      "zones": {
+        "my70ddmhmo8t": {
+          "x": 1252,
+          "y": 364,
+          "width": 485,
+          "height": 169,
+          "font_size": 158
+        },
+        "my73xg58yrgi": {
+          "x": 1359,
+          "y": 536,
+          "width": 278,
+          "height": 109,
+          "font_size": 98
+        },
+        "my70ddmh210s": {
+          "x": 211,
+          "y": 210,
+          "width": 564,
+          "height": 720
+        },
+        "my70ddmhw0ok": {
+          "x": 121,
+          "y": 282,
+          "width": 744,
+          "height": 576,
+          "font_size": 131
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

@@ -149,5 +149,34 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-nuages-bleus-lune-50-60.webp",
+      "zones": {
+        "my6fblh6xy8q": {
+          "x": 1088,
+          "y": 104,
+          "width": 780,
+          "height": 999,
+          "font_size": 161
+        },
+        "pz276dos": {
+          "x": 235,
+          "y": 192,
+          "width": 516,
+          "height": 516
+        },
+        "my6fblh61vpy": {
+          "x": 123,
+          "y": 748,
+          "width": 740,
+          "height": 318,
+          "font_size": 115
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

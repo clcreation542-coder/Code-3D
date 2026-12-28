@@ -51,8 +51,8 @@
       "name": "Bleu",
       "hex": "#144dbb",
       "opacity": 1,
-      "visible": false,
-      "force_text_color": false,
+      "visible": true,
+      "force_text_color": true,
       "text_color_override": "#ffffff"
     },
     {
@@ -67,8 +67,8 @@
       "name": "Vert",
       "hex": "#078630",
       "opacity": 1,
-      "visible": false,
-      "force_text_color": false,
+      "visible": true,
+      "force_text_color": true,
       "text_color_override": "#ffffff"
     },
     {
@@ -155,5 +155,34 @@
       "photo": ""
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-losange-dore-feuillage-50-60.webp",
+      "zones": {
+        "my70dc5zs1rm": {
+          "x": 1278,
+          "y": 392,
+          "width": 400,
+          "height": 350,
+          "font_size": 94
+        },
+        "my70dc5z2fju": {
+          "x": 205,
+          "y": 210,
+          "width": 576,
+          "height": 720
+        },
+        "my70dc5zqeq5": {
+          "x": 121,
+          "y": 282,
+          "width": 744,
+          "height": 576,
+          "font_size": 145
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

@@ -51,8 +51,8 @@
       "name": "Bleu",
       "hex": "#144dbb",
       "opacity": 1,
-      "visible": false,
-      "force_text_color": false,
+      "visible": true,
+      "force_text_color": true,
       "text_color_override": "#ffffff"
     },
     {
@@ -67,8 +67,8 @@
       "name": "Vert",
       "hex": "#078630",
       "opacity": 1,
-      "visible": false,
-      "force_text_color": false,
+      "visible": true,
+      "force_text_color": true,
       "text_color_override": "#ffffff"
     },
     {
@@ -155,5 +155,34 @@
       "photo": ""
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-couronne-roses-rouges-50-60.webp",
+      "zones": {
+        "my70dcc1ve9m": {
+          "x": 1268,
+          "y": 385,
+          "width": 420,
+          "height": 370,
+          "font_size": 94
+        },
+        "my70dcc1d16a": {
+          "x": 169,
+          "y": 246,
+          "width": 648,
+          "height": 648
+        },
+        "my70dcc1sx3k": {
+          "x": 121,
+          "y": 282,
+          "width": 744,
+          "height": 576,
+          "font_size": 126
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

@@ -194,5 +194,47 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-hublot-de-fusee-50-60.webp",
+      "zones": {
+        "my64galjuubmt0": {
+          "x": 1133,
+          "y": 38,
+          "width": 690,
+          "height": 200,
+          "font_size": 104
+        },
+        "my64galjuubmp0": {
+          "x": 1245.6,
+          "y": 353.4,
+          "width": 490,
+          "height": 490
+        },
+        "my64galjuubmt1": {
+          "x": 1133,
+          "y": 945,
+          "width": 690,
+          "height": 200,
+          "font_size": 97
+        },
+        "my64galjuubmpd": {
+          "x": 163,
+          "y": 240,
+          "width": 660,
+          "height": 660
+        },
+        "my64galjuubmt2": {
+          "x": 109,
+          "y": 270,
+          "width": 768,
+          "height": 600,
+          "font_size": 109
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

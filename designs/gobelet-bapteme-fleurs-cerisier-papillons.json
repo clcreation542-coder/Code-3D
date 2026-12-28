@@ -59,8 +59,8 @@
       "name": "Turquoise",
       "hex": "#0da0e0",
       "opacity": 1,
-      "visible": false,
-      "force_text_color": false,
+      "visible": true,
+      "force_text_color": true,
       "text_color_override": "#ffffff"
     },
     {
@@ -155,5 +155,34 @@
       "photo": ""
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-fleurs-cerisier-papillons-50-60.webp",
+      "zones": {
+        "my70ddeh9k0t": {
+          "x": 1233,
+          "y": 409,
+          "width": 490,
+          "height": 320,
+          "font_size": 112
+        },
+        "my70ddehsiad": {
+          "x": 205,
+          "y": 210,
+          "width": 576,
+          "height": 720
+        },
+        "my70ddeh3247": {
+          "x": 121,
+          "y": 282,
+          "width": 744,
+          "height": 576,
+          "font_size": 145
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

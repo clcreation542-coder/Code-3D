@@ -212,6 +212,12 @@ function kzFlute40(d) {
   return o;
 }
 
+// Un décor dessiné pour l'ancienne zone (2091 × 413) est posé au centre, jamais étiré ; un décor 2091 × 472 remplit toute la zone.
+function kzPoseFlute(img) {
+  const iw = (img && (img.naturalWidth || img.width)) || 0, ih = (img && (img.naturalHeight || img.height)) || 0;
+  if (TEX_W === 2091 && TEX_H === 472 && ih && Math.abs(iw / ih / (2091 / 413) - 1) < 0.02) return { y: 29.5, h: 413 };
+  return { y: 0, h: TEX_H };
+}
 function modele3DCourant() {
   const u = (typeof CFG !== 'undefined' && CFG && CFG.model_url) || '';
   return MODELES_3D.find(m => m.url === u)
@@ -1189,7 +1195,7 @@ function drawTexture() {
       ctx2d.save(); ctx2d.imageSmoothingEnabled = true; ctx2d.imageSmoothingQuality = 'high';
       ctx2d.drawImage(state.designImage, r.x, r.y, r.w, r.h);
       ctx2d.restore();
-    } else ctx2d.drawImage(state.designImage, d.x||0, (d.y||0) + (CFG.kz_decor_y||0), TEX_W, CFG.kz_decor_h||TEX_H);
+    } else ctx2d.drawImage(state.designImage, d.x||0, (d.y||0) + kzPoseFlute(state.designImage).y, TEX_W, kzPoseFlute(state.designImage).h);
   }
   (CFG.text_zones || []).forEach(zone => {
     const txt = kzpTexteEcran(zone);
@@ -2188,7 +2194,7 @@ window.addEventListener('message', function(e) {
             pctx.imageSmoothingEnabled = true; pctx.imageSmoothingQuality = 'high';
             pctx.drawImage(kzDecor, r.x, r.y, r.w, r.h);
             pctx.restore();
-          } else pctx.drawImage(kzDecor, d.x||0, (d.y||0) + (CFG.kz_decor_y||0), W, CFG.kz_decor_h||H);
+          } else pctx.drawImage(kzDecor, d.x||0, (d.y||0) + kzPoseFlute(kzDecor).y, W, kzPoseFlute(kzDecor).h);
         }
         const STROKE_WIDTH = 2.5;
         (CFG.text_zones||[]).forEach(zone => {
