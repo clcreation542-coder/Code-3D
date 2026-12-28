@@ -128,5 +128,28 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-lys-blancs-double-frise-50-60.webp",
+      "zones": {
+        "tzmy6o42xiw718": {
+          "x": 1088,
+          "y": 106,
+          "width": 780,
+          "height": 935,
+          "font_size": 226,
+          "lineHeight": 1.12
+        },
+        "pz284dos": {
+          "x": 217,
+          "y": 273,
+          "width": 552,
+          "height": 594
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

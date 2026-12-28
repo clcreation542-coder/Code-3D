@@ -128,5 +128,28 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-confettis-rose-et-or-50-60.webp",
+      "zones": {
+        "tzmy6o440arok6": {
+          "x": 1088,
+          "y": 144,
+          "width": 780,
+          "height": 848,
+          "font_size": 227,
+          "lineHeight": 1.43
+        },
+        "pz506dos": {
+          "x": 196,
+          "y": 281,
+          "width": 594,
+          "height": 594
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

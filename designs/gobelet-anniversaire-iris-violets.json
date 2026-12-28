@@ -149,5 +149,34 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-iris-violets-50-60.webp",
+      "zones": {
+        "tzmy6nc9b389rp": {
+          "x": 1088,
+          "y": 24,
+          "width": 780,
+          "height": 932,
+          "font_size": 177
+        },
+        "pz826dos": {
+          "x": 151,
+          "y": 80,
+          "width": 684,
+          "height": 504
+        },
+        "tzmy6nc9b3mdp3": {
+          "x": 123,
+          "y": 624,
+          "width": 740,
+          "height": 306,
+          "font_size": 110
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }
