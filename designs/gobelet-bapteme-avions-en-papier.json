@@ -149,5 +149,33 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-avions-en-papier-50-60.webp",
+      "zones": {
+        "my6f3is1pk7o": {
+          "x": 1088,
+          "y": 121,
+          "width": 780,
+          "height": 1028,
+          "font_size": 150
+        },
+        "pz278dos": {
+          "x": 151,
+          "y": 237,
+          "width": 684,
+          "height": 504
+        },
+        "my6f3is17xxi": {
+          "x": 123,
+          "y": 781,
+          "width": 740,
+          "height": 250,
+          "font_size": 85
+        }
+      }
+    }
+  }
 }
