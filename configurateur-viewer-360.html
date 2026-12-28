@@ -49,6 +49,12 @@
     #kz-zoom.kz-pinte.kz-ouverte .kz-fleche { display: flex; }
     #kz-zoom.kz-pinte.kz-ouverte #kz-zoom-bas { margin-bottom: 7px; }
     #kz-zoom.kz-pinte:not(.kz-ouverte) #kz-zoom-moins { display: none; }
+    /* KZ_DECOR v1 : « Décoré / Épuré » en 50/60, au-dessus de la loupe (caché quand la loupe est ouverte) */
+    #kz-decor { display: none; flex-direction: column; gap: 5px; margin-bottom: 3px; pointer-events: auto; }
+    #kz-zoom.kz-pinte.kz-choix { align-items: flex-end; }
+    #kz-zoom.kz-pinte.kz-choix:not(.kz-ouverte) #kz-decor { display: flex; }
+    #kz-zoom.kz-pinte #kz-decor button { width: 74px; height: 34px; border-radius: 17px; font: 600 13px/1 'DM Sans', system-ui, sans-serif; border: 1.5px solid #cfc4b2; }
+    #kz-zoom.kz-pinte #kz-decor button[aria-checked="true"] { background: #8a6a2c; border-color: #8a6a2c; color: #fff; }
     @media (prefers-reduced-motion: reduce) {
       #kz-zoom button { transition: none; }
     }
@@ -68,6 +74,10 @@
   </div>
   <!-- KZ_ZOOM v1 — masqué par défaut, activé seulement pour la verrerie -->
   <div id="kz-zoom">
+    <div id="kz-decor" role="radiogroup" aria-label="Style du décor">
+      <button type="button" role="radio" aria-checked="true" data-d="">Décoré</button>
+      <button type="button" role="radio" aria-checked="false" data-d="epure">Épuré</button>
+    </div>
     <button id="kz-zoom-haut" class="kz-fleche" type="button" aria-label="Voir plus haut" title="Voir plus haut">
       <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 15 12 8.5 18.5 15"></path></svg>
     </button>
@@ -276,10 +286,29 @@ function kzRectDecor(img) {
   if ((CFG.kzPlein || img !== state.kzDecorCatalogue) && K.h > TEX_H && Math.abs((iw / ih) / (TEX_W / K.h) - 1) < 0.01) return { x: 0, y: -K.oy, w: TEX_W, h: K.h };
   return { x: x, y: y, w: TEX_W, h: TEX_H };
 }
+// KZ_DECOR v1 (28/12/2026, Allan) — en 50/60, le client choisit : '' = « Décoré » (design.tailles['50-60'], par défaut)
+//  ou 'epure' = « Épuré » (le design d'origine du 25/33, sans rien d'ajouté). Le fichier imprimeur suit ce qui est à l'écran.
+//  Proposé seulement si tailles['50-60'].choix = true ET si la page sait l'enregistrer dans la commande (elle envoie SET_DECOR).
+let kzDecor = '', kzDecorPage = false;
+function kzDecorPossible() { const t = CFG && CFG.tailles && CFG.tailles['50-60']; return !!(t && t.choix); }
+function kzDecorEpure() { return kzDecor === 'epure' && kzContenance === '50-60' && kzDecorPossible(); }
+function kzChangeDecor(v, client) {
+  v = v === 'epure' && kzDecorPossible() ? 'epure' : '';
+  if (v !== kzDecor) {
+    kzDecor = v;
+    if (kzContenance === '50-60') {
+      kzAppliqueTaille();
+      if (window.__kzPrinting) window.__kzPrintPerime = true;   // un fichier en cours de fabrication n'a plus le bon décor
+      if (gobeletGroup) { drawTexture(); if (window._gobeletTexture) window._gobeletTexture.needsUpdate = true; kzActivite(); }
+    }
+    if (client) kzPost({ type: 'KZ_DECOR', value: kzDecor });
+  }
+  kzMajBoutons();
+}
 function kzAppliqueTaille() {
   if (!CFG || !CFG.tailles || CFG.model_url) return;
   if (!CFG._kzBase) CFG._kzBase = JSON.parse(JSON.stringify({ design: CFG.design || null, design_url: CFG.design_url || null, zones: (CFG.text_zones || []).concat(CFG.photo_zones || []), rot: CFG.rotation_y }));
-  const b = CFG._kzBase, t = CFG.tailles[kzContenance] || {}, urlAvant = CFG.design_url;
+  const b = CFG._kzBase, t = kzDecorEpure() ? {} : (CFG.tailles[kzContenance] || {}), urlAvant = CFG.design_url;
   CFG.design = Object.assign({}, b.design, t.x !== undefined ? { x: t.x } : {});
   CFG.design_url = t.design_url || b.design_url;
   CFG.kzPlein = !!t.plein;   // KZ_PLEIN v1
@@ -1721,6 +1750,8 @@ function kzMajBoutons() {
   ui.style.display = (!KZ_MINI && (kzEstVerrerie() || kzPinte()) && kzZoomNiveauMax > 0) ? 'flex' : 'none';
   const ouverte = kzLoupeOuverte();
   ui.classList.toggle('kz-pinte', kzPinte()); ui.classList.toggle('kz-ouverte', ouverte);
+  ui.classList.toggle('kz-choix', kzDecorPage && kzPinte() && kzDecorPossible() && state.designImage === state.kzDecorCatalogue);
+  document.querySelectorAll('#kz-decor button').forEach(b => b.setAttribute('aria-checked', b.dataset.d === kzDecor ? 'true' : 'false'));
   if (renderer) renderer.domElement.style.touchAction = ouverte ? 'none' : 'pan-y';
   const bh = document.getElementById('kz-zoom-haut'), bb = document.getElementById('kz-zoom-bas');
   if (ouverte && bh && bb) { bh.disabled = kzCibY >= kzBorneY(99, kzCibZ) - 0.001; bb.disabled = kzCibY <= kzBorneY(-99, kzCibZ) + 0.001; }
@@ -1735,6 +1766,7 @@ function kzInitBoutons() {
   const bm = document.getElementById('kz-zoom-moins');
   if (bp) bp.addEventListener('click', e => { e.preventDefault(); kzAllerNiveau(kzZoomNiveau + 1); });
   if (bm) bm.addEventListener('click', e => { e.preventDefault(); kzAllerNiveau(kzZoomNiveau - 1); });
+  document.querySelectorAll('#kz-decor button').forEach(b => b.addEventListener('click', e => { e.preventDefault(); lastInteraction = Date.now(); kzChangeDecor(b.dataset.d, true); }));
   [['kz-zoom-haut', 1], ['kz-zoom-bas', -1]].forEach(b => { const e = document.getElementById(b[0]);
     if (e) e.addEventListener('click', ev => { ev.preventDefault(); kzMonter(b[1] * kzDemiVue(kzCibZ) * 0.7, true); }); });
   kzMajBoutons();
@@ -2241,6 +2273,7 @@ window.addEventListener('message', function(e) {
     return;
   }
 
+  if (data.type === 'SET_DECOR') { kzDecorPage = true; kzChangeDecor(data.value); return; }   // KZ_DECOR v1
   if (data.type === 'SET_CONTENANCE') { kzChangeContenance(data.value); return; }   // KZ_CONTENANCE v1
 
   if (data.type === 'SET_KZ_MENTION') {
@@ -2268,7 +2301,7 @@ window.addEventListener('message', function(e) {
         window.__kzPrintPerime = false;   // KZ_PRENOMS : l'option change pendant la fabrication
         const W = TEX_W, H = TEX_H;            // repère de dessin (zones des designs)
         const PT = kzTaillePrint(W, H);         // KZ_PRINT_2800 : taille réelle du PNG
-        const K = kzCadre(), kzContPrint = kzContenance;   // KZ_CONTENANCE
+        const K = kzCadre(), kzContPrint = kzContenance, kzDecorPrint = kzDecorEpure();   // KZ_CONTENANCE, KZ_DECOR
         const printCanvas = document.createElement('canvas');
         printCanvas.width = PT.w; printCanvas.height = PT.h;
         const pctx = printCanvas.getContext('2d', {alpha: true});
@@ -2491,6 +2524,7 @@ window.addEventListener('message', function(e) {
                                   : { type: 'PRINT_PNG_READY', url: pngUrl };
         if (kzpZ) kzMsg.prenomZone = kzpZ;
         if (kzContPrint) kzMsg.contenance = kzContPrint;   // KZ_CONTENANCE
+        if (kzContPrint === '50-60') kzMsg.decor = kzDecorPrint ? 'epure' : '';   // KZ_DECOR
         kzPost(kzMsg);
       } catch(e) {
         window.__kzPrinting = false;
@@ -2696,6 +2730,7 @@ function showError(msg) {
 async function init() {
   await loadDesignConfig();
   if (params.get('contenance')) kzContenance = kzLitContenance(params.get('contenance'));
+  if (params.get('decor') === 'epure' && kzDecorPossible()) kzDecor = 'epure';   // KZ_DECOR
   kzAjusteCanvas();
   await Promise.all([loadFonts(), loadDesignImage()]);
   drawTexture();
