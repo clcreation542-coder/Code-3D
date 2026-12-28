@@ -106,5 +106,35 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-nid-de-roses-50-60.webp",
+      "zones": {
+        "texte_mpbapgk1g4o2": {
+          "x": 1352,
+          "y": 274,
+          "width": 252,
+          "height": 305,
+          "font_size": 97
+        },
+        "texte_mpbbehsjclpa": {
+          "x": 1259,
+          "y": 587,
+          "width": 421,
+          "height": 93,
+          "font_size": 76
+        },
+        "texte_mppguavyfv0j": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 130
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }
