@@ -213,5 +213,53 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-polaroids-eucalyptus-50-60.webp",
+      "zones": {
+        "my64gakrjagpt0": {
+          "x": 1133,
+          "y": -12,
+          "width": 690,
+          "height": 200,
+          "font_size": 86
+        },
+        "my64gakrjagpp0": {
+          "x": 1279.6,
+          "y": 257.3,
+          "width": 269,
+          "height": 271
+        },
+        "my64gakrjagpp1": {
+          "x": 1430.1,
+          "y": 522.2,
+          "width": 248,
+          "height": 265
+        },
+        "my64gakrjagpt1": {
+          "x": 1133,
+          "y": 945,
+          "width": 690,
+          "height": 200,
+          "font_size": 108
+        },
+        "my64gakrjagppd": {
+          "x": 133,
+          "y": 300,
+          "width": 720,
+          "height": 540
+        },
+        "my64gakrjagpt2": {
+          "x": 109,
+          "y": 270,
+          "width": 768,
+          "height": 600,
+          "font_size": 109
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

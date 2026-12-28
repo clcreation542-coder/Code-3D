@@ -155,5 +155,34 @@
       "photo": ""
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-double-anneau-or-feuillage-50-60.webp",
+      "zones": {
+        "my70dbrrsgnv": {
+          "x": 1213,
+          "y": 374,
+          "width": 520,
+          "height": 420,
+          "font_size": 108
+        },
+        "my70dbrrpuma": {
+          "x": 169,
+          "y": 246,
+          "width": 648,
+          "height": 648
+        },
+        "my70dbrrq9w9": {
+          "x": 121,
+          "y": 282,
+          "width": 744,
+          "height": 576,
+          "font_size": 145
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

@@ -149,5 +149,34 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-guirlande-de-lierre-50-60.webp",
+      "zones": {
+        "my6f3lctunmg": {
+          "x": 1088,
+          "y": 188,
+          "width": 780,
+          "height": 921,
+          "font_size": 234
+        },
+        "pz841dos": {
+          "x": 169,
+          "y": 238,
+          "width": 648,
+          "height": 504
+        },
+        "my6f3lctqfvu": {
+          "x": 123,
+          "y": 782,
+          "width": 740,
+          "height": 318,
+          "font_size": 115
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

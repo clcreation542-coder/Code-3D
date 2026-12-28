@@ -149,5 +149,34 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-guinguette-aux-ampoules-50-60.webp",
+      "zones": {
+        "my6f3lnc5cnp": {
+          "x": 1088,
+          "y": 246,
+          "width": 780,
+          "height": 1040,
+          "font_size": 204
+        },
+        "pz863dos": {
+          "x": 169,
+          "y": 414,
+          "width": 648,
+          "height": 504
+        },
+        "my6f3lnc1lyn": {
+          "x": 123,
+          "y": 958,
+          "width": 740,
+          "height": 189,
+          "font_size": 115
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }
