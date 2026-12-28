@@ -149,14 +149,14 @@
       "stroke_print": 2.5,
       "shape": "rectangle",
       "id": "mw3dj24lvqdc",
-      "label": "Zone de texte 3",
+      "label": "Texte au dos",
       "order": 3,
-      "x": 262,
-      "y": 271,
-      "width": 460,
-      "height": 530,
-      "font_size": 110,
-      "color": "#4a6f8a",
+      "x": 190,
+      "y": 35,
+      "width": 600,
+      "height": 1070,
+      "font_size": 170,
+      "color": "#c0282d",
       "font_family": "Clicker Script",
       "placeholder": ""
     }
@@ -164,13 +164,14 @@
   "photo_zones": [
     {
       "id": "mw3dj24led7k",
-      "label": "Photo",
+      "label": "Photo au dos",
       "order": 4,
-      "x": 262,
-      "y": 271,
-      "width": 460,
-      "height": 530,
-      "shape": "rounded"
+      "x": 190,
+      "y": 224,
+      "width": 600,
+      "height": 691,
+      "shape": "rounded",
+      "rotation": 0
     }
   ],
   "arch_zones": [],

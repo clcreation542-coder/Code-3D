@@ -150,13 +150,13 @@
       "shape": "rectangle",
       "placeholder": "",
       "id": "mw3nf2nior1u",
-      "label": "Zone de texte 3",
+      "label": "Texte au dos",
       "order": 3,
-      "x": 262,
-      "y": 315,
-      "width": 460,
-      "height": 530,
-      "font_size": 110,
+      "x": 193,
+      "y": 260,
+      "width": 600,
+      "height": 620,
+      "font_size": 170,
       "color": "#7a1f2b",
       "font_family": "Rouge Script"
     }
@@ -164,14 +164,15 @@
   "photo_zones": [
     {
       "id": "mw3nf2niryxv",
-      "label": "Photo",
+      "label": "Photo au dos",
       "order": 4,
-      "x": 262,
-      "y": 315,
-      "width": 460,
-      "height": 530,
+      "x": 193,
+      "y": 260,
+      "width": 600,
+      "height": 620,
       "shape": "rectangle",
-      "photo_dessus": false
+      "photo_dessus": false,
+      "rotation": 0
     }
   ],
   "arch_zones": [],

@@ -149,13 +149,13 @@
       "stroke_print": 2.5,
       "shape": "rectangle",
       "id": "mw3r2cnq3784",
-      "label": "Zone de texte 2",
+      "label": "Texte au dos",
       "order": 2,
-      "x": 262,
-      "y": 300,
-      "width": 460,
-      "height": 600,
-      "font_size": 110,
+      "x": 192,
+      "y": 278,
+      "width": 600,
+      "height": 700,
+      "font_size": 170,
       "color": "#2f4a3a",
       "font_family": "Parisienne",
       "placeholder": ""
@@ -164,14 +164,15 @@
   "photo_zones": [
     {
       "id": "mw3r2cnqkpwu",
-      "label": "Photo",
+      "label": "Photo au dos",
       "order": 1,
-      "x": 262,
-      "y": 300,
-      "width": 460,
-      "height": 600,
+      "x": 192,
+      "y": 278,
+      "width": 600,
+      "height": 700,
       "shape": "rounded",
-      "photo_dessus": false
+      "photo_dessus": false,
+      "rotation": 0
     }
   ],
   "arch_zones": [],
