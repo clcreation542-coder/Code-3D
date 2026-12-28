@@ -114,5 +114,35 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-couronne-dor-fleurs-champetres-50-60.webp",
+      "zones": {
+        "texte_mpbapgk1g4o2": {
+          "x": 1236,
+          "y": 204,
+          "width": 473,
+          "height": 492,
+          "font_size": 94
+        },
+        "texte_mpbbehsjclpa": {
+          "x": 1158,
+          "y": 940,
+          "width": 640,
+          "height": 150,
+          "font_size": 110
+        },
+        "texte_mppguavyfv0j": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 130
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

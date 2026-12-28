@@ -108,5 +108,35 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-silhouette-des-maries-50-60.webp",
+      "zones": {
+        "muvkipzcar94": {
+          "x": 1153,
+          "y": 90,
+          "width": 650,
+          "height": 135,
+          "font_size": 125
+        },
+        "texte_muvkkqyi509x": {
+          "x": 1148,
+          "y": 925,
+          "width": 660,
+          "height": 125,
+          "font_size": 110
+        },
+        "texte_muvklz8uowoi": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 130
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }
