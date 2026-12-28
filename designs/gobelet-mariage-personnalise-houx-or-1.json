@@ -93,5 +93,28 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-personnalise-houx-or-1-50-60.webp",
+      "zones": {
+        "texte_mpbapgk1g4o2": {
+          "x": 664,
+          "y": 154,
+          "width": 690,
+          "height": 170,
+          "font_size": 118
+        },
+        "texte_mpbbehsjclpa": {
+          "x": 709,
+          "y": 409,
+          "width": 600,
+          "height": 150,
+          "font_size": 112
+        }
+      },
+      "rotation_y": 1.3439035240356338
+    }
+  }
 }

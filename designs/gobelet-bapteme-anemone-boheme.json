@@ -114,5 +114,35 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-anemone-boheme-50-60.webp",
+      "zones": {
+        "texte_mpbapgk1g4o2": {
+          "x": 1290,
+          "y": 265,
+          "width": 396,
+          "height": 399,
+          "font_size": 87
+        },
+        "texte_mpbbehsjclpa": {
+          "x": 1173,
+          "y": 925,
+          "width": 610,
+          "height": 130,
+          "font_size": 82
+        },
+        "texte_mppguavyfv0j": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 130
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }
