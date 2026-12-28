@@ -1,0 +1,180 @@
+{
+  "id": "gobelet-anniversaire-personnalise-macrame-fleur-de-coton-my70deewoz1y",
+  "name": "Gobelet Anniversaire Personnalisé – Macramé & Fleur de Coton",
+  "shopify_handle": "gobelet-anniversaire-macrame-fleur-coton",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-macrame-fleur-coton.webp",
+  "design": {
+    "x": 0,
+    "y": 0,
+    "width": 1970,
+    "height": 1140
+  },
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.05,
+      "multiline": true,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#7a5a34",
+      "font_family": "Dancing Script",
+      "font_size": 98,
+      "id": "my70deg7jncf",
+      "label": "Prénom",
+      "order": 1,
+      "x": 1463,
+      "y": 457,
+      "width": 175,
+      "height": 111,
+      "placeholder": "Jade"
+    },
+    {
+      "lineHeight": 1.05,
+      "multiline": true,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#7a5a34",
+      "font_family": "Dancing Script",
+      "font_size": 73.5,
+      "id": "my73y55b34wh",
+      "label": "Âge ou date",
+      "order": 2,
+      "x": 1451,
+      "y": 570,
+      "width": 199,
+      "height": 81,
+      "placeholder": "25 ans"
+    },
+    {
+      "lineHeight": 1.05,
+      "multiline": true,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#7a5a34",
+      "font_family": "Dancing Script",
+      "font_size": 118,
+      "id": "my70deg73296",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 182,
+      "y": 315,
+      "width": 620,
+      "height": 480,
+      "placeholder": ""
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "my70deg7nesx",
+      "label": "Photo au dos",
+      "order": 1,
+      "x": 222,
+      "y": 285,
+      "width": 540,
+      "height": 540,
+      "shape": "circle",
+      "rotation": 0,
+      "locked": false,
+      "photo": ""
+    }
+  ],
+  "arch_zones": []
+}

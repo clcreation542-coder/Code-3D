@@ -149,5 +149,34 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-plumes-feuillage-50-60.webp",
+      "zones": {
+        "my6f3klnxmxm": {
+          "x": 1088,
+          "y": 68,
+          "width": 780,
+          "height": 1051,
+          "font_size": 227
+        },
+        "pz762dos": {
+          "x": 253,
+          "y": 176,
+          "width": 480,
+          "height": 516
+        },
+        "my6f3klnikyn": {
+          "x": 123,
+          "y": 732,
+          "width": 740,
+          "height": 318,
+          "font_size": 115
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }
