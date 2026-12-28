@@ -155,5 +155,34 @@
       "photo": ""
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-cercle-dore-branche-olivier-50-60.webp",
+      "zones": {
+        "my70dhstqo0k": {
+          "x": 1259,
+          "y": 373,
+          "width": 400,
+          "height": 323,
+          "font_size": 94
+        },
+        "my70dhstc3lq": {
+          "x": 169,
+          "y": 246,
+          "width": 648,
+          "height": 648
+        },
+        "my70dhsta4sd": {
+          "x": 121,
+          "y": 282,
+          "width": 744,
+          "height": 576,
+          "font_size": 131
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

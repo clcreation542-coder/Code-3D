@@ -155,5 +155,34 @@
       "photo": ""
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-marguerites-coccinelle-50-60.webp",
+      "zones": {
+        "my70dh3g7r87": {
+          "x": 1322,
+          "y": 415,
+          "width": 324,
+          "height": 281,
+          "font_size": 126
+        },
+        "my70dh3gdldd": {
+          "x": 133,
+          "y": 300,
+          "width": 720,
+          "height": 540
+        },
+        "my70dh3glpsq": {
+          "x": 121,
+          "y": 282,
+          "width": 744,
+          "height": 576,
+          "font_size": 150
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

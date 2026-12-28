@@ -155,5 +155,34 @@
       "photo": ""
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-couronne-roses-diademe-50-60.webp",
+      "zones": {
+        "my70dhjxmtpd": {
+          "x": 1314,
+          "y": 424,
+          "width": 313,
+          "height": 262,
+          "font_size": 114
+        },
+        "my70dhjxaaua": {
+          "x": 133,
+          "y": 300,
+          "width": 720,
+          "height": 540
+        },
+        "my70dhjxpcpp": {
+          "x": 121,
+          "y": 282,
+          "width": 744,
+          "height": 576,
+          "font_size": 145
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }
