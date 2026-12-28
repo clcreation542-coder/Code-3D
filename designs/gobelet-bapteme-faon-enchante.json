@@ -85,16 +85,16 @@
     },
     {
       "lineHeight": 1.2,
-      "font_size": 96,
+      "font_size": 90,
       "color": "#98694f",
       "multiline": false,
       "id": "texte_mppguavyfv0j",
       "label": "Zone de texte 3",
       "order": 3,
-      "x": 325,
-      "y": 268,
-      "width": 780,
-      "height": 459,
+      "x": 435,
+      "y": 614,
+      "width": 560,
+      "height": 230,
       "shape": "rectangle",
       "placeholder": "",
       "font_family": "Sacramento",
@@ -105,7 +105,20 @@
       "stroke_print": 2.5
     }
   ],
-  "photo_zones": [],
+  "photo_zones": [
+    {
+      "id": "pzdosmy6l457c70fc",
+      "label": "Photo au dos",
+      "order": 9,
+      "x": 495,
+      "y": 160,
+      "width": 440,
+      "height": 440,
+      "shape": "circle",
+      "rotation": 0,
+      "locked": false
+    }
+  ],
   "arch_zones": [],
   "tailles": {
     "50-60": {
@@ -125,13 +138,6 @@
           "width": 640,
           "height": 140,
           "font_size": 112
-        },
-        "texte_mppguavyfv0j": {
-          "x": 103,
-          "y": 260,
-          "width": 780,
-          "height": 620,
-          "font_size": 130
         }
       },
       "rotation_y": -0.153

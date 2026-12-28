@@ -71,17 +71,17 @@
       "stroke_print": 2.5
     },
     {
-      "lineHeight": 1.3,
-      "font_size": 131,
+      "lineHeight": 1.1,
+      "font_size": 59,
       "color": "#56703e",
       "multiline": false,
       "id": "texte_mqhae2rhnbcn",
       "label": "Zone de texte 2",
       "order": 2,
       "x": 985,
-      "y": 170,
+      "y": 646,
       "width": 637,
-      "height": 800,
+      "height": 300,
       "shape": "rectangle",
       "placeholder": "Baptême de\nGiorgia\net\nAlessio",
       "font_family": "Great Vibes",
@@ -92,7 +92,20 @@
       "stroke_print": 2.5
     }
   ],
-  "photo_zones": [],
+  "photo_zones": [
+    {
+      "id": "pzdosmy6l63qa1e92",
+      "label": "Photo au dos",
+      "order": 9,
+      "x": 1024,
+      "y": 192,
+      "width": 558,
+      "height": 440,
+      "shape": "rounded",
+      "rotation": 0,
+      "locked": false
+    }
+  ],
   "arch_zones": [],
   "tailles": {
     "50-60": {
@@ -101,13 +114,6 @@
       "zones": {
         "texte_mqhaa1w0z8cz": {
           "x": 0,
-          "y": 60,
-          "width": 636,
-          "height": 1020,
-          "font_size": 160
-        },
-        "texte_mqhae2rhnbcn": {
-          "x": 985,
           "y": 60,
           "width": 636,
           "height": 1020,
