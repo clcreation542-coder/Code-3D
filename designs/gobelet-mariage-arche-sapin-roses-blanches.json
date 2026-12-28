@@ -174,5 +174,41 @@
       "photo_dessus": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-arche-sapin-roses-blanches-50-60.webp",
+      "zones": {
+        "mw3jxi4nwgcv": {
+          "x": 1261,
+          "y": 286,
+          "width": 435,
+          "height": 422,
+          "font_size": 151
+        },
+        "mw3jxi4nqedj": {
+          "x": 1325,
+          "y": 727,
+          "width": 307,
+          "height": 102,
+          "font_size": 74
+        },
+        "mw3jxnlsednp": {
+          "x": 194,
+          "y": 226,
+          "width": 598,
+          "height": 689,
+          "font_size": 135
+        },
+        "mw3jxnlsv3zw": {
+          "x": 194,
+          "y": 226,
+          "width": 598,
+          "height": 689
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

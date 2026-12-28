@@ -174,5 +174,41 @@
       "photo_dessus": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-pots-en-terre-cuite-feuillages-50-60.webp",
+      "zones": {
+        "mw3r2cnqwmr4": {
+          "x": 1138,
+          "y": -150,
+          "width": 680,
+          "height": 680,
+          "font_size": 188
+        },
+        "mw3r2cnq1y7y": {
+          "x": 1128,
+          "y": 570,
+          "width": 700,
+          "height": 120,
+          "font_size": 76
+        },
+        "mw3r2cnqeo0f": {
+          "x": 169,
+          "y": 24,
+          "width": 648,
+          "height": 702,
+          "font_size": 135
+        },
+        "mw3r2cnqyjv6": {
+          "x": 169,
+          "y": 24,
+          "width": 648,
+          "height": 702
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

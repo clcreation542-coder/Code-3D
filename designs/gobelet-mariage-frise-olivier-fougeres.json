@@ -174,5 +174,41 @@
       "photo_dessus": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-frise-olivier-fougeres-50-60.webp",
+      "zones": {
+        "mw3r2cnqkbnq": {
+          "x": 1128,
+          "y": 219,
+          "width": 700,
+          "height": 500,
+          "font_size": 145
+        },
+        "mw3r2cnqy8hv": {
+          "x": 1138,
+          "y": 802,
+          "width": 680,
+          "height": 120,
+          "font_size": 76
+        },
+        "mw3r2cnqfg7v": {
+          "x": 193,
+          "y": 220,
+          "width": 600,
+          "height": 700,
+          "font_size": 140
+        },
+        "mw3r2cnqn7eh": {
+          "x": 193,
+          "y": 220,
+          "width": 600,
+          "height": 700
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

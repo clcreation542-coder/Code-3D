@@ -174,5 +174,41 @@
       "photo_dessus": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-hexagone-dore-roses-d-hiver-50-60.webp",
+      "zones": {
+        "mw3jxi4nwzqc": {
+          "x": 1280,
+          "y": 300,
+          "width": 372,
+          "height": 381,
+          "font_size": 123
+        },
+        "mw3jxi4njwyd": {
+          "x": 1158,
+          "y": 913,
+          "width": 640,
+          "height": 120,
+          "font_size": 82
+        },
+        "mw3jxpze3iwn": {
+          "x": 194,
+          "y": 226,
+          "width": 598,
+          "height": 688,
+          "font_size": 140
+        },
+        "mw3jxpzeg3j3": {
+          "x": 194,
+          "y": 226,
+          "width": 598,
+          "height": 688
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

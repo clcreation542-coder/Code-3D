@@ -174,5 +174,41 @@
       "photo_dessus": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-chateaux-de-princesse-pastel-50-60.webp",
+      "zones": {
+        "mw3i7lsoxeqt": {
+          "x": 1128,
+          "y": 362,
+          "width": 700,
+          "height": 290,
+          "font_size": 222
+        },
+        "mw3i7lsohl0q": {
+          "x": 1148,
+          "y": 657,
+          "width": 660,
+          "height": 140,
+          "font_size": 88
+        },
+        "mw3i7lsokdj8": {
+          "x": 194,
+          "y": 268,
+          "width": 598,
+          "height": 611,
+          "font_size": 135
+        },
+        "mw3i7lsob2vq": {
+          "x": 194,
+          "y": 268,
+          "width": 598,
+          "height": 611
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }
