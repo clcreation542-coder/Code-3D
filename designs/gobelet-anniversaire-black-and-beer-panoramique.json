@@ -51,16 +51,16 @@
   "text_zones": [
     {
       "lineHeight": 1,
-      "font_size": 120,
+      "font_size": 99,
       "color": "#000000",
       "multiline": false,
       "id": "texte_mpbapgk1g4o2",
       "label": "Zone de texte 1",
       "order": 1,
-      "x": 398,
-      "y": 267,
-      "width": 554,
-      "height": 163,
+      "x": 376,
+      "y": 584,
+      "width": 598,
+      "height": 118,
       "shape": "rectangle",
       "placeholder": "Johan",
       "font_family": "Alegreya",
@@ -72,16 +72,16 @@
     },
     {
       "lineHeight": 1,
-      "font_size": 190,
+      "font_size": 104,
       "color": "#000000",
       "multiline": false,
       "id": "texte_mpbbehsjclpa",
       "label": "Zone de texte 2",
       "order": 2,
-      "x": 366,
-      "y": 430,
-      "width": 617,
-      "height": 171,
+      "x": 376,
+      "y": 710,
+      "width": 598,
+      "height": 124,
       "shape": "rectangle",
       "placeholder": "40 ans",
       "font_family": "Alegreya",
@@ -92,28 +92,26 @@
       "stroke_print": 2.5
     }
   ],
-  "photo_zones": [],
+  "photo_zones": [
+    {
+      "id": "pzdosmy6jpgywfrja",
+      "label": "Photo au dos",
+      "order": 9,
+      "x": 396,
+      "y": 130,
+      "width": 558,
+      "height": 440,
+      "shape": "rounded",
+      "rotation": 0,
+      "locked": false
+    }
+  ],
   "arch_zones": [],
   "tailles": {
     "50-60": {
       "plein": true,
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-black-and-beer-panoramique-50-60.webp",
-      "zones": {
-        "texte_mpbapgk1g4o2": {
-          "x": 133,
-          "y": 340,
-          "width": 720,
-          "height": 210,
-          "font_size": 160
-        },
-        "texte_mpbbehsjclpa": {
-          "x": 103,
-          "y": 556,
-          "width": 780,
-          "height": 250,
-          "font_size": 250
-        }
-      },
+      "zones": {},
       "rotation_y": -0.153
     }
   }

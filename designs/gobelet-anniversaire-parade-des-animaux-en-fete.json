@@ -125,5 +125,41 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-parade-des-animaux-en-fete-50-60.webp",
+      "zones": {
+        "mw47nk86mp95": {
+          "x": 1178,
+          "y": -65,
+          "width": 600,
+          "height": 560,
+          "font_size": 610
+        },
+        "mw47nk86jlvm": {
+          "x": 1118,
+          "y": 587,
+          "width": 720,
+          "height": 290,
+          "font_size": 240
+        },
+        "mw47nk861dkc": {
+          "x": 175,
+          "y": 125,
+          "width": 636,
+          "height": 598,
+          "font_size": 135
+        },
+        "mw47nk86l33b": {
+          "x": 175,
+          "y": 125,
+          "width": 636,
+          "height": 598
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

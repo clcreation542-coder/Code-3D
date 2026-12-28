@@ -117,5 +117,41 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-soiree-entre-amis-50-60.webp",
+      "zones": {
+        "mw47rpkk4zp6": {
+          "x": 1098,
+          "y": 33,
+          "width": 760,
+          "height": 340,
+          "font_size": 350
+        },
+        "mw47rpkkbrsw": {
+          "x": 1158,
+          "y": 556,
+          "width": 640,
+          "height": 210,
+          "font_size": 172
+        },
+        "mw47rpkk0prh": {
+          "x": 162,
+          "y": 91,
+          "width": 662,
+          "height": 620,
+          "font_size": 135
+        },
+        "mw47rpkk6a8d": {
+          "x": 162,
+          "y": 91,
+          "width": 662,
+          "height": 620
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

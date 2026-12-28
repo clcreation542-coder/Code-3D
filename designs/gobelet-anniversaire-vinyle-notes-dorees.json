@@ -117,5 +117,41 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-vinyle-notes-dorees-50-60.webp",
+      "zones": {
+        "mw45p85mvsa6": {
+          "x": 1128,
+          "y": 35,
+          "width": 700,
+          "height": 250,
+          "font_size": 215
+        },
+        "mw45p85m50sx": {
+          "x": 1178,
+          "y": 938,
+          "width": 600,
+          "height": 190,
+          "font_size": 140
+        },
+        "mw45p85mcb2g": {
+          "x": 175,
+          "y": 272,
+          "width": 636,
+          "height": 598,
+          "font_size": 135
+        },
+        "mw45p85mlq3t": {
+          "x": 175,
+          "y": 272,
+          "width": 636,
+          "height": 598
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

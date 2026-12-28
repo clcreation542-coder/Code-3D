@@ -117,5 +117,40 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-frise-jazz-50-60.webp",
+      "zones": {
+        "mw45p85mozcf": {
+          "x": 1108,
+          "y": 178,
+          "width": 740,
+          "height": 330,
+          "font_size": 255
+        },
+        "mw45p85mtkrx": {
+          "x": 1158,
+          "y": 638,
+          "width": 640,
+          "height": 210,
+          "font_size": 170
+        },
+        "mw45p85ndb80": {
+          "x": 187,
+          "y": 194,
+          "width": 612,
+          "height": 576,
+          "font_size": 140
+        },
+        "mw45p85ng3cu": {
+          "x": 187,
+          "y": 194,
+          "width": 612,
+          "height": 576
+        }
+      }
+    }
+  }
 }

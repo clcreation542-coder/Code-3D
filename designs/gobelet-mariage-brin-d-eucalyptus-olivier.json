@@ -174,5 +174,41 @@
       "photo_dessus": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-brin-d-eucalyptus-olivier-50-60.webp",
+      "zones": {
+        "mw3r2cnrvd8i": {
+          "x": 1088,
+          "y": 32,
+          "width": 780,
+          "height": 230,
+          "font_size": 150
+        },
+        "mw3r2cnr7hzm": {
+          "x": 1138,
+          "y": 969,
+          "width": 680,
+          "height": 120,
+          "font_size": 78
+        },
+        "mw3r2cnretvs": {
+          "x": 194,
+          "y": 220,
+          "width": 598,
+          "height": 700,
+          "font_size": 140
+        },
+        "mw3r2cnrgu65": {
+          "x": 194,
+          "y": 220,
+          "width": 598,
+          "height": 700
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

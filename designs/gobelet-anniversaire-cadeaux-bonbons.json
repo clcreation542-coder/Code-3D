@@ -125,5 +125,41 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-cadeaux-bonbons-50-60.webp",
+      "zones": {
+        "mw47nk868egg": {
+          "x": 1093,
+          "y": 125,
+          "width": 770,
+          "height": 336,
+          "font_size": 240
+        },
+        "mw47nk86zd1a": {
+          "x": 1148,
+          "y": 334,
+          "width": 660,
+          "height": 775,
+          "font_size": 620
+        },
+        "mw47nk86i8jr": {
+          "x": 155,
+          "y": 254,
+          "width": 676,
+          "height": 634,
+          "font_size": 140
+        },
+        "mw47nk86zyc0": {
+          "x": 155,
+          "y": 254,
+          "width": 676,
+          "height": 634
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }
