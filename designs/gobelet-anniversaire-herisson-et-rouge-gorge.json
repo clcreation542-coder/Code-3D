@@ -128,5 +128,28 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-herisson-et-rouge-gorge-50-60.webp",
+      "zones": {
+        "tzmy6o4b9bb646": {
+          "x": 1088,
+          "y": 154,
+          "width": 780,
+          "height": 901,
+          "font_size": 305,
+          "lineHeight": 1.3
+        },
+        "pz1093dos": {
+          "x": 133,
+          "y": 315,
+          "width": 720,
+          "height": 556
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

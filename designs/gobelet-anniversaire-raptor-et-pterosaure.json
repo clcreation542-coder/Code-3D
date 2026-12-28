@@ -128,5 +128,28 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-raptor-et-pterosaure-50-60.webp",
+      "zones": {
+        "tzmy6o4a7fw95c": {
+          "x": 1088,
+          "y": 119,
+          "width": 780,
+          "height": 933,
+          "font_size": 208,
+          "lineHeight": 1.43
+        },
+        "pz1022dos": {
+          "x": 133,
+          "y": 322,
+          "width": 720,
+          "height": 546
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }
