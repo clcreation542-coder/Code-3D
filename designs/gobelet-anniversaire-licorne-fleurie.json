@@ -1,0 +1,180 @@
+{
+  "id": "gobelet-anniversaire-personnalise-licorne-fleurie-my70dhfhlwyy",
+  "name": "Gobelet Anniversaire Personnalisé – Licorne Fleurie",
+  "shopify_handle": "gobelet-anniversaire-licorne-fleurie",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-licorne-fleurie.webp",
+  "design": {
+    "x": 0,
+    "y": 0,
+    "width": 1970,
+    "height": 1140
+  },
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.05,
+      "multiline": true,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#7d2f55",
+      "font_family": "Satisfy",
+      "font_size": 98,
+      "id": "my70dhfz0jxh",
+      "label": "Prénom",
+      "order": 1,
+      "x": 1465,
+      "y": 432,
+      "width": 175,
+      "height": 105,
+      "placeholder": "Inès"
+    },
+    {
+      "lineHeight": 1.05,
+      "multiline": true,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#7d2f55",
+      "font_family": "Satisfy",
+      "font_size": 73.5,
+      "id": "my73yty576ta",
+      "label": "Âge ou date",
+      "order": 2,
+      "x": 1475,
+      "y": 539,
+      "width": 154,
+      "height": 79,
+      "placeholder": "6 ans"
+    },
+    {
+      "lineHeight": 1.05,
+      "multiline": true,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#7d2f55",
+      "font_family": "Satisfy",
+      "font_size": 122,
+      "id": "my70dhfz3iut",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 182,
+      "y": 315,
+      "width": 620,
+      "height": 480,
+      "placeholder": ""
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "my70dhfzkt0p",
+      "label": "Photo au dos",
+      "order": 1,
+      "x": 257,
+      "y": 255,
+      "width": 470,
+      "height": 600,
+      "shape": "rounded",
+      "rotation": 0,
+      "locked": false,
+      "photo": ""
+    }
+  ],
+  "arch_zones": []
+}
