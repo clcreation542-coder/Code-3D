@@ -174,5 +174,41 @@
       "rotation": 0
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-noel-personnalise-cerf-foret-enneigee-50-60.webp",
+      "zones": {
+        "mw3cqdv4o9dh": {
+          "x": 1133,
+          "y": 60,
+          "width": 690,
+          "height": 220,
+          "font_size": 150
+        },
+        "mw3cqdv4vptm": {
+          "x": 1178,
+          "y": 310,
+          "width": 600,
+          "height": 130,
+          "font_size": 88
+        },
+        "mw3cqdv4zt98": {
+          "x": 193,
+          "y": 8,
+          "width": 600,
+          "height": 563,
+          "font_size": 130
+        },
+        "mw3cqdv4qt9r": {
+          "x": 193,
+          "y": 8,
+          "width": 600,
+          "height": 563
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

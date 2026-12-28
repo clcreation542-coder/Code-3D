@@ -174,5 +174,41 @@
       "rotation": 0
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-noel-personnalise-guirlande-houx-or-50-60.webp",
+      "zones": {
+        "mw37usnr7087": {
+          "x": 1133,
+          "y": 410,
+          "width": 690,
+          "height": 230,
+          "font_size": 132
+        },
+        "mw37usnrxk1i": {
+          "x": 1178,
+          "y": 635,
+          "width": 600,
+          "height": 120,
+          "font_size": 86
+        },
+        "mw37usnrb4j0": {
+          "x": 193,
+          "y": 289,
+          "width": 600,
+          "height": 563,
+          "font_size": 150
+        },
+        "mw37usnrse23": {
+          "x": 193,
+          "y": 289,
+          "width": 600,
+          "height": 563
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

@@ -106,5 +106,35 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-petanque-provencale-50-60.webp",
+      "zones": {
+        "mv5whjvvhc05": {
+          "x": 1239,
+          "y": 233,
+          "width": 481,
+          "height": 472,
+          "font_size": 166
+        },
+        "mv5whjvvuybf": {
+          "x": 1138,
+          "y": 922,
+          "width": 680,
+          "height": 140,
+          "font_size": 108
+        },
+        "mv5whjvv7usb": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 130
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

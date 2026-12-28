@@ -109,5 +109,35 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlande-coeurs-vegetaux-50-60.webp",
+      "zones": {
+        "texte_muvmubo1awax": {
+          "x": 595,
+          "y": 74,
+          "width": 780,
+          "height": 380,
+          "font_size": 164
+        },
+        "texte_muvmv6xxvqfq": {
+          "x": 595,
+          "y": 503,
+          "width": 780,
+          "height": 170,
+          "font_size": 114
+        },
+        "texte_muvmx20zcygd": {
+          "x": 605,
+          "y": 948,
+          "width": 760,
+          "height": 150,
+          "font_size": 125
+        }
+      },
+      "rotation_y": 1.4193910438779371
+    }
+  }
 }

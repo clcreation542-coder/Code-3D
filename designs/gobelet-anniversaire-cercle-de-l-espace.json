@@ -122,5 +122,35 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-cercle-de-l-espace-50-60.webp",
+      "zones": {
+        "mv6ti2c98qq6": {
+          "x": 1218,
+          "y": 223,
+          "width": 520,
+          "height": 491,
+          "font_size": 171
+        },
+        "mv6ti2c9ew1w": {
+          "x": 1108,
+          "y": 915,
+          "width": 740,
+          "height": 150,
+          "font_size": 82
+        },
+        "mv6ti2c91vdy": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 130
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

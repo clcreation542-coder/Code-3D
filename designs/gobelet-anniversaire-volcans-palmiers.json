@@ -101,5 +101,28 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-volcans-palmiers-50-60.webp",
+      "zones": {
+        "mv6symagszgs": {
+          "x": 1158,
+          "y": 204,
+          "width": 640,
+          "height": 700,
+          "font_size": 192
+        },
+        "mv6symagyukr": {
+          "x": 173,
+          "y": 204,
+          "width": 640,
+          "height": 700,
+          "font_size": 205
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

@@ -108,5 +108,35 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-bague-de-fiancailles-50-60.webp",
+      "zones": {
+        "muvm7wmufaxi": {
+          "x": 1133,
+          "y": 43,
+          "width": 690,
+          "height": 150,
+          "font_size": 120
+        },
+        "texte_muvm981ybjr6": {
+          "x": 1148,
+          "y": 963,
+          "width": 660,
+          "height": 135,
+          "font_size": 104
+        },
+        "texte_muvm9ybqiqr2": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 130
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }
