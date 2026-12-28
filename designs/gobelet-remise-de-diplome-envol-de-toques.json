@@ -149,5 +149,34 @@
       "locked": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-envol-de-toques-50-60.webp",
+      "zones": {
+        "my6f3jvnlnlr": {
+          "x": 1088,
+          "y": 84,
+          "width": 780,
+          "height": 1031,
+          "font_size": 93
+        },
+        "pz573dos": {
+          "x": 151,
+          "y": 221,
+          "width": 684,
+          "height": 504
+        },
+        "my6f3jvnlwwe": {
+          "x": 123,
+          "y": 765,
+          "width": 740,
+          "height": 235,
+          "font_size": 78
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }
