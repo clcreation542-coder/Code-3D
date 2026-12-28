@@ -1,0 +1,180 @@
+{
+  "id": "gobelet-anniversaire-personnalise-casque-audio-vintage-my70dfzqtunz",
+  "name": "Gobelet Anniversaire Personnalisé – Casque Audio Vintage",
+  "shopify_handle": "gobelet-anniversaire-casque-audio-vintage",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-casque-audio-vintage.webp",
+  "design": {
+    "x": 0,
+    "y": 0,
+    "width": 1970,
+    "height": 1140
+  },
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.05,
+      "multiline": true,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#7a3a1c",
+      "font_family": "Montserrat",
+      "font_size": 86,
+      "id": "my70dg0xulb7",
+      "label": "Prénom",
+      "order": 1,
+      "x": 1327,
+      "y": 403,
+      "width": 376,
+      "height": 92,
+      "placeholder": "Anthony"
+    },
+    {
+      "lineHeight": 1.05,
+      "multiline": true,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#7a3a1c",
+      "font_family": "Montserrat",
+      "font_size": 53.32,
+      "id": "my73xh7mvlem",
+      "label": "Âge ou date",
+      "order": 2,
+      "x": 1423,
+      "y": 497,
+      "width": 184,
+      "height": 58,
+      "placeholder": "40 ans"
+    },
+    {
+      "lineHeight": 1.05,
+      "multiline": true,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#7a3a1c",
+      "font_family": "Montserrat",
+      "font_size": 94,
+      "id": "my70dg0xzjzy",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 182,
+      "y": 315,
+      "width": 620,
+      "height": 480,
+      "placeholder": ""
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "my70dg0xyzlh",
+      "label": "Photo au dos",
+      "order": 1,
+      "x": 257,
+      "y": 255,
+      "width": 470,
+      "height": 600,
+      "shape": "rounded",
+      "rotation": 0,
+      "locked": false,
+      "photo": ""
+    }
+  ],
+  "arch_zones": []
+}

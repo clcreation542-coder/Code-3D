@@ -1,0 +1,159 @@
+{
+  "id": "gobelet-mariage-personnalise-couronne-de-roses-rouges-my70dc9gkbtp",
+  "name": "Gobelet Mariage Personnalisé – Couronne de Roses Rouges",
+  "shopify_handle": "gobelet-mariage-couronne-roses-rouges",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-couronne-roses-rouges.webp",
+  "design": {
+    "x": 0,
+    "y": 0,
+    "width": 1970,
+    "height": 1140
+  },
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.05,
+      "multiline": true,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#a31f2a",
+      "font_family": "Great Vibes",
+      "font_size": 80,
+      "id": "my70dcc1ve9m",
+      "label": "Texte dans le cercle",
+      "order": 1,
+      "x": 1355,
+      "y": 412,
+      "width": 247,
+      "height": 262,
+      "placeholder": "Justine\n& Adrien\n19.06.27"
+    },
+    {
+      "lineHeight": 1.05,
+      "multiline": true,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#a31f2a",
+      "font_family": "Great Vibes",
+      "font_size": 110,
+      "id": "my70dcc1sx3k",
+      "label": "Texte au dos",
+      "order": 2,
+      "x": 182,
+      "y": 315,
+      "width": 620,
+      "height": 480,
+      "placeholder": ""
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "my70dcc1d16a",
+      "label": "Photo au dos",
+      "order": 1,
+      "x": 222,
+      "y": 285,
+      "width": 540,
+      "height": 540,
+      "shape": "circle",
+      "rotation": 0,
+      "locked": false,
+      "photo": ""
+    }
+  ],
+  "arch_zones": []
+}
