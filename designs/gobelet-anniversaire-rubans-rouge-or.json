@@ -176,5 +176,41 @@
       "photo": ""
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-rubans-rouge-or-50-60.webp",
+      "zones": {
+        "my70deb4tnf6": {
+          "x": 1281,
+          "y": 407,
+          "width": 359,
+          "height": 169,
+          "font_size": 141
+        },
+        "my745xquuzn6": {
+          "x": 1340,
+          "y": 577,
+          "width": 240,
+          "height": 116,
+          "font_size": 96
+        },
+        "my70deb48v6o": {
+          "x": 205,
+          "y": 210,
+          "width": 576,
+          "height": 720
+        },
+        "my70deb4ijvx": {
+          "x": 121,
+          "y": 282,
+          "width": 744,
+          "height": 576,
+          "font_size": 150
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

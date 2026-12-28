@@ -155,5 +155,34 @@
       "photo": ""
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-pasteque-basilic-50-60.webp",
+      "zones": {
+        "my70dev6v1gb": {
+          "x": 1300,
+          "y": 405,
+          "width": 373,
+          "height": 285,
+          "font_size": 125
+        },
+        "my70dev6enf8": {
+          "x": 205,
+          "y": 210,
+          "width": 576,
+          "height": 720
+        },
+        "my70dev65ziq": {
+          "x": 121,
+          "y": 282,
+          "width": 744,
+          "height": 576,
+          "font_size": 150
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }

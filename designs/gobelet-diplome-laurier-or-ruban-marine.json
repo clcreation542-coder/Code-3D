@@ -155,5 +155,34 @@
       "photo": ""
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-diplome-laurier-or-ruban-marine-50-60.webp",
+      "zones": {
+        "my70ddu2j3pj": {
+          "x": 1303,
+          "y": 334,
+          "width": 350,
+          "height": 360,
+          "font_size": 107
+        },
+        "my70ddu2n2ij": {
+          "x": 205,
+          "y": 210,
+          "width": 576,
+          "height": 720
+        },
+        "my70ddu2e1wi": {
+          "x": 121,
+          "y": 282,
+          "width": 744,
+          "height": 576,
+          "font_size": 150
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
 }
