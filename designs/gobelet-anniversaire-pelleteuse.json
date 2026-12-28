@@ -86,5 +86,28 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-pelleteuse-50-60.webp",
+      "zones": {
+        "mtrlukj1mwaa": {
+          "x": 158,
+          "y": 304,
+          "width": 732,
+          "height": 300,
+          "font_size": 238
+        },
+        "texte_mtrlw44ofmyl": {
+          "x": 209,
+          "y": 586,
+          "width": 630,
+          "height": 250,
+          "font_size": 143
+        }
+      },
+      "rotation_y": 2.9920707648613765
+    }
+  }
 }

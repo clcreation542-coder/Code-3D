@@ -116,5 +116,35 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-guitare-rock-50-60.webp",
+      "zones": {
+        "mtrmwxh4mwnz": {
+          "x": 1330,
+          "y": -210,
+          "width": 610,
+          "height": 400,
+          "font_size": 465
+        },
+        "texte_mtwx0ubc8jpt": {
+          "x": 838,
+          "y": -195,
+          "width": 530,
+          "height": 215,
+          "font_size": 210
+        },
+        "texte_mtwx25o4rd0d": {
+          "x": 40,
+          "y": 1168,
+          "width": 580,
+          "height": 200,
+          "font_size": 166
+        }
+      },
+      "rotation_y": 0
+    }
+  }
 }
