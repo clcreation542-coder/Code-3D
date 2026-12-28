@@ -94,5 +94,28 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-papillons-fleurs-50-60.webp",
+      "zones": {
+        "mu1l9uw2dd0g": {
+          "x": 640,
+          "y": 85,
+          "width": 690,
+          "height": 550,
+          "font_size": 340
+        },
+        "texte_mu1lcs92dmvq": {
+          "x": 665,
+          "y": 682,
+          "width": 640,
+          "height": 125,
+          "font_size": 130
+        }
+      },
+      "rotation_y": 1.4991268980299621
+    }
+  }
 }

@@ -94,5 +94,27 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-confettis-rose-gris-50-60.webp",
+      "zones": {
+        "mubojp9lh7cq": {
+          "x": 615,
+          "y": 130,
+          "width": 740,
+          "height": 520,
+          "font_size": 660
+        },
+        "texte_mubolok8mypj": {
+          "x": 640,
+          "y": 645,
+          "width": 690,
+          "height": 200,
+          "font_size": 200
+        }
+      }
+    }
+  }
 }

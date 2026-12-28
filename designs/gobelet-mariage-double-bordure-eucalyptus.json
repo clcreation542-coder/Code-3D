@@ -168,5 +168,35 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-double-bordure-eucalyptus-50-60.webp",
+      "zones": {
+        "texte_mvb541i4vchg": {
+          "x": 1053,
+          "y": 58,
+          "width": 850,
+          "height": 800,
+          "font_size": 180
+        },
+        "texte_mvb541i4vchgd": {
+          "x": 1118,
+          "y": 858,
+          "width": 720,
+          "height": 150,
+          "font_size": 118
+        },
+        "texte_mvb541i4vcf6": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 130
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

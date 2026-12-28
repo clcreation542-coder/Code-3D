@@ -159,5 +159,34 @@
       }
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-c-ur-d-eucalyptus-photo-50-60.webp",
+      "zones": {
+        "mw3r2cnr4dmi": {
+          "x": 1141,
+          "y": 238,
+          "width": 690,
+          "height": 576
+        },
+        "mw3r2cnrcy5j": {
+          "x": 103,
+          "y": 180,
+          "width": 780,
+          "height": 600,
+          "font_size": 180
+        },
+        "mw3r2cnreiue": {
+          "x": 133,
+          "y": 820,
+          "width": 720,
+          "height": 180,
+          "font_size": 135
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

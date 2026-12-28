@@ -127,5 +127,42 @@
     }
   ],
   "photo_zones": [],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-arche-eucalyptus-or-50-60.webp",
+      "zones": {
+        "texte_mpbapgk1g4o2": {
+          "x": 1313,
+          "y": 716,
+          "width": 447,
+          "height": 104,
+          "font_size": 88
+        },
+        "texte_mpqruvs9iajb": {
+          "x": 1363,
+          "y": 310,
+          "width": 347,
+          "height": 112,
+          "font_size": 85
+        },
+        "texte_mpqrxxl9y4ug": {
+          "x": 1317,
+          "y": 440,
+          "width": 438,
+          "height": 227,
+          "font_size": 89
+        },
+        "texte_mppguavyfv0j": {
+          "x": 103,
+          "y": 260,
+          "width": 780,
+          "height": 620,
+          "font_size": 130
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }
