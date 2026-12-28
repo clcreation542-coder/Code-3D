@@ -174,5 +174,41 @@
       "photo_dessus": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-medaillon-flocons-dores-eucalyptus-50-60.webp",
+      "zones": {
+        "mw3nf2nigw3n": {
+          "x": 1240,
+          "y": 293,
+          "width": 475,
+          "height": 389,
+          "font_size": 140
+        },
+        "mw3nf2niamed": {
+          "x": 1158,
+          "y": 952,
+          "width": 640,
+          "height": 120,
+          "font_size": 68
+        },
+        "mw3nf2ni1lj4": {
+          "x": 177,
+          "y": 199,
+          "width": 632,
+          "height": 742,
+          "font_size": 135
+        },
+        "mw3nf2ni8sod": {
+          "x": 177,
+          "y": 199,
+          "width": 632,
+          "height": 742
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

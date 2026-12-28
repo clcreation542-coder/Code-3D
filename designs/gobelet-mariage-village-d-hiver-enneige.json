@@ -174,5 +174,41 @@
       "photo_dessus": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-village-d-hiver-enneige-50-60.webp",
+      "zones": {
+        "mw3m4iayw7lg": {
+          "x": 1128,
+          "y": 182,
+          "width": 700,
+          "height": 500,
+          "font_size": 150
+        },
+        "mw3m4iayydsd": {
+          "x": 1138,
+          "y": 810,
+          "width": 680,
+          "height": 120,
+          "font_size": 78
+        },
+        "mw3m4iaycjv0": {
+          "x": 199,
+          "y": 12,
+          "width": 588,
+          "height": 676,
+          "font_size": 140
+        },
+        "mw3m4iaygmq6": {
+          "x": 199,
+          "y": 12,
+          "width": 588,
+          "height": 676
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }

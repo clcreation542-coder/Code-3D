@@ -174,5 +174,41 @@
       "photo_dessus": false
     }
   ],
-  "arch_zones": []
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-bouquet-d-hiver-roses-pommes-de-pin-50-60.webp",
+      "zones": {
+        "mw3m04l9tcpl": {
+          "x": 1133,
+          "y": 48,
+          "width": 690,
+          "height": 210,
+          "font_size": 126
+        },
+        "mw3m04l9i9tr": {
+          "x": 1168,
+          "y": 957,
+          "width": 620,
+          "height": 120,
+          "font_size": 62
+        },
+        "mw3m04l957nj": {
+          "x": 188,
+          "y": 220,
+          "width": 610,
+          "height": 700,
+          "font_size": 140
+        },
+        "mw3m04l9q6do": {
+          "x": 188,
+          "y": 220,
+          "width": 610,
+          "height": 700
+        }
+      },
+      "rotation_y": -0.153
+    }
+  }
 }
