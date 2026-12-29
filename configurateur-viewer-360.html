@@ -288,6 +288,8 @@ function kzRectDecor(img) {
 }
 // KZ_DECOR v1 (28/12/2026, Allan) — en 50/60, le client choisit : '' = « Décoré » (design.tailles['50-60'], par défaut)
 //  ou 'epure' = « Épuré » (le design d'origine du 25/33, sans rien d'ajouté). Le fichier imprimeur suit ce qui est à l'écran.
+//  KZ_DECOR v2 (29/12/2026) : tailles['50-60'].epure = { plein, design_url, zones, rotation_y } — un « Épuré » dessiné pour le 50/60
+//  (bandes collées au bord, semis allégé). Absent : l'« Épuré » reste le design du 25/33, comme avant.
 //  Proposé seulement si tailles['50-60'].choix = true ET si la page sait l'enregistrer dans la commande (elle envoie SET_DECOR).
 let kzDecor = '', kzDecorPage = false;
 function kzDecorPossible() { const t = CFG && CFG.tailles && CFG.tailles['50-60']; return !!(t && t.choix); }
@@ -308,7 +310,7 @@ function kzChangeDecor(v, client) {
 function kzAppliqueTaille() {
   if (!CFG || !CFG.tailles || CFG.model_url) return;
   if (!CFG._kzBase) CFG._kzBase = JSON.parse(JSON.stringify({ design: CFG.design || null, design_url: CFG.design_url || null, zones: (CFG.text_zones || []).concat(CFG.photo_zones || []), rot: CFG.rotation_y }));
-  const b = CFG._kzBase, t = kzDecorEpure() ? {} : (CFG.tailles[kzContenance] || {}), urlAvant = CFG.design_url;
+  const b = CFG._kzBase, t = kzDecorEpure() ? (CFG.tailles['50-60'].epure || {}) : (CFG.tailles[kzContenance] || {}), urlAvant = CFG.design_url;
   CFG.design = Object.assign({}, b.design, t.x !== undefined ? { x: t.x } : {});
   CFG.design_url = t.design_url || b.design_url;
   CFG.kzPlein = !!t.plein;   // KZ_PLEIN v1

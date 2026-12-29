@@ -16,13 +16,14 @@ for d in json.load(open('designs.json')):
     if d.get('model_url'):
         continue                                    # verres à vin, flûtes
     # KZ_TAILLES : décors propres à une taille (12/18…), en plus du décor du 25/33
-    urls = [d.get('design_url')] + [t.get('design_url') for t in (d.get('tailles') or {}).values()]
+    T = [t for t in (d.get('tailles') or {}).values() if t]
+    urls = [d.get('design_url')] + [t.get('design_url') for t in T] + [(t.get('epure') or {}).get('design_url') for t in T]   # KZ_DECOR v2 : « Épuré » propre au 50/60
     for f in [(u or '').split('/designs/')[-1] for u in urls]:
         n = os.path.splitext(f)[0]
         hd, leger = f'designs-hd/{n}.webp', 'designs/' + f
         if not (n and os.path.exists(hd) and os.path.exists(leger)):
             continue
-        if Image.open(hd).size != ((3029, 2493) if n.endswith('-50-60') else (2800, 1615)):
+        if Image.open(hd).size != ((3029, 2493) if '-50-60' in n else (2800, 1615)):
             refus.append(n + ' (taille)'); continue
         e = {'leger': sha(leger), 'hd': sha(hd)}
         a = avant.get(n)
