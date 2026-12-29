@@ -178,7 +178,7 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-noel-personnalise-cerf-foret-enneigee-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-noel-personnalise-cerf-foret-enneigee-50-60-deco.webp",
       "zones": {
         "mw3cqdv4o9dh": {
           "x": 1133,
@@ -196,9 +196,9 @@
         },
         "mw3cqdv4zt98": {
           "x": 193,
-          "y": -202,
+          "y": 21,
           "width": 600,
-          "height": 1023,
+          "height": 800,
           "font_size": 170
         },
         "mw3cqdv4qt9r": {
@@ -208,7 +208,42 @@
           "height": 555
         }
       },
-      "rotation_y": -0.153
+      "rotation_y": -0.153,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-noel-personnalise-cerf-foret-enneigee-50-60.webp",
+        "zones": {
+          "mw3cqdv4o9dh": {
+            "x": 1133,
+            "y": 60,
+            "width": 690,
+            "height": 220,
+            "font_size": 150
+          },
+          "mw3cqdv4vptm": {
+            "x": 1178,
+            "y": 310,
+            "width": 600,
+            "height": 130,
+            "font_size": 88
+          },
+          "mw3cqdv4zt98": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1023,
+            "font_size": 170
+          },
+          "mw3cqdv4qt9r": {
+            "x": 216,
+            "y": 32,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": -0.153
+      }
     }
   }
 }
