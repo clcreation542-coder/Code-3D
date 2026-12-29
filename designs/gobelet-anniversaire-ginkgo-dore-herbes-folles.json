@@ -1,0 +1,246 @@
+{
+  "id": "gobelet-anniversaire-personnalise-ginkgo-dore-herbes-folles-my87loja4km2",
+  "name": "Gobelet Anniversaire Personnalisé – Ginkgo Doré & Herbes Folles",
+  "shopify_handle": "gobelet-anniversaire-ginkgo-dore-herbes-folles",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ginkgo-dore-herbes-folles.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.12,
+      "font_size": 279,
+      "color": "#8a6414",
+      "multiline": true,
+      "id": "k2414xt0",
+      "label": "Texte principal",
+      "order": 1,
+      "x": 1147,
+      "y": 263,
+      "width": 662,
+      "height": 312,
+      "shape": "rectangle",
+      "placeholder": "Agnès",
+      "font_family": "Dancing Script",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 205,
+      "color": "#8a6414",
+      "multiline": true,
+      "id": "k2414xt1",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1174,
+      "y": 621,
+      "width": 607,
+      "height": 230,
+      "shape": "rectangle",
+      "placeholder": "50 ans",
+      "font_family": "Dancing Script",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 150,
+      "color": "#8a6414",
+      "multiline": true,
+      "id": "k2414xt2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 192,
+      "y": 297,
+      "width": 600,
+      "height": 561,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Dancing Script",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "k2414xpd",
+      "label": "Photo au dos",
+      "order": 1,
+      "x": 192,
+      "y": 307,
+      "width": 600,
+      "height": 541,
+      "shape": "arch",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ginkgo-dore-herbes-folles-50-60-deco.webp",
+      "zones": {
+        "k2414xt0": {
+          "x": 1122,
+          "y": 240,
+          "width": 713,
+          "height": 337,
+          "font_size": 301
+        },
+        "k2414xt1": {
+          "x": 1149,
+          "y": 626,
+          "width": 658,
+          "height": 249,
+          "font_size": 222
+        },
+        "k2414xt2": {
+          "x": 193,
+          "y": 154,
+          "width": 600,
+          "height": 886,
+          "font_size": 150
+        },
+        "k2414xpd": {
+          "x": 216,
+          "y": 302,
+          "width": 555,
+          "height": 555
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ginkgo-dore-herbes-folles-50-60.webp",
+        "zones": {
+          "k2414xt0": {
+            "x": 1122,
+            "y": 240,
+            "width": 713,
+            "height": 337,
+            "font_size": 301
+          },
+          "k2414xt1": {
+            "x": 1149,
+            "y": 626,
+            "width": 658,
+            "height": 249,
+            "font_size": 222
+          },
+          "k2414xt2": {
+            "x": 193,
+            "y": 62,
+            "width": 600,
+            "height": 1036,
+            "font_size": 150
+          },
+          "k2414xpd": {
+            "x": 216,
+            "y": 302,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  }
+}

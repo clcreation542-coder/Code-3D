@@ -1,0 +1,246 @@
+{
+  "id": "gobelet-anniversaire-personnalise-lac-sapins-montagnes-my87loja2mrs",
+  "name": "Gobelet Anniversaire Personnalisé – Lac, Sapins & Montagnes",
+  "shopify_handle": "gobelet-anniversaire-lac-sapins-montagnes",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-lac-sapins-montagnes.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.12,
+      "font_size": 174,
+      "color": "#22495a",
+      "multiline": true,
+      "id": "k2412xt0",
+      "label": "Texte principal",
+      "order": 1,
+      "x": 1122,
+      "y": 159,
+      "width": 713,
+      "height": 195,
+      "shape": "rectangle",
+      "placeholder": "Yannick",
+      "font_family": "Lora",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 0.73,
+      "font_size": 227,
+      "color": "#22495a",
+      "multiline": true,
+      "id": "k2412xt1",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1275,
+      "y": 383,
+      "width": 406,
+      "height": 331,
+      "shape": "rectangle",
+      "placeholder": "45\nans",
+      "font_family": "Lora",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 150,
+      "color": "#22495a",
+      "multiline": true,
+      "id": "k2412xt2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 192,
+      "y": 35,
+      "width": 600,
+      "height": 771,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Lora",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "k2412xpd",
+      "label": "Photo au dos",
+      "order": 1,
+      "x": 192,
+      "y": 100,
+      "width": 600,
+      "height": 645,
+      "shape": "oval",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-lac-sapins-montagnes-50-60-deco.webp",
+      "zones": {
+        "k2412xt0": {
+          "x": 1122,
+          "y": 170,
+          "width": 713,
+          "height": 195,
+          "font_size": 174
+        },
+        "k2412xt1": {
+          "x": 1276,
+          "y": 395,
+          "width": 404,
+          "height": 330,
+          "font_size": 226
+        },
+        "k2412xt2": {
+          "x": 193,
+          "y": 21,
+          "width": 600,
+          "height": 1025,
+          "font_size": 150
+        },
+        "k2412xpd": {
+          "x": 216,
+          "y": 126,
+          "width": 555,
+          "height": 597
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-lac-sapins-montagnes-50-60.webp",
+        "zones": {
+          "k2412xt0": {
+            "x": 1122,
+            "y": 170,
+            "width": 713,
+            "height": 195,
+            "font_size": 174
+          },
+          "k2412xt1": {
+            "x": 1276,
+            "y": 395,
+            "width": 404,
+            "height": 330,
+            "font_size": 226
+          },
+          "k2412xt2": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1248,
+            "font_size": 150
+          },
+          "k2412xpd": {
+            "x": 216,
+            "y": 126,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  }
+}

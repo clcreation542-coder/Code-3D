@@ -1,0 +1,246 @@
+{
+  "id": "gobelet-anniversaire-personnalise-chaussettes-depareillees-my87lojbc1gc",
+  "name": "Gobelet Anniversaire Personnalisé – Chaussettes Dépareillées",
+  "shopify_handle": "gobelet-anniversaire-chaussettes-depareillees",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-chaussettes-depareillees.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.095,
+      "font_size": 145,
+      "color": "#254a5e",
+      "multiline": true,
+      "id": "k2419xt0",
+      "label": "Texte principal",
+      "order": 1,
+      "x": 1122,
+      "y": 377,
+      "width": 713,
+      "height": 318,
+      "shape": "rectangle",
+      "placeholder": "50 ans\net toujours",
+      "font_family": "Pacifico",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 108,
+      "color": "#254a5e",
+      "multiline": true,
+      "id": "k2419xt1",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1148,
+      "y": 775,
+      "width": 660,
+      "height": 121,
+      "shape": "rectangle",
+      "placeholder": "pas la paire !",
+      "font_family": "Pacifico",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 90,
+      "color": "#254a5e",
+      "multiline": true,
+      "id": "k2419xt2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 192,
+      "y": 292,
+      "width": 600,
+      "height": 808,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Pacifico",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "k2419xpd",
+      "label": "Photo au dos",
+      "order": 1,
+      "x": 192,
+      "y": 396,
+      "width": 600,
+      "height": 600,
+      "shape": "rectangle",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-chaussettes-depareillees-50-60-deco.webp",
+      "zones": {
+        "k2419xt0": {
+          "x": 1124,
+          "y": 371,
+          "width": 708,
+          "height": 315,
+          "font_size": 144
+        },
+        "k2419xt1": {
+          "x": 1151,
+          "y": 765,
+          "width": 655,
+          "height": 120,
+          "font_size": 107
+        },
+        "k2419xt2": {
+          "x": 193,
+          "y": 57,
+          "width": 600,
+          "height": 1060,
+          "font_size": 87
+        },
+        "k2419xpd": {
+          "x": 216,
+          "y": 394,
+          "width": 555,
+          "height": 555
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-chaussettes-depareillees-50-60.webp",
+        "zones": {
+          "k2419xt0": {
+            "x": 1124,
+            "y": 371,
+            "width": 708,
+            "height": 315,
+            "font_size": 144
+          },
+          "k2419xt1": {
+            "x": 1151,
+            "y": 765,
+            "width": 655,
+            "height": 120,
+            "font_size": 107
+          },
+          "k2419xt2": {
+            "x": 193,
+            "y": 57,
+            "width": 600,
+            "height": 1229,
+            "font_size": 87
+          },
+          "k2419xpd": {
+            "x": 216,
+            "y": 394,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  }
+}

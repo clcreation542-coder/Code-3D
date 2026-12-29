@@ -1,0 +1,185 @@
+{
+  "id": "gobelet-anniversaire-personnalise-cocktails-fraises-citron-vert-my87lojaqy7d",
+  "name": "Gobelet Anniversaire Personnalisé – Cocktails, Fraises & Citron Vert",
+  "shopify_handle": "gobelet-anniversaire-cocktails-fraises-citron-vert",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-cocktails-fraises-citron-vert.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 0.805,
+      "font_size": 195,
+      "color": "#b3252b",
+      "multiline": true,
+      "id": "k2403xt0",
+      "label": "Texte principal",
+      "order": 1,
+      "x": 1185,
+      "y": 330,
+      "width": 586,
+      "height": 314,
+      "shape": "rectangle",
+      "placeholder": "Les\n30 ans",
+      "font_family": "Pacifico",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 107,
+      "color": "#b3252b",
+      "multiline": true,
+      "id": "k2403xt1",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1145,
+      "y": 692,
+      "width": 667,
+      "height": 120,
+      "shape": "rectangle",
+      "placeholder": "de Cassandre",
+      "font_family": "Pacifico",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-cocktails-fraises-citron-vert-50-60-deco.webp",
+      "zones": {
+        "k2403xt0": {
+          "x": 1161,
+          "y": 317,
+          "width": 634,
+          "height": 340,
+          "font_size": 211
+        },
+        "k2403xt1": {
+          "x": 1117,
+          "y": 709,
+          "width": 722,
+          "height": 130,
+          "font_size": 116
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-cocktails-fraises-citron-vert-50-60.webp",
+        "zones": {
+          "k2403xt0": {
+            "x": 1161,
+            "y": 317,
+            "width": 634,
+            "height": 340,
+            "font_size": 211
+          },
+          "k2403xt1": {
+            "x": 1117,
+            "y": 709,
+            "width": 722,
+            "height": 130,
+            "font_size": 116
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  }
+}
