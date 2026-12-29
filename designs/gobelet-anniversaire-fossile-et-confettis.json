@@ -175,7 +175,7 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-fossile-et-confettis-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-fossile-et-confettis-50-60-deco.webp",
       "zones": {
         "k2272xt0": {
           "x": 1108,
@@ -186,9 +186,9 @@
         },
         "k2272xt1": {
           "x": 193,
-          "y": -202,
+          "y": -143,
           "width": 600,
-          "height": 1545,
+          "height": 1421,
           "font_size": 115
         },
         "k2272xpd": {
@@ -205,7 +205,42 @@
           "font_size": 115
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-fossile-et-confettis-50-60.webp",
+        "zones": {
+          "k2272xt0": {
+            "x": 1108,
+            "y": -34,
+            "width": 740,
+            "height": 144,
+            "font_size": 115
+          },
+          "k2272xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 115
+          },
+          "k2272xpd": {
+            "x": 216,
+            "y": 292,
+            "width": 555,
+            "height": 555
+          },
+          "k2272xt9": {
+            "x": 1108,
+            "y": 1030,
+            "width": 740,
+            "height": 144,
+            "font_size": 115
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

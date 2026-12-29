@@ -175,7 +175,7 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-cremaillere-boite-aux-lettres-fleurie-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-cremaillere-boite-aux-lettres-fleurie-50-60-deco.webp",
       "zones": {
         "k2357xt0": {
           "x": 1108,
@@ -186,9 +186,9 @@
         },
         "k2357xt1": {
           "x": 193,
-          "y": -202,
+          "y": -143,
           "width": 600,
-          "height": 1545,
+          "height": 1426,
           "font_size": 110
         },
         "k2357xpd": {
@@ -205,7 +205,42 @@
           "font_size": 110
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-cremaillere-boite-aux-lettres-fleurie-50-60.webp",
+        "zones": {
+          "k2357xt0": {
+            "x": 1108,
+            "y": -60,
+            "width": 740,
+            "height": 138,
+            "font_size": 110
+          },
+          "k2357xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 110
+          },
+          "k2357xpd": {
+            "x": 216,
+            "y": 292,
+            "width": 555,
+            "height": 555
+          },
+          "k2357xt9": {
+            "x": 1108,
+            "y": 1062,
+            "width": 740,
+            "height": 138,
+            "font_size": 110
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

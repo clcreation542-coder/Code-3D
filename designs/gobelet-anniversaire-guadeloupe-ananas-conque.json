@@ -154,20 +154,20 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-guadeloupe-ananas-conque-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-guadeloupe-ananas-conque-50-60-deco.webp",
       "zones": {
         "k2376xt0": {
           "x": 1138,
-          "y": -170,
+          "y": 22,
           "width": 680,
-          "height": 1112,
+          "height": 920,
           "font_size": 235
         },
         "k2376xt1": {
           "x": 193,
-          "y": -202,
+          "y": 22,
           "width": 600,
-          "height": 1162,
+          "height": 938,
           "font_size": 170
         },
         "k2376xpd": {
@@ -177,7 +177,35 @@
           "height": 597
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-guadeloupe-ananas-conque-50-60.webp",
+        "zones": {
+          "k2376xt0": {
+            "x": 1138,
+            "y": -170,
+            "width": 680,
+            "height": 1112,
+            "font_size": 235
+          },
+          "k2376xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1162,
+            "font_size": 170
+          },
+          "k2376xpd": {
+            "x": 216,
+            "y": 83,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }
