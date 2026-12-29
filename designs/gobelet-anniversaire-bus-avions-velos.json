@@ -1,0 +1,185 @@
+{
+  "id": "gobelet-anniversaire-personnalise-bus-avions-velos-my87lojeetae",
+  "name": "Gobelet Anniversaire Personnalisé – Bus, Avions & Vélos",
+  "shopify_handle": "gobelet-anniversaire-bus-avions-velos",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bus-avions-velos.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.12,
+      "font_size": 182,
+      "color": "#2c5a86",
+      "multiline": true,
+      "id": "k2462xt0",
+      "label": "Texte principal",
+      "order": 1,
+      "x": 1117,
+      "y": 384,
+      "width": 722,
+      "height": 204,
+      "shape": "rectangle",
+      "placeholder": "Léandre",
+      "font_family": "Pacifico",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 209,
+      "color": "#2c5a86",
+      "multiline": true,
+      "id": "k2462xt1",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1227,
+      "y": 535,
+      "width": 503,
+      "height": 234,
+      "shape": "rectangle",
+      "placeholder": "3 ans",
+      "font_family": "Pacifico",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bus-avions-velos-50-60-deco.webp",
+      "zones": {
+        "k2462xt0": {
+          "x": 1117,
+          "y": 385,
+          "width": 722,
+          "height": 204,
+          "font_size": 182
+        },
+        "k2462xt1": {
+          "x": 1227,
+          "y": 535,
+          "width": 503,
+          "height": 234,
+          "font_size": 209
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bus-avions-velos-50-60.webp",
+        "zones": {
+          "k2462xt0": {
+            "x": 1117,
+            "y": 385,
+            "width": 722,
+            "height": 204,
+            "font_size": 182
+          },
+          "k2462xt1": {
+            "x": 1227,
+            "y": 535,
+            "width": 503,
+            "height": 234,
+            "font_size": 209
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  }
+}

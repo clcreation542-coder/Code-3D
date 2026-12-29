@@ -1,0 +1,185 @@
+{
+  "id": "gobelet-anniversaire-personnalise-volants-bougies-engrenages-my87lojcj7c2",
+  "name": "Gobelet Anniversaire Personnalisé – Volants, Bougies & Engrenages",
+  "shopify_handle": "gobelet-anniversaire-volants-bougies-engrenages",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-volants-bougies-engrenages.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.12,
+      "font_size": 180,
+      "color": "#333338",
+      "multiline": true,
+      "id": "k2428xt0",
+      "label": "Texte principal",
+      "order": 1,
+      "x": 1117,
+      "y": 381,
+      "width": 723,
+      "height": 202,
+      "shape": "rectangle",
+      "placeholder": "Garage",
+      "font_family": "Montserrat",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 126,
+      "color": "#333338",
+      "multiline": true,
+      "id": "k2428xt1",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1145,
+      "y": 604,
+      "width": 667,
+      "height": 141,
+      "shape": "rectangle",
+      "placeholder": "de Cédric",
+      "font_family": "Montserrat",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-volants-bougies-engrenages-50-60-deco.webp",
+      "zones": {
+        "k2428xt0": {
+          "x": 1117,
+          "y": 381,
+          "width": 723,
+          "height": 202,
+          "font_size": 180
+        },
+        "k2428xt1": {
+          "x": 1145,
+          "y": 604,
+          "width": 667,
+          "height": 141,
+          "font_size": 126
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-volants-bougies-engrenages-50-60.webp",
+        "zones": {
+          "k2428xt0": {
+            "x": 1117,
+            "y": 381,
+            "width": 723,
+            "height": 202,
+            "font_size": 180
+          },
+          "k2428xt1": {
+            "x": 1145,
+            "y": 604,
+            "width": 667,
+            "height": 141,
+            "font_size": 126
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  }
+}

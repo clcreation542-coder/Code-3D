@@ -1,0 +1,212 @@
+{
+  "id": "gobelet-anniversaire-personnalise-camion-de-pompiers-a-echelle-my87lojea9d7",
+  "name": "Gobelet Anniversaire Personnalisé – Camion de Pompiers à Échelle",
+  "shopify_handle": "gobelet-anniversaire-camion-de-pompiers-a-echelle",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-camion-de-pompiers-a-echelle.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.12,
+      "font_size": 132,
+      "color": "#a8281e",
+      "multiline": true,
+      "id": "k2454xt0",
+      "label": "Texte au-dessus",
+      "order": 1,
+      "x": 1108,
+      "y": 74,
+      "width": 740,
+      "height": 165,
+      "shape": "rectangle",
+      "placeholder": "Aaron",
+      "font_family": "Pacifico",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 112,
+      "color": "#a8281e",
+      "multiline": true,
+      "id": "k2454xt1",
+      "label": "Texte en dessous",
+      "order": 2,
+      "x": 1108,
+      "y": 926,
+      "width": 740,
+      "height": 140,
+      "shape": "rectangle",
+      "placeholder": "5 ans",
+      "font_family": "Pacifico",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 132,
+      "color": "#a8281e",
+      "multiline": true,
+      "id": "k2454xt2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 192,
+      "y": 35,
+      "width": 600,
+      "height": 1070,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Pacifico",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "k2454xpd",
+      "label": "Photo au dos",
+      "order": 1,
+      "x": 192,
+      "y": 270,
+      "width": 600,
+      "height": 600,
+      "shape": "oval",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-camion-de-pompiers-a-echelle-50-60-deco.webp",
+      "zones": {
+        "k2454xt0": {
+          "x": 1108,
+          "y": -75,
+          "width": 740,
+          "height": 206,
+          "font_size": 165
+        },
+        "k2454xt1": {
+          "x": 1108,
+          "y": 1040,
+          "width": 740,
+          "height": 175,
+          "font_size": 140
+        },
+        "k2454xt2": {
+          "x": 193,
+          "y": -202,
+          "width": 600,
+          "height": 1545,
+          "font_size": 150
+        },
+        "k2454xpd": {
+          "x": 216,
+          "y": 292,
+          "width": 555,
+          "height": 555
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true
+    }
+  }
+}

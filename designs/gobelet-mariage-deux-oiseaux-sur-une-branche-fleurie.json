@@ -1,0 +1,246 @@
+{
+  "id": "gobelet-mariage-personnalise-deux-oiseaux-sur-une-branche-fleurie-my87lojegis7",
+  "name": "Gobelet Mariage Personnalisé – Deux Oiseaux sur une Branche Fleurie",
+  "shopify_handle": "gobelet-mariage-deux-oiseaux-sur-une-branche-fleurie",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-deux-oiseaux-sur-une-branche-fleurie.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.205,
+      "font_size": 170,
+      "color": "#6a5048",
+      "multiline": true,
+      "id": "k2457xt0",
+      "label": "Texte principal",
+      "order": 1,
+      "x": 1202,
+      "y": 322,
+      "width": 551,
+      "height": 615,
+      "shape": "rectangle",
+      "placeholder": "Lauriane\n&\nThéo",
+      "font_family": "Great Vibes",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 118,
+      "color": "#6a5048",
+      "multiline": true,
+      "id": "k2457xt1",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1224,
+      "y": 907,
+      "width": 508,
+      "height": 132,
+      "shape": "rectangle",
+      "placeholder": "12 juin 2027",
+      "font_family": "Great Vibes",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 118,
+      "color": "#6a5048",
+      "multiline": true,
+      "id": "k2457xt2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 192,
+      "y": 279,
+      "width": 600,
+      "height": 821,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Great Vibes",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "k2457xpd",
+      "label": "Photo au dos",
+      "order": 1,
+      "x": 192,
+      "y": 390,
+      "width": 600,
+      "height": 600,
+      "shape": "rounded",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-deux-oiseaux-sur-une-branche-fleurie-50-60-deco.webp",
+      "zones": {
+        "k2457xt0": {
+          "x": 1121,
+          "y": 204,
+          "width": 714,
+          "height": 799,
+          "font_size": 221
+        },
+        "k2457xt1": {
+          "x": 1150,
+          "y": 965,
+          "width": 657,
+          "height": 171,
+          "font_size": 153
+        },
+        "k2457xt2": {
+          "x": 193,
+          "y": 44,
+          "width": 600,
+          "height": 1079,
+          "font_size": 115
+        },
+        "k2457xpd": {
+          "x": 216,
+          "y": 388,
+          "width": 555,
+          "height": 555
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-deux-oiseaux-sur-une-branche-fleurie-50-60.webp",
+        "zones": {
+          "k2457xt0": {
+            "x": 1121,
+            "y": 204,
+            "width": 714,
+            "height": 799,
+            "font_size": 221
+          },
+          "k2457xt1": {
+            "x": 1150,
+            "y": 965,
+            "width": 657,
+            "height": 171,
+            "font_size": 153
+          },
+          "k2457xt2": {
+            "x": 193,
+            "y": 44,
+            "width": 600,
+            "height": 1242,
+            "font_size": 115
+          },
+          "k2457xpd": {
+            "x": 216,
+            "y": 388,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  }
+}

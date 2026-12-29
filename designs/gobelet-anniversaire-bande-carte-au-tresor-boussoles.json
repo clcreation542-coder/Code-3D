@@ -1,0 +1,220 @@
+{
+  "id": "gobelet-anniversaire-personnalise-bande-carte-au-tresor-boussoles-my87lojdxild",
+  "name": "Gobelet Anniversaire Personnalisé – Bande Carte au Trésor & Boussoles",
+  "shopify_handle": "gobelet-anniversaire-bande-carte-au-tresor-boussoles",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bande-carte-au-tresor-boussoles.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.12,
+      "font_size": 85,
+      "color": "#7a3a1c",
+      "multiline": true,
+      "id": "k2450xt0",
+      "label": "Texte principal",
+      "order": 1,
+      "x": 1203,
+      "y": 465,
+      "width": 550,
+      "height": 95,
+      "shape": "rectangle",
+      "placeholder": "Capitaine Joris",
+      "font_family": "Satisfy",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 98,
+      "color": "#7a3a1c",
+      "multiline": true,
+      "id": "k2450xt1",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1365,
+      "y": 588,
+      "width": 227,
+      "height": 110,
+      "shape": "rectangle",
+      "placeholder": "6 ans",
+      "font_family": "Satisfy",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 103,
+      "color": "#7a3a1c",
+      "multiline": true,
+      "id": "k2450xt2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 192,
+      "y": 461,
+      "width": 600,
+      "height": 213,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Satisfy",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bande-carte-au-tresor-boussoles-50-60-deco.webp",
+      "zones": {
+        "k2450xt0": {
+          "x": 1203,
+          "y": 465,
+          "width": 550,
+          "height": 95,
+          "font_size": 85
+        },
+        "k2450xt1": {
+          "x": 1365,
+          "y": 588,
+          "width": 227,
+          "height": 110,
+          "font_size": 98
+        },
+        "k2450xt2": {
+          "x": 193,
+          "y": 463,
+          "width": 600,
+          "height": 213,
+          "font_size": 103
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bande-carte-au-tresor-boussoles-50-60.webp",
+        "zones": {
+          "k2450xt0": {
+            "x": 1203,
+            "y": 465,
+            "width": 550,
+            "height": 95,
+            "font_size": 85
+          },
+          "k2450xt1": {
+            "x": 1365,
+            "y": 588,
+            "width": 227,
+            "height": 110,
+            "font_size": 98
+          },
+          "k2450xt2": {
+            "x": 193,
+            "y": 463,
+            "width": 600,
+            "height": 213,
+            "font_size": 103
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  }
+}

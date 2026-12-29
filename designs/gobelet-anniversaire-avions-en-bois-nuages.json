@@ -1,0 +1,246 @@
+{
+  "id": "gobelet-anniversaire-personnalise-avions-en-bois-nuages-my87lojcigbc",
+  "name": "Gobelet Anniversaire Personnalisé – Avions en Bois & Nuages",
+  "shopify_handle": "gobelet-anniversaire-avions-en-bois-nuages",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-avions-en-bois-nuages.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.12,
+      "font_size": 196,
+      "color": "#29527a",
+      "multiline": true,
+      "id": "k2434xt0",
+      "label": "Texte principal",
+      "order": 1,
+      "x": 1122,
+      "y": 325,
+      "width": 713,
+      "height": 220,
+      "shape": "rectangle",
+      "placeholder": "Gaspard",
+      "font_family": "Satisfy",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 0.68,
+      "font_size": 255,
+      "color": "#29527a",
+      "multiline": true,
+      "id": "k2434xt1",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1295,
+      "y": 664,
+      "width": 366,
+      "height": 347,
+      "shape": "rectangle",
+      "placeholder": "5\nans",
+      "font_family": "Satisfy",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 150,
+      "color": "#29527a",
+      "multiline": true,
+      "id": "k2434xt2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 192,
+      "y": 253,
+      "width": 600,
+      "height": 847,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Satisfy",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "k2434xpd",
+      "label": "Photo au dos",
+      "order": 1,
+      "x": 192,
+      "y": 354,
+      "width": 600,
+      "height": 645,
+      "shape": "arch",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-avions-en-bois-nuages-50-60-deco.webp",
+      "zones": {
+        "k2434xt0": {
+          "x": 1122,
+          "y": 316,
+          "width": 713,
+          "height": 220,
+          "font_size": 196
+        },
+        "k2434xt1": {
+          "x": 1295,
+          "y": 656,
+          "width": 366,
+          "height": 347,
+          "font_size": 255
+        },
+        "k2434xt2": {
+          "x": 193,
+          "y": 18,
+          "width": 600,
+          "height": 1113,
+          "font_size": 150
+        },
+        "k2434xpd": {
+          "x": 216,
+          "y": 354,
+          "width": 555,
+          "height": 597
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-avions-en-bois-nuages-50-60.webp",
+        "zones": {
+          "k2434xt0": {
+            "x": 1122,
+            "y": 316,
+            "width": 713,
+            "height": 220,
+            "font_size": 196
+          },
+          "k2434xt1": {
+            "x": 1295,
+            "y": 656,
+            "width": 366,
+            "height": 347,
+            "font_size": 255
+          },
+          "k2434xt2": {
+            "x": 193,
+            "y": 18,
+            "width": 600,
+            "height": 1268,
+            "font_size": 150
+          },
+          "k2434xpd": {
+            "x": 216,
+            "y": 354,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  }
+}
