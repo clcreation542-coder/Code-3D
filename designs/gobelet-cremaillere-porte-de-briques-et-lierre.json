@@ -1,0 +1,237 @@
+{
+  "id": "gobelet-cremaillere-personnalise-porte-de-briques-et-lierre-my7s08r7kch5",
+  "name": "Gobelet Crémaillère Personnalisé – Porte de Briques & Lierre",
+  "shopify_handle": "gobelet-cremaillere-porte-de-briques-et-lierre",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-cremaillere-porte-de-briques-et-lierre.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.05,
+      "font_size": 79,
+      "color": "#8a4526",
+      "multiline": false,
+      "id": "k2354xt0",
+      "label": "Texte au-dessus de la photo",
+      "order": 1,
+      "x": 1158,
+      "y": 63,
+      "width": 640,
+      "height": 150,
+      "shape": "rectangle",
+      "placeholder": "Enfin chez nous !",
+      "font_family": "Playfair Display",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.05,
+      "font_size": 79,
+      "color": "#8a4526",
+      "multiline": false,
+      "id": "k2354xt1",
+      "label": "Texte sous la photo",
+      "order": 2,
+      "x": 1158,
+      "y": 927,
+      "width": 640,
+      "height": 150,
+      "shape": "rectangle",
+      "placeholder": "Sarah & Florent",
+      "font_family": "Playfair Display",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.05,
+      "font_size": 103,
+      "color": "#8a4526",
+      "multiline": true,
+      "id": "k2354xt2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 192,
+      "y": 35,
+      "width": 600,
+      "height": 1070,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Playfair Display",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "k2354xp0",
+      "label": "Photo dans le cadre",
+      "order": 1,
+      "x": 1313.1,
+      "y": 325.1,
+      "width": 329.9,
+      "height": 510.3,
+      "shape": "rectangle",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false,
+      "photo": "/img/1798492514030-11a831d45a8bb5ba26ac1b4e.webp",
+      "photo_fit": {
+        "scale": 1,
+        "offx": 0,
+        "offy": 0
+      }
+    },
+    {
+      "id": "k2354xpd",
+      "label": "Photo au dos",
+      "order": 2,
+      "x": 327,
+      "y": 315,
+      "width": 330,
+      "height": 510,
+      "shape": "rectangle",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-cremaillere-porte-de-briques-et-lierre-50-60.webp",
+      "zones": {
+        "k2354xt0": {
+          "x": 1133,
+          "y": 6,
+          "width": 690,
+          "height": 192,
+          "font_size": 83
+        },
+        "k2354xt1": {
+          "x": 1133,
+          "y": 943,
+          "width": 690,
+          "height": 192,
+          "font_size": 83
+        },
+        "k2354xt2": {
+          "x": 193,
+          "y": -202,
+          "width": 600,
+          "height": 1545,
+          "font_size": 108
+        },
+        "k2354xp0": {
+          "x": 1301.5,
+          "y": 307.9,
+          "width": 352.9,
+          "height": 546
+        },
+        "k2354xpd": {
+          "x": 317,
+          "y": 297,
+          "width": 353,
+          "height": 546
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true
+    }
+  }
+}
