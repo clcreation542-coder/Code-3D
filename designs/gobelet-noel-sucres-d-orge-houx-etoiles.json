@@ -1,0 +1,185 @@
+{
+  "id": "gobelet-noel-personnalise-sucres-d-orge-houx-etoiles-my87lojk89s9",
+  "name": "Gobelet Noël Personnalisé – Sucres d'Orge, Houx & Étoiles",
+  "shopify_handle": "gobelet-noel-sucres-d-orge-houx-etoiles",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-noel-sucres-d-orge-houx-etoiles.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.12,
+      "font_size": 133,
+      "color": "#9c1c1c",
+      "multiline": true,
+      "id": "k2541xt0",
+      "label": "Texte principal",
+      "order": 1,
+      "x": 1119,
+      "y": 344,
+      "width": 718,
+      "height": 149,
+      "shape": "rectangle",
+      "placeholder": "Joyeux Noël",
+      "font_family": "Great Vibes",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.1,
+      "font_size": 140,
+      "color": "#9c1c1c",
+      "multiline": true,
+      "id": "k2541xt1",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1257,
+      "y": 532,
+      "width": 441,
+      "height": 308,
+      "shape": "rectangle",
+      "placeholder": "Famille\nRoux",
+      "font_family": "Great Vibes",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-noel-sucres-d-orge-houx-etoiles-50-60-deco.webp",
+      "zones": {
+        "k2541xt0": {
+          "x": 1119,
+          "y": 344,
+          "width": 718,
+          "height": 149,
+          "font_size": 133
+        },
+        "k2541xt1": {
+          "x": 1257,
+          "y": 532,
+          "width": 441,
+          "height": 308,
+          "font_size": 140
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-noel-sucres-d-orge-houx-etoiles-50-60.webp",
+        "zones": {
+          "k2541xt0": {
+            "x": 1119,
+            "y": 344,
+            "width": 718,
+            "height": 149,
+            "font_size": 133
+          },
+          "k2541xt1": {
+            "x": 1257,
+            "y": 532,
+            "width": 441,
+            "height": 308,
+            "font_size": 140
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  }
+}
