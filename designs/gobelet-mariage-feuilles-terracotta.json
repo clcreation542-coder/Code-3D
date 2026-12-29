@@ -94,18 +94,39 @@
   "text_zones": [
     {
       "lineHeight": 1.12,
-      "font_size": 157,
+      "font_size": 140,
       "color": "#9c4526",
       "multiline": true,
       "id": "my6f3hcifqbp",
-      "label": "Texte devant",
+      "label": "Texte principal",
       "order": 1,
-      "x": 1127,
-      "y": 297,
-      "width": 700,
-      "height": 546,
+      "x": 1147,
+      "y": 295,
+      "width": 660,
+      "height": 427,
       "shape": "rectangle",
-      "placeholder": "Noémie\n& Sacha\n6.05.28",
+      "placeholder": "Noémie\n&\nSacha",
+      "font_family": "Allura",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 112,
+      "color": "#9c4526",
+      "multiline": true,
+      "id": "my6f3hcifqbpd",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1147,
+      "y": 760,
+      "width": 660,
+      "height": 81,
+      "shape": "rectangle",
+      "placeholder": "6 mai 2028",
       "font_family": "Allura",
       "align": "center",
       "rotation": 0,
@@ -120,7 +141,7 @@
       "multiline": true,
       "id": "my6f3hci6vs9",
       "label": "Texte au dos",
-      "order": 2,
+      "order": 3,
       "x": 192,
       "y": 284,
       "width": 600,
@@ -139,7 +160,7 @@
     {
       "id": "pz242dos",
       "label": "Photo au dos",
-      "order": 3,
+      "order": 4,
       "x": 192,
       "y": 289,
       "width": 600,
@@ -156,11 +177,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-feuilles-terracotta-50-60.webp",
       "zones": {
         "my6f3hcifqbp": {
-          "x": 1088,
-          "y": 138,
-          "width": 780,
-          "height": 864,
-          "font_size": 179
+          "x": 1148,
+          "y": 220,
+          "width": 660,
+          "height": 548,
+          "font_size": 182
         },
         "pz242dos": {
           "x": 216,
@@ -174,17 +195,24 @@
           "width": 600,
           "height": 849,
           "font_size": 170
+        },
+        "my6f3hcifqbpd": {
+          "x": 1148,
+          "y": 824,
+          "width": 660,
+          "height": 91,
+          "font_size": 129
         }
       },
       "epure": {
         "plein": true,
         "zones": {
           "my6f3hcifqbp": {
-            "x": 1088,
-            "y": 138,
-            "width": 780,
-            "height": 864,
-            "font_size": 179
+            "x": 1148,
+            "y": 220,
+            "width": 660,
+            "height": 548,
+            "font_size": 182
           },
           "pz242dos": {
             "x": 216,
@@ -198,6 +226,13 @@
             "width": 600,
             "height": 849,
             "font_size": 170
+          },
+          "my6f3hcifqbpd": {
+            "x": 1148,
+            "y": 824,
+            "width": 660,
+            "height": 91,
+            "font_size": 129
           }
         },
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-feuilles-terracotta-50-60-epure.webp"

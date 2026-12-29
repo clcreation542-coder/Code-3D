@@ -94,18 +94,39 @@
   "text_zones": [
     {
       "lineHeight": 1.12,
-      "font_size": 170,
+      "font_size": 152,
       "color": "#b0555a",
       "multiline": true,
       "id": "k2144xt0",
-      "label": "Texte devant",
+      "label": "Texte principal",
       "order": 1,
-      "x": 1127,
-      "y": 70,
-      "width": 700,
-      "height": 715,
+      "x": 1147,
+      "y": 92,
+      "width": 660,
+      "height": 515,
       "shape": "rectangle",
-      "placeholder": "Émeline\n& Geoffrey\n19.06.27",
+      "placeholder": "Émeline\n&\nGeoffrey",
+      "font_family": "Alex Brush",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 110,
+      "color": "#b0555a",
+      "multiline": true,
+      "id": "k2144xt0d",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1147,
+      "y": 650,
+      "width": 660,
+      "height": 110,
+      "shape": "rectangle",
+      "placeholder": "19 juin 2027",
       "font_family": "Alex Brush",
       "align": "center",
       "rotation": 0,
@@ -120,7 +141,7 @@
       "multiline": true,
       "id": "k2144xt1",
       "label": "Texte au dos",
-      "order": 2,
+      "order": 3,
       "x": 192,
       "y": 35,
       "width": 600,
@@ -139,7 +160,7 @@
     {
       "id": "k2144xpd",
       "label": "Photo au dos",
-      "order": 1,
+      "order": 4,
       "x": 192,
       "y": 93,
       "width": 600,
@@ -157,11 +178,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-colombes-et-ruban-coeur-50-60.webp",
       "zones": {
         "k2144xt0": {
-          "x": 1138,
-          "y": 25,
-          "width": 680,
-          "height": 990,
-          "font_size": 165
+          "x": 1148,
+          "y": 126,
+          "width": 660,
+          "height": 611,
+          "font_size": 182
         },
         "k2144xt1": {
           "x": 193,
@@ -175,6 +196,13 @@
           "y": 232,
           "width": 555,
           "height": 597
+        },
+        "k2144xt0d": {
+          "x": 1148,
+          "y": 793,
+          "width": 660,
+          "height": 117,
+          "font_size": 118
         }
       },
       "rotation_y": 6.14,
@@ -182,11 +210,11 @@
         "plein": true,
         "zones": {
           "k2144xt0": {
-            "x": 1138,
-            "y": 25,
-            "width": 680,
-            "height": 990,
-            "font_size": 165
+            "x": 1148,
+            "y": 126,
+            "width": 660,
+            "height": 611,
+            "font_size": 182
           },
           "k2144xt1": {
             "x": 193,
@@ -200,6 +228,13 @@
             "y": 232,
             "width": 555,
             "height": 597
+          },
+          "k2144xt0d": {
+            "x": 1148,
+            "y": 793,
+            "width": 660,
+            "height": 117,
+            "font_size": 118
           }
         },
         "rotation_y": 6.14,

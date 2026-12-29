@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 157,
+      "lineHeight": 1.05,
+      "font_size": 133,
       "color": "#23539a",
       "multiline": true,
       "id": "tzmy6o40rqmv41",
-      "label": "Texte devant",
+      "label": "Texte principal",
       "order": 1,
-      "x": 1127,
-      "y": 288,
-      "width": 700,
-      "height": 560,
+      "x": 1147,
+      "y": 285,
+      "width": 660,
+      "height": 407,
       "shape": "rectangle",
-      "placeholder": "Amandine\n& Noa\n3.07.27",
+      "placeholder": "Amandine\n&\nNoa",
+      "font_family": "Parisienne",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 90,
+      "color": "#23539a",
+      "multiline": true,
+      "id": "tzmy6o40rqmv41d",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1147,
+      "y": 727,
+      "width": 660,
+      "height": 120,
+      "shape": "rectangle",
+      "placeholder": "3 juillet 2027",
       "font_family": "Parisienne",
       "align": "center",
       "rotation": 0,
@@ -120,7 +141,7 @@
       "multiline": true,
       "id": "txdosmy7dr4pndyjr4e",
       "label": "Texte au dos",
-      "order": 8,
+      "order": 3,
       "x": 192,
       "y": 313,
       "width": 600,
@@ -139,7 +160,7 @@
     {
       "id": "pz247dos",
       "label": "Photo au dos",
-      "order": 3,
+      "order": 4,
       "x": 192,
       "y": 338,
       "width": 600,
@@ -156,11 +177,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-hibiscus-bleus-50-60-deco.webp",
       "zones": {
         "tzmy6o40rqmv41": {
-          "x": 1088,
-          "y": 202,
-          "width": 780,
-          "height": 738,
-          "font_size": 169,
+          "x": 1148,
+          "y": 274,
+          "width": 660,
+          "height": 427,
+          "font_size": 140,
           "lineHeight": 1.43
         },
         "pz247dos": {
@@ -175,6 +196,13 @@
           "width": 600,
           "height": 738,
           "font_size": 170
+        },
+        "tzmy6o40rqmv41d": {
+          "x": 1148,
+          "y": 739,
+          "width": 660,
+          "height": 125,
+          "font_size": 95
         }
       },
       "rotation_y": 6.14,
@@ -184,11 +212,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-hibiscus-bleus-50-60.webp",
         "zones": {
           "tzmy6o40rqmv41": {
-            "x": 1088,
-            "y": 113,
-            "width": 780,
-            "height": 917,
-            "font_size": 169,
+            "x": 1148,
+            "y": 274,
+            "width": 660,
+            "height": 427,
+            "font_size": 140,
             "lineHeight": 1.43
           },
           "pz247dos": {
@@ -203,6 +231,13 @@
             "width": 600,
             "height": 847,
             "font_size": 170
+          },
+          "tzmy6o40rqmv41d": {
+            "x": 1148,
+            "y": 740,
+            "width": 660,
+            "height": 125,
+            "font_size": 95
           }
         },
         "rotation_y": 6.14

@@ -93,19 +93,19 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.1,
-      "font_size": 150,
+      "lineHeight": 1.12,
+      "font_size": 109,
       "color": "#a5482a",
       "multiline": true,
       "id": "tzmy6o9pa8iukq",
       "label": "Prénoms",
       "order": 1,
-      "x": 1280,
-      "y": 256,
-      "width": 640,
-      "height": 362,
+      "x": 1290,
+      "y": 260,
+      "width": 620,
+      "height": 355,
       "shape": "rectangle",
-      "placeholder": "Judith\n& Lucien",
+      "placeholder": "Judith\n&\nLucien",
       "font_family": "Alex Brush",
       "align": "center",
       "rotation": 0,
@@ -114,19 +114,19 @@
       "stroke_print": 2.5
     },
     {
-      "lineHeight": 1.2,
-      "font_size": 108,
+      "lineHeight": 1.12,
+      "font_size": 109,
       "color": "#a5482a",
       "multiline": true,
       "id": "tzmy6o9pa8zu44",
       "label": "Date",
       "order": 2,
-      "x": 1280,
-      "y": 715,
-      "width": 640,
-      "height": 160,
+      "x": 1300,
+      "y": 805,
+      "width": 600,
+      "height": 113,
       "shape": "rectangle",
-      "placeholder": "9 octobre 2027",
+      "placeholder": "5 juin 2027",
       "font_family": "Alex Brush",
       "align": "center",
       "rotation": 0,
@@ -143,18 +143,18 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-dahlias-terracotta-et-pampa-50-60.webp",
       "zones": {
         "tzmy6o9pa8iukq": {
-          "x": 1327,
-          "y": 153,
-          "width": 622,
-          "height": 440,
-          "font_size": 168
+          "x": 1328,
+          "y": 80,
+          "width": 620,
+          "height": 578,
+          "font_size": 182
         },
         "tzmy6o9pa8zu44": {
-          "x": 1327,
-          "y": 910,
-          "width": 622,
-          "height": 190,
-          "font_size": 108
+          "x": 1338,
+          "y": 953,
+          "width": 600,
+          "height": 113,
+          "font_size": 109
         }
       },
       "rotation_y": 5.699

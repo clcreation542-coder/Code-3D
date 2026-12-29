@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 146,
+      "lineHeight": 1.05,
+      "font_size": 122,
       "color": "#1f3a80",
       "multiline": true,
       "id": "k2160xt0",
-      "label": "Texte devant",
+      "label": "Texte principal",
       "order": 1,
-      "x": 1127,
-      "y": 70,
-      "width": 700,
-      "height": 722,
+      "x": 1147,
+      "y": 176,
+      "width": 660,
+      "height": 382,
       "shape": "rectangle",
-      "placeholder": "Bénédicte\n& Alexis\n2.10.27",
+      "placeholder": "Bénédicte\n&\nAlexis",
+      "font_family": "Playfair Display",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 82,
+      "color": "#1f3a80",
+      "multiline": true,
+      "id": "k2160xt0d",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1147,
+      "y": 590,
+      "width": 660,
+      "height": 92,
+      "shape": "rectangle",
+      "placeholder": "2 mai 2027",
       "font_family": "Playfair Display",
       "align": "center",
       "rotation": 0,
@@ -120,7 +141,7 @@
       "multiline": true,
       "id": "k2160xt1",
       "label": "Texte au dos",
-      "order": 2,
+      "order": 3,
       "x": 192,
       "y": 35,
       "width": 600,
@@ -139,7 +160,7 @@
     {
       "id": "k2160xpd",
       "label": "Photo au dos",
-      "order": 1,
+      "order": 4,
       "x": 192,
       "y": 109,
       "width": 600,
@@ -157,11 +178,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-pivoines-bleu-nuit-or-50-60.webp",
       "zones": {
         "k2160xt0": {
-          "x": 1138,
-          "y": 25,
-          "width": 680,
-          "height": 997,
-          "font_size": 142
+          "x": 1148,
+          "y": 249,
+          "width": 660,
+          "height": 412,
+          "font_size": 132
         },
         "k2160xt1": {
           "x": 193,
@@ -175,6 +196,13 @@
           "y": 248,
           "width": 555,
           "height": 597
+        },
+        "k2160xt0d": {
+          "x": 1148,
+          "y": 696,
+          "width": 660,
+          "height": 98,
+          "font_size": 89
         }
       },
       "rotation_y": 6.14,
@@ -182,11 +210,11 @@
         "plein": true,
         "zones": {
           "k2160xt0": {
-            "x": 1138,
-            "y": 25,
-            "width": 680,
-            "height": 997,
-            "font_size": 142
+            "x": 1148,
+            "y": 249,
+            "width": 660,
+            "height": 412,
+            "font_size": 132
           },
           "k2160xt1": {
             "x": 193,
@@ -200,6 +228,13 @@
             "y": 248,
             "width": 555,
             "height": 597
+          },
+          "k2160xt0d": {
+            "x": 1148,
+            "y": 696,
+            "width": 660,
+            "height": 98,
+            "font_size": 89
           }
         },
         "rotation_y": 6.14,

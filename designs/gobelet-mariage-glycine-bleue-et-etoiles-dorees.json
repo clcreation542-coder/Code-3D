@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 106,
+      "lineHeight": 1.05,
+      "font_size": 122,
       "color": "#27479c",
       "multiline": true,
       "id": "k2162xt0",
-      "label": "Texte devant",
+      "label": "Texte principal",
       "order": 1,
-      "x": 1127,
-      "y": 262,
-      "width": 700,
-      "height": 616,
+      "x": 1147,
+      "y": 315,
+      "width": 660,
+      "height": 378,
       "shape": "rectangle",
-      "placeholder": "Albertine\n& Guerric\n3 juillet 2027",
+      "placeholder": "Albertine\n&\nGuerric",
+      "font_family": "Playfair Display",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 82,
+      "color": "#27479c",
+      "multiline": true,
+      "id": "k2162xt0d",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1147,
+      "y": 724,
+      "width": 660,
+      "height": 97,
+      "shape": "rectangle",
+      "placeholder": "3 juillet 2027",
       "font_family": "Playfair Display",
       "align": "center",
       "rotation": 0,
@@ -120,7 +141,7 @@
       "multiline": true,
       "id": "k2162xt1",
       "label": "Texte au dos",
-      "order": 2,
+      "order": 3,
       "x": 192,
       "y": 235,
       "width": 600,
@@ -139,7 +160,7 @@
     {
       "id": "k2162xpd",
       "label": "Photo au dos",
-      "order": 1,
+      "order": 4,
       "x": 192,
       "y": 362,
       "width": 600,
@@ -157,11 +178,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-glycine-bleue-et-etoiles-dorees-50-60.webp",
       "zones": {
         "k2162xt0": {
-          "x": 1138,
-          "y": 36,
-          "width": 680,
-          "height": 1068,
-          "font_size": 103
+          "x": 1148,
+          "y": 295,
+          "width": 660,
+          "height": 407,
+          "font_size": 132
         },
         "k2162xt1": {
           "x": 193,
@@ -175,6 +196,13 @@
           "y": 242,
           "width": 555,
           "height": 597
+        },
+        "k2162xt0d": {
+          "x": 1148,
+          "y": 737,
+          "width": 660,
+          "height": 103,
+          "font_size": 89
         }
       },
       "rotation_y": 6.14,
@@ -182,11 +210,11 @@
         "plein": true,
         "zones": {
           "k2162xt0": {
-            "x": 1138,
-            "y": 22,
-            "width": 680,
-            "height": 1096,
-            "font_size": 103
+            "x": 1148,
+            "y": 295,
+            "width": 660,
+            "height": 407,
+            "font_size": 132
           },
           "k2162xt1": {
             "x": 193,
@@ -200,6 +228,13 @@
             "y": 242,
             "width": 555,
             "height": 597
+          },
+          "k2162xt0d": {
+            "x": 1148,
+            "y": 737,
+            "width": 660,
+            "height": 103,
+            "font_size": 89
           }
         },
         "rotation_y": 6.14,

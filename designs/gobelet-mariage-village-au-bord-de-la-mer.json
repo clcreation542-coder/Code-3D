@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 164,
+      "lineHeight": 1.05,
+      "font_size": 144,
       "color": "#1f5f9e",
       "multiline": true,
       "id": "k2138xt0",
-      "label": "Texte devant",
+      "label": "Texte principal",
       "order": 1,
-      "x": 1127,
-      "y": 222,
-      "width": 700,
-      "height": 589,
+      "x": 1147,
+      "y": 220,
+      "width": 660,
+      "height": 458,
       "shape": "rectangle",
-      "placeholder": "Janelle\n& Elian\n21.08.27",
+      "placeholder": "Janelle\n&\nElian",
+      "font_family": "Satisfy",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 97,
+      "color": "#1f5f9e",
+      "multiline": true,
+      "id": "k2138xt0d",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1147,
+      "y": 718,
+      "width": 660,
+      "height": 91,
+      "shape": "rectangle",
+      "placeholder": "21 août 2027",
       "font_family": "Satisfy",
       "align": "center",
       "rotation": 0,
@@ -120,7 +141,7 @@
       "multiline": true,
       "id": "k2138xt1",
       "label": "Texte au dos",
-      "order": 2,
+      "order": 3,
       "x": 192,
       "y": 219,
       "width": 600,
@@ -139,7 +160,7 @@
     {
       "id": "k2138xpd",
       "label": "Photo au dos",
-      "order": 1,
+      "order": 4,
       "x": 192,
       "y": 229,
       "width": 600,
@@ -157,11 +178,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-village-au-bord-de-la-mer-50-60-deco.webp",
       "zones": {
         "k2138xt0": {
-          "x": 1138,
-          "y": 76,
-          "width": 680,
-          "height": 881,
-          "font_size": 215
+          "x": 1148,
+          "y": 147,
+          "width": 660,
+          "height": 572,
+          "font_size": 182
         },
         "k2138xt1": {
           "x": 193,
@@ -175,6 +196,13 @@
           "y": 210,
           "width": 555,
           "height": 555
+        },
+        "k2138xt0d": {
+          "x": 1148,
+          "y": 776,
+          "width": 660,
+          "height": 106,
+          "font_size": 117
         }
       },
       "rotation_y": 6.14,
@@ -184,11 +212,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-village-au-bord-de-la-mer-50-60.webp",
         "zones": {
           "k2138xt0": {
-            "x": 1138,
-            "y": -13,
-            "width": 680,
-            "height": 1069,
-            "font_size": 215
+            "x": 1148,
+            "y": 152,
+            "width": 660,
+            "height": 572,
+            "font_size": 182
           },
           "k2138xt1": {
             "x": 193,
@@ -202,6 +230,13 @@
             "y": 210,
             "width": 555,
             "height": 555
+          },
+          "k2138xt0d": {
+            "x": 1148,
+            "y": 781,
+            "width": 660,
+            "height": 106,
+            "font_size": 117
           }
         },
         "rotation_y": 6.14

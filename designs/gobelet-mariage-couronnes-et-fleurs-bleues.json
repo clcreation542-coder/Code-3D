@@ -94,18 +94,39 @@
   "text_zones": [
     {
       "lineHeight": 1.12,
-      "font_size": 136,
+      "font_size": 117,
       "color": "#2f528c",
       "multiline": true,
       "id": "k2166xt0",
-      "label": "Texte devant",
+      "label": "Texte principal",
       "order": 1,
-      "x": 1127,
-      "y": 328,
-      "width": 700,
-      "height": 484,
+      "x": 1147,
+      "y": 324,
+      "width": 660,
+      "height": 388,
       "shape": "rectangle",
-      "placeholder": "Augusta\n& Tibald\n21.08.27",
+      "placeholder": "Augusta\n&\nTibald",
+      "font_family": "Great Vibes",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 93,
+      "color": "#2f528c",
+      "multiline": true,
+      "id": "k2166xt0d",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1147,
+      "y": 741,
+      "width": 660,
+      "height": 72,
+      "shape": "rectangle",
+      "placeholder": "21 août 2027",
       "font_family": "Great Vibes",
       "align": "center",
       "rotation": 0,
@@ -122,11 +143,18 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-couronnes-et-fleurs-bleues-50-60.webp",
       "zones": {
         "k2166xt0": {
-          "x": 1127,
-          "y": 270,
-          "width": 700,
-          "height": 600,
-          "font_size": 169
+          "x": 1147,
+          "y": 268,
+          "width": 660,
+          "height": 475,
+          "font_size": 145
+        },
+        "k2166xt0d": {
+          "x": 1147,
+          "y": 784,
+          "width": 660,
+          "height": 85,
+          "font_size": 116
         }
       },
       "rotation_y": 6.14,
@@ -134,11 +162,18 @@
         "plein": true,
         "zones": {
           "k2166xt0": {
-            "x": 1127,
-            "y": 270,
-            "width": 700,
-            "height": 600,
-            "font_size": 169
+            "x": 1147,
+            "y": 268,
+            "width": 660,
+            "height": 475,
+            "font_size": 145
+          },
+          "k2166xt0d": {
+            "x": 1147,
+            "y": 784,
+            "width": 660,
+            "height": 85,
+            "font_size": 116
           }
         },
         "rotation_y": 6.14,

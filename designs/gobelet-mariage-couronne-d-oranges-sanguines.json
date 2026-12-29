@@ -94,18 +94,39 @@
   "text_zones": [
     {
       "lineHeight": 1.12,
-      "font_size": 81,
+      "font_size": 102,
       "color": "#9c3c1c",
       "multiline": true,
       "id": "k2502xt0",
-      "label": "Texte devant",
+      "label": "Texte principal",
       "order": 1,
-      "x": 1282,
-      "y": 391,
-      "width": 385,
-      "height": 272,
+      "x": 1299,
+      "y": 402,
+      "width": 350,
+      "height": 317,
       "shape": "rectangle",
-      "placeholder": "Giulia\n& Pierre\n12 juin 2027",
+      "placeholder": "Giulia\n&\nPierre",
+      "font_family": "Allura",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 96,
+      "color": "#9c3c1c",
+      "multiline": true,
+      "id": "k2502xt0d",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1174,
+      "y": 958,
+      "width": 600,
+      "height": 109,
+      "shape": "rectangle",
+      "placeholder": "12 juin 2027",
       "font_family": "Allura",
       "align": "center",
       "rotation": 0,
@@ -120,7 +141,7 @@
       "multiline": true,
       "id": "k2502xt1",
       "label": "Texte au dos",
-      "order": 2,
+      "order": 3,
       "x": 192,
       "y": 35,
       "width": 600,
@@ -139,7 +160,7 @@
     {
       "id": "k2502xpd",
       "label": "Photo au dos",
-      "order": 1,
+      "order": 4,
       "x": 192,
       "y": 270,
       "width": 600,
@@ -157,11 +178,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-couronne-d-oranges-sanguines-50-60-deco.webp",
       "zones": {
         "k2502xt0": {
-          "x": 1254,
-          "y": 479,
-          "width": 442,
-          "height": 198,
-          "font_size": 93
+          "x": 1281,
+          "y": 380,
+          "width": 394,
+          "height": 368,
+          "font_size": 120
         },
         "k2502xt1": {
           "x": 193,
@@ -175,6 +196,13 @@
           "y": 292,
           "width": 555,
           "height": 555
+        },
+        "k2502xt0d": {
+          "x": 1178,
+          "y": 1025,
+          "width": 600,
+          "height": 120,
+          "font_size": 108
         }
       },
       "rotation_y": 6.14,

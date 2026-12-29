@@ -94,18 +94,39 @@
   "text_zones": [
     {
       "lineHeight": 1.12,
-      "font_size": 119,
+      "font_size": 123,
       "color": "#2f4f86",
       "multiline": true,
       "id": "my6f3hoda2fe",
-      "label": "Texte devant",
+      "label": "Texte principal",
       "order": 1,
-      "x": 1127,
-      "y": 313,
-      "width": 700,
-      "height": 514,
+      "x": 1147,
+      "y": 309,
+      "width": 660,
+      "height": 401,
       "shape": "rectangle",
-      "placeholder": "Ophélie\n& Gaspard\n20.05.28",
+      "placeholder": "Ophélie\n&\nGaspard",
+      "font_family": "Alex Brush",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 98,
+      "color": "#2f4f86",
+      "multiline": true,
+      "id": "my6f3hoda2fed",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1147,
+      "y": 742,
+      "width": 660,
+      "height": 84,
+      "shape": "rectangle",
+      "placeholder": "20 mai 2028",
       "font_family": "Alex Brush",
       "align": "center",
       "rotation": 0,
@@ -120,7 +141,7 @@
       "multiline": true,
       "id": "my6f3hodhz2q",
       "label": "Texte au dos",
-      "order": 2,
+      "order": 3,
       "x": 192,
       "y": 299,
       "width": 600,
@@ -139,7 +160,7 @@
     {
       "id": "pz249dos",
       "label": "Photo au dos",
-      "order": 3,
+      "order": 4,
       "x": 192,
       "y": 304,
       "width": 600,
@@ -156,11 +177,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlande-d-hortensias-bleus-50-60.webp",
       "zones": {
         "my6f3hoda2fe": {
-          "x": 1088,
-          "y": 168,
-          "width": 780,
-          "height": 804,
-          "font_size": 136
+          "x": 1148,
+          "y": 208,
+          "width": 660,
+          "height": 573,
+          "font_size": 179
         },
         "pz249dos": {
           "x": 216,
@@ -174,17 +195,24 @@
           "width": 600,
           "height": 789,
           "font_size": 170
+        },
+        "my6f3hoda2fed": {
+          "x": 1148,
+          "y": 836,
+          "width": 660,
+          "height": 92,
+          "font_size": 109
         }
       },
       "epure": {
         "plein": true,
         "zones": {
           "my6f3hoda2fe": {
-            "x": 1088,
-            "y": 168,
-            "width": 780,
-            "height": 804,
-            "font_size": 136
+            "x": 1148,
+            "y": 208,
+            "width": 660,
+            "height": 573,
+            "font_size": 179
           },
           "pz249dos": {
             "x": 216,
@@ -198,6 +226,13 @@
             "width": 600,
             "height": 789,
             "font_size": 170
+          },
+          "my6f3hoda2fed": {
+            "x": 1148,
+            "y": 836,
+            "width": 660,
+            "height": 92,
+            "font_size": 109
           }
         },
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlande-d-hortensias-bleus-50-60-epure.webp"

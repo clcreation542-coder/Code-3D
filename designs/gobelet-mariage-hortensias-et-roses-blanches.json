@@ -93,19 +93,19 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.1,
-      "font_size": 142,
+      "lineHeight": 1.12,
+      "font_size": 101,
       "color": "#3d5a86",
       "multiline": true,
       "id": "tzmy6o9prokf62",
       "label": "Prénoms",
       "order": 1,
-      "x": 1280,
-      "y": 256,
-      "width": 640,
-      "height": 362,
+      "x": 1290,
+      "y": 262,
+      "width": 620,
+      "height": 368,
       "shape": "rectangle",
-      "placeholder": "Orlane\n& Yoann",
+      "placeholder": "Orlane\n&\nYoann",
       "font_family": "Great Vibes",
       "align": "center",
       "rotation": 0,
@@ -114,17 +114,17 @@
       "stroke_print": 2.5
     },
     {
-      "lineHeight": 1.2,
-      "font_size": 112,
+      "lineHeight": 1.12,
+      "font_size": 118,
       "color": "#3d5a86",
       "multiline": true,
       "id": "tzmy6o9prooxt3",
       "label": "Date",
       "order": 2,
-      "x": 1280,
-      "y": 715,
-      "width": 640,
-      "height": 160,
+      "x": 1300,
+      "y": 790,
+      "width": 600,
+      "height": 128,
       "shape": "rectangle",
       "placeholder": "26 juin 2027",
       "font_family": "Great Vibes",
@@ -143,18 +143,18 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-hortensias-et-roses-blanches-50-60.webp",
       "zones": {
         "tzmy6o9prokf62": {
-          "x": 1347,
-          "y": 159,
-          "width": 602,
-          "height": 440,
-          "font_size": 166
+          "x": 1338,
+          "y": 53,
+          "width": 620,
+          "height": 642,
+          "font_size": 182
         },
         "tzmy6o9prooxt3": {
-          "x": 1347,
-          "y": 916,
-          "width": 602,
-          "height": 190,
-          "font_size": 129
+          "x": 1348,
+          "y": 939,
+          "width": 600,
+          "height": 144,
+          "font_size": 135
         }
       },
       "rotation_y": 5.667

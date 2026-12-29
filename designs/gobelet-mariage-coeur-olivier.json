@@ -98,7 +98,7 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.05,
+      "lineHeight": 1.12,
       "multiline": true,
       "align": "center",
       "rotation": 0,
@@ -108,15 +108,36 @@
       "shape": "rectangle",
       "color": "#5f6b2a",
       "font_family": "Alex Brush",
-      "font_size": 66,
+      "font_size": 72,
       "id": "my70dbi2sbhl",
-      "label": "Texte dans le cercle",
+      "label": "Texte principal",
       "order": 1,
-      "x": 1343,
-      "y": 391,
-      "width": 270,
-      "height": 222,
-      "placeholder": "Manon\n& Hugo\n12.06.27"
+      "x": 1213,
+      "y": 415,
+      "width": 530,
+      "height": 92,
+      "placeholder": "Manon & Hugo"
+    },
+    {
+      "lineHeight": 1.12,
+      "multiline": true,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#5f6b2a",
+      "font_family": "Alex Brush",
+      "font_size": 61,
+      "id": "my70dbi2sbhld",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1213,
+      "y": 523,
+      "width": 530,
+      "height": 68,
+      "placeholder": "12 juin 2027"
     },
     {
       "lineHeight": 1.05,
@@ -132,7 +153,7 @@
       "font_size": 170,
       "id": "my70dbi2j04k",
       "label": "Texte au dos",
-      "order": 2,
+      "order": 3,
       "x": 193,
       "y": 35,
       "width": 600,
@@ -144,7 +165,7 @@
     {
       "id": "my70dbi2zen1",
       "label": "Photo au dos",
-      "order": 1,
+      "order": 4,
       "x": 193,
       "y": 292,
       "width": 600,
@@ -162,11 +183,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-coeur-olivier-50-60.webp",
       "zones": {
         "my70dbi2sbhl": {
-          "x": 1260,
-          "y": 344,
-          "width": 420,
-          "height": 330,
-          "font_size": 79
+          "x": 1205,
+          "y": 423,
+          "width": 546,
+          "height": 95,
+          "font_size": 76
         },
         "my70dbi2zen1": {
           "x": 208,
@@ -180,6 +201,13 @@
           "width": 600,
           "height": 1545,
           "font_size": 170
+        },
+        "my70dbi2sbhld": {
+          "x": 1205,
+          "y": 536,
+          "width": 546,
+          "height": 71,
+          "font_size": 64
         }
       },
       "rotation_y": 6.14,

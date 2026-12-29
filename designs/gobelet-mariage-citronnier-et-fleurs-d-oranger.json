@@ -93,19 +93,19 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.1,
-      "font_size": 150,
+      "lineHeight": 1.12,
+      "font_size": 115,
       "color": "#5f7428",
       "multiline": true,
       "id": "tzmy6o9ooab3fh",
       "label": "Prénoms",
       "order": 1,
-      "x": 1280,
-      "y": 256,
-      "width": 640,
-      "height": 362,
+      "x": 1290,
+      "y": 261,
+      "width": 620,
+      "height": 380,
       "shape": "rectangle",
-      "placeholder": "Sofia\n& Ezio",
+      "placeholder": "Sofia\n&\nEzio",
       "font_family": "Great Vibes",
       "align": "center",
       "rotation": 0,
@@ -114,17 +114,17 @@
       "stroke_print": 2.5
     },
     {
-      "lineHeight": 1.2,
-      "font_size": 112,
+      "lineHeight": 1.12,
+      "font_size": 118,
       "color": "#5f7428",
       "multiline": true,
       "id": "tzmy6o9ooanld6",
       "label": "Date",
       "order": 2,
-      "x": 1280,
-      "y": 715,
-      "width": 640,
-      "height": 160,
+      "x": 1300,
+      "y": 770,
+      "width": 600,
+      "height": 126,
       "shape": "rectangle",
       "placeholder": "19 juin 2027",
       "font_family": "Great Vibes",
@@ -143,18 +143,18 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-citronnier-et-fleurs-d-oranger-50-60.webp",
       "zones": {
         "tzmy6o9ooab3fh": {
-          "x": 1319,
-          "y": 181,
-          "width": 630,
-          "height": 440,
-          "font_size": 186
+          "x": 1324,
+          "y": 102,
+          "width": 620,
+          "height": 587,
+          "font_size": 182
         },
         "tzmy6o9ooanld6": {
-          "x": 1319,
-          "y": 890,
-          "width": 630,
-          "height": 190,
-          "font_size": 129
+          "x": 1334,
+          "y": 911,
+          "width": 600,
+          "height": 146,
+          "font_size": 140
         }
       },
       "rotation_y": 5.712

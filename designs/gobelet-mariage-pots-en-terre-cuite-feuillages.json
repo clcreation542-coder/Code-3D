@@ -98,7 +98,7 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1,
+      "lineHeight": 1.12,
       "multiline": true,
       "align": "center",
       "rotation": 0,
@@ -109,17 +109,17 @@
       "id": "mw3r2cnqwmr4",
       "label": "Zone de texte 3",
       "order": 3,
-      "x": 1232,
-      "y": 114,
-      "width": 490,
-      "height": 465,
-      "font_size": 149,
+      "x": 1147,
+      "y": 101,
+      "width": 660,
+      "height": 462,
+      "font_size": 145,
       "color": "#2f4a3a",
       "font_family": "Pinyon Script",
       "placeholder": "Sarah\n&\nMaxime"
     },
     {
-      "lineHeight": 1,
+      "lineHeight": 1.12,
       "multiline": false,
       "align": "center",
       "rotation": 0,
@@ -130,14 +130,14 @@
       "id": "mw3r2cnq1y7y",
       "label": "Zone de texte 4",
       "order": 4,
-      "x": 1177,
-      "y": 592,
-      "width": 600,
-      "height": 95,
-      "font_size": 56,
+      "x": 1147,
+      "y": 604,
+      "width": 660,
+      "height": 132,
+      "font_size": 115,
       "color": "#6b7f5e",
-      "font_family": "Josefin Sans",
-      "placeholder": "28 . 08 . 2027"
+      "font_family": "Cormorant Garamond",
+      "placeholder": "28 août 2027"
     },
     {
       "lineHeight": 1.15,
@@ -182,18 +182,18 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-pots-en-terre-cuite-feuillages-50-60-deco.webp",
       "zones": {
         "mw3r2cnqwmr4": {
-          "x": 1138,
-          "y": 17,
-          "width": 680,
-          "height": 513,
-          "font_size": 188
+          "x": 1148,
+          "y": 65,
+          "width": 660,
+          "height": 568,
+          "font_size": 180
         },
         "mw3r2cnq1y7y": {
-          "x": 1128,
-          "y": 570,
-          "width": 700,
-          "height": 120,
-          "font_size": 76
+          "x": 1148,
+          "y": 689,
+          "width": 660,
+          "height": 142,
+          "font_size": 125
         },
         "mw3r2cnqeo0f": {
           "x": 193,
@@ -216,18 +216,18 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-pots-en-terre-cuite-feuillages-50-60.webp",
         "zones": {
           "mw3r2cnqwmr4": {
-            "x": 1138,
-            "y": -150,
-            "width": 680,
-            "height": 680,
-            "font_size": 188
+            "x": 1148,
+            "y": -35,
+            "width": 660,
+            "height": 568,
+            "font_size": 180
           },
           "mw3r2cnq1y7y": {
-            "x": 1128,
-            "y": 570,
-            "width": 700,
-            "height": 120,
-            "font_size": 76
+            "x": 1148,
+            "y": 589,
+            "width": 660,
+            "height": 142,
+            "font_size": 125
           },
           "mw3r2cnqeo0f": {
             "x": 193,

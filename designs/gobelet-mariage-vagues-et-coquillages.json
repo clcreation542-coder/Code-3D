@@ -94,18 +94,39 @@
   "text_zones": [
     {
       "lineHeight": 1.12,
-      "font_size": 171,
+      "font_size": 152,
       "color": "#1f4f8a",
       "multiline": true,
       "id": "tzmy6nqy06f6pb",
-      "label": "Texte devant",
+      "label": "Texte principal",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 780,
+      "x": 1147,
+      "y": 179,
+      "width": 660,
+      "height": 471,
       "shape": "rectangle",
-      "placeholder": "Océane\n& Maël\n31.07.27",
+      "placeholder": "Océane\n&\nMaël",
+      "font_family": "Alex Brush",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 93,
+      "color": "#1f4f8a",
+      "multiline": true,
+      "id": "tzmy6nqy06f6pbd",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1147,
+      "y": 694,
+      "width": 660,
+      "height": 95,
+      "shape": "rectangle",
+      "placeholder": "31 juillet 2027",
       "font_family": "Alex Brush",
       "align": "center",
       "rotation": 0,
@@ -120,7 +141,7 @@
       "multiline": true,
       "id": "tzmy6nqy062adm",
       "label": "Texte au dos",
-      "order": 2,
+      "order": 3,
       "x": 192,
       "y": 35,
       "width": 600,
@@ -139,7 +160,7 @@
     {
       "id": "pz251dos",
       "label": "Photo au dos",
-      "order": 3,
+      "order": 4,
       "x": 192,
       "y": 133,
       "width": 600,
@@ -156,11 +177,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-vagues-et-coquillages-50-60-deco.webp",
       "zones": {
         "tzmy6nqy06f6pb": {
-          "x": 1108,
-          "y": 5,
-          "width": 740,
-          "height": 1103,
-          "font_size": 214
+          "x": 1148,
+          "y": 199,
+          "width": 660,
+          "height": 560,
+          "font_size": 182
         },
         "pz251dos": {
           "x": 216,
@@ -174,6 +195,13 @@
           "width": 600,
           "height": 1109,
           "font_size": 170
+        },
+        "tzmy6nqy06f6pbd": {
+          "x": 1148,
+          "y": 815,
+          "width": 660,
+          "height": 95,
+          "font_size": 93
         }
       },
       "choix": true,
@@ -182,11 +210,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-vagues-et-coquillages-50-60.webp",
         "zones": {
           "tzmy6nqy06f6pb": {
-            "x": 1108,
-            "y": -180,
-            "width": 740,
-            "height": 1288,
-            "font_size": 214
+            "x": 1148,
+            "y": 106,
+            "width": 660,
+            "height": 560,
+            "font_size": 182
           },
           "pz251dos": {
             "x": 216,
@@ -200,6 +228,13 @@
             "width": 600,
             "height": 1316,
             "font_size": 170
+          },
+          "tzmy6nqy06f6pbd": {
+            "x": 1148,
+            "y": 722,
+            "width": 660,
+            "height": 95,
+            "font_size": 93
           }
         }
       }
