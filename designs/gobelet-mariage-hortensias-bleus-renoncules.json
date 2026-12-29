@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 143,
+      "lineHeight": 1.05,
+      "font_size": 152,
       "color": "#3f659f",
       "multiline": true,
       "id": "tzmy6nc6k4dfmc",
-      "label": "Texte devant",
+      "label": "Texte principal",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 762,
+      "x": 1141,
+      "y": 150,
+      "width": 672,
+      "height": 465,
       "shape": "rectangle",
-      "placeholder": "Lisa\n& Lancelot\n18.09.27",
+      "placeholder": "Lisa\n&\nLancelot",
+      "font_family": "Parisienne",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 98,
+      "color": "#3f659f",
+      "multiline": true,
+      "id": "tzmy6nc6k4dfmcd",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1147,
+      "y": 655,
+      "width": 660,
+      "height": 144,
+      "shape": "rectangle",
+      "placeholder": "18 juin 2027",
       "font_family": "Parisienne",
       "align": "center",
       "rotation": 0,
@@ -120,7 +141,7 @@
       "multiline": true,
       "id": "tzmy6nc6k4zhbz",
       "label": "Texte au dos",
-      "order": 2,
+      "order": 3,
       "x": 192,
       "y": 35,
       "width": 600,
@@ -139,7 +160,7 @@
     {
       "id": "pz202dos",
       "label": "Photo au dos",
-      "order": 3,
+      "order": 4,
       "x": 192,
       "y": 116,
       "width": 600,
@@ -156,11 +177,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-hortensias-bleus-renoncules-50-60.webp",
       "zones": {
         "tzmy6nc6k4dfmc": {
-          "x": 1088,
-          "y": 21,
-          "width": 780,
-          "height": 999,
-          "font_size": 163
+          "x": 1142,
+          "y": 154,
+          "width": 672,
+          "height": 531,
+          "font_size": 175
         },
         "pz202dos": {
           "x": 216,
@@ -174,6 +195,13 @@
           "width": 600,
           "height": 978,
           "font_size": 170
+        },
+        "tzmy6nc6k4dfmcd": {
+          "x": 1148,
+          "y": 734,
+          "width": 660,
+          "height": 149,
+          "font_size": 101
         }
       },
       "rotation_y": 6.14,
@@ -181,11 +209,11 @@
         "plein": true,
         "zones": {
           "tzmy6nc6k4dfmc": {
-            "x": 1088,
-            "y": 21,
-            "width": 780,
-            "height": 999,
-            "font_size": 163
+            "x": 1142,
+            "y": 154,
+            "width": 672,
+            "height": 531,
+            "font_size": 175
           },
           "pz202dos": {
             "x": 216,
@@ -199,6 +227,13 @@
             "width": 600,
             "height": 978,
             "font_size": 170
+          },
+          "tzmy6nc6k4dfmcd": {
+            "x": 1148,
+            "y": 734,
+            "width": 660,
+            "height": 149,
+            "font_size": 101
           }
         },
         "rotation_y": 6.14,

@@ -94,18 +94,39 @@
   "text_zones": [
     {
       "lineHeight": 1.12,
-      "font_size": 151,
+      "font_size": 122,
       "color": "#5d6b45",
       "multiline": true,
       "id": "my6f3ghq9zxm",
-      "label": "Texte devant",
+      "label": "Texte principal",
       "order": 1,
-      "x": 1127,
-      "y": 294,
-      "width": 700,
-      "height": 552,
+      "x": 1141,
+      "y": 293,
+      "width": 672,
+      "height": 411,
       "shape": "rectangle",
-      "placeholder": "Capucine\n& Tristan\n3.07.27",
+      "placeholder": "Capucine\n&\nTristan",
+      "font_family": "Great Vibes",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 97,
+      "color": "#5d6b45",
+      "multiline": true,
+      "id": "my6f3ghq9zxmd",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1147,
+      "y": 731,
+      "width": 660,
+      "height": 113,
+      "shape": "rectangle",
+      "placeholder": "3 juillet 2027",
       "font_family": "Great Vibes",
       "align": "center",
       "rotation": 0,
@@ -120,7 +141,7 @@
       "multiline": true,
       "id": "my6f3ghqpcta",
       "label": "Texte au dos",
-      "order": 2,
+      "order": 3,
       "x": 192,
       "y": 267,
       "width": 600,
@@ -139,7 +160,7 @@
     {
       "id": "pz203dos",
       "label": "Photo au dos",
-      "order": 3,
+      "order": 4,
       "x": 192,
       "y": 270,
       "width": 600,
@@ -156,11 +177,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlande-de-roses-50-60.webp",
       "zones": {
         "my6f3ghq9zxm": {
-          "x": 1088,
-          "y": 156,
-          "width": 780,
-          "height": 828,
-          "font_size": 172
+          "x": 1142,
+          "y": 165,
+          "width": 672,
+          "height": 600,
+          "font_size": 182
         },
         "pz203dos": {
           "x": 216,
@@ -174,17 +195,24 @@
           "width": 600,
           "height": 853,
           "font_size": 170
+        },
+        "my6f3ghq9zxmd": {
+          "x": 1148,
+          "y": 817,
+          "width": 660,
+          "height": 154,
+          "font_size": 141
         }
       },
       "epure": {
         "plein": true,
         "zones": {
           "my6f3ghq9zxm": {
-            "x": 1088,
-            "y": 156,
-            "width": 780,
-            "height": 828,
-            "font_size": 172
+            "x": 1142,
+            "y": 165,
+            "width": 672,
+            "height": 600,
+            "font_size": 182
           },
           "pz203dos": {
             "x": 216,
@@ -198,6 +226,13 @@
             "width": 600,
             "height": 853,
             "font_size": 170
+          },
+          "my6f3ghq9zxmd": {
+            "x": 1148,
+            "y": 817,
+            "width": 660,
+            "height": 154,
+            "font_size": 141
           }
         },
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlande-de-roses-50-60-epure.webp"

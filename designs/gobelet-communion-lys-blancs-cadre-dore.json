@@ -5,7 +5,7 @@
   "gobelet_color": "#f5f0eb",
   "gobelet_opacity": 1,
   "model_url": null,
-  "rotation_y": 6.14,
+  "rotation_y": 6.0575,
   "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-communion-lys-blancs-cadre-dore.webp",
   "design": null,
   "active": true,
@@ -100,7 +100,7 @@
       "id": "k2065xt0",
       "label": "Texte au-dessus de la photo",
       "order": 1,
-      "x": 1158,
+      "x": 1185,
       "y": 63,
       "width": 640,
       "height": 150,
@@ -121,7 +121,7 @@
       "id": "k2065xt1",
       "label": "Texte sous la photo",
       "order": 2,
-      "x": 1158,
+      "x": 1185,
       "y": 927,
       "width": 640,
       "height": 150,
@@ -169,7 +169,6 @@
       "rotation": 0,
       "locked": false,
       "photo_dessus": false,
-      "photo": "/img/1798492486639-aaedbed7738b26f54d01e443.webp",
       "photo_fit": {
         "scale": 1,
         "offx": 0,
@@ -197,14 +196,14 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-communion-lys-blancs-cadre-dore-50-60.webp",
       "zones": {
         "k2065xt0": {
-          "x": 1133,
+          "x": 1161,
           "y": 6,
           "width": 690,
           "height": 192,
           "font_size": 58
         },
         "k2065xt1": {
-          "x": 1133,
+          "x": 1161,
           "y": 943,
           "width": 690,
           "height": 192,
@@ -230,7 +229,7 @@
           "height": 630
         }
       },
-      "rotation_y": 6.14,
+      "rotation_y": 6.0518,
       "choix": true
     }
   }

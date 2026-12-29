@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 120,
+      "lineHeight": 1.05,
+      "font_size": 140,
       "color": "#a4543c",
       "multiline": true,
       "id": "my6f3h6jslex",
-      "label": "Texte devant",
+      "label": "Texte principal",
       "order": 1,
-      "x": 1127,
+      "x": 1141,
       "y": 269,
-      "width": 700,
-      "height": 602,
+      "width": 672,
+      "height": 454,
       "shape": "rectangle",
-      "placeholder": "Coline\n& Marin\n15.04.28",
+      "placeholder": "Coline\n&\nMarin",
+      "font_family": "Parisienne",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 90,
+      "color": "#a4543c",
+      "multiline": true,
+      "id": "my6f3h6jslexd",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1147,
+      "y": 757,
+      "width": 660,
+      "height": 110,
+      "shape": "rectangle",
+      "placeholder": "15 avril 2028",
       "font_family": "Parisienne",
       "align": "center",
       "rotation": 0,
@@ -120,7 +141,7 @@
       "multiline": true,
       "id": "my6f3h6j19zm",
       "label": "Texte au dos",
-      "order": 2,
+      "order": 3,
       "x": 192,
       "y": 276,
       "width": 600,
@@ -139,7 +160,7 @@
     {
       "id": "pz228dos",
       "label": "Photo au dos",
-      "order": 3,
+      "order": 4,
       "x": 192,
       "y": 307,
       "width": 600,
@@ -156,11 +177,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlande-de-cerisier-peche-50-60.webp",
       "zones": {
         "my6f3h6jslex": {
-          "x": 1088,
-          "y": 136,
-          "width": 780,
-          "height": 868,
-          "font_size": 137
+          "x": 1142,
+          "y": 196,
+          "width": 672,
+          "height": 582,
+          "font_size": 182
         },
         "pz228dos": {
           "x": 216,
@@ -174,17 +195,24 @@
           "width": 600,
           "height": 931,
           "font_size": 170
+        },
+        "my6f3h6jslexd": {
+          "x": 1148,
+          "y": 830,
+          "width": 660,
+          "height": 110,
+          "font_size": 90
         }
       },
       "epure": {
         "plein": true,
         "zones": {
           "my6f3h6jslex": {
-            "x": 1088,
-            "y": 136,
-            "width": 780,
-            "height": 868,
-            "font_size": 137
+            "x": 1142,
+            "y": 196,
+            "width": 672,
+            "height": 582,
+            "font_size": 182
           },
           "pz228dos": {
             "x": 216,
@@ -198,6 +226,13 @@
             "width": 600,
             "height": 931,
             "font_size": 170
+          },
+          "my6f3h6jslexd": {
+            "x": 1148,
+            "y": 830,
+            "width": 660,
+            "height": 110,
+            "font_size": 90
           }
         },
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlande-de-cerisier-peche-50-60-epure.webp"

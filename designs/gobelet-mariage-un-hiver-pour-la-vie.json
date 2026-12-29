@@ -98,7 +98,7 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1,
+      "lineHeight": 1.12,
       "multiline": false,
       "align": "center",
       "rotation": 0,
@@ -110,13 +110,13 @@
       "label": "Zone de texte 1",
       "order": 1,
       "x": 1148,
-      "y": 318,
+      "y": 80,
       "width": 660,
-      "height": 180,
-      "font_size": 140,
+      "height": 394,
+      "font_size": 120,
       "color": "#3d5a6b",
       "font_family": "Rouge Script",
-      "placeholder": "Un hiver pour la vie"
+      "placeholder": "Emma\n&\nLucas"
     },
     {
       "lineHeight": 1,
@@ -130,14 +130,14 @@
       "id": "mw3nf2nianlc",
       "label": "Zone de texte 2",
       "order": 2,
-      "x": 1209,
-      "y": 611,
-      "width": 537,
-      "height": 194,
-      "font_size": 62,
+      "x": 1168,
+      "y": 645,
+      "width": 620,
+      "height": 94,
+      "font_size": 74,
       "color": "#b8902f",
       "font_family": "Lora",
-      "placeholder": "Emma\n&\nLucas · 16.01.2027"
+      "placeholder": "16 janvier 2027"
     },
     {
       "lineHeight": 1.2,
@@ -182,18 +182,18 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-un-hiver-pour-la-vie-50-60.webp",
       "zones": {
         "mw3nf2nieehw": {
-          "x": 1128,
-          "y": 129,
-          "width": 700,
-          "height": 220,
-          "font_size": 118
+          "x": 1148,
+          "y": 23,
+          "width": 660,
+          "height": 410,
+          "font_size": 125
         },
         "mw3nf2nianlc": {
-          "x": 1138,
-          "y": 702,
-          "width": 680,
-          "height": 320,
-          "font_size": 71
+          "x": 1168,
+          "y": 626,
+          "width": 620,
+          "height": 94,
+          "font_size": 74
         },
         "mw3nf2ni9onu": {
           "x": 193,

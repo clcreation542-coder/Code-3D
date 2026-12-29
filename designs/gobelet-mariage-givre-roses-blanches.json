@@ -98,7 +98,7 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1,
+      "lineHeight": 1.05,
       "multiline": false,
       "align": "center",
       "rotation": 0,
@@ -109,14 +109,14 @@
       "id": "mw3jxi4n03jb",
       "label": "Zone de texte 1",
       "order": 1,
-      "x": 1148,
-      "y": 364,
-      "width": 660,
-      "height": 250,
-      "font_size": 150,
+      "x": 1142,
+      "y": 320,
+      "width": 672,
+      "height": 352,
+      "font_size": 111,
       "color": "#5a6a7a",
       "font_family": "Parisienne",
-      "placeholder": "Diane & Étienne"
+      "placeholder": "Diane\n&\nÉtienne"
     },
     {
       "lineHeight": 1,
@@ -131,10 +131,10 @@
       "label": "Zone de texte 2",
       "order": 2,
       "x": 1148,
-      "y": 634,
+      "y": 694,
       "width": 660,
-      "height": 100,
-      "font_size": 66,
+      "height": 81,
+      "font_size": 82,
       "color": "#5a6a7a",
       "font_family": "Cormorant Garamond",
       "placeholder": "12 décembre 2026"
@@ -182,18 +182,18 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-givre-roses-blanches-50-60.webp",
       "zones": {
         "mw3jxi4n03jb": {
-          "x": 1113,
-          "y": 355,
-          "width": 730,
-          "height": 270,
-          "font_size": 170
+          "x": 1142,
+          "y": 210,
+          "width": 672,
+          "height": 559,
+          "font_size": 182
         },
         "mw3jxi4ntqja": {
-          "x": 1098,
-          "y": 565,
-          "width": 760,
-          "height": 140,
-          "font_size": 88
+          "x": 1148,
+          "y": 821,
+          "width": 660,
+          "height": 85,
+          "font_size": 86
         },
         "mw3jypi97nsy": {
           "x": 193,

@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.08,
-      "font_size": 130,
+      "lineHeight": 1.05,
+      "font_size": 131,
       "color": "#6b4a2f",
       "multiline": true,
       "id": "my6f3iah12os",
-      "label": "Texte devant",
+      "label": "Texte principal",
       "order": 1,
-      "x": 1127,
-      "y": 299,
-      "width": 700,
-      "height": 542,
+      "x": 1141,
+      "y": 297,
+      "width": 672,
+      "height": 405,
       "shape": "rectangle",
-      "placeholder": "Faustine\n& Loris\n24.06.28",
+      "placeholder": "Faustine\n&\nLoris",
+      "font_family": "Playfair Display",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 89,
+      "color": "#6b4a2f",
+      "multiline": true,
+      "id": "my6f3iah12osd",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1147,
+      "y": 734,
+      "width": 660,
+      "height": 105,
+      "shape": "rectangle",
+      "placeholder": "24 juin 2028",
       "font_family": "Playfair Display",
       "align": "center",
       "rotation": 0,
@@ -120,7 +141,7 @@
       "multiline": true,
       "id": "my6f3iahttva",
       "label": "Texte au dos",
-      "order": 2,
+      "order": 3,
       "x": 192,
       "y": 296,
       "width": 600,
@@ -139,7 +160,7 @@
     {
       "id": "pz263dos",
       "label": "Photo au dos",
-      "order": 3,
+      "order": 4,
       "x": 192,
       "y": 301,
       "width": 600,
@@ -156,11 +177,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlande-de-fanions-noeud-50-60-deco.webp",
       "zones": {
         "my6f3iah12os": {
-          "x": 1088,
-          "y": 136,
-          "width": 780,
-          "height": 868,
-          "font_size": 148
+          "x": 1142,
+          "y": 250,
+          "width": 672,
+          "height": 474,
+          "font_size": 155
         },
         "pz263dos": {
           "x": 216,
@@ -174,6 +195,13 @@
           "width": 600,
           "height": 879,
           "font_size": 170
+        },
+        "my6f3iah12osd": {
+          "x": 1148,
+          "y": 765,
+          "width": 660,
+          "height": 120,
+          "font_size": 105
         }
       },
       "choix": true,
@@ -182,11 +210,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlande-de-fanions-noeud-50-60.webp",
         "zones": {
           "my6f3iah12os": {
-            "x": 1088,
-            "y": 136,
-            "width": 780,
-            "height": 868,
-            "font_size": 148
+            "x": 1142,
+            "y": 250,
+            "width": 672,
+            "height": 474,
+            "font_size": 155
           },
           "pz263dos": {
             "x": 216,
@@ -200,6 +228,13 @@
             "width": 600,
             "height": 879,
             "font_size": 170
+          },
+          "my6f3iah12osd": {
+            "x": 1148,
+            "y": 765,
+            "width": 660,
+            "height": 120,
+            "font_size": 105
           }
         }
       }

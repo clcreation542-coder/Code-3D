@@ -94,18 +94,39 @@
   "text_zones": [
     {
       "lineHeight": 1.12,
-      "font_size": 165,
+      "font_size": 136,
       "color": "#4a5632",
       "multiline": true,
       "id": "my6f3hy8x1vj",
-      "label": "Texte devant",
+      "label": "Texte principal",
       "order": 1,
-      "x": 1127,
-      "y": 290,
-      "width": 700,
-      "height": 560,
+      "x": 1141,
+      "y": 289,
+      "width": 672,
+      "height": 419,
       "shape": "rectangle",
-      "placeholder": "Salma\n& Bruno\n3.06.28",
+      "placeholder": "Salma\n&\nBruno",
+      "font_family": "Italianno",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 108,
+      "color": "#4a5632",
+      "multiline": true,
+      "id": "my6f3hy8x1vjd",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1147,
+      "y": 740,
+      "width": 660,
+      "height": 107,
+      "shape": "rectangle",
+      "placeholder": "3 juin 2028",
       "font_family": "Italianno",
       "align": "center",
       "rotation": 0,
@@ -120,7 +141,7 @@
       "multiline": true,
       "id": "my6f3hy8ac2f",
       "label": "Texte au dos",
-      "order": 2,
+      "order": 3,
       "x": 192,
       "y": 287,
       "width": 600,
@@ -139,7 +160,7 @@
     {
       "id": "pz252dos",
       "label": "Photo au dos",
-      "order": 3,
+      "order": 4,
       "x": 192,
       "y": 292,
       "width": 600,
@@ -156,11 +177,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-branche-d-olivier-50-60.webp",
       "zones": {
         "my6f3hy8x1vj": {
-          "x": 1088,
-          "y": 130,
-          "width": 780,
-          "height": 880,
-          "font_size": 188
+          "x": 1142,
+          "y": 198,
+          "width": 672,
+          "height": 551,
+          "font_size": 182
         },
         "pz252dos": {
           "x": 216,
@@ -174,17 +195,24 @@
           "width": 600,
           "height": 981,
           "font_size": 170
+        },
+        "my6f3hy8x1vjd": {
+          "x": 1148,
+          "y": 801,
+          "width": 660,
+          "height": 136,
+          "font_size": 145
         }
       },
       "epure": {
         "plein": true,
         "zones": {
           "my6f3hy8x1vj": {
-            "x": 1088,
-            "y": 130,
-            "width": 780,
-            "height": 880,
-            "font_size": 188
+            "x": 1142,
+            "y": 198,
+            "width": 672,
+            "height": 551,
+            "font_size": 182
           },
           "pz252dos": {
             "x": 216,
@@ -198,6 +226,13 @@
             "width": 600,
             "height": 981,
             "font_size": 170
+          },
+          "my6f3hy8x1vjd": {
+            "x": 1148,
+            "y": 801,
+            "width": 660,
+            "height": 136,
+            "font_size": 145
           }
         },
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-branche-d-olivier-50-60-epure.webp"

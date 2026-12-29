@@ -50,19 +50,19 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.5,
-      "font_size": 109,
+      "lineHeight": 1.05,
+      "font_size": 106,
       "color": "#5d7360",
       "multiline": false,
       "id": "texte_mpbapgk1g4o2",
       "label": "Zone de texte 1",
       "order": 1,
-      "x": 1092,
-      "y": 418,
-      "width": 591,
-      "height": 128,
+      "x": 1096,
+      "y": 397,
+      "width": 582,
+      "height": 354,
       "shape": "rectangle",
-      "placeholder": "Justine et Yohan",
+      "placeholder": "Justine\n&\nYohan",
       "font_family": "Allura",
       "align": "center",
       "rotation": 0,
@@ -72,18 +72,18 @@
     },
     {
       "lineHeight": 1.5,
-      "font_size": 85,
+      "font_size": 62,
       "color": "#5d7360",
       "multiline": false,
       "id": "texte_mrporxh513np",
       "label": "Zone de texte 2",
       "order": 2,
-      "x": 1064,
-      "y": 546,
-      "width": 648,
-      "height": 117,
+      "x": 1096,
+      "y": 771,
+      "width": 582,
+      "height": 78,
       "shape": "rectangle",
-      "placeholder": "13.06.2027",
+      "placeholder": "13 juin 2027",
       "font_family": "EB Garamond",
       "align": "center",
       "rotation": 0,
@@ -134,18 +134,18 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-duo-vegetal-50-60-deco.webp",
       "zones": {
         "texte_mpbapgk1g4o2": {
-          "x": 1017,
-          "y": 525,
-          "width": 690,
-          "height": 170,
-          "font_size": 106
+          "x": 1071,
+          "y": 301,
+          "width": 582,
+          "height": 507,
+          "font_size": 156
         },
         "texte_mrporxh513np": {
-          "x": 1017,
-          "y": 699,
-          "width": 690,
-          "height": 140,
-          "font_size": 94
+          "x": 1071,
+          "y": 850,
+          "width": 582,
+          "height": 105,
+          "font_size": 92
         },
         "txdosracmsu6q9yk9r": {
           "x": 102,
@@ -167,18 +167,18 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-duo-vegetal-r2-50-60.webp",
         "zones": {
           "texte_mpbapgk1g4o2": {
-            "x": 1017,
-            "y": 525,
-            "width": 690,
-            "height": 170,
-            "font_size": 106
+            "x": 1071,
+            "y": 301,
+            "width": 582,
+            "height": 507,
+            "font_size": 156
           },
           "texte_mrporxh513np": {
-            "x": 1017,
-            "y": 699,
-            "width": 690,
-            "height": 140,
-            "font_size": 94
+            "x": 1071,
+            "y": 850,
+            "width": 582,
+            "height": 105,
+            "font_size": 92
           },
           "txdosracmsu6q9yk9r": {
             "x": 102,

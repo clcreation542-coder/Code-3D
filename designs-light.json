@@ -4659,17 +4659,17 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1,
-        "font_size": 87,
+        "lineHeight": 1.05,
+        "font_size": 120,
         "color": "#ba9071",
         "multiline": true,
         "id": "texte_mpbapgk1g4o2",
         "label": "Zone de texte 1",
         "order": 1,
-        "x": 1480,
-        "y": 280,
-        "width": 225,
-        "height": 272,
+        "x": 1418,
+        "y": 330,
+        "width": 350,
+        "height": 400,
         "shape": "rectangle",
         "placeholder": "Alice\n&\nJunior",
         "font_family": "Parisienne",
@@ -4681,18 +4681,18 @@
       },
       {
         "lineHeight": 1.5,
-        "font_size": 68,
+        "font_size": 92,
         "color": "#ba9071",
         "multiline": false,
         "id": "texte_mpbbehsjclpa",
         "label": "Zone de texte 2",
         "order": 2,
-        "x": 1395,
-        "y": 565,
-        "width": 396,
-        "height": 83,
+        "x": 1333,
+        "y": 915,
+        "width": 520,
+        "height": 100,
         "shape": "rectangle",
-        "placeholder": "13 septembre 2027",
+        "placeholder": "13 juin 2027",
         "font_family": "Parisienne",
         "align": "center",
         "rotation": 0,
@@ -4743,18 +4743,18 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-nid-de-roses-50-60.webp",
         "zones": {
           "texte_mpbapgk1g4o2": {
-            "x": 1352,
-            "y": 274,
-            "width": 252,
-            "height": 305,
-            "font_size": 97
+            "x": 1283,
+            "y": 350,
+            "width": 400,
+            "height": 440,
+            "font_size": 134
           },
           "texte_mpbbehsjclpa": {
-            "x": 1259,
-            "y": 587,
-            "width": 421,
-            "height": 93,
-            "font_size": 76
+            "x": 1183,
+            "y": 960,
+            "width": 600,
+            "height": 115,
+            "font_size": 104
           },
           "texte_mppguavyfv0j": {
             "x": 189,
@@ -23009,19 +23009,19 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.5,
-        "font_size": 109,
+        "lineHeight": 1.05,
+        "font_size": 106,
         "color": "#5d7360",
         "multiline": false,
         "id": "texte_mpbapgk1g4o2",
         "label": "Zone de texte 1",
         "order": 1,
-        "x": 1092,
-        "y": 418,
-        "width": 591,
-        "height": 128,
+        "x": 1096,
+        "y": 397,
+        "width": 582,
+        "height": 354,
         "shape": "rectangle",
-        "placeholder": "Justine et Yohan",
+        "placeholder": "Justine\n&\nYohan",
         "font_family": "Allura",
         "align": "center",
         "rotation": 0,
@@ -23031,18 +23031,18 @@
       },
       {
         "lineHeight": 1.5,
-        "font_size": 85,
+        "font_size": 62,
         "color": "#5d7360",
         "multiline": false,
         "id": "texte_mrporxh513np",
         "label": "Zone de texte 2",
         "order": 2,
-        "x": 1064,
-        "y": 546,
-        "width": 648,
-        "height": 117,
+        "x": 1096,
+        "y": 771,
+        "width": 582,
+        "height": 78,
         "shape": "rectangle",
-        "placeholder": "13.06.2027",
+        "placeholder": "13 juin 2027",
         "font_family": "EB Garamond",
         "align": "center",
         "rotation": 0,
@@ -23093,18 +23093,18 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-duo-vegetal-50-60-deco.webp",
         "zones": {
           "texte_mpbapgk1g4o2": {
-            "x": 1017,
-            "y": 525,
-            "width": 690,
-            "height": 170,
-            "font_size": 106
+            "x": 1071,
+            "y": 301,
+            "width": 582,
+            "height": 507,
+            "font_size": 156
           },
           "texte_mrporxh513np": {
-            "x": 1017,
-            "y": 699,
-            "width": 690,
-            "height": 140,
-            "font_size": 94
+            "x": 1071,
+            "y": 850,
+            "width": 582,
+            "height": 105,
+            "font_size": 92
           },
           "txdosracmsu6q9yk9r": {
             "x": 102,
@@ -23126,18 +23126,18 @@
           "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-duo-vegetal-r2-50-60.webp",
           "zones": {
             "texte_mpbapgk1g4o2": {
-              "x": 1017,
-              "y": 525,
-              "width": 690,
-              "height": 170,
-              "font_size": 106
+              "x": 1071,
+              "y": 301,
+              "width": 582,
+              "height": 507,
+              "font_size": 156
             },
             "texte_mrporxh513np": {
-              "x": 1017,
-              "y": 699,
-              "width": 690,
-              "height": 140,
-              "font_size": 94
+              "x": 1071,
+              "y": 850,
+              "width": 582,
+              "height": 105,
+              "font_size": 92
             },
             "txdosracmsu6q9yk9r": {
               "x": 102,
@@ -34077,7 +34077,7 @@
       {
         "lineHeight": 1.3,
         "font_size": 100,
-        "color": "#7b1e3a",
+        "color": "#1a1a1a",
         "multiline": false,
         "id": "muvmexksusgf",
         "label": "Zone de texte 1",
@@ -34098,7 +34098,7 @@
       {
         "lineHeight": 1.3,
         "font_size": 120,
-        "color": "#7b1e3a",
+        "color": "#1a1a1a",
         "multiline": false,
         "id": "texte_muvmhufy028y",
         "label": "Zone de texte 2",
@@ -34120,7 +34120,7 @@
       {
         "lineHeight": 1.3,
         "font_size": 80,
-        "color": "#7b1e3a",
+        "color": "#1a1a1a",
         "multiline": false,
         "id": "texte_muvmikjgt7f5",
         "label": "Zone de texte 3",
@@ -34142,7 +34142,7 @@
       {
         "lineHeight": 1.12,
         "font_size": 170,
-        "color": "#7b1e3a",
+        "color": "#1a1a1a",
         "multiline": true,
         "id": "txdosracvmexks1kxo",
         "label": "Texte au dos",
@@ -45857,7 +45857,7 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1,
+        "lineHeight": 1.05,
         "multiline": false,
         "align": "center",
         "rotation": 0,
@@ -45868,14 +45868,14 @@
         "id": "mw3jxi4n03jb",
         "label": "Zone de texte 1",
         "order": 1,
-        "x": 1148,
-        "y": 364,
-        "width": 660,
-        "height": 250,
-        "font_size": 150,
+        "x": 1142,
+        "y": 320,
+        "width": 672,
+        "height": 352,
+        "font_size": 111,
         "color": "#5a6a7a",
         "font_family": "Parisienne",
-        "placeholder": "Diane & Étienne"
+        "placeholder": "Diane\n&\nÉtienne"
       },
       {
         "lineHeight": 1,
@@ -45890,10 +45890,10 @@
         "label": "Zone de texte 2",
         "order": 2,
         "x": 1148,
-        "y": 634,
+        "y": 694,
         "width": 660,
-        "height": 100,
-        "font_size": 66,
+        "height": 81,
+        "font_size": 82,
         "color": "#5a6a7a",
         "font_family": "Cormorant Garamond",
         "placeholder": "12 décembre 2026"
@@ -45941,18 +45941,18 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-givre-roses-blanches-50-60.webp",
         "zones": {
           "mw3jxi4n03jb": {
-            "x": 1113,
-            "y": 355,
-            "width": 730,
-            "height": 270,
-            "font_size": 170
+            "x": 1142,
+            "y": 210,
+            "width": 672,
+            "height": 559,
+            "font_size": 182
           },
           "mw3jxi4ntqja": {
-            "x": 1098,
-            "y": 565,
-            "width": 760,
-            "height": 140,
-            "font_size": 88
+            "x": 1148,
+            "y": 821,
+            "width": 660,
+            "height": 85,
+            "font_size": 86
           },
           "mw3jypi97nsy": {
             "x": 193,
@@ -46071,7 +46071,7 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1,
+        "lineHeight": 1.05,
         "multiline": true,
         "align": "center",
         "rotation": 0,
@@ -46082,11 +46082,11 @@
         "id": "mw3jxi4n38va",
         "label": "Zone de texte 1",
         "order": 1,
-        "x": 1331,
-        "y": 425,
-        "width": 292,
-        "height": 300,
-        "font_size": 98,
+        "x": 1285,
+        "y": 394,
+        "width": 387,
+        "height": 332,
+        "font_size": 108,
         "color": "#4a6a8a",
         "font_family": "Allura",
         "placeholder": "Aurore\n&\nÉdouard"
@@ -46103,14 +46103,14 @@
         "id": "mw3jxi4ngmn7",
         "label": "Zone de texte 2",
         "order": 2,
-        "x": 1277,
-        "y": 900,
-        "width": 400,
-        "height": 85,
-        "font_size": 62,
+        "x": 1178,
+        "y": 896,
+        "width": 600,
+        "height": 93,
+        "font_size": 84,
         "color": "#4a6a8a",
         "font_family": "Josefin Sans",
-        "placeholder": "09.01.2027"
+        "placeholder": "9 janvier 2027"
       },
       {
         "lineHeight": 1.2,
@@ -46155,18 +46155,18 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-cercle-roses-bleues-d-hiver-50-60.webp",
         "zones": {
           "mw3jxi4n38va": {
-            "x": 1318,
-            "y": 317,
-            "width": 321,
-            "height": 330,
-            "font_size": 108
+            "x": 1269,
+            "y": 282,
+            "width": 425,
+            "height": 363,
+            "font_size": 102
           },
           "mw3jxi4ngmn7": {
-            "x": 1178,
-            "y": 935,
+            "x": 1181,
+            "y": 952,
             "width": 600,
-            "height": 130,
-            "font_size": 88
+            "height": 96,
+            "font_size": 87
           },
           "mw3jxmez1s6g": {
             "x": 216,
@@ -46503,7 +46503,7 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1,
+        "lineHeight": 1.12,
         "multiline": false,
         "align": "center",
         "rotation": 0,
@@ -46514,14 +46514,14 @@
         "id": "mw3jxi4nqxf4",
         "label": "Zone de texte 1",
         "order": 1,
-        "x": 1148,
-        "y": 394,
-        "width": 660,
-        "height": 230,
-        "font_size": 150,
+        "x": 1142,
+        "y": 341,
+        "width": 672,
+        "height": 369,
+        "font_size": 106,
         "color": "#2f4a3a",
         "font_family": "Rouge Script",
-        "placeholder": "Eugénie & Corentin"
+        "placeholder": "Eugénie\n&\nCorentin"
       },
       {
         "lineHeight": 1,
@@ -46535,11 +46535,11 @@
         "id": "mw3jxi4ngm4y",
         "label": "Zone de texte 2",
         "order": 2,
-        "x": 1178,
-        "y": 644,
-        "width": 600,
-        "height": 95,
-        "font_size": 62,
+        "x": 1148,
+        "y": 730,
+        "width": 660,
+        "height": 81,
+        "font_size": 60,
         "color": "#b8902f",
         "font_family": "Lora",
         "placeholder": "16 janvier 2027"
@@ -46587,18 +46587,18 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-branches-de-sapin-eucalyptus-50-60-deco.webp",
         "zones": {
           "mw3jxi4nqxf4": {
-            "x": 1128,
-            "y": 290,
-            "width": 700,
-            "height": 240,
-            "font_size": 165
+            "x": 1142,
+            "y": 241,
+            "width": 672,
+            "height": 513,
+            "font_size": 151
           },
           "mw3jxi4ngm4y": {
-            "x": 1158,
-            "y": 675,
-            "width": 640,
-            "height": 140,
-            "font_size": 92
+            "x": 1148,
+            "y": 793,
+            "width": 660,
+            "height": 102,
+            "font_size": 81
           },
           "mw3jyqjxif91": {
             "x": 193,
@@ -46620,18 +46620,18 @@
           "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-branches-de-sapin-eucalyptus-50-60.webp",
           "zones": {
             "mw3jxi4nqxf4": {
-              "x": 1128,
-              "y": 290,
-              "width": 700,
-              "height": 240,
-              "font_size": 165
+              "x": 1142,
+              "y": 201,
+              "width": 672,
+              "height": 574,
+              "font_size": 170
             },
             "mw3jxi4ngm4y": {
-              "x": 1158,
-              "y": 675,
-              "width": 640,
-              "height": 140,
-              "font_size": 92
+              "x": 1148,
+              "y": 823,
+              "width": 660,
+              "height": 102,
+              "font_size": 81
             },
             "mw3jyqjxif91": {
               "x": 193,
@@ -47477,10 +47477,10 @@
         "label": "Zone de texte 1",
         "order": 1,
         "x": 1148,
-        "y": 80,
+        "y": 143,
         "width": 660,
-        "height": 190,
-        "font_size": 150,
+        "height": 103,
+        "font_size": 106,
         "color": "#2f4a3a",
         "font_family": "Rouge Script",
         "placeholder": "Louise & Arthur"
@@ -47497,14 +47497,14 @@
         "id": "mw3m04l9i9tr",
         "label": "Zone de texte 2",
         "order": 2,
-        "x": 1178,
-        "y": 860,
-        "width": 600,
-        "height": 95,
-        "font_size": 62,
+        "x": 1168,
+        "y": 873,
+        "width": 620,
+        "height": 63,
+        "font_size": 54,
         "color": "#b8902f",
         "font_family": "Lora",
-        "placeholder": "Samedi 19 décembre 2026"
+        "placeholder": "19 décembre 2026"
       },
       {
         "lineHeight": 1.2,
@@ -47549,18 +47549,18 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-bouquet-d-hiver-roses-pommes-de-pin-50-60.webp",
         "zones": {
           "mw3m04l9tcpl": {
-            "x": 1133,
-            "y": 48,
-            "width": 690,
-            "height": 210,
-            "font_size": 126
+            "x": 1148,
+            "y": 157,
+            "width": 660,
+            "height": 103,
+            "font_size": 106
           },
           "mw3m04l9i9tr": {
             "x": 1168,
-            "y": 957,
+            "y": 938,
             "width": 620,
-            "height": 120,
-            "font_size": 62
+            "height": 63,
+            "font_size": 54
           },
           "mw3m04l957nj": {
             "x": 193,
@@ -47693,10 +47693,10 @@
         "label": "Zone de texte 1",
         "order": 1,
         "x": 1148,
-        "y": 80,
+        "y": 136,
         "width": 660,
-        "height": 190,
-        "font_size": 150,
+        "height": 118,
+        "font_size": 98,
         "color": "#8a6a2a",
         "font_family": "Rouge Script",
         "placeholder": "Margaux & Hugo"
@@ -47713,11 +47713,11 @@
         "id": "mw3m04l9q3ob",
         "label": "Zone de texte 2",
         "order": 2,
-        "x": 1178,
-        "y": 860,
-        "width": 600,
-        "height": 95,
-        "font_size": 62,
+        "x": 1168,
+        "y": 864,
+        "width": 620,
+        "height": 82,
+        "font_size": 61,
         "color": "#2f4a3a",
         "font_family": "Lora",
         "placeholder": "30 janvier 2027"
@@ -47765,18 +47765,18 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-lanterne-doree-sapin-enneige-50-60.webp",
         "zones": {
           "mw3m04l9undb": {
-            "x": 1142,
-            "y": 23,
-            "width": 672,
-            "height": 210,
-            "font_size": 150
+            "x": 1148,
+            "y": 88,
+            "width": 660,
+            "height": 118,
+            "font_size": 98
           },
           "mw3m04l9q3ob": {
-            "x": 1158,
-            "y": 970,
-            "width": 640,
-            "height": 120,
-            "font_size": 68
+            "x": 1168,
+            "y": 969,
+            "width": 620,
+            "height": 82,
+            "font_size": 61
           },
           "mw3m04l9qj0j": {
             "x": 193,
@@ -48898,10 +48898,10 @@
         "label": "Zone de texte 1",
         "order": 1,
         "x": 1148,
-        "y": 95,
+        "y": 168,
         "width": 660,
-        "height": 190,
-        "font_size": 150,
+        "height": 124,
+        "font_size": 113,
         "color": "#7a1f2b",
         "font_family": "Rouge Script",
         "placeholder": "Jeanne & Louis"
@@ -48918,11 +48918,11 @@
         "id": "mw3nf2nire4d",
         "label": "Zone de texte 2",
         "order": 2,
-        "x": 1178,
-        "y": 830,
-        "width": 600,
-        "height": 95,
-        "font_size": 62,
+        "x": 1168,
+        "y": 829,
+        "width": 620,
+        "height": 72,
+        "font_size": 66,
         "color": "#2f4a3a",
         "font_family": "Lora",
         "placeholder": "20 février 2027"
@@ -48970,18 +48970,18 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-tourterelles-d-hiver-50-60.webp",
         "zones": {
           "mw3nf2ninn8c": {
-            "x": 1133,
-            "y": 20,
-            "width": 690,
-            "height": 240,
-            "font_size": 166
+            "x": 1148,
+            "y": 131,
+            "width": 660,
+            "height": 124,
+            "font_size": 113
           },
           "mw3nf2nire4d": {
-            "x": 1158,
-            "y": 960,
-            "width": 640,
-            "height": 140,
-            "font_size": 92
+            "x": 1168,
+            "y": 922,
+            "width": 620,
+            "height": 72,
+            "font_size": 66
           },
           "mw3nf2nici35": {
             "x": 193,
@@ -49101,7 +49101,7 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1,
+        "lineHeight": 1.12,
         "multiline": false,
         "align": "center",
         "rotation": 0,
@@ -49113,13 +49113,13 @@
         "label": "Zone de texte 1",
         "order": 1,
         "x": 1148,
-        "y": 318,
+        "y": 80,
         "width": 660,
-        "height": 180,
-        "font_size": 140,
+        "height": 394,
+        "font_size": 120,
         "color": "#3d5a6b",
         "font_family": "Rouge Script",
-        "placeholder": "Un hiver pour la vie"
+        "placeholder": "Emma\n&\nLucas"
       },
       {
         "lineHeight": 1,
@@ -49133,14 +49133,14 @@
         "id": "mw3nf2nianlc",
         "label": "Zone de texte 2",
         "order": 2,
-        "x": 1209,
-        "y": 611,
-        "width": 537,
-        "height": 194,
-        "font_size": 62,
+        "x": 1168,
+        "y": 645,
+        "width": 620,
+        "height": 94,
+        "font_size": 74,
         "color": "#b8902f",
         "font_family": "Lora",
-        "placeholder": "Emma\n&\nLucas · 16.01.2027"
+        "placeholder": "16 janvier 2027"
       },
       {
         "lineHeight": 1.2,
@@ -49185,18 +49185,18 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-un-hiver-pour-la-vie-50-60.webp",
         "zones": {
           "mw3nf2nieehw": {
-            "x": 1128,
-            "y": 129,
-            "width": 700,
-            "height": 220,
-            "font_size": 118
+            "x": 1148,
+            "y": 23,
+            "width": 660,
+            "height": 410,
+            "font_size": 125
           },
           "mw3nf2nianlc": {
-            "x": 1138,
-            "y": 702,
-            "width": 680,
-            "height": 320,
-            "font_size": 71
+            "x": 1168,
+            "y": 626,
+            "width": 620,
+            "height": 94,
+            "font_size": 74
           },
           "mw3nf2ni9onu": {
             "x": 193,
@@ -50607,10 +50607,10 @@
         "label": "Zone de texte 3",
         "order": 3,
         "x": 1147,
-        "y": 80,
+        "y": 125,
         "width": 660,
-        "height": 200,
-        "font_size": 150,
+        "height": 143,
+        "font_size": 98,
         "color": "#2f4a3a",
         "font_family": "Great Vibes",
         "placeholder": "Julie & Thomas"
@@ -50627,14 +50627,14 @@
         "id": "mw3r2cnqtzgj",
         "label": "Zone de texte 4",
         "order": 4,
-        "x": 1177,
-        "y": 720,
-        "width": 600,
-        "height": 95,
-        "font_size": 58,
+        "x": 1167,
+        "y": 711,
+        "width": 620,
+        "height": 77,
+        "font_size": 71,
         "color": "#9a7b3c",
         "font_family": "Cinzel",
-        "placeholder": "21 . 08 . 2027"
+        "placeholder": "21 août 2027"
       },
       {
         "lineHeight": 1.15,
@@ -50679,18 +50679,18 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-alliances-dorees-eucalyptus-50-60.webp",
         "zones": {
           "mw3r2cnqv966": {
-            "x": 1133,
-            "y": 47,
-            "width": 690,
-            "height": 240,
-            "font_size": 160
+            "x": 1148,
+            "y": 178,
+            "width": 660,
+            "height": 143,
+            "font_size": 98
           },
           "mw3r2cnqtzgj": {
-            "x": 1158,
-            "y": 947,
-            "width": 640,
-            "height": 140,
-            "font_size": 86
+            "x": 1168,
+            "y": 902,
+            "width": 620,
+            "height": 77,
+            "font_size": 71
           },
           "mw3r2cnq98nz": {
             "x": 193,
@@ -50810,7 +50810,7 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1,
+        "lineHeight": 1.05,
         "multiline": true,
         "align": "center",
         "rotation": 0,
@@ -50821,11 +50821,11 @@
         "id": "mw3r2cnqkbnq",
         "label": "Zone de texte 3",
         "order": 3,
-        "x": 1303,
-        "y": 330,
-        "width": 348,
-        "height": 372,
-        "font_size": 119,
+        "x": 1141,
+        "y": 297,
+        "width": 672,
+        "height": 420,
+        "font_size": 128,
         "color": "#2f4a3a",
         "font_family": "Allura",
         "placeholder": "Manon\n&\nHugo"
@@ -50842,14 +50842,14 @@
         "id": "mw3r2cnqy8hv",
         "label": "Zone de texte 4",
         "order": 4,
-        "x": 1177,
-        "y": 714,
-        "width": 600,
-        "height": 95,
-        "font_size": 56,
+        "x": 1147,
+        "y": 747,
+        "width": 660,
+        "height": 92,
+        "font_size": 82,
         "color": "#6b7f5e",
         "font_family": "Josefin Sans",
-        "placeholder": "19 . 06 . 2027"
+        "placeholder": "19 juin 2027"
       },
       {
         "lineHeight": 1.15,
@@ -50894,18 +50894,18 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-frise-olivier-fougeres-50-60-deco.webp",
         "zones": {
           "mw3r2cnqkbnq": {
-            "x": 1128,
+            "x": 1142,
             "y": 219,
-            "width": 700,
-            "height": 500,
-            "font_size": 145
+            "width": 672,
+            "height": 542,
+            "font_size": 168
           },
           "mw3r2cnqy8hv": {
-            "x": 1138,
-            "y": 802,
-            "width": 680,
-            "height": 120,
-            "font_size": 76
+            "x": 1148,
+            "y": 808,
+            "width": 660,
+            "height": 110,
+            "font_size": 103
           },
           "mw3r2cnqfg7v": {
             "x": 193,
@@ -50928,18 +50928,18 @@
           "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-frise-olivier-fougeres-50-60.webp",
           "zones": {
             "mw3r2cnqkbnq": {
-              "x": 1128,
+              "x": 1142,
               "y": 219,
-              "width": 700,
-              "height": 500,
-              "font_size": 145
+              "width": 672,
+              "height": 542,
+              "font_size": 168
             },
             "mw3r2cnqy8hv": {
-              "x": 1138,
-              "y": 802,
-              "width": 680,
-              "height": 120,
-              "font_size": 76
+              "x": 1148,
+              "y": 808,
+              "width": 660,
+              "height": 110,
+              "font_size": 103
             },
             "mw3r2cnqfg7v": {
               "x": 193,
@@ -51322,10 +51322,10 @@
         "label": "Zone de texte 3",
         "order": 3,
         "x": 1147,
-        "y": 70,
+        "y": 129,
         "width": 660,
-        "height": 180,
-        "font_size": 140,
+        "height": 103,
+        "font_size": 101,
         "color": "#2f4a3a",
         "font_family": "Pinyon Script",
         "placeholder": "Emma & Louis"
@@ -51342,14 +51342,14 @@
         "id": "mw3r2cnq3smw",
         "label": "Zone de texte 4",
         "order": 4,
-        "x": 1177,
-        "y": 770,
-        "width": 600,
-        "height": 95,
-        "font_size": 62,
+        "x": 1167,
+        "y": 767,
+        "width": 620,
+        "height": 109,
+        "font_size": 101,
         "color": "#6b7f5e",
         "font_family": "Cormorant Garamond",
-        "placeholder": "14 . 06 . 2027"
+        "placeholder": "14 juin 2027"
       },
       {
         "lineHeight": 1.15,
@@ -51394,18 +51394,18 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-bouquet-eucalyptus-roses-blanches-50-60.webp",
         "zones": {
           "mw3r2cnqjj4l": {
-            "x": 1108,
-            "y": 30,
-            "width": 740,
-            "height": 210,
-            "font_size": 150
+            "x": 1148,
+            "y": 135,
+            "width": 660,
+            "height": 103,
+            "font_size": 101
           },
           "mw3r2cnq3smw": {
             "x": 1168,
-            "y": 972,
+            "y": 943,
             "width": 620,
-            "height": 110,
-            "font_size": 72
+            "height": 109,
+            "font_size": 101
           },
           "mw3r2cnqcopd": {
             "x": 193,
@@ -51525,7 +51525,7 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1,
+        "lineHeight": 1.05,
         "multiline": true,
         "align": "center",
         "rotation": 0,
@@ -51536,11 +51536,11 @@
         "id": "mw3r2cnqvaas",
         "label": "Zone de texte 3",
         "order": 3,
-        "x": 1295,
-        "y": 330,
-        "width": 364,
-        "height": 372,
-        "font_size": 119,
+        "x": 1141,
+        "y": 298,
+        "width": 672,
+        "height": 379,
+        "font_size": 121,
         "color": "#2f4a3a",
         "font_family": "Parisienne",
         "placeholder": "Camille\n&\nLéo"
@@ -51557,14 +51557,14 @@
         "id": "mw3r2cnqxym9",
         "label": "Zone de texte 4",
         "order": 4,
-        "x": 1177,
-        "y": 714,
-        "width": 600,
-        "height": 95,
-        "font_size": 62,
+        "x": 1147,
+        "y": 704,
+        "width": 660,
+        "height": 134,
+        "font_size": 95,
         "color": "#6b7f5e",
         "font_family": "Cormorant Garamond",
-        "placeholder": "05 . 07 . 2027"
+        "placeholder": "5 juillet 2027"
       },
       {
         "lineHeight": 1.15,
@@ -51609,18 +51609,18 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlande-eucalyptus-fleurs-blanches-50-60.webp",
         "zones": {
           "mw3r2cnqvaas": {
-            "x": 1198,
-            "y": 169,
-            "width": 560,
-            "height": 590,
-            "font_size": 172
+            "x": 1142,
+            "y": 185,
+            "width": 672,
+            "height": 555,
+            "font_size": 182
           },
           "mw3r2cnqxym9": {
-            "x": 1128,
-            "y": 823,
-            "width": 700,
-            "height": 130,
-            "font_size": 88
+            "x": 1148,
+            "y": 793,
+            "width": 660,
+            "height": 140,
+            "font_size": 99
           },
           "mw3r2cnq3784": {
             "x": 193,
@@ -52578,7 +52578,7 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1,
+        "lineHeight": 1.12,
         "multiline": true,
         "align": "center",
         "rotation": 0,
@@ -52589,11 +52589,11 @@
         "id": "mw3r2cnr0elk",
         "label": "Zone de texte 3",
         "order": 3,
-        "x": 1244,
-        "y": 44,
-        "width": 467,
-        "height": 515,
-        "font_size": 165,
+        "x": 1148,
+        "y": 129,
+        "width": 660,
+        "height": 395,
+        "font_size": 120,
         "color": "#2f4a3a",
         "font_family": "Great Vibes",
         "placeholder": "Léa\n&\nSamuel"
@@ -52610,14 +52610,14 @@
         "id": "mw3r2cnrrrqw",
         "label": "Zone de texte 4",
         "order": 4,
-        "x": 1177,
-        "y": 714,
-        "width": 600,
-        "height": 95,
-        "font_size": 58,
+        "x": 1168,
+        "y": 707,
+        "width": 620,
+        "height": 97,
+        "font_size": 86,
         "color": "#9a7b3c",
         "font_family": "Cinzel",
-        "placeholder": "11 . 09 . 2027"
+        "placeholder": "12 juin 2027"
       },
       {
         "lineHeight": 1.15,
@@ -52662,18 +52662,18 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-c-ur-dore-eucalyptus-50-60.webp",
         "zones": {
           "mw3r2cnr0elk": {
-            "x": 1158,
-            "y": 30,
-            "width": 640,
-            "height": 680,
-            "font_size": 196
+            "x": 1148,
+            "y": 225,
+            "width": 660,
+            "height": 488,
+            "font_size": 150
           },
           "mw3r2cnrrrqw": {
-            "x": 1138,
-            "y": 964,
-            "width": 680,
-            "height": 120,
-            "font_size": 78
+            "x": 1168,
+            "y": 933,
+            "width": 620,
+            "height": 98,
+            "font_size": 87
           },
           "mw3r2cnr2k1v": {
             "x": 193,
@@ -52806,10 +52806,10 @@
         "label": "Zone de texte 3",
         "order": 3,
         "x": 1147,
-        "y": 80,
+        "y": 144,
         "width": 660,
-        "height": 200,
-        "font_size": 150,
+        "height": 124,
+        "font_size": 128,
         "color": "#2f4a3a",
         "font_family": "Allura",
         "placeholder": "Zoé & Victor"
@@ -52826,14 +52826,14 @@
         "id": "mw3r2cnr7hzm",
         "label": "Zone de texte 4",
         "order": 4,
-        "x": 1177,
-        "y": 740,
-        "width": 600,
-        "height": 95,
-        "font_size": 62,
+        "x": 1167,
+        "y": 729,
+        "width": 620,
+        "height": 106,
+        "font_size": 85,
         "color": "#6b7f5e",
         "font_family": "Cormorant Garamond",
-        "placeholder": "24 . 07 . 2027"
+        "placeholder": "24 juillet 2027"
       },
       {
         "lineHeight": 1.15,
@@ -52878,18 +52878,18 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-brin-d-eucalyptus-olivier-50-60.webp",
         "zones": {
           "mw3r2cnrvd8i": {
-            "x": 1088,
-            "y": 32,
-            "width": 780,
-            "height": 230,
-            "font_size": 150
+            "x": 1148,
+            "y": 175,
+            "width": 660,
+            "height": 124,
+            "font_size": 128
           },
           "mw3r2cnr7hzm": {
-            "x": 1138,
-            "y": 969,
-            "width": 680,
-            "height": 120,
-            "font_size": 78
+            "x": 1168,
+            "y": 908,
+            "width": 620,
+            "height": 106,
+            "font_size": 85
           },
           "mw3r2cnretvs": {
             "x": 193,
@@ -66736,7 +66736,7 @@
     "gobelet_color": "#f5f0eb",
     "gobelet_opacity": 1,
     "model_url": null,
-    "rotation_y": 6.14,
+    "rotation_y": 6.2733,
     "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-couronne-ballons-rouge-or.webp",
     "design": {
       "x": 0,
@@ -66843,7 +66843,7 @@
         "id": "my60abev0xov",
         "label": "Texte au-dessus de la photo",
         "order": 1,
-        "x": 1157,
+        "x": 1114,
         "y": 88,
         "width": 640,
         "height": 125,
@@ -66864,7 +66864,7 @@
         "id": "my60abevuxyi",
         "label": "Texte sous la photo",
         "order": 2,
-        "x": 1157,
+        "x": 1114,
         "y": 886,
         "width": 640,
         "height": 145,
@@ -66905,7 +66905,6 @@
         "rotation": 0,
         "locked": false,
         "photo_dessus": false,
-        "photo": "/img/1798386204130-68fa943757918580b5747034.jpg",
         "photo_fit": {
           "scale": 1,
           "offx": 0,
@@ -66932,7 +66931,7 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-couronne-ballons-rouge-or-50-60.webp",
         "zones": {
           "my60abev0xov": {
-            "x": 1133,
+            "x": 1090,
             "y": -1,
             "width": 690,
             "height": 200,
@@ -66945,7 +66944,7 @@
             "height": 511
           },
           "my60abevuxyi": {
-            "x": 1133,
+            "x": 1090,
             "y": 946,
             "width": 690,
             "height": 200,
@@ -66965,7 +66964,7 @@
             "font_size": 170
           }
         },
-        "rotation_y": 6.14,
+        "rotation_y": 6.2748,
         "choix": true
       }
     }
@@ -68257,7 +68256,7 @@
     "gobelet_color": "#f5f0eb",
     "gobelet_opacity": 1,
     "model_url": null,
-    "rotation_y": 6.14,
+    "rotation_y": 6.200399999999999,
     "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-couronne-laurier-dore.webp",
     "design": {
       "x": 0,
@@ -68364,7 +68363,7 @@
         "id": "my60abew61bg",
         "label": "Texte au-dessus de la photo",
         "order": 1,
-        "x": 1157,
+        "x": 1138,
         "y": 88,
         "width": 640,
         "height": 125,
@@ -68385,7 +68384,7 @@
         "id": "my60abew4moa",
         "label": "Texte sous la photo",
         "order": 2,
-        "x": 1157,
+        "x": 1138,
         "y": 886,
         "width": 640,
         "height": 145,
@@ -68426,7 +68425,6 @@
         "rotation": 0,
         "locked": false,
         "photo_dessus": false,
-        "photo": "/img/1798386119688-beb467fb1e437f621894a7bf.jpg",
         "photo_fit": {
           "scale": 1,
           "offx": 0,
@@ -68453,7 +68451,7 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-couronne-laurier-dore-50-60.webp",
         "zones": {
           "my60abew61bg": {
-            "x": 1133,
+            "x": 1111,
             "y": 5,
             "width": 690,
             "height": 200,
@@ -68466,7 +68464,7 @@
             "height": 626
           },
           "my60abew4moa": {
-            "x": 1133,
+            "x": 1111,
             "y": 935,
             "width": 690,
             "height": 200,
@@ -68486,7 +68484,7 @@
             "font_size": 170
           }
         },
-        "rotation_y": 6.14,
+        "rotation_y": 6.207599999999999,
         "choix": true
       }
     }
@@ -68498,7 +68496,7 @@
     "gobelet_color": "#f5f0eb",
     "gobelet_opacity": 1,
     "model_url": null,
-    "rotation_y": 6.14,
+    "rotation_y": 6.0081999999999995,
     "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-couronne-tournesols.webp",
     "design": {
       "x": 0,
@@ -68605,7 +68603,7 @@
         "id": "my60abewtakm",
         "label": "Texte au-dessus de la photo",
         "order": 1,
-        "x": 1157,
+        "x": 1200,
         "y": 88,
         "width": 640,
         "height": 125,
@@ -68626,7 +68624,7 @@
         "id": "my60abew3645",
         "label": "Texte sous la photo",
         "order": 2,
-        "x": 1157,
+        "x": 1200,
         "y": 886,
         "width": 640,
         "height": 145,
@@ -68667,7 +68665,6 @@
         "rotation": 0,
         "locked": false,
         "photo_dessus": false,
-        "photo": "/img/1798386493596-455db4024b5ec0b380629472.jpg",
         "photo_fit": {
           "scale": 1,
           "offx": 0,
@@ -68694,7 +68691,7 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-couronne-tournesols-50-60.webp",
         "zones": {
           "my60abewtakm": {
-            "x": 1133,
+            "x": 1182,
             "y": 7,
             "width": 690,
             "height": 200,
@@ -68707,7 +68704,7 @@
             "height": 559
           },
           "my60abew3645": {
-            "x": 1133,
+            "x": 1182,
             "y": 945,
             "width": 690,
             "height": 200,
@@ -68727,7 +68724,7 @@
             "font_size": 170
           }
         },
-        "rotation_y": 6.14,
+        "rotation_y": 5.9893,
         "choix": true
       }
     }
@@ -68980,7 +68977,7 @@
     "gobelet_color": "#f5f0eb",
     "gobelet_opacity": 1,
     "model_url": null,
-    "rotation_y": 6.14,
+    "rotation_y": 6.2733,
     "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-couronne-pampas-roses.webp",
     "design": {
       "x": 0,
@@ -69087,7 +69084,7 @@
         "id": "my60abewg44z",
         "label": "Texte au-dessus de la photo",
         "order": 1,
-        "x": 1157,
+        "x": 1114,
         "y": 88,
         "width": 640,
         "height": 125,
@@ -69108,7 +69105,7 @@
         "id": "my60abewsku8",
         "label": "Texte sous la photo",
         "order": 2,
-        "x": 1157,
+        "x": 1114,
         "y": 886,
         "width": 640,
         "height": 145,
@@ -69149,7 +69146,6 @@
         "rotation": 0,
         "locked": false,
         "photo_dessus": false,
-        "photo": "/img/1798386416614-79f98f53404d923ff3d2b88a.jpg",
         "photo_fit": {
           "scale": 1,
           "offx": 0,
@@ -69176,7 +69172,7 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-couronne-pampas-roses-50-60.webp",
         "zones": {
           "my60abewg44z": {
-            "x": 1133,
+            "x": 1081,
             "y": -4,
             "width": 690,
             "height": 200,
@@ -69189,7 +69185,7 @@
             "height": 537
           },
           "my60abewsku8": {
-            "x": 1133,
+            "x": 1081,
             "y": 948,
             "width": 690,
             "height": 200,
@@ -69209,7 +69205,7 @@
             "font_size": 170
           }
         },
-        "rotation_y": 6.14,
+        "rotation_y": 6.3015,
         "choix": true
       }
     }
@@ -75704,7 +75700,7 @@
     "gobelet_color": "#f5f0eb",
     "gobelet_opacity": 1,
     "model_url": null,
-    "rotation_y": 6.14,
+    "rotation_y": 5.9803999999999995,
     "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-cercle-hortensias-bleus-blancs.webp",
     "design": {
       "x": 0,
@@ -75811,7 +75807,7 @@
         "id": "my63tf2hf5azt0",
         "label": "Texte au-dessus de la photo",
         "order": 1,
-        "x": 1157,
+        "x": 1208,
         "y": 135,
         "width": 640,
         "height": 125,
@@ -75832,7 +75828,7 @@
         "id": "my63tf2hf5azt1",
         "label": "Texte sous la photo",
         "order": 2,
-        "x": 1157,
+        "x": 1208,
         "y": 839,
         "width": 640,
         "height": 145,
@@ -75873,7 +75869,6 @@
         "rotation": 0,
         "locked": false,
         "photo_dessus": false,
-        "photo": "/img/1798391401703-f36fea38529a9339907e3290.webp",
         "photo_fit": {
           "scale": 1,
           "offx": 0,
@@ -75900,7 +75895,7 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-cercle-hortensias-bleus-blancs-50-60.webp",
         "zones": {
           "my63tf2hf5azt0": {
-            "x": 1133,
+            "x": 1190,
             "y": 34,
             "width": 690,
             "height": 200,
@@ -75913,7 +75908,7 @@
             "height": 548
           },
           "my63tf2hf5azt1": {
-            "x": 1133,
+            "x": 1190,
             "y": 925,
             "width": 690,
             "height": 200,
@@ -75933,7 +75928,7 @@
             "font_size": 170
           }
         },
-        "rotation_y": 6.14,
+        "rotation_y": 5.9639,
         "choix": true
       }
     }
@@ -75945,7 +75940,7 @@
     "gobelet_color": "#f5f0eb",
     "gobelet_opacity": 1,
     "model_url": null,
-    "rotation_y": 6.14,
+    "rotation_y": 6.047,
     "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-cercle-anemones-rouges-violettes.webp",
     "design": {
       "x": 0,
@@ -76052,7 +76047,7 @@
         "id": "my63tf2jhqn3t0",
         "label": "Texte au-dessus de la photo",
         "order": 1,
-        "x": 1157,
+        "x": 1187,
         "y": 88,
         "width": 640,
         "height": 125,
@@ -76073,7 +76068,7 @@
         "id": "my63tf2jhqn3t1",
         "label": "Texte sous la photo",
         "order": 2,
-        "x": 1157,
+        "x": 1187,
         "y": 886,
         "width": 640,
         "height": 145,
@@ -76114,7 +76109,6 @@
         "rotation": 0,
         "locked": false,
         "photo_dessus": false,
-        "photo": "/img/1798391401899-58a5e0ec0c4ff080535e2c27.webp",
         "photo_fit": {
           "scale": 1,
           "offx": 0,
@@ -76141,7 +76135,7 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-cercle-anemones-rouges-violettes-50-60.webp",
         "zones": {
           "my63tf2jhqn3t0": {
-            "x": 1133,
+            "x": 1164,
             "y": 11,
             "width": 690,
             "height": 200,
@@ -76154,7 +76148,7 @@
             "height": 588
           },
           "my63tf2jhqn3t1": {
-            "x": 1133,
+            "x": 1164,
             "y": 956,
             "width": 690,
             "height": 200,
@@ -76174,7 +76168,7 @@
             "font_size": 170
           }
         },
-        "rotation_y": 6.14,
+        "rotation_y": 6.0447999999999995,
         "choix": true
       }
     }
@@ -82130,7 +82124,7 @@
     "gobelet_color": "#f5f0eb",
     "gobelet_opacity": 1,
     "model_url": null,
-    "rotation_y": 6.14,
+    "rotation_y": 6.029999999999999,
     "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ballons-fanions.webp",
     "design": {
       "x": 0,
@@ -82237,7 +82231,7 @@
         "id": "k16993xt0",
         "label": "Texte au-dessus de la photo",
         "order": 1,
-        "x": 1157,
+        "x": 1192,
         "y": 88,
         "width": 640,
         "height": 125,
@@ -82258,7 +82252,7 @@
         "id": "k16993xt1",
         "label": "Texte sous la photo",
         "order": 2,
-        "x": 1157,
+        "x": 1192,
         "y": 886,
         "width": 640,
         "height": 145,
@@ -82299,7 +82293,6 @@
         "rotation": 0,
         "locked": false,
         "photo_dessus": false,
-        "photo": "/img/1798395617108-dc693c0e0aeaabc0601ca063.webp",
         "photo_fit": {
           "scale": 1,
           "offx": 0,
@@ -82326,7 +82319,7 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ballons-fanions-50-60.webp",
         "zones": {
           "k16993xt0": {
-            "x": 1133,
+            "x": 1171,
             "y": -13,
             "width": 690,
             "height": 200,
@@ -82339,7 +82332,7 @@
             "height": 694
           },
           "k16993xt1": {
-            "x": 1133,
+            "x": 1171,
             "y": 970,
             "width": 690,
             "height": 200,
@@ -82359,7 +82352,7 @@
             "font_size": 170
           }
         },
-        "rotation_y": 6.14,
+        "rotation_y": 6.021599999999999,
         "choix": true
       }
     }
@@ -83817,7 +83810,7 @@
     "gobelet_color": "#f5f0eb",
     "gobelet_opacity": 1,
     "model_url": null,
-    "rotation_y": 6.14,
+    "rotation_y": 5.9184,
     "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-arche-de-magnolia.webp",
     "design": {
       "x": 0,
@@ -83924,7 +83917,7 @@
         "id": "k161397xt0",
         "label": "Texte au-dessus de la photo",
         "order": 1,
-        "x": 1157,
+        "x": 1228,
         "y": 126,
         "width": 640,
         "height": 125,
@@ -83945,7 +83938,7 @@
         "id": "k161397xt1",
         "label": "Texte sous la photo",
         "order": 2,
-        "x": 1157,
+        "x": 1228,
         "y": 848,
         "width": 640,
         "height": 145,
@@ -83986,7 +83979,6 @@
         "rotation": 0,
         "locked": false,
         "photo_dessus": false,
-        "photo": "/img/1798397034170-935f901f865179c16d42d506.webp",
         "photo_fit": {
           "scale": 1,
           "offx": 0,
@@ -84013,7 +84005,7 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-arche-de-magnolia-50-60.webp",
         "zones": {
           "k161397xt0": {
-            "x": 1133,
+            "x": 1223,
             "y": 28,
             "width": 690,
             "height": 200,
@@ -84026,7 +84018,7 @@
             "height": 618
           },
           "k161397xt1": {
-            "x": 1133,
+            "x": 1223,
             "y": 932,
             "width": 690,
             "height": 200,
@@ -84046,7 +84038,7 @@
             "font_size": 170
           }
         },
-        "rotation_y": 6.14,
+        "rotation_y": 5.861,
         "choix": true
       }
     }
@@ -92356,19 +92348,40 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.12,
-        "font_size": 120,
+        "lineHeight": 1.05,
+        "font_size": 140,
         "color": "#a4543c",
         "multiline": true,
         "id": "my6f3h6jslex",
-        "label": "Texte devant",
+        "label": "Texte principal",
         "order": 1,
-        "x": 1127,
+        "x": 1141,
         "y": 269,
-        "width": 700,
-        "height": 602,
+        "width": 672,
+        "height": 454,
         "shape": "rectangle",
-        "placeholder": "Coline\n& Marin\n15.04.28",
+        "placeholder": "Coline\n&\nMarin",
+        "font_family": "Parisienne",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 90,
+        "color": "#a4543c",
+        "multiline": true,
+        "id": "my6f3h6jslexd",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1147,
+        "y": 757,
+        "width": 660,
+        "height": 110,
+        "shape": "rectangle",
+        "placeholder": "15 avril 2028",
         "font_family": "Parisienne",
         "align": "center",
         "rotation": 0,
@@ -92383,7 +92396,7 @@
         "multiline": true,
         "id": "my6f3h6j19zm",
         "label": "Texte au dos",
-        "order": 2,
+        "order": 3,
         "x": 192,
         "y": 276,
         "width": 600,
@@ -92402,7 +92415,7 @@
       {
         "id": "pz228dos",
         "label": "Photo au dos",
-        "order": 3,
+        "order": 4,
         "x": 192,
         "y": 307,
         "width": 600,
@@ -92419,11 +92432,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlande-de-cerisier-peche-50-60.webp",
         "zones": {
           "my6f3h6jslex": {
-            "x": 1088,
-            "y": 136,
-            "width": 780,
-            "height": 868,
-            "font_size": 137
+            "x": 1142,
+            "y": 196,
+            "width": 672,
+            "height": 582,
+            "font_size": 182
           },
           "pz228dos": {
             "x": 216,
@@ -92437,17 +92450,24 @@
             "width": 600,
             "height": 931,
             "font_size": 170
+          },
+          "my6f3h6jslexd": {
+            "x": 1148,
+            "y": 830,
+            "width": 660,
+            "height": 110,
+            "font_size": 90
           }
         },
         "epure": {
           "plein": true,
           "zones": {
             "my6f3h6jslex": {
-              "x": 1088,
-              "y": 136,
-              "width": 780,
-              "height": 868,
-              "font_size": 137
+              "x": 1142,
+              "y": 196,
+              "width": 672,
+              "height": 582,
+              "font_size": 182
             },
             "pz228dos": {
               "x": 216,
@@ -92461,6 +92481,13 @@
               "width": 600,
               "height": 931,
               "font_size": 170
+            },
+            "my6f3h6jslexd": {
+              "x": 1148,
+              "y": 830,
+              "width": 660,
+              "height": 110,
+              "font_size": 90
             }
           },
           "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlande-de-cerisier-peche-50-60-epure.webp"
@@ -92772,19 +92799,19 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.12,
-        "font_size": 141,
+        "lineHeight": 1.05,
+        "font_size": 152,
         "color": "#4b6a45",
         "multiline": true,
         "id": "my6f3h2ebtcd",
         "label": "Texte devant",
         "order": 1,
-        "x": 1127,
-        "y": 334,
-        "width": 700,
-        "height": 472,
+        "x": 1141,
+        "y": 335,
+        "width": 672,
+        "height": 470,
         "shape": "rectangle",
-        "placeholder": "Lucile\n& Anton\n30.10.27",
+        "placeholder": "Lucile\n&\nAnton",
         "font_family": "Dancing Script",
         "align": "center",
         "rotation": 0,
@@ -92835,11 +92862,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlande-guinguette-feuillage-50-60.webp",
         "zones": {
           "my6f3h2ebtcd": {
-            "x": 1088,
-            "y": 166,
-            "width": 780,
-            "height": 808,
-            "font_size": 161
+            "x": 1142,
+            "y": 291,
+            "width": 672,
+            "height": 557,
+            "font_size": 182
           },
           "pz224dos": {
             "x": 216,
@@ -92859,11 +92886,11 @@
           "plein": true,
           "zones": {
             "my6f3h2ebtcd": {
-              "x": 1088,
-              "y": 166,
-              "width": 780,
-              "height": 808,
-              "font_size": 161
+              "x": 1142,
+              "y": 291,
+              "width": 672,
+              "height": 557,
+              "font_size": 182
             },
             "pz224dos": {
               "x": 216,
@@ -92980,19 +93007,40 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.12,
-        "font_size": 116,
+        "lineHeight": 1.05,
+        "font_size": 151,
         "color": "#8a5347",
         "multiline": true,
         "id": "my6f3gwn3gdf",
-        "label": "Texte devant",
+        "label": "Texte principal",
         "order": 1,
-        "x": 1127,
-        "y": 273,
-        "width": 700,
-        "height": 594,
+        "x": 1141,
+        "y": 271,
+        "width": 672,
+        "height": 462,
         "shape": "rectangle",
-        "placeholder": "Margot\n& Elliot\n23.10.27",
+        "placeholder": "Margot\n&\nElliot",
+        "font_family": "Sacramento",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 91,
+        "color": "#8a5347",
+        "multiline": true,
+        "id": "my6f3gwn3gdfd",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1147,
+        "y": 773,
+        "width": 660,
+        "height": 91,
+        "shape": "rectangle",
+        "placeholder": "23 mai 2027",
         "font_family": "Sacramento",
         "align": "center",
         "rotation": 0,
@@ -93007,7 +93055,7 @@
         "multiline": true,
         "id": "my6f3gwn4k8k",
         "label": "Texte au dos",
-        "order": 2,
+        "order": 3,
         "x": 192,
         "y": 261,
         "width": 600,
@@ -93026,7 +93074,7 @@
       {
         "id": "pz222dos",
         "label": "Photo au dos",
-        "order": 3,
+        "order": 4,
         "x": 192,
         "y": 266,
         "width": 600,
@@ -93043,11 +93091,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlande-de-fleurs-sechees-50-60.webp",
         "zones": {
           "my6f3gwn3gdf": {
-            "x": 1088,
-            "y": 99,
-            "width": 780,
-            "height": 942,
-            "font_size": 132
+            "x": 1142,
+            "y": 217,
+            "width": 672,
+            "height": 551,
+            "font_size": 182
           },
           "pz222dos": {
             "x": 216,
@@ -93061,17 +93109,24 @@
             "width": 600,
             "height": 943,
             "font_size": 170
+          },
+          "my6f3gwn3gdfd": {
+            "x": 1148,
+            "y": 821,
+            "width": 660,
+            "height": 98,
+            "font_size": 99
           }
         },
         "epure": {
           "plein": true,
           "zones": {
             "my6f3gwn3gdf": {
-              "x": 1088,
-              "y": 99,
-              "width": 780,
-              "height": 942,
-              "font_size": 132
+              "x": 1142,
+              "y": 217,
+              "width": 672,
+              "height": 551,
+              "font_size": 182
             },
             "pz222dos": {
               "x": 216,
@@ -93085,6 +93140,13 @@
               "width": 600,
               "height": 943,
               "font_size": 170
+            },
+            "my6f3gwn3gdfd": {
+              "x": 1148,
+              "y": 821,
+              "width": 660,
+              "height": 98,
+              "font_size": 99
             }
           },
           "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlande-de-fleurs-sechees-50-60-epure.webp"
@@ -93188,19 +93250,19 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.12,
-        "font_size": 165,
+        "lineHeight": 1.05,
+        "font_size": 146,
         "color": "#a3265e",
         "multiline": true,
         "id": "my6f3glt0s7e",
         "label": "Texte devant",
         "order": 1,
-        "x": 1127,
-        "y": 320,
-        "width": 700,
-        "height": 500,
+        "x": 1141,
+        "y": 317,
+        "width": 672,
+        "height": 506,
         "shape": "rectangle",
-        "placeholder": "Clara\n& Enzo\n31.07.27",
+        "placeholder": "Clara\n&\nEnzo",
         "font_family": "Satisfy",
         "align": "center",
         "rotation": 0,
@@ -93251,11 +93313,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlande-de-bougainvilliers-50-60.webp",
         "zones": {
           "my6f3glt0s7e": {
-            "x": 1088,
-            "y": 161,
-            "width": 780,
-            "height": 818,
-            "font_size": 188
+            "x": 1142,
+            "y": 258,
+            "width": 672,
+            "height": 624,
+            "font_size": 182
           },
           "pz204dos": {
             "x": 216,
@@ -93275,11 +93337,11 @@
           "plein": true,
           "zones": {
             "my6f3glt0s7e": {
-              "x": 1088,
-              "y": 161,
-              "width": 780,
-              "height": 818,
-              "font_size": 188
+              "x": 1142,
+              "y": 258,
+              "width": 672,
+              "height": 624,
+              "font_size": 182
             },
             "pz204dos": {
               "x": 216,
@@ -93812,19 +93874,19 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.08,
-        "font_size": 102,
+        "lineHeight": 1.05,
+        "font_size": 148,
         "color": "#4c5a4d",
         "multiline": true,
         "id": "my6f3h9ocpg8",
         "label": "Texte devant",
         "order": 1,
-        "x": 1127,
-        "y": 256,
-        "width": 700,
-        "height": 628,
+        "x": 1141,
+        "y": 347,
+        "width": 672,
+        "height": 447,
         "shape": "rectangle",
-        "placeholder": "Agathe\n& Hector\n29.04.28",
+        "placeholder": "Agathe\n&\nHector",
         "font_family": "Cinzel",
         "align": "center",
         "rotation": 0,
@@ -93875,11 +93937,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-feuillage-fin-50-60.webp",
         "zones": {
           "my6f3h9ocpg8": {
-            "x": 1088,
-            "y": 100,
-            "width": 780,
-            "height": 940,
-            "font_size": 116
+            "x": 1142,
+            "y": 347,
+            "width": 672,
+            "height": 447,
+            "font_size": 148
           },
           "pz235dos": {
             "x": 216,
@@ -93899,11 +93961,11 @@
           "plein": true,
           "zones": {
             "my6f3h9ocpg8": {
-              "x": 1088,
-              "y": 100,
-              "width": 780,
-              "height": 940,
-              "font_size": 116
+              "x": 1142,
+              "y": 347,
+              "width": 672,
+              "height": 447,
+              "font_size": 148
             },
             "pz235dos": {
               "x": 216,
@@ -94021,18 +94083,39 @@
     "text_zones": [
       {
         "lineHeight": 1.12,
-        "font_size": 151,
+        "font_size": 122,
         "color": "#5d6b45",
         "multiline": true,
         "id": "my6f3ghq9zxm",
-        "label": "Texte devant",
+        "label": "Texte principal",
         "order": 1,
-        "x": 1127,
-        "y": 294,
-        "width": 700,
-        "height": 552,
+        "x": 1141,
+        "y": 293,
+        "width": 672,
+        "height": 411,
         "shape": "rectangle",
-        "placeholder": "Capucine\n& Tristan\n3.07.27",
+        "placeholder": "Capucine\n&\nTristan",
+        "font_family": "Great Vibes",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 97,
+        "color": "#5d6b45",
+        "multiline": true,
+        "id": "my6f3ghq9zxmd",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1147,
+        "y": 731,
+        "width": 660,
+        "height": 113,
+        "shape": "rectangle",
+        "placeholder": "3 juillet 2027",
         "font_family": "Great Vibes",
         "align": "center",
         "rotation": 0,
@@ -94047,7 +94130,7 @@
         "multiline": true,
         "id": "my6f3ghqpcta",
         "label": "Texte au dos",
-        "order": 2,
+        "order": 3,
         "x": 192,
         "y": 267,
         "width": 600,
@@ -94066,7 +94149,7 @@
       {
         "id": "pz203dos",
         "label": "Photo au dos",
-        "order": 3,
+        "order": 4,
         "x": 192,
         "y": 270,
         "width": 600,
@@ -94083,11 +94166,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlande-de-roses-50-60.webp",
         "zones": {
           "my6f3ghq9zxm": {
-            "x": 1088,
-            "y": 156,
-            "width": 780,
-            "height": 828,
-            "font_size": 172
+            "x": 1142,
+            "y": 165,
+            "width": 672,
+            "height": 600,
+            "font_size": 182
           },
           "pz203dos": {
             "x": 216,
@@ -94101,17 +94184,24 @@
             "width": 600,
             "height": 853,
             "font_size": 170
+          },
+          "my6f3ghq9zxmd": {
+            "x": 1148,
+            "y": 817,
+            "width": 660,
+            "height": 154,
+            "font_size": 141
           }
         },
         "epure": {
           "plein": true,
           "zones": {
             "my6f3ghq9zxm": {
-              "x": 1088,
-              "y": 156,
-              "width": 780,
-              "height": 828,
-              "font_size": 172
+              "x": 1142,
+              "y": 165,
+              "width": 672,
+              "height": 600,
+              "font_size": 182
             },
             "pz203dos": {
               "x": 216,
@@ -94125,6 +94215,13 @@
               "width": 600,
               "height": 853,
               "font_size": 170
+            },
+            "my6f3ghq9zxmd": {
+              "x": 1148,
+              "y": 817,
+              "width": 660,
+              "height": 154,
+              "font_size": 141
             }
           },
           "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlande-de-roses-50-60-epure.webp"
@@ -94437,18 +94534,39 @@
     "text_zones": [
       {
         "lineHeight": 1.12,
-        "font_size": 165,
+        "font_size": 136,
         "color": "#4a5632",
         "multiline": true,
         "id": "my6f3hy8x1vj",
-        "label": "Texte devant",
+        "label": "Texte principal",
         "order": 1,
-        "x": 1127,
-        "y": 290,
-        "width": 700,
-        "height": 560,
+        "x": 1141,
+        "y": 289,
+        "width": 672,
+        "height": 419,
         "shape": "rectangle",
-        "placeholder": "Salma\n& Bruno\n3.06.28",
+        "placeholder": "Salma\n&\nBruno",
+        "font_family": "Italianno",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 108,
+        "color": "#4a5632",
+        "multiline": true,
+        "id": "my6f3hy8x1vjd",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1147,
+        "y": 740,
+        "width": 660,
+        "height": 107,
+        "shape": "rectangle",
+        "placeholder": "3 juin 2028",
         "font_family": "Italianno",
         "align": "center",
         "rotation": 0,
@@ -94463,7 +94581,7 @@
         "multiline": true,
         "id": "my6f3hy8ac2f",
         "label": "Texte au dos",
-        "order": 2,
+        "order": 3,
         "x": 192,
         "y": 287,
         "width": 600,
@@ -94482,7 +94600,7 @@
       {
         "id": "pz252dos",
         "label": "Photo au dos",
-        "order": 3,
+        "order": 4,
         "x": 192,
         "y": 292,
         "width": 600,
@@ -94499,11 +94617,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-branche-d-olivier-50-60.webp",
         "zones": {
           "my6f3hy8x1vj": {
-            "x": 1088,
-            "y": 130,
-            "width": 780,
-            "height": 880,
-            "font_size": 188
+            "x": 1142,
+            "y": 198,
+            "width": 672,
+            "height": 551,
+            "font_size": 182
           },
           "pz252dos": {
             "x": 216,
@@ -94517,17 +94635,24 @@
             "width": 600,
             "height": 981,
             "font_size": 170
+          },
+          "my6f3hy8x1vjd": {
+            "x": 1148,
+            "y": 801,
+            "width": 660,
+            "height": 136,
+            "font_size": 145
           }
         },
         "epure": {
           "plein": true,
           "zones": {
             "my6f3hy8x1vj": {
-              "x": 1088,
-              "y": 130,
-              "width": 780,
-              "height": 880,
-              "font_size": 188
+              "x": 1142,
+              "y": 198,
+              "width": 672,
+              "height": 551,
+              "font_size": 182
             },
             "pz252dos": {
               "x": 216,
@@ -94541,6 +94666,13 @@
               "width": 600,
               "height": 981,
               "font_size": 170
+            },
+            "my6f3hy8x1vjd": {
+              "x": 1148,
+              "y": 801,
+              "width": 660,
+              "height": 136,
+              "font_size": 145
             }
           },
           "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-branche-d-olivier-50-60-epure.webp"
@@ -94644,19 +94776,19 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.12,
-        "font_size": 132,
+        "lineHeight": 1.05,
+        "font_size": 152,
         "color": "#a85a12",
         "multiline": true,
         "id": "my6f3i32lx2z",
         "label": "Texte devant",
         "order": 1,
-        "x": 1127,
-        "y": 315,
-        "width": 700,
-        "height": 510,
+        "x": 1141,
+        "y": 325,
+        "width": 672,
+        "height": 490,
         "shape": "rectangle",
-        "placeholder": "Pia\n& Leandro\n10.06.28",
+        "placeholder": "Pia\n&\nLeandro",
         "font_family": "Satisfy",
         "align": "center",
         "rotation": 0,
@@ -94707,11 +94839,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlande-d-oranger-en-fleurs-50-60.webp",
         "zones": {
           "my6f3i32lx2z": {
-            "x": 1088,
-            "y": 114,
-            "width": 780,
-            "height": 912,
-            "font_size": 150
+            "x": 1142,
+            "y": 280,
+            "width": 672,
+            "height": 581,
+            "font_size": 182
           },
           "pz253dos": {
             "x": 216,
@@ -94731,11 +94863,11 @@
           "plein": true,
           "zones": {
             "my6f3i32lx2z": {
-              "x": 1088,
-              "y": 114,
-              "width": 780,
-              "height": 912,
-              "font_size": 150
+              "x": 1142,
+              "y": 280,
+              "width": 672,
+              "height": 581,
+              "font_size": 182
             },
             "pz253dos": {
               "x": 216,
@@ -94852,19 +94984,40 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.12,
-        "font_size": 122,
+        "lineHeight": 1.05,
+        "font_size": 120,
         "color": "#5d4390",
         "multiline": true,
         "id": "my6f3i7le3vx",
-        "label": "Texte devant",
+        "label": "Texte principal",
         "order": 1,
-        "x": 1127,
-        "y": 307,
-        "width": 700,
-        "height": 526,
+        "x": 1141,
+        "y": 305,
+        "width": 672,
+        "height": 377,
         "shape": "rectangle",
-        "placeholder": "Violette\n& Émile\n17.06.28",
+        "placeholder": "Violette\n&\nÉmile",
+        "font_family": "Parisienne",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 81,
+        "color": "#5d4390",
+        "multiline": true,
+        "id": "my6f3i7le3vxd",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1147,
+        "y": 708,
+        "width": 660,
+        "height": 123,
+        "shape": "rectangle",
+        "placeholder": "17 juin 2028",
         "font_family": "Parisienne",
         "align": "center",
         "rotation": 0,
@@ -94879,7 +95032,7 @@
         "multiline": true,
         "id": "my6f3i7l6oe0",
         "label": "Texte au dos",
-        "order": 2,
+        "order": 3,
         "x": 192,
         "y": 282,
         "width": 600,
@@ -94898,7 +95051,7 @@
       {
         "id": "pz262dos",
         "label": "Photo au dos",
-        "order": 3,
+        "order": 4,
         "x": 192,
         "y": 287,
         "width": 600,
@@ -94915,11 +95068,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlande-de-glycines-50-60.webp",
         "zones": {
           "my6f3i7le3vx": {
-            "x": 1088,
-            "y": 119,
-            "width": 780,
-            "height": 902,
-            "font_size": 139
+            "x": 1142,
+            "y": 188,
+            "width": 672,
+            "height": 558,
+            "font_size": 182
           },
           "pz262dos": {
             "x": 216,
@@ -94933,17 +95086,24 @@
             "width": 600,
             "height": 899,
             "font_size": 170
+          },
+          "my6f3i7le3vxd": {
+            "x": 1148,
+            "y": 798,
+            "width": 660,
+            "height": 150,
+            "font_size": 102
           }
         },
         "epure": {
           "plein": true,
           "zones": {
             "my6f3i7le3vx": {
-              "x": 1088,
-              "y": 119,
-              "width": 780,
-              "height": 902,
-              "font_size": 139
+              "x": 1142,
+              "y": 188,
+              "width": 672,
+              "height": 558,
+              "font_size": 182
             },
             "pz262dos": {
               "x": 216,
@@ -94957,6 +95117,13 @@
               "width": 600,
               "height": 899,
               "font_size": 170
+            },
+            "my6f3i7le3vxd": {
+              "x": 1148,
+              "y": 798,
+              "width": 660,
+              "height": 150,
+              "font_size": 102
             }
           },
           "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlande-de-glycines-50-60-epure.webp"
@@ -95060,19 +95227,40 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.08,
-        "font_size": 130,
+        "lineHeight": 1.05,
+        "font_size": 131,
         "color": "#6b4a2f",
         "multiline": true,
         "id": "my6f3iah12os",
-        "label": "Texte devant",
+        "label": "Texte principal",
         "order": 1,
-        "x": 1127,
-        "y": 299,
-        "width": 700,
-        "height": 542,
+        "x": 1141,
+        "y": 297,
+        "width": 672,
+        "height": 405,
         "shape": "rectangle",
-        "placeholder": "Faustine\n& Loris\n24.06.28",
+        "placeholder": "Faustine\n&\nLoris",
+        "font_family": "Playfair Display",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 89,
+        "color": "#6b4a2f",
+        "multiline": true,
+        "id": "my6f3iah12osd",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1147,
+        "y": 734,
+        "width": 660,
+        "height": 105,
+        "shape": "rectangle",
+        "placeholder": "24 juin 2028",
         "font_family": "Playfair Display",
         "align": "center",
         "rotation": 0,
@@ -95087,7 +95275,7 @@
         "multiline": true,
         "id": "my6f3iahttva",
         "label": "Texte au dos",
-        "order": 2,
+        "order": 3,
         "x": 192,
         "y": 296,
         "width": 600,
@@ -95106,7 +95294,7 @@
       {
         "id": "pz263dos",
         "label": "Photo au dos",
-        "order": 3,
+        "order": 4,
         "x": 192,
         "y": 301,
         "width": 600,
@@ -95123,11 +95311,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlande-de-fanions-noeud-50-60-deco.webp",
         "zones": {
           "my6f3iah12os": {
-            "x": 1088,
-            "y": 136,
-            "width": 780,
-            "height": 868,
-            "font_size": 148
+            "x": 1142,
+            "y": 250,
+            "width": 672,
+            "height": 474,
+            "font_size": 155
           },
           "pz263dos": {
             "x": 216,
@@ -95141,6 +95329,13 @@
             "width": 600,
             "height": 879,
             "font_size": 170
+          },
+          "my6f3iah12osd": {
+            "x": 1148,
+            "y": 765,
+            "width": 660,
+            "height": 120,
+            "font_size": 105
           }
         },
         "choix": true,
@@ -95149,11 +95344,11 @@
           "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlande-de-fanions-noeud-50-60.webp",
           "zones": {
             "my6f3iah12os": {
-              "x": 1088,
-              "y": 136,
-              "width": 780,
-              "height": 868,
-              "font_size": 148
+              "x": 1142,
+              "y": 250,
+              "width": 672,
+              "height": 474,
+              "font_size": 155
             },
             "pz263dos": {
               "x": 216,
@@ -95167,6 +95362,13 @@
               "width": 600,
               "height": 879,
               "font_size": 170
+            },
+            "my6f3iah12osd": {
+              "x": 1148,
+              "y": 765,
+              "width": 660,
+              "height": 120,
+              "font_size": 105
             }
           }
         }
@@ -106745,19 +106947,19 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.08,
-        "font_size": 132,
+        "lineHeight": 1.12,
+        "font_size": 139,
         "color": "#c0425f",
         "multiline": true,
         "id": "my6j50jh8a00",
         "label": "Texte devant",
         "order": 1,
-        "x": 1127,
-        "y": 318,
-        "width": 700,
-        "height": 484,
+        "x": 1141,
+        "y": 315,
+        "width": 672,
+        "height": 490,
         "shape": "rectangle",
-        "placeholder": "Thaïs\n& Xavier\n15.05.27",
+        "placeholder": "Thaïs\n&\nXavier",
         "font_family": "Great Vibes",
         "align": "center",
         "rotation": 0,
@@ -106774,11 +106976,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-renoncules-petales-50-60.webp",
         "zones": {
           "my6j50jh8a00": {
-            "x": 1127,
-            "y": 270,
-            "width": 700,
-            "height": 600,
-            "font_size": 158
+            "x": 1141,
+            "y": 269,
+            "width": 672,
+            "height": 603,
+            "font_size": 173
           }
         },
         "rotation_y": 6.14,
@@ -106786,11 +106988,11 @@
           "plein": true,
           "zones": {
             "my6j50jh8a00": {
-              "x": 1127,
-              "y": 270,
-              "width": 700,
-              "height": 600,
-              "font_size": 158
+              "x": 1141,
+              "y": 269,
+              "width": 672,
+              "height": 603,
+              "font_size": 173
             }
           },
           "rotation_y": 6.14,
@@ -106895,19 +107097,40 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.08,
-        "font_size": 126,
+        "lineHeight": 1.05,
+        "font_size": 117,
         "color": "#4d5e2a",
         "multiline": true,
         "id": "my6j51adxle5",
-        "label": "Texte devant",
+        "label": "Texte principal",
         "order": 1,
-        "x": 1127,
-        "y": 318,
-        "width": 700,
-        "height": 484,
+        "x": 1141,
+        "y": 315,
+        "width": 672,
+        "height": 360,
         "shape": "rectangle",
-        "placeholder": "Cassandre\n& Livio\n28.08.27",
+        "placeholder": "Cassandre\n&\nLivio",
+        "font_family": "Cormorant Garamond",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 79,
+        "color": "#4d5e2a",
+        "multiline": true,
+        "id": "my6j51adxle5d",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1147,
+        "y": 701,
+        "width": 660,
+        "height": 100,
+        "shape": "rectangle",
+        "placeholder": "28 août 2027",
         "font_family": "Cormorant Garamond",
         "align": "center",
         "rotation": 0,
@@ -106924,11 +107147,18 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-semis-d-olives-50-60.webp",
         "zones": {
           "my6j51adxle5": {
-            "x": 1127,
-            "y": 270,
-            "width": 700,
-            "height": 600,
-            "font_size": 151
+            "x": 1141,
+            "y": 268,
+            "width": 672,
+            "height": 442,
+            "font_size": 146
+          },
+          "my6j51adxle5d": {
+            "x": 1147,
+            "y": 748,
+            "width": 660,
+            "height": 120,
+            "font_size": 99
           }
         },
         "rotation_y": 6.14,
@@ -106936,11 +107166,18 @@
           "plein": true,
           "zones": {
             "my6j51adxle5": {
-              "x": 1127,
-              "y": 270,
-              "width": 700,
-              "height": 600,
-              "font_size": 151
+              "x": 1141,
+              "y": 268,
+              "width": 672,
+              "height": 442,
+              "font_size": 146
+            },
+            "my6j51adxle5d": {
+              "x": 1147,
+              "y": 748,
+              "width": 660,
+              "height": 120,
+              "font_size": 99
             }
           },
           "rotation_y": 6.14,
@@ -107045,19 +107282,19 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.08,
-        "font_size": 132,
+        "lineHeight": 1.05,
+        "font_size": 152,
         "color": "#4f6b3a",
         "multiline": true,
         "id": "my6j50es8f6h",
         "label": "Texte devant",
         "order": 1,
-        "x": 1127,
-        "y": 318,
-        "width": 700,
-        "height": 484,
+        "x": 1141,
+        "y": 325,
+        "width": 672,
+        "height": 470,
         "shape": "rectangle",
-        "placeholder": "Marianne\n& Loïc\n26.06.27",
+        "placeholder": "Marianne\n&\nLoïc",
         "font_family": "Dancing Script",
         "align": "center",
         "rotation": 0,
@@ -107074,11 +107311,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-semis-de-fleurs-des-champs-50-60.webp",
         "zones": {
           "my6j50es8f6h": {
-            "x": 1127,
-            "y": 270,
-            "width": 700,
-            "height": 600,
-            "font_size": 158
+            "x": 1141,
+            "y": 310,
+            "width": 672,
+            "height": 519,
+            "font_size": 169
           }
         },
         "rotation_y": 6.14,
@@ -107086,11 +107323,11 @@
           "plein": true,
           "zones": {
             "my6j50es8f6h": {
-              "x": 1127,
-              "y": 270,
-              "width": 700,
-              "height": 600,
-              "font_size": 158
+              "x": 1141,
+              "y": 310,
+              "width": 672,
+              "height": 519,
+              "font_size": 169
             }
           },
           "rotation_y": 6.14,
@@ -108395,19 +108632,19 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.08,
-        "font_size": 132,
+        "lineHeight": 1.05,
+        "font_size": 152,
         "color": "#5c6b45",
         "multiline": true,
         "id": "my6j52e3wt5b",
         "label": "Texte devant",
         "order": 1,
-        "x": 1127,
-        "y": 318,
-        "width": 700,
-        "height": 484,
+        "x": 1141,
+        "y": 337,
+        "width": 672,
+        "height": 446,
         "shape": "rectangle",
-        "placeholder": "Garance\n& Côme\n05.06.27",
+        "placeholder": "Garance\n&\nCôme",
         "font_family": "Cormorant Garamond",
         "align": "center",
         "rotation": 0,
@@ -108424,11 +108661,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-rameaux-verts-dores-50-60.webp",
         "zones": {
           "my6j52e3wt5b": {
-            "x": 1127,
-            "y": 270,
-            "width": 700,
-            "height": 600,
-            "font_size": 158
+            "x": 1141,
+            "y": 306,
+            "width": 672,
+            "height": 528,
+            "font_size": 182
           }
         },
         "rotation_y": 6.14,
@@ -108436,11 +108673,11 @@
           "plein": true,
           "zones": {
             "my6j52e3wt5b": {
-              "x": 1127,
-              "y": 270,
-              "width": 700,
-              "height": 600,
-              "font_size": 158
+              "x": 1141,
+              "y": 306,
+              "width": 672,
+              "height": 528,
+              "font_size": 182
             }
           },
           "rotation_y": 6.14,
@@ -108545,19 +108782,19 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.08,
-        "font_size": 132,
+        "lineHeight": 1.05,
+        "font_size": 152,
         "color": "#4f6d58",
         "multiline": true,
         "id": "my6j52i8woly",
         "label": "Texte devant",
         "order": 1,
-        "x": 1127,
-        "y": 318,
-        "width": 700,
-        "height": 484,
+        "x": 1141,
+        "y": 328,
+        "width": 672,
+        "height": 465,
         "shape": "rectangle",
-        "placeholder": "Perrine\n& Ronan\n22.05.27",
+        "placeholder": "Perrine\n&\nRonan",
         "font_family": "Allura",
         "align": "center",
         "rotation": 0,
@@ -108574,11 +108811,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-jasmin-eucalyptus-50-60.webp",
         "zones": {
           "my6j52i8woly": {
-            "x": 1127,
-            "y": 270,
-            "width": 700,
-            "height": 600,
-            "font_size": 158
+            "x": 1141,
+            "y": 294,
+            "width": 672,
+            "height": 551,
+            "font_size": 182
           }
         },
         "rotation_y": 6.14,
@@ -108586,11 +108823,11 @@
           "plein": true,
           "zones": {
             "my6j52i8woly": {
-              "x": 1127,
-              "y": 270,
-              "width": 700,
-              "height": 600,
-              "font_size": 158
+              "x": 1141,
+              "y": 294,
+              "width": 672,
+              "height": 551,
+              "font_size": 182
             }
           },
           "rotation_y": 6.14,
@@ -112759,19 +112996,40 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.12,
-        "font_size": 156,
+        "lineHeight": 1.05,
+        "font_size": 152,
         "color": "#8a5a2f",
         "multiline": true,
         "id": "tzmy6nc6gp4qna",
-        "label": "Texte devant",
+        "label": "Texte principal",
         "order": 1,
-        "x": 1127,
-        "y": 96,
-        "width": 700,
-        "height": 756,
+        "x": 1141,
+        "y": 117,
+        "width": 672,
+        "height": 525,
         "shape": "rectangle",
-        "placeholder": "Clotilde\n& Amaury\n4.09.27",
+        "placeholder": "Clotilde\n&\nAmaury",
+        "font_family": "Sacramento",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 102,
+        "color": "#8a5a2f",
+        "multiline": true,
+        "id": "tzmy6nc6gp4qnad",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1147,
+        "y": 683,
+        "width": 660,
+        "height": 144,
+        "shape": "rectangle",
+        "placeholder": "4 juin 2027",
         "font_family": "Sacramento",
         "align": "center",
         "rotation": 0,
@@ -112786,7 +113044,7 @@
         "multiline": true,
         "id": "tzmy6nc6gph2u9",
         "label": "Texte au dos",
-        "order": 2,
+        "order": 3,
         "x": 192,
         "y": 35,
         "width": 600,
@@ -112805,7 +113063,7 @@
       {
         "id": "pz201dos",
         "label": "Photo au dos",
-        "order": 3,
+        "order": 4,
         "x": 192,
         "y": 125,
         "width": 600,
@@ -112822,11 +113080,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-pampa-et-fleurs-de-lin-50-60.webp",
         "zones": {
           "tzmy6nc6gp4qna": {
-            "x": 1088,
-            "y": 8,
-            "width": 780,
-            "height": 954,
-            "font_size": 178
+            "x": 1142,
+            "y": 67,
+            "width": 672,
+            "height": 624,
+            "font_size": 182
           },
           "pz201dos": {
             "x": 216,
@@ -112840,6 +113098,13 @@
             "width": 600,
             "height": 987,
             "font_size": 170
+          },
+          "tzmy6nc6gp4qnad": {
+            "x": 1148,
+            "y": 744,
+            "width": 660,
+            "height": 155,
+            "font_size": 110
           }
         },
         "rotation_y": 6.14,
@@ -112847,11 +113112,11 @@
           "plein": true,
           "zones": {
             "tzmy6nc6gp4qna": {
-              "x": 1088,
-              "y": 8,
-              "width": 780,
-              "height": 954,
-              "font_size": 178
+              "x": 1142,
+              "y": 67,
+              "width": 672,
+              "height": 624,
+              "font_size": 182
             },
             "pz201dos": {
               "x": 216,
@@ -112865,6 +113130,13 @@
               "width": 600,
               "height": 987,
               "font_size": 170
+            },
+            "tzmy6nc6gp4qnad": {
+              "x": 1148,
+              "y": 744,
+              "width": 660,
+              "height": 155,
+              "font_size": 110
             }
           },
           "rotation_y": 6.14,
@@ -113179,19 +113451,40 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.12,
-        "font_size": 143,
+        "lineHeight": 1.05,
+        "font_size": 152,
         "color": "#3f659f",
         "multiline": true,
         "id": "tzmy6nc6k4dfmc",
-        "label": "Texte devant",
+        "label": "Texte principal",
         "order": 1,
-        "x": 1127,
-        "y": 96,
-        "width": 700,
-        "height": 762,
+        "x": 1141,
+        "y": 150,
+        "width": 672,
+        "height": 465,
         "shape": "rectangle",
-        "placeholder": "Lisa\n& Lancelot\n18.09.27",
+        "placeholder": "Lisa\n&\nLancelot",
+        "font_family": "Parisienne",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 98,
+        "color": "#3f659f",
+        "multiline": true,
+        "id": "tzmy6nc6k4dfmcd",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1147,
+        "y": 655,
+        "width": 660,
+        "height": 144,
+        "shape": "rectangle",
+        "placeholder": "18 juin 2027",
         "font_family": "Parisienne",
         "align": "center",
         "rotation": 0,
@@ -113206,7 +113499,7 @@
         "multiline": true,
         "id": "tzmy6nc6k4zhbz",
         "label": "Texte au dos",
-        "order": 2,
+        "order": 3,
         "x": 192,
         "y": 35,
         "width": 600,
@@ -113225,7 +113518,7 @@
       {
         "id": "pz202dos",
         "label": "Photo au dos",
-        "order": 3,
+        "order": 4,
         "x": 192,
         "y": 116,
         "width": 600,
@@ -113242,11 +113535,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-hortensias-bleus-renoncules-50-60.webp",
         "zones": {
           "tzmy6nc6k4dfmc": {
-            "x": 1088,
-            "y": 21,
-            "width": 780,
-            "height": 999,
-            "font_size": 163
+            "x": 1142,
+            "y": 154,
+            "width": 672,
+            "height": 531,
+            "font_size": 175
           },
           "pz202dos": {
             "x": 216,
@@ -113260,6 +113553,13 @@
             "width": 600,
             "height": 978,
             "font_size": 170
+          },
+          "tzmy6nc6k4dfmcd": {
+            "x": 1148,
+            "y": 734,
+            "width": 660,
+            "height": 149,
+            "font_size": 101
           }
         },
         "rotation_y": 6.14,
@@ -113267,11 +113567,11 @@
           "plein": true,
           "zones": {
             "tzmy6nc6k4dfmc": {
-              "x": 1088,
-              "y": 21,
-              "width": 780,
-              "height": 999,
-              "font_size": 163
+              "x": 1142,
+              "y": 154,
+              "width": 672,
+              "height": 531,
+              "font_size": 175
             },
             "pz202dos": {
               "x": 216,
@@ -113285,6 +113585,13 @@
               "width": 600,
               "height": 978,
               "font_size": 170
+            },
+            "tzmy6nc6k4dfmcd": {
+              "x": 1148,
+              "y": 734,
+              "width": 660,
+              "height": 149,
+              "font_size": 101
             }
           },
           "rotation_y": 6.14,
@@ -113389,19 +113696,40 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.12,
-        "font_size": 154,
+        "lineHeight": 1.05,
+        "font_size": 152,
         "color": "#5d4a94",
         "multiline": true,
         "id": "tzmy6nc749otiw",
-        "label": "Texte devant",
+        "label": "Texte principal",
         "order": 1,
-        "x": 1127,
-        "y": 96,
-        "width": 700,
-        "height": 769,
+        "x": 1141,
+        "y": 154,
+        "width": 672,
+        "height": 489,
         "shape": "rectangle",
-        "placeholder": "Romane\n& Théophile\n3.07.27",
+        "placeholder": "Romane\n&\nThéophile",
+        "font_family": "Allura",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 103,
+        "color": "#5d4a94",
+        "multiline": true,
+        "id": "tzmy6nc749otiwd",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1147,
+        "y": 683,
+        "width": 660,
+        "height": 120,
+        "shape": "rectangle",
+        "placeholder": "3 juillet 2027",
         "font_family": "Allura",
         "align": "center",
         "rotation": 0,
@@ -113416,7 +113744,7 @@
         "multiline": true,
         "id": "tzmy6nc749dmvh",
         "label": "Texte au dos",
-        "order": 2,
+        "order": 3,
         "x": 192,
         "y": 35,
         "width": 600,
@@ -113435,7 +113763,7 @@
       {
         "id": "pz226dos",
         "label": "Photo au dos",
-        "order": 3,
+        "order": 4,
         "x": 192,
         "y": 144,
         "width": 600,
@@ -113452,11 +113780,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-brins-de-lavande-herbes-folles-50-60.webp",
         "zones": {
           "tzmy6nc749otiw": {
-            "x": 1088,
-            "y": 17,
-            "width": 780,
-            "height": 953,
-            "font_size": 176
+            "x": 1142,
+            "y": 112,
+            "width": 672,
+            "height": 574,
+            "font_size": 180
           },
           "pz226dos": {
             "x": 216,
@@ -113470,6 +113798,13 @@
             "width": 600,
             "height": 960,
             "font_size": 170
+          },
+          "tzmy6nc749otiwd": {
+            "x": 1148,
+            "y": 738,
+            "width": 660,
+            "height": 133,
+            "font_size": 116
           }
         },
         "rotation_y": 6.14,
@@ -113477,11 +113812,11 @@
           "plein": true,
           "zones": {
             "tzmy6nc749otiw": {
-              "x": 1088,
-              "y": 17,
-              "width": 780,
-              "height": 953,
-              "font_size": 176
+              "x": 1142,
+              "y": 112,
+              "width": 672,
+              "height": 574,
+              "font_size": 180
             },
             "pz226dos": {
               "x": 216,
@@ -113495,6 +113830,13 @@
               "width": 600,
               "height": 960,
               "font_size": 170
+            },
+            "tzmy6nc749otiwd": {
+              "x": 1148,
+              "y": 738,
+              "width": 660,
+              "height": 133,
+              "font_size": 116
             }
           },
           "rotation_y": 6.14,
@@ -113599,19 +113941,40 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.12,
-        "font_size": 165,
+        "lineHeight": 1.05,
+        "font_size": 152,
         "color": "#4f7a2c",
         "multiline": true,
         "id": "tzmy6nc6yyzpbn",
-        "label": "Texte devant",
+        "label": "Texte principal",
         "order": 1,
-        "x": 1127,
-        "y": 96,
-        "width": 700,
-        "height": 748,
+        "x": 1141,
+        "y": 130,
+        "width": 672,
+        "height": 495,
         "shape": "rectangle",
-        "placeholder": "Flore\n& Aurélien\n26.06.27",
+        "placeholder": "Flore\n&\nAurélien",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 103,
+        "color": "#4f7a2c",
+        "multiline": true,
+        "id": "tzmy6nc6yyzpbnd",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1147,
+        "y": 664,
+        "width": 660,
+        "height": 142,
+        "shape": "rectangle",
+        "placeholder": "26 juin 2027",
         "font_family": "Satisfy",
         "align": "center",
         "rotation": 0,
@@ -113626,7 +113989,7 @@
         "multiline": true,
         "id": "tzmy6nc6yyprf8",
         "label": "Texte au dos",
-        "order": 2,
+        "order": 3,
         "x": 192,
         "y": 35,
         "width": 600,
@@ -113645,7 +114008,7 @@
       {
         "id": "pz225dos",
         "label": "Photo au dos",
-        "order": 3,
+        "order": 4,
         "x": 192,
         "y": 132,
         "width": 600,
@@ -113662,11 +114025,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-prairie-de-marguerites-50-60.webp",
         "zones": {
           "tzmy6nc6yyzpbn": {
-            "x": 1088,
-            "y": -4,
-            "width": 780,
-            "height": 946,
-            "font_size": 188
+            "x": 1142,
+            "y": 71,
+            "width": 672,
+            "height": 578,
+            "font_size": 179
           },
           "pz225dos": {
             "x": 216,
@@ -113680,6 +114043,13 @@
             "width": 600,
             "height": 962,
             "font_size": 170
+          },
+          "tzmy6nc6yyzpbnd": {
+            "x": 1148,
+            "y": 699,
+            "width": 660,
+            "height": 164,
+            "font_size": 121
           }
         },
         "rotation_y": 6.14,
@@ -113687,11 +114057,11 @@
           "plein": true,
           "zones": {
             "tzmy6nc6yyzpbn": {
-              "x": 1088,
-              "y": -4,
-              "width": 780,
-              "height": 946,
-              "font_size": 188
+              "x": 1142,
+              "y": 71,
+              "width": 672,
+              "height": 578,
+              "font_size": 179
             },
             "pz225dos": {
               "x": 216,
@@ -113705,6 +114075,13 @@
               "width": 600,
               "height": 962,
               "font_size": 170
+            },
+            "tzmy6nc6yyzpbnd": {
+              "x": 1148,
+              "y": 699,
+              "width": 660,
+              "height": 164,
+              "font_size": 121
             }
           },
           "rotation_y": 6.14,
@@ -114020,18 +114397,18 @@
     "text_zones": [
       {
         "lineHeight": 1.12,
-        "font_size": 190,
+        "font_size": 152,
         "color": "#b5321f",
         "multiline": true,
         "id": "tzmy6nc79h2yga",
         "label": "Texte devant",
         "order": 1,
-        "x": 1127,
-        "y": 96,
-        "width": 700,
-        "height": 774,
+        "x": 1141,
+        "y": 205,
+        "width": 672,
+        "height": 556,
         "shape": "rectangle",
-        "placeholder": "Valentine\n& Joris\n5.06.27",
+        "placeholder": "Valentine\n&\nJoris",
         "font_family": "Great Vibes",
         "align": "center",
         "rotation": 0,
@@ -114082,11 +114459,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-champ-de-coquelicots-50-60.webp",
         "zones": {
           "tzmy6nc79h2yga": {
-            "x": 1088,
-            "y": 3,
-            "width": 780,
-            "height": 1008,
-            "font_size": 217
+            "x": 1142,
+            "y": 177,
+            "width": 672,
+            "height": 660,
+            "font_size": 182
           },
           "pz230dos": {
             "x": 216,
@@ -114107,11 +114484,11 @@
           "plein": true,
           "zones": {
             "tzmy6nc79h2yga": {
-              "x": 1088,
-              "y": 3,
-              "width": 780,
-              "height": 1008,
-              "font_size": 217
+              "x": 1142,
+              "y": 177,
+              "width": 672,
+              "height": 660,
+              "font_size": 182
             },
             "pz230dos": {
               "x": 216,
@@ -114230,18 +114607,39 @@
     "text_zones": [
       {
         "lineHeight": 1.12,
-        "font_size": 190,
+        "font_size": 152,
         "color": "#5a7340",
         "multiline": true,
         "id": "tzmy6nc7d3wmlo",
-        "label": "Texte devant",
+        "label": "Texte principal",
         "order": 1,
-        "x": 1127,
-        "y": 96,
-        "width": 700,
-        "height": 751,
+        "x": 1141,
+        "y": 155,
+        "width": 672,
+        "height": 492,
         "shape": "rectangle",
-        "placeholder": "Inès\n& Quentin\n24.04.27",
+        "placeholder": "Inès\n&\nQuentin",
+        "font_family": "Italianno",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 121,
+        "color": "#5a7340",
+        "multiline": true,
+        "id": "tzmy6nc7d3wmlod",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1147,
+        "y": 687,
+        "width": 660,
+        "height": 96,
+        "shape": "rectangle",
+        "placeholder": "24 avril 2027",
         "font_family": "Italianno",
         "align": "center",
         "rotation": 0,
@@ -114256,7 +114654,7 @@
         "multiline": true,
         "id": "tzmy6nc7d35u1f",
         "label": "Texte au dos",
-        "order": 2,
+        "order": 3,
         "x": 192,
         "y": 35,
         "width": 600,
@@ -114275,7 +114673,7 @@
       {
         "id": "pz231dos",
         "label": "Photo au dos",
-        "order": 3,
+        "order": 4,
         "x": 192,
         "y": 120,
         "width": 600,
@@ -114292,11 +114690,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-tulipes-blanches-50-60.webp",
         "zones": {
           "tzmy6nc7d3wmlo": {
-            "x": 1088,
-            "y": 0,
-            "width": 780,
-            "height": 956,
-            "font_size": 217
+            "x": 1142,
+            "y": 102,
+            "width": 672,
+            "height": 584,
+            "font_size": 182
           },
           "pz231dos": {
             "x": 216,
@@ -114310,6 +114708,13 @@
             "width": 600,
             "height": 950,
             "font_size": 170
+          },
+          "tzmy6nc7d3wmlod": {
+            "x": 1148,
+            "y": 739,
+            "width": 660,
+            "height": 111,
+            "font_size": 144
           }
         },
         "rotation_y": 6.14,
@@ -114317,11 +114722,11 @@
           "plein": true,
           "zones": {
             "tzmy6nc7d3wmlo": {
-              "x": 1088,
-              "y": 0,
-              "width": 780,
-              "height": 956,
-              "font_size": 217
+              "x": 1142,
+              "y": 102,
+              "width": 672,
+              "height": 584,
+              "font_size": 182
             },
             "pz231dos": {
               "x": 216,
@@ -114335,6 +114740,13 @@
               "width": 600,
               "height": 950,
               "font_size": 170
+            },
+            "tzmy6nc7d3wmlod": {
+              "x": 1148,
+              "y": 739,
+              "width": 660,
+              "height": 111,
+              "font_size": 144
             }
           },
           "rotation_y": 6.14,
@@ -114439,19 +114851,40 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.12,
-        "font_size": 186,
+        "lineHeight": 1.05,
+        "font_size": 152,
         "color": "#4c4a32",
         "multiline": true,
         "id": "tzmy6nc7i39bww",
-        "label": "Texte devant",
+        "label": "Texte principal",
         "order": 1,
-        "x": 1127,
-        "y": 96,
-        "width": 700,
-        "height": 770,
+        "x": 1141,
+        "y": 181,
+        "width": 672,
+        "height": 444,
         "shape": "rectangle",
-        "placeholder": "Diane\n& Victor\n11.09.27",
+        "placeholder": "Diane\n&\nVictor",
+        "font_family": "Cormorant Garamond",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 103,
+        "color": "#4c4a32",
+        "multiline": true,
+        "id": "tzmy6nc7i39bwwd",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1147,
+        "y": 666,
+        "width": 660,
+        "height": 111,
+        "shape": "rectangle",
+        "placeholder": "11 juin 2027",
         "font_family": "Cormorant Garamond",
         "align": "center",
         "rotation": 0,
@@ -114466,7 +114899,7 @@
         "multiline": true,
         "id": "tzmy6nc7i3673a",
         "label": "Texte au dos",
-        "order": 2,
+        "order": 3,
         "x": 192,
         "y": 35,
         "width": 600,
@@ -114485,7 +114918,7 @@
       {
         "id": "pz236dos",
         "label": "Photo au dos",
-        "order": 3,
+        "order": 4,
         "x": 192,
         "y": 149,
         "width": 600,
@@ -114502,11 +114935,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-herbes-folles-graminees-50-60.webp",
         "zones": {
           "tzmy6nc7i39bww": {
-            "x": 1088,
-            "y": 13,
-            "width": 780,
-            "height": 995,
-            "font_size": 212
+            "x": 1142,
+            "y": 155,
+            "width": 672,
+            "height": 527,
+            "font_size": 182
           },
           "pz236dos": {
             "x": 216,
@@ -114520,6 +114953,13 @@
             "width": 600,
             "height": 964,
             "font_size": 170
+          },
+          "tzmy6nc7i39bwwd": {
+            "x": 1148,
+            "y": 734,
+            "width": 660,
+            "height": 129,
+            "font_size": 123
           }
         },
         "rotation_y": 6.14,
@@ -114527,11 +114967,11 @@
           "plein": true,
           "zones": {
             "tzmy6nc7i39bww": {
-              "x": 1088,
-              "y": 13,
-              "width": 780,
-              "height": 995,
-              "font_size": 212
+              "x": 1142,
+              "y": 155,
+              "width": 672,
+              "height": 527,
+              "font_size": 182
             },
             "pz236dos": {
               "x": 216,
@@ -114545,6 +114985,13 @@
               "width": 600,
               "height": 964,
               "font_size": 170
+            },
+            "tzmy6nc7i39bwwd": {
+              "x": 1148,
+              "y": 734,
+              "width": 660,
+              "height": 129,
+              "font_size": 123
             }
           },
           "rotation_y": 6.14,
@@ -115042,18 +115489,18 @@
     "text_zones": [
       {
         "lineHeight": 1.12,
-        "font_size": 170,
+        "font_size": 152,
         "color": "#b04457",
         "multiline": true,
         "id": "tzmy6nc7ti8d0y",
         "label": "Texte devant",
         "order": 1,
-        "x": 1127,
-        "y": 96,
-        "width": 700,
-        "height": 760,
+        "x": 1141,
+        "y": 237,
+        "width": 672,
+        "height": 477,
         "shape": "rectangle",
-        "placeholder": "Chiara\n& Mathis\n17.07.27",
+        "placeholder": "Chiara\n&\nMathis",
         "font_family": "Alex Brush",
         "align": "center",
         "rotation": 0,
@@ -115104,11 +115551,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-laurier-rose-50-60.webp",
         "zones": {
           "tzmy6nc7ti8d0y": {
-            "x": 1088,
-            "y": 25,
-            "width": 780,
-            "height": 1040,
-            "font_size": 194
+            "x": 1142,
+            "y": 262,
+            "width": 672,
+            "height": 566,
+            "font_size": 182
           },
           "pz254dos": {
             "x": 216,
@@ -115129,11 +115576,11 @@
           "plein": true,
           "zones": {
             "tzmy6nc7ti8d0y": {
-              "x": 1088,
-              "y": 25,
-              "width": 780,
-              "height": 1040,
-              "font_size": 194
+              "x": 1142,
+              "y": 262,
+              "width": 672,
+              "height": 566,
+              "font_size": 182
             },
             "pz254dos": {
               "x": 216,
@@ -116927,19 +117374,19 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.12,
-        "font_size": 156,
+        "lineHeight": 1.05,
+        "font_size": 152,
         "color": "#4d6a35",
         "multiline": true,
         "id": "tzmy6nc7whkf0f",
         "label": "Texte devant",
         "order": 1,
-        "x": 1127,
-        "y": 96,
-        "width": 700,
-        "height": 772,
+        "x": 1141,
+        "y": 245,
+        "width": 672,
+        "height": 474,
         "shape": "rectangle",
-        "placeholder": "Zélie\n& Arthur\n12.06.27",
+        "placeholder": "Zélie\n&\nArthur",
         "font_family": "Playfair Display",
         "align": "center",
         "rotation": 0,
@@ -116990,11 +117437,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-prairie-fleurie-50-60.webp",
         "zones": {
           "tzmy6nc7whkf0f": {
-            "x": 1088,
-            "y": 19,
-            "width": 780,
-            "height": 1042,
-            "font_size": 178
+            "x": 1142,
+            "y": 259,
+            "width": 672,
+            "height": 562,
+            "font_size": 182
           },
           "pz264dos": {
             "x": 216,
@@ -117015,11 +117462,11 @@
           "plein": true,
           "zones": {
             "tzmy6nc7whkf0f": {
-              "x": 1088,
-              "y": 19,
-              "width": 780,
-              "height": 1042,
-              "font_size": 178
+              "x": 1142,
+              "y": 259,
+              "width": 672,
+              "height": 562,
+              "font_size": 182
             },
             "pz264dos": {
               "x": 216,
@@ -119411,18 +119858,39 @@
     "text_zones": [
       {
         "lineHeight": 1.12,
-        "font_size": 190,
+        "font_size": 152,
         "color": "#a84e6c",
         "multiline": true,
         "id": "tzmy6nqxps8lic",
-        "label": "Texte devant",
+        "label": "Texte principal",
         "order": 1,
-        "x": 1127,
-        "y": 96,
-        "width": 700,
-        "height": 763,
+        "x": 1141,
+        "y": 172,
+        "width": 672,
+        "height": 484,
         "shape": "rectangle",
-        "placeholder": "Alix\n& Martin\n8.05.27",
+        "placeholder": "Alix\n&\nMartin",
+        "font_family": "Rouge Script",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 121,
+        "color": "#a84e6c",
+        "multiline": true,
+        "id": "tzmy6nqxps8licd",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1147,
+        "y": 695,
+        "width": 660,
+        "height": 84,
+        "shape": "rectangle",
+        "placeholder": "8 mai 2027",
         "font_family": "Rouge Script",
         "align": "center",
         "rotation": 0,
@@ -119437,7 +119905,7 @@
         "multiline": true,
         "id": "tzmy6nqxps2rdv",
         "label": "Texte au dos",
-        "order": 2,
+        "order": 3,
         "x": 192,
         "y": 35,
         "width": 600,
@@ -119456,7 +119924,7 @@
       {
         "id": "pz229dos",
         "label": "Photo au dos",
-        "order": 3,
+        "order": 4,
         "x": 192,
         "y": 183,
         "width": 600,
@@ -119473,11 +119941,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-roses-roses-et-creme-50-60.webp",
         "zones": {
           "tzmy6nqxps8lic": {
-            "x": 1088,
-            "y": -15,
-            "width": 780,
-            "height": 1055,
-            "font_size": 217
+            "x": 1142,
+            "y": 149,
+            "width": 672,
+            "height": 574,
+            "font_size": 182
           },
           "pz229dos": {
             "x": 216,
@@ -119491,6 +119959,13 @@
             "width": 600,
             "height": 1080,
             "font_size": 170
+          },
+          "tzmy6nqxps8licd": {
+            "x": 1148,
+            "y": 775,
+            "width": 660,
+            "height": 97,
+            "font_size": 145
           }
         },
         "rotation_y": 6.14,
@@ -119498,11 +119973,11 @@
           "plein": true,
           "zones": {
             "tzmy6nqxps8lic": {
-              "x": 1088,
-              "y": -15,
-              "width": 780,
-              "height": 1055,
-              "font_size": 217
+              "x": 1142,
+              "y": 149,
+              "width": 672,
+              "height": 574,
+              "font_size": 182
             },
             "pz229dos": {
               "x": 216,
@@ -119516,6 +119991,13 @@
               "width": 600,
               "height": 1080,
               "font_size": 170
+            },
+            "tzmy6nqxps8licd": {
+              "x": 1148,
+              "y": 775,
+              "width": 660,
+              "height": 97,
+              "font_size": 145
             }
           },
           "rotation_y": 6.14,
@@ -120662,19 +121144,40 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.12,
-        "font_size": 188,
+        "lineHeight": 1.05,
+        "font_size": 152,
         "color": "#5b4691",
         "multiline": true,
         "id": "tzmy6nqyjpdr11",
-        "label": "Texte devant",
+        "label": "Texte principal",
         "order": 1,
-        "x": 1127,
-        "y": 96,
-        "width": 700,
-        "height": 775,
+        "x": 1141,
+        "y": 175,
+        "width": 672,
+        "height": 456,
         "shape": "rectangle",
-        "placeholder": "Ombline\n& Adrien\n10.07.27",
+        "placeholder": "Ombline\n&\nAdrien",
+        "font_family": "Allura",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 100,
+        "color": "#5b4691",
+        "multiline": true,
+        "id": "tzmy6nqyjpdr11d",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1147,
+        "y": 670,
+        "width": 660,
+        "height": 118,
+        "shape": "rectangle",
+        "placeholder": "10 juillet 2027",
         "font_family": "Allura",
         "align": "center",
         "rotation": 0,
@@ -120689,7 +121192,7 @@
         "multiline": true,
         "id": "tzmy6nqyjpzjhv",
         "label": "Texte au dos",
-        "order": 2,
+        "order": 3,
         "x": 192,
         "y": 35,
         "width": 600,
@@ -120708,7 +121211,7 @@
       {
         "id": "pz265dos",
         "label": "Photo au dos",
-        "order": 3,
+        "order": 4,
         "x": 192,
         "y": 168,
         "width": 600,
@@ -120725,11 +121228,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-lavande-et-gypsophile-50-60.webp",
         "zones": {
           "tzmy6nqyjpdr11": {
-            "x": 1088,
-            "y": -13,
-            "width": 780,
-            "height": 1047,
-            "font_size": 214
+            "x": 1142,
+            "y": 149,
+            "width": 672,
+            "height": 540,
+            "font_size": 182
           },
           "pz265dos": {
             "x": 216,
@@ -120743,6 +121246,13 @@
             "width": 600,
             "height": 1074,
             "font_size": 170
+          },
+          "tzmy6nqyjpdr11d": {
+            "x": 1148,
+            "y": 742,
+            "width": 660,
+            "height": 126,
+            "font_size": 108
           }
         },
         "rotation_y": 6.14,
@@ -120750,11 +121260,11 @@
           "plein": true,
           "zones": {
             "tzmy6nqyjpdr11": {
-              "x": 1088,
-              "y": -13,
-              "width": 780,
-              "height": 1047,
-              "font_size": 214
+              "x": 1142,
+              "y": 149,
+              "width": 672,
+              "height": 540,
+              "font_size": 182
             },
             "pz265dos": {
               "x": 216,
@@ -120768,6 +121278,13 @@
               "width": 600,
               "height": 1074,
               "font_size": 170
+            },
+            "tzmy6nqyjpdr11d": {
+              "x": 1148,
+              "y": 742,
+              "width": 660,
+              "height": 126,
+              "font_size": 108
             }
           },
           "rotation_y": 6.14,
@@ -133800,19 +134317,19 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.12,
-        "font_size": 145,
+        "lineHeight": 1.05,
+        "font_size": 147,
         "color": "#7a2238",
         "multiline": true,
         "id": "tzmy6nrbmxs1cl",
         "label": "Texte devant",
         "order": 1,
-        "x": 1127,
-        "y": 96,
-        "width": 700,
-        "height": 720,
+        "x": 1141,
+        "y": 218,
+        "width": 672,
+        "height": 477,
         "shape": "rectangle",
-        "placeholder": "Éléonore\n& Bastian\n16.10.27",
+        "placeholder": "Éléonore\n&\nBastian",
         "font_family": "Playfair Display",
         "align": "center",
         "rotation": 0,
@@ -133863,11 +134380,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-pivoines-bordeaux-cartes-anciennes-50-60.webp",
         "zones": {
           "tzmy6nrbmxs1cl": {
-            "x": 1138,
-            "y": -11,
-            "width": 680,
-            "height": 1074,
-            "font_size": 181
+            "x": 1142,
+            "y": 288,
+            "width": 672,
+            "height": 477,
+            "font_size": 147
           },
           "pz1399dos": {
             "x": 216,
@@ -133887,11 +134404,11 @@
           "plein": true,
           "zones": {
             "tzmy6nrbmxs1cl": {
-              "x": 1138,
-              "y": -11,
-              "width": 680,
-              "height": 1074,
-              "font_size": 181
+              "x": 1142,
+              "y": 288,
+              "width": 672,
+              "height": 477,
+              "font_size": 147
             },
             "pz1399dos": {
               "x": 216,
@@ -134008,19 +134525,19 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.12,
-        "font_size": 149,
+        "lineHeight": 1.05,
+        "font_size": 152,
         "color": "#8a6320",
         "multiline": true,
         "id": "tzmy6o3yndkfnx",
         "label": "Texte devant",
         "order": 1,
-        "x": 1127,
-        "y": 288,
-        "width": 700,
-        "height": 560,
+        "x": 1141,
+        "y": 336,
+        "width": 672,
+        "height": 465,
         "shape": "rectangle",
-        "placeholder": "Marthe\n& Tim\n12.06.27",
+        "placeholder": "Marthe\n&\nTim",
         "font_family": "Sacramento",
         "align": "center",
         "rotation": 0,
@@ -134071,11 +134588,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-ble-et-gypsophile-double-frise-50-60-deco.webp",
         "zones": {
           "tzmy6o3yndkfnx": {
-            "x": 1088,
-            "y": 244,
-            "width": 780,
-            "height": 704,
-            "font_size": 163,
+            "x": 1142,
+            "y": 320,
+            "width": 672,
+            "height": 551,
+            "font_size": 182,
             "lineHeight": 1.43
           },
           "pz221dos": {
@@ -134099,11 +134616,11 @@
           "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-ble-et-gypsophile-double-frise-50-60.webp",
           "zones": {
             "tzmy6o3yndkfnx": {
-              "x": 1088,
-              "y": 127,
-              "width": 780,
-              "height": 927,
-              "font_size": 163,
+              "x": 1142,
+              "y": 315,
+              "width": 672,
+              "height": 551,
+              "font_size": 182,
               "lineHeight": 1.43
             },
             "pz221dos": {
@@ -134220,19 +134737,40 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.12,
-        "font_size": 140,
+        "lineHeight": 1.05,
+        "font_size": 122,
         "color": "#55644a",
         "multiline": true,
         "id": "tzmy6o3ysd9mxn",
-        "label": "Texte devant",
+        "label": "Texte principal",
         "order": 1,
-        "x": 1127,
-        "y": 321,
-        "width": 700,
-        "height": 491,
+        "x": 1141,
+        "y": 317,
+        "width": 672,
+        "height": 374,
         "shape": "rectangle",
-        "placeholder": "Aude\n& Edmond\n5.06.27",
+        "placeholder": "Aude\n&\nEdmond",
+        "font_family": "Cormorant Garamond",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 82,
+        "color": "#55644a",
+        "multiline": true,
+        "id": "tzmy6o3ysd9mxnd",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1147,
+        "y": 719,
+        "width": 660,
+        "height": 93,
+        "shape": "rectangle",
+        "placeholder": "5 juin 2027",
         "font_family": "Cormorant Garamond",
         "align": "center",
         "rotation": 0,
@@ -134247,7 +134785,7 @@
         "multiline": true,
         "id": "txdosmy7dr4pmh27h4a",
         "label": "Texte au dos",
-        "order": 8,
+        "order": 3,
         "x": 192,
         "y": 343,
         "width": 600,
@@ -134266,7 +134804,7 @@
       {
         "id": "pz234dos",
         "label": "Photo au dos",
-        "order": 3,
+        "order": 4,
         "x": 192,
         "y": 343,
         "width": 600,
@@ -134283,11 +134821,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-feuillage-et-boutons-creme-50-60.webp",
         "zones": {
           "tzmy6o3ysd9mxn": {
-            "x": 1088,
-            "y": 137,
-            "width": 780,
-            "height": 877,
-            "font_size": 171,
+            "x": 1142,
+            "y": 218,
+            "width": 672,
+            "height": 533,
+            "font_size": 178,
             "lineHeight": 1.26
           },
           "pz234dos": {
@@ -134302,6 +134840,13 @@
             "width": 600,
             "height": 861,
             "font_size": 170
+          },
+          "tzmy6o3ysd9mxnd": {
+            "x": 1148,
+            "y": 802,
+            "width": 660,
+            "height": 126,
+            "font_size": 121
           }
         },
         "rotation_y": 6.14,
@@ -134405,18 +134950,18 @@
     "text_zones": [
       {
         "lineHeight": 1.12,
-        "font_size": 164,
+        "font_size": 152,
         "color": "#a83a5c",
         "multiline": true,
         "id": "tzmy6o3z2wnkfc",
         "label": "Texte devant",
         "order": 1,
-        "x": 1127,
-        "y": 245,
-        "width": 700,
-        "height": 573,
+        "x": 1141,
+        "y": 291,
+        "width": 672,
+        "height": 482,
         "shape": "rectangle",
-        "placeholder": "Livie\n& Matteo\n24.04.27",
+        "placeholder": "Livie\n&\nMatteo",
         "font_family": "Alex Brush",
         "align": "center",
         "rotation": 0,
@@ -134467,11 +135012,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-cerisier-et-inseparables-50-60-deco.webp",
         "zones": {
           "tzmy6o3z2wnkfc": {
-            "x": 1088,
-            "y": 135,
-            "width": 780,
-            "height": 823,
-            "font_size": 172,
+            "x": 1142,
+            "y": 261,
+            "width": 672,
+            "height": 571,
+            "font_size": 182,
             "lineHeight": 1.43
           },
           "pz238dos": {
@@ -134495,11 +135040,11 @@
           "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-cerisier-et-inseparables-50-60.webp",
           "zones": {
             "tzmy6o3z2wnkfc": {
-              "x": 1088,
-              "y": 65,
-              "width": 780,
-              "height": 978,
-              "font_size": 172,
+              "x": 1142,
+              "y": 268,
+              "width": 672,
+              "height": 571,
+              "font_size": 182,
               "lineHeight": 1.43
             },
             "pz238dos": {
@@ -136284,18 +136829,39 @@
     "text_zones": [
       {
         "lineHeight": 1.12,
-        "font_size": 163,
+        "font_size": 146,
         "color": "#58704d",
         "multiline": true,
         "id": "tzmy6o424szir2",
-        "label": "Texte devant",
+        "label": "Texte principal",
         "order": 1,
-        "x": 1127,
-        "y": 285,
-        "width": 700,
-        "height": 571,
+        "x": 1141,
+        "y": 283,
+        "width": 672,
+        "height": 460,
         "shape": "rectangle",
-        "placeholder": "Élisabeth\n& Henri\n8.05.27",
+        "placeholder": "Élisabeth\n&\nHenri",
+        "font_family": "Italianno",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 116,
+        "color": "#58704d",
+        "multiline": true,
+        "id": "tzmy6o424szir2d",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1147,
+        "y": 780,
+        "width": 660,
+        "height": 74,
+        "shape": "rectangle",
+        "placeholder": "8 mai 2027",
         "font_family": "Italianno",
         "align": "center",
         "rotation": 0,
@@ -136310,7 +136876,7 @@
         "multiline": true,
         "id": "txdosmy7dr4pnfn4kaa",
         "label": "Texte au dos",
-        "order": 8,
+        "order": 3,
         "x": 192,
         "y": 306,
         "width": 600,
@@ -136329,7 +136895,7 @@
       {
         "id": "pz261dos",
         "label": "Photo au dos",
-        "order": 3,
+        "order": 4,
         "x": 192,
         "y": 336,
         "width": 600,
@@ -136346,11 +136912,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-roses-blanches-double-guirlande-50-60-deco.webp",
         "zones": {
           "tzmy6o424szir2": {
-            "x": 1088,
-            "y": 199,
-            "width": 780,
-            "height": 749,
-            "font_size": 272,
+            "x": 1142,
+            "y": 218,
+            "width": 672,
+            "height": 566,
+            "font_size": 182,
             "lineHeight": 1.12
           },
           "pz261dos": {
@@ -136365,6 +136931,13 @@
             "width": 600,
             "height": 749,
             "font_size": 170
+          },
+          "tzmy6o424szir2d": {
+            "x": 1148,
+            "y": 837,
+            "width": 660,
+            "height": 88,
+            "font_size": 145
           }
         },
         "rotation_y": 6.14,
@@ -136374,11 +136947,11 @@
           "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-roses-blanches-double-guirlande-50-60.webp",
           "zones": {
             "tzmy6o424szir2": {
-              "x": 1088,
-              "y": 109,
-              "width": 780,
-              "height": 938,
-              "font_size": 272,
+              "x": 1142,
+              "y": 223,
+              "width": 672,
+              "height": 566,
+              "font_size": 182,
               "lineHeight": 1.12
             },
             "pz261dos": {
@@ -136393,6 +136966,13 @@
               "width": 600,
               "height": 879,
               "font_size": 170
+            },
+            "tzmy6o424szir2d": {
+              "x": 1148,
+              "y": 842,
+              "width": 660,
+              "height": 88,
+              "font_size": 145
             }
           },
           "rotation_y": 6.14
@@ -144726,19 +145306,19 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.12,
-        "font_size": 137,
+        "lineHeight": 1.05,
+        "font_size": 152,
         "color": "#6b4632",
         "multiline": true,
         "id": "tzmy6o4c2bvh0b",
         "label": "Texte devant",
         "order": 1,
-        "x": 1127,
-        "y": 333,
-        "width": 700,
-        "height": 480,
+        "x": 1141,
+        "y": 341,
+        "width": 672,
+        "height": 464,
         "shape": "rectangle",
-        "placeholder": "Axelle\n& Loan\n11.12.27",
+        "placeholder": "Axelle\n&\nLoan",
         "font_family": "Allura",
         "align": "center",
         "rotation": 0,
@@ -144789,11 +145369,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-eucalyptus-ficelle-baies-rouges-50-60-deco.webp",
         "zones": {
           "tzmy6o4c2bvh0b": {
-            "x": 1088,
-            "y": 276,
-            "width": 780,
-            "height": 710,
-            "font_size": 235,
+            "x": 1142,
+            "y": 356,
+            "width": 672,
+            "height": 550,
+            "font_size": 182,
             "lineHeight": 1.12
           },
           "pz1396dos": {
@@ -144817,11 +145397,11 @@
           "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-eucalyptus-ficelle-baies-rouges-50-60.webp",
           "zones": {
             "tzmy6o4c2bvh0b": {
-              "x": 1088,
-              "y": 182,
-              "width": 780,
-              "height": 900,
-              "font_size": 235,
+              "x": 1142,
+              "y": 357,
+              "width": 672,
+              "height": 550,
+              "font_size": 182,
               "lineHeight": 1.12
             },
             "pz1396dos": {
@@ -145957,15 +146537,15 @@
         "shape": "rectangle",
         "color": "#5f6b3f",
         "font_family": "Allura",
-        "font_size": 90,
+        "font_size": 108,
         "id": "my70dbrrsgnv",
         "label": "Texte dans le cercle",
         "order": 1,
-        "x": 1307,
-        "y": 407,
-        "width": 348,
-        "height": 294,
-        "placeholder": "Clara\n& Antoine\n26.06.27"
+        "x": 1311,
+        "y": 396,
+        "width": 334,
+        "height": 329,
+        "placeholder": "Clara\n&\nAntoine"
       },
       {
         "lineHeight": 1.05,
@@ -146011,11 +146591,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-double-anneau-or-feuillage-50-60.webp",
         "zones": {
           "my70dbrrsgnv": {
-            "x": 1213,
-            "y": 374,
-            "width": 520,
-            "height": 420,
-            "font_size": 108
+            "x": 1292,
+            "y": 400,
+            "width": 367,
+            "height": 360,
+            "font_size": 119
           },
           "my70dbrrpuma": {
             "x": 210,
@@ -146514,7 +147094,7 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.05,
+        "lineHeight": 1.12,
         "multiline": true,
         "align": "center",
         "rotation": 0,
@@ -146524,15 +147104,15 @@
         "shape": "rectangle",
         "color": "#5f6f4a",
         "font_family": "Great Vibes",
-        "font_size": 90,
+        "font_size": 97,
         "id": "my70dbxilsn2",
         "label": "Texte dans le cercle",
         "order": 1,
-        "x": 1334,
-        "y": 408,
-        "width": 307,
-        "height": 294,
-        "placeholder": "Mathilde\n& Simon\n10.07.27"
+        "x": 1300,
+        "y": 386,
+        "width": 350,
+        "height": 333,
+        "placeholder": "Mathilde\n&\nSimon"
       },
       {
         "lineHeight": 1.05,
@@ -146578,11 +147158,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-fine-couronne-feuillage-50-60.webp",
         "zones": {
           "my70dbxilsn2": {
-            "x": 1234,
-            "y": 372,
-            "width": 480,
-            "height": 400,
-            "font_size": 117
+            "x": 1260,
+            "y": 377,
+            "width": 412,
+            "height": 390,
+            "font_size": 115
           },
           "my70dbxi7ppn": {
             "x": 212,
@@ -146713,15 +147293,15 @@
         "shape": "rectangle",
         "color": "#8a5a2c",
         "font_family": "Satisfy",
-        "font_size": 104,
+        "font_size": 110,
         "id": "my70dbnco3z7",
         "label": "Texte dans le cercle",
         "order": 1,
-        "x": 1288,
-        "y": 325,
-        "width": 386,
-        "height": 339,
-        "placeholder": "Émilie\n& Bastien\n03.07.27"
+        "x": 1263,
+        "y": 289,
+        "width": 424,
+        "height": 381,
+        "placeholder": "Émilie\n&\nBastien"
       },
       {
         "lineHeight": 1.05,
@@ -146767,11 +147347,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-couronne-corde-fleurs-champs-50-60.webp",
         "zones": {
           "my70dbnco3z7": {
-            "x": 1227,
-            "y": 332,
-            "width": 500,
-            "height": 420,
-            "font_size": 112
+            "x": 1242,
+            "y": 283,
+            "width": 467,
+            "height": 417,
+            "font_size": 121
           },
           "my70dbncajlj": {
             "x": 233,
@@ -146902,15 +147482,15 @@
         "shape": "rectangle",
         "color": "#2b2b2b",
         "font_family": "EB Garamond",
-        "font_size": 86,
+        "font_size": 116,
         "id": "my70dc1fcohx",
         "label": "Texte dans le cercle",
         "order": 1,
-        "x": 1319,
-        "y": 400,
-        "width": 299,
-        "height": 273,
-        "placeholder": "Alice\n& Victor\n17.07.27"
+        "x": 1312,
+        "y": 352,
+        "width": 307,
+        "height": 355,
+        "placeholder": "Alice\n&\nVictor"
       },
       {
         "lineHeight": 1.05,
@@ -146956,11 +147536,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-ovale-noir-branche-50-60.webp",
         "zones": {
           "my70dc1fcohx": {
-            "x": 1243,
-            "y": 375,
-            "width": 470,
-            "height": 390,
-            "font_size": 105
+            "x": 1296,
+            "y": 343,
+            "width": 353,
+            "height": 403,
+            "font_size": 133
           },
           "my70dc1ft5qx": {
             "x": 234,
@@ -147091,15 +147671,15 @@
         "shape": "rectangle",
         "color": "#7a6224",
         "font_family": "Cormorant Garamond",
-        "font_size": 78,
+        "font_size": 119,
         "id": "my70dc5zs1rm",
         "label": "Texte dans le cercle",
         "order": 1,
-        "x": 1360,
-        "y": 411,
-        "width": 236,
-        "height": 248,
-        "placeholder": "Lucie\n& Paul\n24.07.27"
+        "x": 1339,
+        "y": 343,
+        "width": 276,
+        "height": 353,
+        "placeholder": "Lucie\n&\nPaul"
       },
       {
         "lineHeight": 1.05,
@@ -147145,11 +147725,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-losange-dore-feuillage-50-60.webp",
         "zones": {
           "my70dc5zs1rm": {
-            "x": 1278,
-            "y": 392,
-            "width": 400,
-            "height": 350,
-            "font_size": 94
+            "x": 1322,
+            "y": 335,
+            "width": 312,
+            "height": 400,
+            "font_size": 136
           },
           "my70dc5z2fju": {
             "x": 234,
@@ -147459,7 +148039,7 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.05,
+        "lineHeight": 1.12,
         "multiline": true,
         "align": "center",
         "rotation": 0,
@@ -147469,15 +148049,15 @@
         "shape": "rectangle",
         "color": "#a31f2a",
         "font_family": "Great Vibes",
-        "font_size": 80,
+        "font_size": 104,
         "id": "my70dcc1ve9m",
         "label": "Texte dans le cercle",
         "order": 1,
-        "x": 1355,
-        "y": 412,
-        "width": 247,
-        "height": 262,
-        "placeholder": "Justine\n& Adrien\n19.06.27"
+        "x": 1327,
+        "y": 372,
+        "width": 307,
+        "height": 352,
+        "placeholder": "Justine\n&\nAdrien"
       },
       {
         "lineHeight": 1.05,
@@ -147523,11 +148103,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-couronne-roses-rouges-50-60.webp",
         "zones": {
           "my70dcc1ve9m": {
-            "x": 1268,
-            "y": 385,
-            "width": 420,
-            "height": 370,
-            "font_size": 94
+            "x": 1308,
+            "y": 368,
+            "width": 348,
+            "height": 395,
+            "font_size": 118
           },
           "my70dcc1d16a": {
             "x": 216,
@@ -155454,15 +156034,15 @@
         "shape": "rectangle",
         "color": "#6b6a22",
         "font_family": "Dancing Script",
-        "font_size": 84,
+        "font_size": 108,
         "id": "my70dhstqo0k",
         "label": "Texte dans le cercle",
         "order": 1,
-        "x": 1255,
-        "y": 399,
-        "width": 291,
-        "height": 275,
-        "placeholder": "Marine\n& Jules\n31.07.27"
+        "x": 1273,
+        "y": 359,
+        "width": 307,
+        "height": 342,
+        "placeholder": "Marine\n&\nJules"
       },
       {
         "lineHeight": 1.05,
@@ -155508,11 +156088,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-cercle-dore-branche-olivier-50-60.webp",
         "zones": {
           "my70dhstqo0k": {
-            "x": 1259,
-            "y": 373,
-            "width": 400,
-            "height": 323,
-            "font_size": 94
+            "x": 1301,
+            "y": 362,
+            "width": 332,
+            "height": 368,
+            "font_size": 117
           },
           "my70dhstc3lq": {
             "x": 196,
@@ -156962,7 +157542,7 @@
     "gobelet_color": "#f5f0eb",
     "gobelet_opacity": 1,
     "model_url": null,
-    "rotation_y": 6.14,
+    "rotation_y": 6.0436,
     "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-pampa-et-fleurs-creme.webp",
     "design": null,
     "active": true,
@@ -157057,7 +157637,7 @@
         "id": "k2018xt0",
         "label": "Texte au-dessus de la photo",
         "order": 1,
-        "x": 1158,
+        "x": 1189,
         "y": 79,
         "width": 640,
         "height": 150,
@@ -157078,7 +157658,7 @@
         "id": "k2018xt1",
         "label": "Texte sous la photo",
         "order": 2,
-        "x": 1158,
+        "x": 1189,
         "y": 911,
         "width": 640,
         "height": 150,
@@ -157126,7 +157706,6 @@
         "rotation": 0,
         "locked": false,
         "photo_dessus": false,
-        "photo": "/img/1798492422663-bc0993f1d762e845d305894b.webp",
         "photo_fit": {
           "scale": 1,
           "offx": 0,
@@ -157154,14 +157733,14 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-pampa-et-fleurs-creme-50-60.webp",
         "zones": {
           "k2018xt0": {
-            "x": 1133,
+            "x": 1166,
             "y": 11,
             "width": 690,
             "height": 200,
             "font_size": 91
           },
           "k2018xt1": {
-            "x": 1133,
+            "x": 1166,
             "y": 930,
             "width": 690,
             "height": 200,
@@ -157187,7 +157766,7 @@
             "height": 648
           }
         },
-        "rotation_y": 6.14,
+        "rotation_y": 6.0366,
         "choix": true
       }
     }
@@ -160991,7 +161570,7 @@
     "gobelet_color": "#f5f0eb",
     "gobelet_opacity": 1,
     "model_url": null,
-    "rotation_y": 6.14,
+    "rotation_y": 6.0575,
     "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-communion-lys-blancs-cadre-dore.webp",
     "design": null,
     "active": true,
@@ -161086,7 +161665,7 @@
         "id": "k2065xt0",
         "label": "Texte au-dessus de la photo",
         "order": 1,
-        "x": 1158,
+        "x": 1185,
         "y": 63,
         "width": 640,
         "height": 150,
@@ -161107,7 +161686,7 @@
         "id": "k2065xt1",
         "label": "Texte sous la photo",
         "order": 2,
-        "x": 1158,
+        "x": 1185,
         "y": 927,
         "width": 640,
         "height": 150,
@@ -161155,7 +161734,6 @@
         "rotation": 0,
         "locked": false,
         "photo_dessus": false,
-        "photo": "/img/1798492486639-aaedbed7738b26f54d01e443.webp",
         "photo_fit": {
           "scale": 1,
           "offx": 0,
@@ -161183,14 +161761,14 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-communion-lys-blancs-cadre-dore-50-60.webp",
         "zones": {
           "k2065xt0": {
-            "x": 1133,
+            "x": 1161,
             "y": 6,
             "width": 690,
             "height": 192,
             "font_size": 58
           },
           "k2065xt1": {
-            "x": 1133,
+            "x": 1161,
             "y": 943,
             "width": 690,
             "height": 192,
@@ -161216,7 +161794,7 @@
             "height": 630
           }
         },
-        "rotation_y": 6.14,
+        "rotation_y": 6.0518,
         "choix": true
       }
     }
@@ -183751,19 +184329,19 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.12,
-        "font_size": 158,
+        "lineHeight": 1.05,
+        "font_size": 152,
         "color": "#3a352e",
         "multiline": true,
         "id": "k2155xt0",
         "label": "Texte devant",
         "order": 1,
-        "x": 1127,
-        "y": 70,
-        "width": 700,
-        "height": 793,
+        "x": 1141,
+        "y": 233,
+        "width": 672,
+        "height": 467,
         "shape": "rectangle",
-        "placeholder": "Alizée\n& Gautier\n10.07.27",
+        "placeholder": "Alizée\n&\nGautier",
         "font_family": "Jost",
         "align": "center",
         "rotation": 0,
@@ -183815,11 +184393,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-herbes-folles-au-trait-50-60.webp",
         "zones": {
           "k2155xt0": {
-            "x": 1138,
-            "y": -170,
-            "width": 680,
-            "height": 1263,
-            "font_size": 153
+            "x": 1142,
+            "y": 185,
+            "width": 672,
+            "height": 554,
+            "font_size": 182
           },
           "k2155xt1": {
             "x": 193,
@@ -183934,19 +184512,40 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.12,
-        "font_size": 173,
+        "lineHeight": 1.05,
+        "font_size": 152,
         "color": "#5c6433",
         "multiline": true,
         "id": "k2157xt0",
-        "label": "Texte devant",
+        "label": "Texte principal",
         "order": 1,
-        "x": 1127,
-        "y": 70,
-        "width": 700,
-        "height": 829,
+        "x": 1141,
+        "y": 184,
+        "width": 672,
+        "height": 446,
         "shape": "rectangle",
-        "placeholder": "Oriana\n& Florian\n4.09.27",
+        "placeholder": "Oriana\n&\nFlorian",
+        "font_family": "Cormorant Garamond",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 103,
+        "color": "#5c6433",
+        "multiline": true,
+        "id": "k2157xt0d",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1147,
+        "y": 670,
+        "width": 660,
+        "height": 111,
+        "shape": "rectangle",
+        "placeholder": "4 juin 2027",
         "font_family": "Cormorant Garamond",
         "align": "center",
         "rotation": 0,
@@ -183961,7 +184560,7 @@
         "multiline": true,
         "id": "k2157xt1",
         "label": "Texte au dos",
-        "order": 2,
+        "order": 3,
         "x": 192,
         "y": 35,
         "width": 600,
@@ -183980,7 +184579,7 @@
       {
         "id": "k2157xpd",
         "label": "Photo au dos",
-        "order": 1,
+        "order": 4,
         "x": 192,
         "y": 168,
         "width": 600,
@@ -183998,11 +184597,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-rameaux-olivier-legers-50-60-deco.webp",
         "zones": {
           "k2157xt0": {
-            "x": 1138,
-            "y": 38,
-            "width": 680,
-            "height": 1090,
-            "font_size": 168
+            "x": 1142,
+            "y": 226,
+            "width": 672,
+            "height": 528,
+            "font_size": 182
           },
           "k2157xt1": {
             "x": 193,
@@ -184016,6 +184615,13 @@
             "y": 192,
             "width": 555,
             "height": 555
+          },
+          "k2157xt0d": {
+            "x": 1148,
+            "y": 807,
+            "width": 660,
+            "height": 129,
+            "font_size": 123
           }
         },
         "rotation_y": 6.14,
@@ -184025,11 +184631,11 @@
           "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-rameaux-olivier-legers-50-60.webp",
           "zones": {
             "k2157xt0": {
-              "x": 1138,
-              "y": -170,
-              "width": 680,
-              "height": 1298,
-              "font_size": 168
+              "x": 1142,
+              "y": 122,
+              "width": 672,
+              "height": 528,
+              "font_size": 182
             },
             "k2157xt1": {
               "x": 193,
@@ -184043,6 +184649,13 @@
               "y": 192,
               "width": 555,
               "height": 555
+            },
+            "k2157xt0d": {
+              "x": 1148,
+              "y": 703,
+              "width": 660,
+              "height": 129,
+              "font_size": 123
             }
           },
           "rotation_y": 6.14
@@ -184145,19 +184758,19 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.12,
-        "font_size": 172,
+        "lineHeight": 1.05,
+        "font_size": 152,
         "color": "#5a4738",
         "multiline": true,
         "id": "k2158xt0",
         "label": "Texte devant",
         "order": 1,
-        "x": 1127,
-        "y": 70,
-        "width": 700,
-        "height": 770,
+        "x": 1141,
+        "y": 221,
+        "width": 672,
+        "height": 467,
         "shape": "rectangle",
-        "placeholder": "Sybille\n& Aurèle\n18.09.27",
+        "placeholder": "Sybille\n&\nAurèle",
         "font_family": "Jost",
         "align": "center",
         "rotation": 0,
@@ -184209,11 +184822,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-montagnes-au-lever-du-soleil-50-60.webp",
         "zones": {
           "k2158xt0": {
-            "x": 1138,
-            "y": -170,
-            "width": 680,
-            "height": 1239,
-            "font_size": 167
+            "x": 1142,
+            "y": 173,
+            "width": 672,
+            "height": 554,
+            "font_size": 182
           },
           "k2158xt1": {
             "x": 193,
@@ -197553,18 +198166,39 @@
     "text_zones": [
       {
         "lineHeight": 1.12,
-        "font_size": 186,
+        "font_size": 149,
         "color": "#a67c1e",
         "multiline": true,
         "id": "k2156xt0",
-        "label": "Texte devant",
+        "label": "Texte principal",
         "order": 1,
-        "x": 1127,
-        "y": 238,
-        "width": 700,
-        "height": 664,
+        "x": 1141,
+        "y": 239,
+        "width": 672,
+        "height": 491,
         "shape": "rectangle",
-        "placeholder": "Clélia\n& Aurian\n18.09.27",
+        "placeholder": "Clélia\n&\nAurian",
+        "font_family": "Great Vibes",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 119,
+        "color": "#a67c1e",
+        "multiline": true,
+        "id": "k2156xt0d",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1147,
+        "y": 769,
+        "width": 660,
+        "height": 127,
+        "shape": "rectangle",
+        "placeholder": "18 juin 2027",
         "font_family": "Great Vibes",
         "align": "center",
         "rotation": 0,
@@ -197579,7 +198213,7 @@
         "multiline": true,
         "id": "k2156xt1",
         "label": "Texte au dos",
-        "order": 2,
+        "order": 3,
         "x": 192,
         "y": 249,
         "width": 600,
@@ -197598,7 +198232,7 @@
       {
         "id": "k2156xpd",
         "label": "Photo au dos",
-        "order": 1,
+        "order": 4,
         "x": 192,
         "y": 361,
         "width": 600,
@@ -197616,11 +198250,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-fine-guirlande-doree-50-60.webp",
         "zones": {
           "k2156xt0": {
-            "x": 1138,
-            "y": 35,
-            "width": 680,
-            "height": 1070,
-            "font_size": 180
+            "x": 1142,
+            "y": 170,
+            "width": 672,
+            "height": 594,
+            "font_size": 182
           },
           "k2156xt1": {
             "x": 193,
@@ -197634,6 +198268,13 @@
             "y": 241,
             "width": 555,
             "height": 597
+          },
+          "k2156xt0d": {
+            "x": 1148,
+            "y": 816,
+            "width": 660,
+            "height": 150,
+            "font_size": 144
           }
         },
         "rotation_y": 6.14,
@@ -197641,11 +198282,11 @@
           "plein": true,
           "zones": {
             "k2156xt0": {
-              "x": 1138,
-              "y": -2,
-              "width": 680,
-              "height": 1144,
-              "font_size": 180
+              "x": 1142,
+              "y": 170,
+              "width": 672,
+              "height": 594,
+              "font_size": 182
             },
             "k2156xt1": {
               "x": 193,
@@ -197659,6 +198300,13 @@
               "y": 241,
               "width": 555,
               "height": 597
+            },
+            "k2156xt0d": {
+              "x": 1148,
+              "y": 816,
+              "width": 660,
+              "height": 150,
+              "font_size": 144
             }
           },
           "rotation_y": 6.14,
@@ -207275,19 +207923,19 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.12,
-        "font_size": 99,
+        "lineHeight": 1.05,
+        "font_size": 116,
         "color": "#9a7a2a",
         "multiline": true,
         "id": "k2152xt0",
         "label": "Texte devant",
         "order": 1,
-        "x": 1149,
-        "y": 402,
-        "width": 471,
-        "height": 357,
+        "x": 1254,
+        "y": 393,
+        "width": 371,
+        "height": 385,
         "shape": "rectangle",
-        "placeholder": "Aglaé\n& Joachin\n19 juin 2027",
+        "placeholder": "Aglaé\n&\nJoachin",
         "font_family": "Cormorant Garamond",
         "align": "center",
         "rotation": 0,
@@ -207339,11 +207987,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-cercle-dore-et-gypsophile-50-60.webp",
         "zones": {
           "k2152xt0": {
-            "x": 1122,
-            "y": 386,
-            "width": 500,
-            "height": 387,
-            "font_size": 108
+            "x": 1241,
+            "y": 382,
+            "width": 397,
+            "height": 412,
+            "font_size": 125
           },
           "k2152xt1": {
             "x": 193,
@@ -207459,19 +208107,19 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.12,
-        "font_size": 108,
+        "lineHeight": 1.05,
+        "font_size": 92,
         "color": "#6f7a42",
         "multiline": true,
         "id": "k2153xt0",
         "label": "Texte devant",
         "order": 1,
-        "x": 1216,
-        "y": 332,
-        "width": 493,
-        "height": 363,
+        "x": 1290,
+        "y": 363,
+        "width": 371,
+        "height": 313,
         "shape": "rectangle",
-        "placeholder": "Isaline\n& Gaspardin\n26.06.27",
+        "placeholder": "Isaline\n&\nGaspardin",
         "font_family": "Dancing Script",
         "align": "center",
         "rotation": 0,
@@ -207523,11 +208171,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-couronne-legere-de-feuilles-et-fleurs-50-60.webp",
         "zones": {
           "k2153xt0": {
-            "x": 1208,
-            "y": 317,
-            "width": 520,
-            "height": 383,
-            "font_size": 114
+            "x": 1277,
+            "y": 350,
+            "width": 398,
+            "height": 335,
+            "font_size": 99
           },
           "k2153xt1": {
             "x": 193,
@@ -222558,19 +223206,40 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.12,
-        "font_size": 136,
+        "lineHeight": 1.05,
+        "font_size": 120,
         "color": "#8a6a1a",
         "multiline": true,
         "id": "k2154xt0",
-        "label": "Texte devant",
+        "label": "Texte principal",
         "order": 1,
-        "x": 1127,
-        "y": 328,
-        "width": 700,
-        "height": 484,
+        "x": 1141,
+        "y": 325,
+        "width": 672,
+        "height": 368,
         "shape": "rectangle",
-        "placeholder": "Clothilde\n& Armance\n4.09.27",
+        "placeholder": "Clothilde\n&\nArmance",
+        "font_family": "Cormorant Garamond",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 81,
+        "color": "#8a6a1a",
+        "multiline": true,
+        "id": "k2154xt0d",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1147,
+        "y": 720,
+        "width": 660,
+        "height": 92,
+        "shape": "rectangle",
+        "placeholder": "4 juin 2027",
         "font_family": "Cormorant Garamond",
         "align": "center",
         "rotation": 0,
@@ -222587,11 +223256,18 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-feuilles-dorees-50-60.webp",
         "zones": {
           "k2154xt0": {
-            "x": 1127,
-            "y": 270,
-            "width": 700,
-            "height": 600,
-            "font_size": 148
+            "x": 1141,
+            "y": 269,
+            "width": 672,
+            "height": 451,
+            "font_size": 149
+          },
+          "k2154xt0d": {
+            "x": 1147,
+            "y": 758,
+            "width": 660,
+            "height": 109,
+            "font_size": 101
           }
         },
         "rotation_y": 6.14,
@@ -222599,11 +223275,18 @@
           "plein": true,
           "zones": {
             "k2154xt0": {
-              "x": 1127,
-              "y": 270,
-              "width": 700,
-              "height": 600,
-              "font_size": 148
+              "x": 1141,
+              "y": 269,
+              "width": 672,
+              "height": 451,
+              "font_size": 149
+            },
+            "k2154xt0d": {
+              "x": 1147,
+              "y": 758,
+              "width": 660,
+              "height": 109,
+              "font_size": 101
             }
           },
           "rotation_y": 6.14,
@@ -243909,17 +244592,17 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.205,
+        "lineHeight": 1.12,
         "font_size": 136,
         "color": "#6a5048",
         "multiline": true,
         "id": "k2457xt0",
         "label": "Texte principal",
         "order": 1,
-        "x": 1202,
-        "y": 282,
-        "width": 551,
-        "height": 494,
+        "x": 1142,
+        "y": 271,
+        "width": 672,
+        "height": 453,
         "shape": "rectangle",
         "placeholder": "Lauriane\n&\nThéo",
         "font_family": "Great Vibes",
@@ -243931,16 +244614,16 @@
       },
       {
         "lineHeight": 1.12,
-        "font_size": 94,
+        "font_size": 108,
         "color": "#6a5048",
         "multiline": true,
         "id": "k2457xt1",
         "label": "Texte secondaire",
         "order": 2,
-        "x": 1224,
-        "y": 752,
-        "width": 508,
-        "height": 106,
+        "x": 1148,
+        "y": 757,
+        "width": 660,
+        "height": 118,
         "shape": "rectangle",
         "placeholder": "12 juin 2027",
         "font_family": "Great Vibes",
@@ -243994,18 +244677,18 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-deux-oiseaux-sur-une-branche-fleurie-50-60-deco.webp",
         "zones": {
           "k2457xt0": {
-            "x": 1121,
-            "y": 104,
-            "width": 714,
-            "height": 799,
-            "font_size": 221
+            "x": 1142,
+            "y": 151,
+            "width": 672,
+            "height": 622,
+            "font_size": 190
           },
           "k2457xt1": {
-            "x": 1150,
-            "y": 865,
-            "width": 657,
-            "height": 171,
-            "font_size": 153
+            "x": 1148,
+            "y": 828,
+            "width": 660,
+            "height": 157,
+            "font_size": 152
           },
           "k2457xt2": {
             "x": 193,
@@ -244028,18 +244711,18 @@
           "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-deux-oiseaux-sur-une-branche-fleurie-50-60.webp",
           "zones": {
             "k2457xt0": {
-              "x": 1121,
-              "y": 104,
-              "width": 714,
-              "height": 799,
-              "font_size": 221
+              "x": 1142,
+              "y": 151,
+              "width": 672,
+              "height": 622,
+              "font_size": 190
             },
             "k2457xt1": {
-              "x": 1150,
-              "y": 865,
-              "width": 657,
-              "height": 171,
-              "font_size": 153
+              "x": 1148,
+              "y": 828,
+              "width": 660,
+              "height": 157,
+              "font_size": 152
             },
             "k2457xt2": {
               "x": 193,
@@ -248627,17 +249310,17 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.12,
-        "font_size": 93,
+        "lineHeight": 1,
+        "font_size": 87,
         "color": "#8a6040",
         "multiline": true,
         "id": "k2483xt0",
         "label": "Texte au-dessus",
         "order": 1,
-        "x": 1108,
+        "x": 1148,
         "y": 109,
-        "width": 740,
-        "height": 117,
+        "width": 660,
+        "height": 105,
         "shape": "rectangle",
         "placeholder": "Philippine & Hugo",
         "font_family": "Allura",
@@ -248649,16 +249332,16 @@
       },
       {
         "lineHeight": 1.12,
-        "font_size": 93,
+        "font_size": 76,
         "color": "#8a6040",
         "multiline": true,
         "id": "k2483xt1",
         "label": "Texte en dessous",
         "order": 2,
-        "x": 1108,
-        "y": 914,
-        "width": 740,
-        "height": 117,
+        "x": 1168,
+        "y": 925,
+        "width": 620,
+        "height": 64,
         "shape": "rectangle",
         "placeholder": "21 août 2027",
         "font_family": "Allura",
@@ -248712,18 +249395,18 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-fauteuil-en-rotin-bouquet-50-60-deco.webp",
         "zones": {
           "k2483xt0": {
-            "x": 1108,
-            "y": -45,
-            "width": 740,
-            "height": 123,
-            "font_size": 98
+            "x": 1148,
+            "y": -31,
+            "width": 660,
+            "height": 105,
+            "font_size": 87
           },
           "k2483xt1": {
-            "x": 1108,
-            "y": 1062,
-            "width": 740,
-            "height": 123,
-            "font_size": 98
+            "x": 1168,
+            "y": 1063,
+            "width": 620,
+            "height": 64,
+            "font_size": 76
           },
           "k2483xt2": {
             "x": 193,
@@ -251847,19 +252530,19 @@
     ],
     "text_zones": [
       {
-        "lineHeight": 1.12,
-        "font_size": 165,
+        "lineHeight": 1.05,
+        "font_size": 121,
         "color": "#a03c26",
         "multiline": true,
         "id": "k2497xt0",
         "label": "Texte principal",
         "order": 1,
-        "x": 1144,
-        "y": 317,
-        "width": 669,
-        "height": 370,
+        "x": 1142,
+        "y": 297,
+        "width": 672,
+        "height": 392,
         "shape": "rectangle",
-        "placeholder": "Manon\n& Titouan",
+        "placeholder": "Manon\n&\nTitouan",
         "font_family": "Satisfy",
         "align": "center",
         "rotation": 0,
@@ -251869,16 +252552,16 @@
       },
       {
         "lineHeight": 1.12,
-        "font_size": 104,
+        "font_size": 82,
         "color": "#a03c26",
         "multiline": true,
         "id": "k2497xt1",
         "label": "Texte secondaire",
         "order": 2,
-        "x": 1171,
-        "y": 694,
-        "width": 614,
-        "height": 116,
+        "x": 1148,
+        "y": 716,
+        "width": 660,
+        "height": 117,
         "shape": "rectangle",
         "placeholder": "10 juillet 2027",
         "font_family": "Satisfy",
@@ -251932,18 +252615,18 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-bocaux-lanternes-coquelicots-50-60-deco.webp",
         "zones": {
           "k2497xt0": {
-            "x": 1123,
-            "y": 301,
-            "width": 710,
-            "height": 392,
-            "font_size": 175
+            "x": 1142,
+            "y": 240,
+            "width": 672,
+            "height": 470,
+            "font_size": 147
           },
           "k2497xt1": {
-            "x": 1151,
-            "y": 702,
-            "width": 655,
-            "height": 124,
-            "font_size": 111
+            "x": 1148,
+            "y": 748,
+            "width": 660,
+            "height": 138,
+            "font_size": 99
           },
           "k2497xt2": {
             "x": 193,
@@ -251966,18 +252649,18 @@
           "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-bocaux-lanternes-coquelicots-50-60.webp",
           "zones": {
             "k2497xt0": {
-              "x": 1123,
-              "y": 301,
-              "width": 710,
-              "height": 392,
-              "font_size": 175
+              "x": 1142,
+              "y": 240,
+              "width": 672,
+              "height": 470,
+              "font_size": 147
             },
             "k2497xt1": {
-              "x": 1151,
-              "y": 702,
-              "width": 655,
-              "height": 124,
-              "font_size": 111
+              "x": 1148,
+              "y": 748,
+              "width": 660,
+              "height": 138,
+              "font_size": 99
             },
             "k2497xt2": {
               "x": 193,

@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 122,
+      "lineHeight": 1.05,
+      "font_size": 120,
       "color": "#5d4390",
       "multiline": true,
       "id": "my6f3i7le3vx",
-      "label": "Texte devant",
+      "label": "Texte principal",
       "order": 1,
-      "x": 1127,
-      "y": 307,
-      "width": 700,
-      "height": 526,
+      "x": 1141,
+      "y": 305,
+      "width": 672,
+      "height": 377,
       "shape": "rectangle",
-      "placeholder": "Violette\n& Émile\n17.06.28",
+      "placeholder": "Violette\n&\nÉmile",
+      "font_family": "Parisienne",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 81,
+      "color": "#5d4390",
+      "multiline": true,
+      "id": "my6f3i7le3vxd",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1147,
+      "y": 708,
+      "width": 660,
+      "height": 123,
+      "shape": "rectangle",
+      "placeholder": "17 juin 2028",
       "font_family": "Parisienne",
       "align": "center",
       "rotation": 0,
@@ -120,7 +141,7 @@
       "multiline": true,
       "id": "my6f3i7l6oe0",
       "label": "Texte au dos",
-      "order": 2,
+      "order": 3,
       "x": 192,
       "y": 282,
       "width": 600,
@@ -139,7 +160,7 @@
     {
       "id": "pz262dos",
       "label": "Photo au dos",
-      "order": 3,
+      "order": 4,
       "x": 192,
       "y": 287,
       "width": 600,
@@ -156,11 +177,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlande-de-glycines-50-60.webp",
       "zones": {
         "my6f3i7le3vx": {
-          "x": 1088,
-          "y": 119,
-          "width": 780,
-          "height": 902,
-          "font_size": 139
+          "x": 1142,
+          "y": 188,
+          "width": 672,
+          "height": 558,
+          "font_size": 182
         },
         "pz262dos": {
           "x": 216,
@@ -174,17 +195,24 @@
           "width": 600,
           "height": 899,
           "font_size": 170
+        },
+        "my6f3i7le3vxd": {
+          "x": 1148,
+          "y": 798,
+          "width": 660,
+          "height": 150,
+          "font_size": 102
         }
       },
       "epure": {
         "plein": true,
         "zones": {
           "my6f3i7le3vx": {
-            "x": 1088,
-            "y": 119,
-            "width": 780,
-            "height": 902,
-            "font_size": 139
+            "x": 1142,
+            "y": 188,
+            "width": 672,
+            "height": 558,
+            "font_size": 182
           },
           "pz262dos": {
             "x": 216,
@@ -198,6 +226,13 @@
             "width": 600,
             "height": 899,
             "font_size": 170
+          },
+          "my6f3i7le3vxd": {
+            "x": 1148,
+            "y": 798,
+            "width": 660,
+            "height": 150,
+            "font_size": 102
           }
         },
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlande-de-glycines-50-60-epure.webp"

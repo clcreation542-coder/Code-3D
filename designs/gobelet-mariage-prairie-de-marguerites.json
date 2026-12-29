@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 165,
+      "lineHeight": 1.05,
+      "font_size": 152,
       "color": "#4f7a2c",
       "multiline": true,
       "id": "tzmy6nc6yyzpbn",
-      "label": "Texte devant",
+      "label": "Texte principal",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 748,
+      "x": 1141,
+      "y": 130,
+      "width": 672,
+      "height": 495,
       "shape": "rectangle",
-      "placeholder": "Flore\n& Aurélien\n26.06.27",
+      "placeholder": "Flore\n&\nAurélien",
+      "font_family": "Satisfy",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 103,
+      "color": "#4f7a2c",
+      "multiline": true,
+      "id": "tzmy6nc6yyzpbnd",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1147,
+      "y": 664,
+      "width": 660,
+      "height": 142,
+      "shape": "rectangle",
+      "placeholder": "26 juin 2027",
       "font_family": "Satisfy",
       "align": "center",
       "rotation": 0,
@@ -120,7 +141,7 @@
       "multiline": true,
       "id": "tzmy6nc6yyprf8",
       "label": "Texte au dos",
-      "order": 2,
+      "order": 3,
       "x": 192,
       "y": 35,
       "width": 600,
@@ -139,7 +160,7 @@
     {
       "id": "pz225dos",
       "label": "Photo au dos",
-      "order": 3,
+      "order": 4,
       "x": 192,
       "y": 132,
       "width": 600,
@@ -156,11 +177,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-prairie-de-marguerites-50-60.webp",
       "zones": {
         "tzmy6nc6yyzpbn": {
-          "x": 1088,
-          "y": -4,
-          "width": 780,
-          "height": 946,
-          "font_size": 188
+          "x": 1142,
+          "y": 71,
+          "width": 672,
+          "height": 578,
+          "font_size": 179
         },
         "pz225dos": {
           "x": 216,
@@ -174,6 +195,13 @@
           "width": 600,
           "height": 962,
           "font_size": 170
+        },
+        "tzmy6nc6yyzpbnd": {
+          "x": 1148,
+          "y": 699,
+          "width": 660,
+          "height": 164,
+          "font_size": 121
         }
       },
       "rotation_y": 6.14,
@@ -181,11 +209,11 @@
         "plein": true,
         "zones": {
           "tzmy6nc6yyzpbn": {
-            "x": 1088,
-            "y": -4,
-            "width": 780,
-            "height": 946,
-            "font_size": 188
+            "x": 1142,
+            "y": 71,
+            "width": 672,
+            "height": 578,
+            "font_size": 179
           },
           "pz225dos": {
             "x": 216,
@@ -199,6 +227,13 @@
             "width": 600,
             "height": 962,
             "font_size": 170
+          },
+          "tzmy6nc6yyzpbnd": {
+            "x": 1148,
+            "y": 699,
+            "width": 660,
+            "height": 164,
+            "font_size": 121
           }
         },
         "rotation_y": 6.14,

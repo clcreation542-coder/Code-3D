@@ -98,7 +98,7 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1,
+      "lineHeight": 1.05,
       "multiline": true,
       "align": "center",
       "rotation": 0,
@@ -109,11 +109,11 @@
       "id": "mw3jxi4n38va",
       "label": "Zone de texte 1",
       "order": 1,
-      "x": 1331,
-      "y": 425,
-      "width": 292,
-      "height": 300,
-      "font_size": 98,
+      "x": 1285,
+      "y": 394,
+      "width": 387,
+      "height": 332,
+      "font_size": 108,
       "color": "#4a6a8a",
       "font_family": "Allura",
       "placeholder": "Aurore\n&\nÉdouard"
@@ -130,14 +130,14 @@
       "id": "mw3jxi4ngmn7",
       "label": "Zone de texte 2",
       "order": 2,
-      "x": 1277,
-      "y": 900,
-      "width": 400,
-      "height": 85,
-      "font_size": 62,
+      "x": 1178,
+      "y": 896,
+      "width": 600,
+      "height": 93,
+      "font_size": 84,
       "color": "#4a6a8a",
       "font_family": "Josefin Sans",
-      "placeholder": "09.01.2027"
+      "placeholder": "9 janvier 2027"
     },
     {
       "lineHeight": 1.2,
@@ -182,18 +182,18 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-cercle-roses-bleues-d-hiver-50-60.webp",
       "zones": {
         "mw3jxi4n38va": {
-          "x": 1318,
-          "y": 317,
-          "width": 321,
-          "height": 330,
-          "font_size": 108
+          "x": 1269,
+          "y": 282,
+          "width": 425,
+          "height": 363,
+          "font_size": 102
         },
         "mw3jxi4ngmn7": {
-          "x": 1178,
-          "y": 935,
+          "x": 1181,
+          "y": 952,
           "width": 600,
-          "height": 130,
-          "font_size": 88
+          "height": 96,
+          "font_size": 87
         },
         "mw3jxmez1s6g": {
           "x": 216,
