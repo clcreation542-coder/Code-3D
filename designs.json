@@ -162286,6 +162286,717 @@
     }
   },
   {
+    "id": "gobelet-retraite-personnalise-jardin-et-tournesols-my7rzrx3wcca",
+    "name": "Gobelet Retraite Personnalisé – Jardin & Tournesols",
+    "shopify_handle": "gobelet-retraite-jardin-et-tournesols",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-jardin-et-tournesols.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.05,
+        "font_size": 70,
+        "color": "#7a5a12",
+        "multiline": false,
+        "id": "k2178xt0",
+        "label": "Texte au-dessus de la photo",
+        "order": 1,
+        "x": 1158,
+        "y": 70,
+        "width": 640,
+        "height": 150,
+        "shape": "rectangle",
+        "placeholder": "Vive le jardin, Hubert !",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.05,
+        "font_size": 70,
+        "color": "#7a5a12",
+        "multiline": false,
+        "id": "k2178xt1",
+        "label": "Texte sous la photo",
+        "order": 2,
+        "x": 1158,
+        "y": 920,
+        "width": 640,
+        "height": 150,
+        "shape": "rectangle",
+        "placeholder": "Retraite 2027",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.05,
+        "font_size": 91,
+        "color": "#7a5a12",
+        "multiline": true,
+        "id": "k2178xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2178xp0",
+        "label": "Photo dans le cadre",
+        "order": 1,
+        "x": 1179.6,
+        "y": 284.7,
+        "width": 596.8,
+        "height": 567.8,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false,
+        "photo": "/img/1798492492177-f10d85a05c614f546f8fa640.webp",
+        "photo_fit": {
+          "scale": 1,
+          "offx": 0,
+          "offy": 0
+        }
+      },
+      {
+        "id": "k2178xpd",
+        "label": "Photo au dos",
+        "order": 2,
+        "x": 194,
+        "y": 286,
+        "width": 597,
+        "height": 568,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-jardin-et-tournesols-50-60.webp",
+        "zones": {
+          "k2178xt0": {
+            "x": 1133,
+            "y": 6,
+            "width": 690,
+            "height": 199,
+            "font_size": 73
+          },
+          "k2178xt1": {
+            "x": 1133,
+            "y": 936,
+            "width": 690,
+            "height": 199,
+            "font_size": 73
+          },
+          "k2178xt2": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 95
+          },
+          "k2178xp0": {
+            "x": 1158.7,
+            "y": 264.8,
+            "width": 638.6,
+            "height": 607.5
+          },
+          "k2178xpd": {
+            "x": 193,
+            "y": 285,
+            "width": 600,
+            "height": 571
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-retraite-personnalise-phare-et-coquillages-my7rzs8ih52p",
+    "name": "Gobelet Retraite Personnalisé – Phare & Coquillages",
+    "shopify_handle": "gobelet-retraite-phare-et-coquillages",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-phare-et-coquillages.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.05,
+        "font_size": 60,
+        "color": "#2f6483",
+        "multiline": false,
+        "id": "k2179xt0",
+        "label": "Texte au-dessus de la photo",
+        "order": 1,
+        "x": 1158,
+        "y": 63,
+        "width": 640,
+        "height": 150,
+        "shape": "rectangle",
+        "placeholder": "À nous la mer, Danièle !",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.05,
+        "font_size": 60,
+        "color": "#2f6483",
+        "multiline": false,
+        "id": "k2179xt1",
+        "label": "Texte sous la photo",
+        "order": 2,
+        "x": 1158,
+        "y": 927,
+        "width": 640,
+        "height": 150,
+        "shape": "rectangle",
+        "placeholder": "Retraite 2027",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.05,
+        "font_size": 78,
+        "color": "#2f6483",
+        "multiline": true,
+        "id": "k2179xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2179xp0",
+        "label": "Photo dans le cadre",
+        "order": 1,
+        "x": 1258.8,
+        "y": 290.8,
+        "width": 438.5,
+        "height": 473.4,
+        "shape": "rectangle",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false,
+        "photo": "/img/1798492492653-2a131923fafe8218885589a9.webp",
+        "photo_fit": {
+          "scale": 1,
+          "offx": 0,
+          "offy": 0
+        }
+      },
+      {
+        "id": "k2179xpd",
+        "label": "Photo au dos",
+        "order": 2,
+        "x": 273,
+        "y": 333,
+        "width": 438,
+        "height": 473,
+        "shape": "rectangle",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-phare-et-coquillages-50-60.webp",
+        "zones": {
+          "k2179xt0": {
+            "x": 1133,
+            "y": 6,
+            "width": 690,
+            "height": 192,
+            "font_size": 63
+          },
+          "k2179xt1": {
+            "x": 1133,
+            "y": 943,
+            "width": 690,
+            "height": 192,
+            "font_size": 63
+          },
+          "k2179xt2": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 82
+          },
+          "k2179xp0": {
+            "x": 1243.4,
+            "y": 271.3,
+            "width": 469.2,
+            "height": 506.5
+          },
+          "k2179xpd": {
+            "x": 258,
+            "y": 317,
+            "width": 469,
+            "height": 506
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-retraite-personnalise-hamac-et-palmiers-my7rzskkyqkt",
+    "name": "Gobelet Retraite Personnalisé – Hamac & Palmiers",
+    "shopify_handle": "gobelet-retraite-hamac-et-palmiers",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-hamac-et-palmiers.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.05,
+        "font_size": 82,
+        "color": "#8a4a1c",
+        "multiline": false,
+        "id": "k2180xt0",
+        "label": "Texte au-dessus de la photo",
+        "order": 1,
+        "x": 1158,
+        "y": 63,
+        "width": 640,
+        "height": 150,
+        "shape": "rectangle",
+        "placeholder": "Enfin libre, Guy !",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.05,
+        "font_size": 82,
+        "color": "#8a4a1c",
+        "multiline": false,
+        "id": "k2180xt1",
+        "label": "Texte sous la photo",
+        "order": 2,
+        "x": 1158,
+        "y": 927,
+        "width": 640,
+        "height": 150,
+        "shape": "rectangle",
+        "placeholder": "Retraite 2027",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.05,
+        "font_size": 107,
+        "color": "#8a4a1c",
+        "multiline": true,
+        "id": "k2180xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2180xp0",
+        "label": "Photo dans le cadre",
+        "order": 1,
+        "x": 1207.8,
+        "y": 262.9,
+        "width": 540.5,
+        "height": 565.5,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false,
+        "photo": "/img/1798492493150-8ed226e25be79acfd02b6a3c.webp",
+        "photo_fit": {
+          "scale": 1,
+          "offx": 0,
+          "offy": 0
+        }
+      },
+      {
+        "id": "k2180xpd",
+        "label": "Photo au dos",
+        "order": 2,
+        "x": 222,
+        "y": 287,
+        "width": 540,
+        "height": 566,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-hamac-et-palmiers-50-60.webp",
+        "zones": {
+          "k2180xt0": {
+            "x": 1133,
+            "y": 6,
+            "width": 690,
+            "height": 192,
+            "font_size": 86
+          },
+          "k2180xt1": {
+            "x": 1133,
+            "y": 943,
+            "width": 690,
+            "height": 192,
+            "font_size": 86
+          },
+          "k2180xt2": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 112
+          },
+          "k2180xp0": {
+            "x": 1188.8,
+            "y": 241.39999999999998,
+            "width": 578.3,
+            "height": 605.1
+          },
+          "k2180xpd": {
+            "x": 204,
+            "y": 267,
+            "width": 578,
+            "height": 605
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
     "id": "gobelet-mariage-personnalise-arche-palmes-terre-cuite-my7rzqzvvixw",
     "name": "Gobelet Mariage Personnalisé – Arche Palmes & Terre Cuite",
     "shopify_handle": "gobelet-mariage-arche-palmes-terre-cuite",
@@ -171077,6 +171788,738 @@
     }
   },
   {
+    "id": "gobelet-retraite-personnalise-plage-transats-chapeau-my7t07cnbuju",
+    "name": "Gobelet Retraite Personnalisé – Plage, Transats & Chapeau",
+    "shopify_handle": "gobelet-retraite-plage-transats-chapeau",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-plage-transats-chapeau.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 190,
+        "color": "#2f6485",
+        "multiline": true,
+        "id": "k2173xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 70,
+        "width": 700,
+        "height": 738,
+        "shape": "rectangle",
+        "placeholder": "Bonne\nretraite\nChantal !",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 170,
+        "color": "#2f6485",
+        "multiline": true,
+        "id": "k2173xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 757,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2173xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 116,
+        "width": 600,
+        "height": 600,
+        "shape": "rounded",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-plage-transats-chapeau-50-60.webp",
+        "zones": {
+          "k2173xt0": {
+            "x": 1138,
+            "y": -170,
+            "width": 680,
+            "height": 1208,
+            "font_size": 186
+          },
+          "k2173xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1234,
+            "font_size": 170
+          },
+          "k2173xpd": {
+            "x": 216,
+            "y": 140,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
+    "id": "gobelet-retraite-personnalise-potager-et-brouette-my7t07o2ostz",
+    "name": "Gobelet Retraite Personnalisé – Potager & Brouette",
+    "shopify_handle": "gobelet-retraite-potager-et-brouette",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-potager-et-brouette.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 150,
+        "color": "#4f6a2a",
+        "multiline": true,
+        "id": "k2174xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 70,
+        "width": 700,
+        "height": 726,
+        "shape": "rectangle",
+        "placeholder": "Au potager,\nMarcelle !",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 150,
+        "color": "#4f6a2a",
+        "multiline": true,
+        "id": "k2174xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 756,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2174xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 93,
+        "width": 600,
+        "height": 645,
+        "shape": "arch",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-potager-et-brouette-50-60.webp",
+        "zones": {
+          "k2174xt0": {
+            "x": 1138,
+            "y": -170,
+            "width": 680,
+            "height": 1196,
+            "font_size": 146
+          },
+          "k2174xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1233,
+            "font_size": 146
+          },
+          "k2174xpd": {
+            "x": 216,
+            "y": 118,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
+    "id": "gobelet-retraite-personnalise-barque-et-canne-a-peche-my7t07zszd02",
+    "name": "Gobelet Retraite Personnalisé – Barque & Canne à Pêche",
+    "shopify_handle": "gobelet-retraite-barque-et-canne-a-peche",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-barque-et-canne-a-peche.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 163,
+        "color": "#2f5f6b",
+        "multiline": true,
+        "id": "k2175xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 70,
+        "width": 700,
+        "height": 751,
+        "shape": "rectangle",
+        "placeholder": "À la pêche,\nGaby !",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 163,
+        "color": "#2f5f6b",
+        "multiline": true,
+        "id": "k2175xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 766,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2175xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 120,
+        "width": 600,
+        "height": 600,
+        "shape": "rectangle",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-barque-et-canne-a-peche-50-60.webp",
+        "zones": {
+          "k2175xt0": {
+            "x": 1138,
+            "y": -170,
+            "width": 680,
+            "height": 1220,
+            "font_size": 158
+          },
+          "k2175xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1243,
+            "font_size": 158
+          },
+          "k2175xpd": {
+            "x": 216,
+            "y": 144,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
+    "id": "gobelet-retraite-personnalise-camping-car-feu-de-camp-my7t08dg3hlk",
+    "name": "Gobelet Retraite Personnalisé – Camping-Car & Feu de Camp",
+    "shopify_handle": "gobelet-retraite-camping-car-feu-de-camp",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-camping-car-feu-de-camp.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 165,
+        "color": "#3f6238",
+        "multiline": true,
+        "id": "k2176xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 70,
+        "width": 700,
+        "height": 727,
+        "shape": "rectangle",
+        "placeholder": "En route,\nBrigitte !",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 165,
+        "color": "#3f6238",
+        "multiline": true,
+        "id": "k2176xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 772,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2176xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 101,
+        "width": 600,
+        "height": 645,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-camping-car-feu-de-camp-50-60.webp",
+        "zones": {
+          "k2176xt0": {
+            "x": 1138,
+            "y": -170,
+            "width": 680,
+            "height": 1196,
+            "font_size": 160
+          },
+          "k2176xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1248,
+            "font_size": 160
+          },
+          "k2176xpd": {
+            "x": 216,
+            "y": 126,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
     "id": "gobelet-bapteme-personnalise-ourson-endormi-sur-la-lune-my7tv7maprec",
     "name": "Gobelet Baptême Personnalisé – Ourson Endormi sur la Lune",
     "shopify_handle": "gobelet-bapteme-ourson-endormi-sur-la-lune",
@@ -174967,6 +176410,372 @@
             "y": 243,
             "width": 555,
             "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
+    "id": "gobelet-retraite-personnalise-cabines-de-plage-et-parasol-my7tvk8ry1ah",
+    "name": "Gobelet Retraite Personnalisé – Cabines de Plage & Parasol",
+    "shopify_handle": "gobelet-retraite-cabines-de-plage-et-parasol",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-cabines-de-plage-et-parasol.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 106,
+        "color": "#3f6d95",
+        "multiline": true,
+        "id": "k2185xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 274,
+        "width": 700,
+        "height": 524,
+        "shape": "rectangle",
+        "placeholder": "Bonne retraite\nJosué !",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 106,
+        "color": "#3f6d95",
+        "multiline": true,
+        "id": "k2185xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 264,
+        "width": 600,
+        "height": 563,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2185xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 274,
+        "width": 600,
+        "height": 543,
+        "shape": "rounded",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-cabines-de-plage-et-parasol-50-60.webp",
+        "zones": {
+          "k2185xt0": {
+            "x": 1138,
+            "y": 39,
+            "width": 680,
+            "height": 1004,
+            "font_size": 103
+          },
+          "k2185xt1": {
+            "x": 193,
+            "y": 29,
+            "width": 600,
+            "height": 1038,
+            "font_size": 103
+          },
+          "k2185xpd": {
+            "x": 216,
+            "y": 270,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
+    "id": "gobelet-retraite-personnalise-petanque-rose-et-chapeau-de-paille-my7tvkqlv7uj",
+    "name": "Gobelet Retraite Personnalisé – Pétanque, Rosé & Chapeau de Paille",
+    "shopify_handle": "gobelet-retraite-petanque-rose-et-chapeau-de-paille",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-petanque-rose-et-chapeau-de-paille.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 114,
+        "color": "#75702a",
+        "multiline": true,
+        "id": "k2186xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 243,
+        "width": 700,
+        "height": 566,
+        "shape": "rectangle",
+        "placeholder": "Vive la retraite\nFirmine !",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 114,
+        "color": "#75702a",
+        "multiline": true,
+        "id": "k2186xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 198,
+        "width": 600,
+        "height": 665,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2186xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 208,
+        "width": 600,
+        "height": 645,
+        "shape": "arch",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-petanque-rose-et-chapeau-de-paille-50-60.webp",
+        "zones": {
+          "k2186xt0": {
+            "x": 1138,
+            "y": 8,
+            "width": 680,
+            "height": 1046,
+            "font_size": 111
+          },
+          "k2186xt1": {
+            "x": 193,
+            "y": -37,
+            "width": 600,
+            "height": 1140,
+            "font_size": 111
+          },
+          "k2186xpd": {
+            "x": 216,
+            "y": 235,
+            "width": 555,
+            "height": 597
           }
         },
         "rotation_y": 6.14
@@ -179969,6 +181778,742 @@
     }
   },
   {
+    "id": "gobelet-retraite-personnalise-transat-chapeau-et-reveil-my7uyl3ddrru",
+    "name": "Gobelet Retraite Personnalisé – Transat, Chapeau & Réveil",
+    "shopify_handle": "gobelet-retraite-transat-chapeau-et-reveil",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-transat-chapeau-et-reveil.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 96,
+        "color": "#a0492f",
+        "multiline": true,
+        "id": "k2181xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1207,
+        "y": 399,
+        "width": 588,
+        "height": 215,
+        "shape": "rectangle",
+        "placeholder": "Bonne retraite\nFulbert !",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 96,
+        "color": "#a0492f",
+        "multiline": true,
+        "id": "k2181xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2181xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 270,
+        "width": 600,
+        "height": 600,
+        "shape": "rounded",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-transat-chapeau-et-reveil-50-60.webp",
+        "zones": {
+          "k2181xt0": {
+            "x": 1189,
+            "y": 393,
+            "width": 625,
+            "height": 228,
+            "font_size": 102
+          },
+          "k2181xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 102
+          },
+          "k2181xpd": {
+            "x": 216,
+            "y": 292,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-retraite-personnalise-canne-a-peche-et-truite-my7uyldiget4",
+    "name": "Gobelet Retraite Personnalisé – Canne à Pêche & Truite",
+    "shopify_handle": "gobelet-retraite-canne-a-peche-et-truite",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-canne-a-peche-et-truite.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 102,
+        "color": "#4f6470",
+        "multiline": true,
+        "id": "k2182xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1192,
+        "y": 449,
+        "width": 578,
+        "height": 228,
+        "shape": "rectangle",
+        "placeholder": "Vive la retraite\nThéodule !",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 102,
+        "color": "#4f6470",
+        "multiline": true,
+        "id": "k2182xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2182xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 270,
+        "width": 600,
+        "height": 600,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-canne-a-peche-et-truite-50-60.webp",
+        "zones": {
+          "k2182xt0": {
+            "x": 1178,
+            "y": 429,
+            "width": 629,
+            "height": 249,
+            "font_size": 111
+          },
+          "k2182xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 111
+          },
+          "k2182xpd": {
+            "x": 216,
+            "y": 292,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-retraite-personnalise-rose-des-vents-et-laurier-my7uyllu3zi9",
+    "name": "Gobelet Retraite Personnalisé – Rose des Vents & Laurier",
+    "shopify_handle": "gobelet-retraite-rose-des-vents-et-laurier",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-rose-des-vents-et-laurier.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 78,
+        "color": "#7a5f30",
+        "multiline": true,
+        "id": "k2183xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1237,
+        "y": 424,
+        "width": 476,
+        "height": 286,
+        "shape": "rectangle",
+        "placeholder": "Cap sur\nla retraite\nBaldwin",
+        "font_family": "Cinzel",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 78,
+        "color": "#7a5f30",
+        "multiline": true,
+        "id": "k2183xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Cinzel",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2183xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 248,
+        "width": 600,
+        "height": 645,
+        "shape": "arch",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-rose-des-vents-et-laurier-50-60.webp",
+        "zones": {
+          "k2183xt0": {
+            "x": 1219,
+            "y": 414,
+            "width": 512,
+            "height": 306,
+            "font_size": 84
+          },
+          "k2183xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 84
+          },
+          "k2183xpd": {
+            "x": 216,
+            "y": 272,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-retraite-personnalise-velo-et-panier-de-fleurs-my7uyltdzewh",
+    "name": "Gobelet Retraite Personnalisé – Vélo & Panier de Fleurs",
+    "shopify_handle": "gobelet-retraite-velo-et-panier-de-fleurs",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-velo-et-panier-de-fleurs.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 102,
+        "color": "#a34a30",
+        "multiline": true,
+        "id": "k2184xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1210,
+        "y": 292,
+        "width": 531,
+        "height": 264,
+        "shape": "rectangle",
+        "placeholder": "Belle retraite\nArielle !",
+        "font_family": "Dancing Script",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 102,
+        "color": "#a34a30",
+        "multiline": true,
+        "id": "k2184xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Dancing Script",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2184xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 270,
+        "width": 600,
+        "height": 600,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-velo-et-panier-de-fleurs-50-60.webp",
+        "zones": {
+          "k2184xt0": {
+            "x": 1194,
+            "y": 266,
+            "width": 572,
+            "height": 285,
+            "font_size": 111
+          },
+          "k2184xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 111
+          },
+          "k2184xpd": {
+            "x": 216,
+            "y": 292,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
     "id": "gobelet-bapteme-personnalise-oursons-nuages-et-ballons-bleus-my7vcrhr5ojn",
     "name": "Gobelet Baptême Personnalisé – Oursons, Nuages & Ballons Bleus",
     "shopify_handle": "gobelet-bapteme-oursons-nuages-et-ballons-bleus",
@@ -181715,6 +184260,352 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-couronnes-et-fleurs-bleues-50-60.webp",
         "zones": {
           "k2166xt0": {
+            "x": 1127,
+            "y": 270,
+            "width": 700,
+            "height": 600,
+            "font_size": 169
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
+    "id": "gobelet-mariage-personnalise-bouquet-terracotta-et-pampa-my7vdps2ztzv",
+    "name": "Gobelet Mariage Personnalisé – Bouquet Terracotta & Pampa",
+    "shopify_handle": "gobelet-mariage-bouquet-terracotta-et-pampa",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-bouquet-terracotta-et-pampa.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 84,
+        "color": "#a8482a",
+        "multiline": false,
+        "id": "k2170xt0",
+        "label": "Texte au-dessus du dessin",
+        "order": 1,
+        "x": 1108,
+        "y": 120,
+        "width": 740,
+        "height": 106,
+        "shape": "rectangle",
+        "placeholder": "Maëlla & Malcolm",
+        "font_family": "Parisienne",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 84,
+        "color": "#a8482a",
+        "multiline": false,
+        "id": "k2170xt9",
+        "label": "Texte sous le dessin",
+        "order": 2,
+        "x": 1108,
+        "y": 914,
+        "width": 740,
+        "height": 106,
+        "shape": "rectangle",
+        "placeholder": "18 septembre 2027",
+        "font_family": "Parisienne",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 84,
+        "color": "#a8482a",
+        "multiline": true,
+        "id": "k2170xt1",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Parisienne",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2170xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 270,
+        "width": 600,
+        "height": 600,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-bouquet-terracotta-et-pampa-50-60.webp",
+        "zones": {
+          "k2170xt0": {
+            "x": 1108,
+            "y": -29,
+            "width": 740,
+            "height": 112,
+            "font_size": 89
+          },
+          "k2170xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 89
+          },
+          "k2170xpd": {
+            "x": 216,
+            "y": 292,
+            "width": 555,
+            "height": 555
+          },
+          "k2170xt9": {
+            "x": 1108,
+            "y": 1057,
+            "width": 740,
+            "height": 112,
+            "font_size": 89
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
+    "id": "gobelet-mariage-personnalise-petales-creme-et-feuilles-d-automne-my7vdtjq1r9q",
+    "name": "Gobelet Mariage Personnalisé – Pétales Crème & Feuilles d'Automne",
+    "shopify_handle": "gobelet-mariage-petales-creme-et-feuilles-d-automne",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-petales-creme-et-feuilles-d-automne.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 136,
+        "color": "#a5482a",
+        "multiline": true,
+        "id": "k2171xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 328,
+        "width": 700,
+        "height": 484,
+        "shape": "rectangle",
+        "placeholder": "Maureen\n& Loïk\n2.10.27",
+        "font_family": "Alex Brush",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-petales-creme-et-feuilles-d-automne-50-60.webp",
+        "zones": {
+          "k2171xt0": {
             "x": 1127,
             "y": 270,
             "width": 700,

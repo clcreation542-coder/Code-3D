@@ -1,0 +1,183 @@
+{
+  "id": "gobelet-retraite-personnalise-cabines-de-plage-et-parasol-my7tvk8ry1ah",
+  "name": "Gobelet Retraite Personnalisé – Cabines de Plage & Parasol",
+  "shopify_handle": "gobelet-retraite-cabines-de-plage-et-parasol",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-cabines-de-plage-et-parasol.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.12,
+      "font_size": 106,
+      "color": "#3f6d95",
+      "multiline": true,
+      "id": "k2185xt0",
+      "label": "Texte devant",
+      "order": 1,
+      "x": 1127,
+      "y": 274,
+      "width": 700,
+      "height": 524,
+      "shape": "rectangle",
+      "placeholder": "Bonne retraite\nJosué !",
+      "font_family": "Pacifico",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 106,
+      "color": "#3f6d95",
+      "multiline": true,
+      "id": "k2185xt1",
+      "label": "Texte au dos",
+      "order": 2,
+      "x": 192,
+      "y": 264,
+      "width": 600,
+      "height": 563,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Pacifico",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "k2185xpd",
+      "label": "Photo au dos",
+      "order": 1,
+      "x": 192,
+      "y": 274,
+      "width": 600,
+      "height": 543,
+      "shape": "rounded",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-cabines-de-plage-et-parasol-50-60.webp",
+      "zones": {
+        "k2185xt0": {
+          "x": 1138,
+          "y": 39,
+          "width": 680,
+          "height": 1004,
+          "font_size": 103
+        },
+        "k2185xt1": {
+          "x": 193,
+          "y": 29,
+          "width": 600,
+          "height": 1038,
+          "font_size": 103
+        },
+        "k2185xpd": {
+          "x": 216,
+          "y": 270,
+          "width": 555,
+          "height": 555
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
+}
