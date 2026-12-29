@@ -1,0 +1,237 @@
+{
+  "id": "gobelet-mariage-personnalise-arche-antique-et-olivier-my7rzpfav9e3",
+  "name": "Gobelet Mariage Personnalisé – Arche Antique & Olivier",
+  "shopify_handle": "gobelet-mariage-arche-antique-et-olivier",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-arche-antique-et-olivier.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.05,
+      "font_size": 65,
+      "color": "#6b5a35",
+      "multiline": false,
+      "id": "k2141xt0",
+      "label": "Texte au-dessus de la photo",
+      "order": 1,
+      "x": 1158,
+      "y": 63,
+      "width": 640,
+      "height": 150,
+      "shape": "rectangle",
+      "placeholder": "Nathan & Ondine",
+      "font_family": "Cinzel",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.05,
+      "font_size": 65,
+      "color": "#6b5a35",
+      "multiline": false,
+      "id": "k2141xt1",
+      "label": "Texte sous la photo",
+      "order": 2,
+      "x": 1158,
+      "y": 927,
+      "width": 640,
+      "height": 150,
+      "shape": "rectangle",
+      "placeholder": "3 juillet 2027",
+      "font_family": "Cinzel",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.05,
+      "font_size": 85,
+      "color": "#6b5a35",
+      "multiline": true,
+      "id": "k2141xt2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 192,
+      "y": 35,
+      "width": 600,
+      "height": 1070,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Cinzel",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "k2141xp0",
+      "label": "Photo dans le cadre",
+      "order": 1,
+      "x": 1256.8,
+      "y": 259.9,
+      "width": 442.4,
+      "height": 632.7,
+      "shape": "arch",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false,
+      "photo": "/img/1798492489038-9febc0b4595997c0a194f1a3.webp",
+      "photo_fit": {
+        "scale": 1,
+        "offx": 0,
+        "offy": 0
+      }
+    },
+    {
+      "id": "k2141xpd",
+      "label": "Photo au dos",
+      "order": 2,
+      "x": 271,
+      "y": 254,
+      "width": 442,
+      "height": 633,
+      "shape": "arch",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-arche-antique-et-olivier-50-60.webp",
+      "zones": {
+        "k2141xt0": {
+          "x": 1133,
+          "y": 6,
+          "width": 690,
+          "height": 192,
+          "font_size": 68
+        },
+        "k2141xt1": {
+          "x": 1133,
+          "y": 943,
+          "width": 690,
+          "height": 192,
+          "font_size": 68
+        },
+        "k2141xt2": {
+          "x": 193,
+          "y": -202,
+          "width": 600,
+          "height": 1545,
+          "font_size": 88
+        },
+        "k2141xp0": {
+          "x": 1241.3,
+          "y": 238.2,
+          "width": 473.4,
+          "height": 677
+        },
+        "k2141xpd": {
+          "x": 256,
+          "y": 232,
+          "width": 473,
+          "height": 677
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true
+    }
+  }
+}

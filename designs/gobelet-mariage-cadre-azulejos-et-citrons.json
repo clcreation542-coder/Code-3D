@@ -1,0 +1,237 @@
+{
+  "id": "gobelet-mariage-personnalise-cadre-azulejos-et-citrons-my7rzp0u6vc6",
+  "name": "Gobelet Mariage Personnalisé – Cadre Azulejos & Citrons",
+  "shopify_handle": "gobelet-mariage-cadre-azulejos-et-citrons",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-cadre-azulejos-et-citrons.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.05,
+      "font_size": 71,
+      "color": "#2f56a0",
+      "multiline": false,
+      "id": "k2139xt0",
+      "label": "Texte au-dessus de la photo",
+      "order": 1,
+      "x": 1158,
+      "y": 63,
+      "width": 640,
+      "height": 150,
+      "shape": "rectangle",
+      "placeholder": "Eugénie & Maxime",
+      "font_family": "Playfair Display",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.05,
+      "font_size": 71,
+      "color": "#2f56a0",
+      "multiline": false,
+      "id": "k2139xt1",
+      "label": "Texte sous la photo",
+      "order": 2,
+      "x": 1158,
+      "y": 927,
+      "width": 640,
+      "height": 150,
+      "shape": "rectangle",
+      "placeholder": "19 juin 2027",
+      "font_family": "Playfair Display",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.05,
+      "font_size": 92,
+      "color": "#2f56a0",
+      "multiline": true,
+      "id": "k2139xt2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 192,
+      "y": 35,
+      "width": 600,
+      "height": 1070,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Playfair Display",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "k2139xp0",
+      "label": "Photo dans le cadre",
+      "order": 1,
+      "x": 1273.9,
+      "y": 293.5,
+      "width": 408.2,
+      "height": 545.8,
+      "shape": "rectangle",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false,
+      "photo": "/img/1798492488505-d254b3a8f0fd22f8e018dad1.webp",
+      "photo_fit": {
+        "scale": 1,
+        "offx": 0,
+        "offy": 0
+      }
+    },
+    {
+      "id": "k2139xpd",
+      "label": "Photo au dos",
+      "order": 2,
+      "x": 288,
+      "y": 297,
+      "width": 408,
+      "height": 546,
+      "shape": "rectangle",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-cadre-azulejos-et-citrons-50-60.webp",
+      "zones": {
+        "k2139xt0": {
+          "x": 1133,
+          "y": 6,
+          "width": 690,
+          "height": 192,
+          "font_size": 75
+        },
+        "k2139xt1": {
+          "x": 1133,
+          "y": 943,
+          "width": 690,
+          "height": 192,
+          "font_size": 75
+        },
+        "k2139xt2": {
+          "x": 193,
+          "y": -202,
+          "width": 600,
+          "height": 1545,
+          "font_size": 98
+        },
+        "k2139xp0": {
+          "x": 1259.6,
+          "y": 274.1,
+          "width": 436.8,
+          "height": 584
+        },
+        "k2139xpd": {
+          "x": 275,
+          "y": 278,
+          "width": 437,
+          "height": 584
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true
+    }
+  }
+}
