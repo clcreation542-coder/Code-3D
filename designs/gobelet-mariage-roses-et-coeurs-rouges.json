@@ -153,13 +153,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-roses-et-coeurs-rouges-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-roses-et-coeurs-rouges-50-60-deco.webp",
       "zones": {
         "tzmy6o3z7h7k6e": {
           "x": 1088,
-          "y": 125,
+          "y": 203,
           "width": 780,
-          "height": 894,
+          "height": 724,
           "font_size": 234,
           "lineHeight": 1.12
         },
@@ -171,13 +171,42 @@
         },
         "txdosmy7dr4pnvvbl9c": {
           "x": 193,
-          "y": 148,
+          "y": 203,
           "width": 600,
-          "height": 845,
+          "height": 724,
           "font_size": 170
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-roses-et-coeurs-rouges-50-60.webp",
+        "zones": {
+          "tzmy6o3z7h7k6e": {
+            "x": 1088,
+            "y": 125,
+            "width": 780,
+            "height": 894,
+            "font_size": 234,
+            "lineHeight": 1.12
+          },
+          "pz239dos": {
+            "x": 216,
+            "y": 327,
+            "width": 555,
+            "height": 487
+          },
+          "txdosmy7dr4pnvvbl9c": {
+            "x": 193,
+            "y": 148,
+            "width": 600,
+            "height": 845,
+            "font_size": 170
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

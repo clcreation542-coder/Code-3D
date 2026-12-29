@@ -111,13 +111,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-roses-coquelicots-r2-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-roses-coquelicots-50-60-deco.webp",
       "zones": {
         "mu1konos5q87": {
           "x": 1180,
-          "y": 187,
+          "y": 305,
           "width": 600,
-          "height": 767,
+          "height": 563,
           "font_size": 170
         },
         "pzdosmy7es635bpudg7": {
@@ -128,18 +128,51 @@
         },
         "texte_mu1kq8vki8g4": {
           "x": 193,
-          "y": 117,
+          "y": 305,
           "width": 600,
-          "height": 907
+          "height": 563
         },
         "pzdosrac1konoqkd7w": {
-          "x": 193,
-          "y": 293,
-          "width": 600,
-          "height": 555
+          "x": 200,
+          "y": 305,
+          "width": 587,
+          "height": 543
         }
       },
-      "rotation_y": 6.14355896702004
+      "rotation_y": 6.14355896702004,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-roses-coquelicots-r2-50-60.webp",
+        "zones": {
+          "mu1konos5q87": {
+            "x": 1180,
+            "y": 187,
+            "width": 600,
+            "height": 767,
+            "font_size": 170
+          },
+          "pzdosmy7es635bpudg7": {
+            "x": 1203,
+            "y": 331,
+            "width": 555,
+            "height": 478
+          },
+          "texte_mu1kq8vki8g4": {
+            "x": 193,
+            "y": 117,
+            "width": 600,
+            "height": 907
+          },
+          "pzdosrac1konoqkd7w": {
+            "x": 193,
+            "y": 293,
+            "width": 600,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14355896702004
+      }
     }
   }
 }

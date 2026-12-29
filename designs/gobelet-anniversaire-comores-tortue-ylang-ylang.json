@@ -154,20 +154,20 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-comores-tortue-ylang-ylang-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-comores-tortue-ylang-ylang-50-60-deco.webp",
       "zones": {
         "k2118xt0": {
           "x": 1138,
-          "y": -170,
+          "y": 39,
           "width": 680,
-          "height": 1194,
+          "height": 985,
           "font_size": 189
         },
         "k2118xt1": {
           "x": 193,
-          "y": -202,
+          "y": 39,
           "width": 600,
-          "height": 1239,
+          "height": 998,
           "font_size": 170
         },
         "k2118xpd": {
@@ -177,7 +177,35 @@
           "height": 597
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-comores-tortue-ylang-ylang-50-60.webp",
+        "zones": {
+          "k2118xt0": {
+            "x": 1138,
+            "y": -170,
+            "width": 680,
+            "height": 1194,
+            "font_size": 189
+          },
+          "k2118xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1239,
+            "font_size": 170
+          },
+          "k2118xpd": {
+            "x": 216,
+            "y": 122,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

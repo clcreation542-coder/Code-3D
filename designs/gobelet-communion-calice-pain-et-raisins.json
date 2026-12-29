@@ -154,20 +154,20 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-communion-calice-pain-et-raisins-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-communion-calice-pain-et-raisins-50-60-deco.webp",
       "zones": {
         "k2063xt0": {
           "x": 1138,
-          "y": 64,
+          "y": 125,
           "width": 680,
-          "height": 986,
+          "height": 801,
           "font_size": 95
         },
         "k2063xt1": {
           "x": 193,
-          "y": 53,
+          "y": 125,
           "width": 600,
-          "height": 1013,
+          "height": 801,
           "font_size": 95
         },
         "k2063xpd": {
@@ -177,7 +177,35 @@
           "height": 555
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-communion-calice-pain-et-raisins-50-60.webp",
+        "zones": {
+          "k2063xt0": {
+            "x": 1138,
+            "y": 64,
+            "width": 680,
+            "height": 986,
+            "font_size": 95
+          },
+          "k2063xt1": {
+            "x": 193,
+            "y": 53,
+            "width": 600,
+            "height": 1013,
+            "font_size": 95
+          },
+          "k2063xpd": {
+            "x": 216,
+            "y": 282,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

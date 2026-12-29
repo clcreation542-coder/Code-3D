@@ -178,7 +178,7 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-noel-personnalise-houx-etoiles-dorees-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-noel-personnalise-houx-etoiles-dorees-50-60-deco.webp",
       "zones": {
         "mw3bb60vc7y9": {
           "x": 1118,
@@ -196,9 +196,9 @@
         },
         "mw3bb60vxv8n": {
           "x": 193,
-          "y": 243,
+          "y": 286,
           "width": 600,
-          "height": 655,
+          "height": 563,
           "font_size": 170
         },
         "mw3bb60vqum4": {
@@ -208,7 +208,42 @@
           "height": 386
         }
       },
-      "rotation_y": -0.153
+      "rotation_y": -0.153,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-noel-personnalise-houx-etoiles-dorees-50-60.webp",
+        "zones": {
+          "mw3bb60vc7y9": {
+            "x": 1118,
+            "y": 411,
+            "width": 720,
+            "height": 230,
+            "font_size": 172
+          },
+          "mw3bb60ve1b2": {
+            "x": 1138,
+            "y": 635,
+            "width": 680,
+            "height": 120,
+            "font_size": 78
+          },
+          "mw3bb60vxv8n": {
+            "x": 193,
+            "y": 243,
+            "width": 600,
+            "height": 655,
+            "font_size": 170
+          },
+          "mw3bb60vqum4": {
+            "x": 233,
+            "y": 378,
+            "width": 521,
+            "height": 386
+          }
+        },
+        "rotation_y": -0.153
+      }
     }
   }
 }

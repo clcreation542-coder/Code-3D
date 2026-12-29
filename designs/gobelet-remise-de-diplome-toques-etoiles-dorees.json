@@ -149,7 +149,7 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-toques-etoiles-dorees-r2-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-toques-etoiles-dorees-50-60-deco.webp",
       "zones": {
         "txdosmy7dr4poiyk9qa": {
           "x": 1178,
@@ -166,9 +166,9 @@
         },
         "mv7a1vs12624": {
           "x": 193,
-          "y": 119,
+          "y": 197,
           "width": 600,
-          "height": 903
+          "height": 741
         },
         "pzdosrac7a1vs0kp0m": {
           "x": 216,
@@ -177,7 +177,40 @@
           "height": 627
         }
       },
-      "rotation_y": 6.130185307179586
+      "rotation_y": 6.130185307179586,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-toques-etoiles-dorees-r2-50-60.webp",
+        "zones": {
+          "txdosmy7dr4poiyk9qa": {
+            "x": 1178,
+            "y": 105,
+            "width": 600,
+            "height": 922,
+            "font_size": 170
+          },
+          "photo_mv7b54uf9ozb": {
+            "x": 1193,
+            "y": 249,
+            "width": 569,
+            "height": 643
+          },
+          "mv7a1vs12624": {
+            "x": 193,
+            "y": 119,
+            "width": 600,
+            "height": 903
+          },
+          "pzdosrac7a1vs0kp0m": {
+            "x": 216,
+            "y": 257,
+            "width": 555,
+            "height": 627
+          }
+        },
+        "rotation_y": 6.130185307179586
+      }
     }
   }
 }

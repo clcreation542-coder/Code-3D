@@ -153,13 +153,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-libellules-et-coquelicots-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-libellules-et-coquelicots-50-60-deco.webp",
       "zones": {
         "tzmy6o4be7tu00": {
           "x": 1088,
-          "y": 156,
+          "y": 235,
           "width": 780,
-          "height": 927,
+          "height": 723,
           "font_size": 282,
           "lineHeight": 1.43
         },
@@ -171,12 +171,40 @@
         },
         "txdosmy7dr4piudja58": {
           "x": 192,
-          "y": 177,
+          "y": 235,
           "width": 600,
-          "height": 786
+          "height": 723
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-libellules-et-coquelicots-50-60.webp",
+        "zones": {
+          "tzmy6o4be7tu00": {
+            "x": 1088,
+            "y": 156,
+            "width": 780,
+            "height": 927,
+            "font_size": 282,
+            "lineHeight": 1.43
+          },
+          "pz1103dos": {
+            "x": 217,
+            "y": 328,
+            "width": 552,
+            "height": 594
+          },
+          "txdosmy7dr4piudja58": {
+            "x": 192,
+            "y": 177,
+            "width": 600,
+            "height": 786
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

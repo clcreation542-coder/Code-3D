@@ -153,13 +153,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-journee-a-la-ferme-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-journee-a-la-ferme-50-60-deco.webp",
       "zones": {
         "tzmy6nc9o9ct88": {
           "x": 1108,
-          "y": -180,
+          "y": -5,
           "width": 740,
-          "height": 1240,
+          "height": 1065,
           "font_size": 238
         },
         "pz1040dos": {
@@ -170,10 +170,37 @@
         },
         "tzmy6nc9o99rn0": {
           "x": 193,
-          "y": -202,
+          "y": -5,
           "width": 600,
-          "height": 1242,
+          "height": 1045,
           "font_size": 170
+        }
+      },
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-journee-a-la-ferme-50-60.webp",
+        "zones": {
+          "tzmy6nc9o9ct88": {
+            "x": 1108,
+            "y": -180,
+            "width": 740,
+            "height": 1240,
+            "font_size": 238
+          },
+          "pz1040dos": {
+            "x": 216,
+            "y": 142,
+            "width": 555,
+            "height": 555
+          },
+          "tzmy6nc9o99rn0": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1242,
+            "font_size": 170
+          }
         }
       }
     }

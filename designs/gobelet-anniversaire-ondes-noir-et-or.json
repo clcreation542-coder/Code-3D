@@ -153,13 +153,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ondes-noir-et-or-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ondes-noir-et-or-50-60-deco.webp",
       "zones": {
         "tzmy6o444rjwrd": {
           "x": 1088,
-          "y": 109,
+          "y": 162,
           "width": 780,
-          "height": 931,
+          "height": 828,
           "font_size": 227,
           "lineHeight": 1.43
         },
@@ -171,13 +171,42 @@
         },
         "txdosmy7dr4pix4ggbv": {
           "x": 193,
-          "y": 131,
+          "y": 162,
           "width": 600,
-          "height": 879,
+          "height": 828,
           "font_size": 170
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ondes-noir-et-or-50-60.webp",
+        "zones": {
+          "tzmy6o444rjwrd": {
+            "x": 1088,
+            "y": 109,
+            "width": 780,
+            "height": 931,
+            "font_size": 227,
+            "lineHeight": 1.43
+          },
+          "pz516dos": {
+            "x": 216,
+            "y": 360,
+            "width": 555,
+            "height": 421
+          },
+          "txdosmy7dr4pix4ggbv": {
+            "x": 193,
+            "y": 131,
+            "width": 600,
+            "height": 879,
+            "font_size": 170
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

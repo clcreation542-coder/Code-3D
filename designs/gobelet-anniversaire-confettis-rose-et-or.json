@@ -153,13 +153,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-confettis-rose-et-or-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-confettis-rose-et-or-50-60-deco.webp",
       "zones": {
         "tzmy6o440arok6": {
           "x": 1088,
-          "y": 144,
+          "y": 218,
           "width": 780,
-          "height": 848,
+          "height": 697,
           "font_size": 227,
           "lineHeight": 1.43
         },
@@ -171,13 +171,42 @@
         },
         "txdosmy7dr4pg9nf06q": {
           "x": 193,
-          "y": 177,
+          "y": 218,
           "width": 600,
-          "height": 787,
+          "height": 697,
           "font_size": 170
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-confettis-rose-et-or-50-60.webp",
+        "zones": {
+          "tzmy6o440arok6": {
+            "x": 1088,
+            "y": 144,
+            "width": 780,
+            "height": 848,
+            "font_size": 227,
+            "lineHeight": 1.43
+          },
+          "pz506dos": {
+            "x": 216,
+            "y": 293,
+            "width": 555,
+            "height": 555
+          },
+          "txdosmy7dr4pg9nf06q": {
+            "x": 193,
+            "y": 177,
+            "width": 600,
+            "height": 787,
+            "font_size": 170
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

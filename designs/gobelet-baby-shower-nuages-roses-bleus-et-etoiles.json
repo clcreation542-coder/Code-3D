@@ -153,13 +153,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-baby-shower-nuages-roses-bleus-et-etoiles-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-baby-shower-nuages-roses-bleus-et-etoiles-50-60-deco.webp",
       "zones": {
         "tzmy6o44763i8m": {
           "x": 1088,
-          "y": 13,
+          "y": 107,
           "width": 780,
-          "height": 1115,
+          "height": 917,
           "font_size": 125,
           "lineHeight": 1.43
         },
@@ -171,13 +171,42 @@
         },
         "txdosmy7dr4pkfg7e81": {
           "x": 193,
-          "y": 38,
+          "y": 107,
           "width": 600,
-          "height": 1062,
+          "height": 917,
           "font_size": 170
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-baby-shower-nuages-roses-bleus-et-etoiles-50-60.webp",
+        "zones": {
+          "tzmy6o44763i8m": {
+            "x": 1088,
+            "y": 13,
+            "width": 780,
+            "height": 1115,
+            "font_size": 125,
+            "lineHeight": 1.43
+          },
+          "pz583dos": {
+            "x": 216,
+            "y": 355,
+            "width": 555,
+            "height": 428
+          },
+          "txdosmy7dr4pkfg7e81": {
+            "x": 193,
+            "y": 38,
+            "width": 600,
+            "height": 1062,
+            "font_size": 170
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

@@ -178,7 +178,7 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-noel-personnalise-guirlande-boules-etoiles-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-noel-personnalise-guirlande-boules-etoiles-50-60-deco.webp",
       "zones": {
         "mw39zkxjc7nl": {
           "x": 1108,
@@ -196,9 +196,9 @@
         },
         "mw39zkxk2wme": {
           "x": 193,
-          "y": 171,
+          "y": 233,
           "width": 600,
-          "height": 789,
+          "height": 647,
           "font_size": 170
         },
         "mw39zkxk2jx3": {
@@ -208,7 +208,42 @@
           "height": 555
         }
       },
-      "rotation_y": -0.153
+      "rotation_y": -0.153,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-noel-personnalise-guirlande-boules-etoiles-50-60.webp",
+        "zones": {
+          "mw39zkxjc7nl": {
+            "x": 1108,
+            "y": 372,
+            "width": 740,
+            "height": 130,
+            "font_size": 98
+          },
+          "mw39zkxkgrsq": {
+            "x": 1118,
+            "y": 514,
+            "width": 720,
+            "height": 260,
+            "font_size": 162
+          },
+          "mw39zkxk2wme": {
+            "x": 193,
+            "y": 171,
+            "width": 600,
+            "height": 789,
+            "font_size": 170
+          },
+          "mw39zkxk2jx3": {
+            "x": 216,
+            "y": 288,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": -0.153
+      }
     }
   }
 }

@@ -153,7 +153,7 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-arcs-en-ciel-soleil-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-arcs-en-ciel-soleil-50-60-deco.webp",
       "zones": {
         "my6f3njofzb1": {
           "x": 1088,
@@ -176,7 +176,35 @@
           "font_size": 170
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-arcs-en-ciel-soleil-50-60.webp",
+        "zones": {
+          "my6f3njofzb1": {
+            "x": 1088,
+            "y": 161,
+            "width": 780,
+            "height": 818,
+            "font_size": 226
+          },
+          "pz1096dos": {
+            "x": 216,
+            "y": 293,
+            "width": 555,
+            "height": 555
+          },
+          "my6f3njowao6": {
+            "x": 193,
+            "y": 167,
+            "width": 600,
+            "height": 807,
+            "font_size": 170
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

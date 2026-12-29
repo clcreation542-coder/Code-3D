@@ -153,13 +153,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-raptor-et-pterosaure-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-raptor-et-pterosaure-50-60-deco.webp",
       "zones": {
         "tzmy6o4a7fw95c": {
           "x": 1088,
-          "y": 119,
+          "y": 254,
           "width": 780,
-          "height": 933,
+          "height": 711,
           "font_size": 208,
           "lineHeight": 1.43
         },
@@ -171,13 +171,42 @@
         },
         "txdosmy7dr4pjxeawjr": {
           "x": 193,
-          "y": 165,
+          "y": 254,
           "width": 600,
-          "height": 811,
+          "height": 711,
           "font_size": 170
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-raptor-et-pterosaure-50-60.webp",
+        "zones": {
+          "tzmy6o4a7fw95c": {
+            "x": 1088,
+            "y": 119,
+            "width": 780,
+            "height": 933,
+            "font_size": 208,
+            "lineHeight": 1.43
+          },
+          "pz1022dos": {
+            "x": 216,
+            "y": 365,
+            "width": 555,
+            "height": 411
+          },
+          "txdosmy7dr4pjxeawjr": {
+            "x": 193,
+            "y": 165,
+            "width": 600,
+            "height": 811,
+            "font_size": 170
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

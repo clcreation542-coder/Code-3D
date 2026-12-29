@@ -154,20 +154,20 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-mali-mosquee-de-terre-kora-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-mali-mosquee-de-terre-kora-50-60-deco.webp",
       "zones": {
         "k2117xt0": {
           "x": 1138,
-          "y": -170,
+          "y": 33,
           "width": 680,
-          "height": 1166,
+          "height": 963,
           "font_size": 184
         },
         "k2117xt1": {
           "x": 193,
-          "y": -202,
+          "y": 33,
           "width": 600,
-          "height": 1224,
+          "height": 989,
           "font_size": 170
         },
         "k2117xpd": {
@@ -177,7 +177,35 @@
           "height": 555
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-mali-mosquee-de-terre-kora-50-60.webp",
+        "zones": {
+          "k2117xt0": {
+            "x": 1138,
+            "y": -170,
+            "width": 680,
+            "height": 1166,
+            "font_size": 184
+          },
+          "k2117xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1224,
+            "font_size": 170
+          },
+          "k2117xpd": {
+            "x": 216,
+            "y": 135,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

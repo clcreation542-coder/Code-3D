@@ -153,13 +153,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-champ-de-lavande-et-ruche-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-champ-de-lavande-et-ruche-50-60-deco.webp",
       "zones": {
         "tzmy6o46qzr8sb": {
           "x": 1088,
-          "y": 172,
+          "y": 251,
           "width": 780,
-          "height": 889,
+          "height": 703,
           "font_size": 246,
           "lineHeight": 1.43
         },
@@ -171,13 +171,42 @@
         },
         "txdosmy7dr4pgbplfq0": {
           "x": 193,
-          "y": 189,
+          "y": 251,
           "width": 600,
-          "height": 763,
+          "height": 701,
           "font_size": 170
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-champ-de-lavande-et-ruche-50-60.webp",
+        "zones": {
+          "tzmy6o46qzr8sb": {
+            "x": 1088,
+            "y": 172,
+            "width": 780,
+            "height": 889,
+            "font_size": 246,
+            "lineHeight": 1.43
+          },
+          "pz819dos": {
+            "x": 216,
+            "y": 358,
+            "width": 555,
+            "height": 425
+          },
+          "txdosmy7dr4pgbplfq0": {
+            "x": 193,
+            "y": 189,
+            "width": 600,
+            "height": 763,
+            "font_size": 170
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

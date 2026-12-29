@@ -153,13 +153,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-ble-et-gypsophile-double-frise-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-ble-et-gypsophile-double-frise-50-60-deco.webp",
       "zones": {
         "tzmy6o3yndkfnx": {
           "x": 1088,
-          "y": 127,
+          "y": 244,
           "width": 780,
-          "height": 927,
+          "height": 704,
           "font_size": 163,
           "lineHeight": 1.43
         },
@@ -171,13 +171,42 @@
         },
         "txdosmy7dr4pmsb4eq9": {
           "x": 193,
-          "y": 113,
+          "y": 244,
           "width": 600,
-          "height": 875,
+          "height": 704,
           "font_size": 170
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-ble-et-gypsophile-double-frise-50-60.webp",
+        "zones": {
+          "tzmy6o3yndkfnx": {
+            "x": 1088,
+            "y": 127,
+            "width": 780,
+            "height": 927,
+            "font_size": 163,
+            "lineHeight": 1.43
+          },
+          "pz221dos": {
+            "x": 216,
+            "y": 336,
+            "width": 555,
+            "height": 428
+          },
+          "txdosmy7dr4pmsb4eq9": {
+            "x": 193,
+            "y": 113,
+            "width": 600,
+            "height": 875,
+            "font_size": 170
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

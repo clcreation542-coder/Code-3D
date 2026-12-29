@@ -154,20 +154,20 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-depart-des-maries-a-moto-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-depart-des-maries-a-moto-50-60-deco.webp",
       "zones": {
         "k2126xt0": {
           "x": 1138,
-          "y": -170,
+          "y": 9,
           "width": 680,
-          "height": 1229,
+          "height": 1050,
           "font_size": 153
         },
         "k2126xt1": {
           "x": 193,
-          "y": -202,
+          "y": 9,
           "width": 600,
-          "height": 1231,
+          "height": 1020,
           "font_size": 153
         },
         "k2126xpd": {
@@ -177,7 +177,35 @@
           "height": 597
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-depart-des-maries-a-moto-50-60.webp",
+        "zones": {
+          "k2126xt0": {
+            "x": 1138,
+            "y": -170,
+            "width": 680,
+            "height": 1229,
+            "font_size": 153
+          },
+          "k2126xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1231,
+            "font_size": 153
+          },
+          "k2126xpd": {
+            "x": 216,
+            "y": 117,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

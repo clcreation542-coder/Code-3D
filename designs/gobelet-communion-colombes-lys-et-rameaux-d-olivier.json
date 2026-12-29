@@ -154,20 +154,20 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-communion-colombes-lys-et-rameaux-d-olivier-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-communion-colombes-lys-et-rameaux-d-olivier-50-60-deco.webp",
       "zones": {
         "k2064xt0": {
           "x": 1138,
-          "y": 59,
+          "y": 113,
           "width": 680,
-          "height": 1019,
+          "height": 877,
           "font_size": 75
         },
         "k2064xt1": {
           "x": 193,
-          "y": 47,
+          "y": 113,
           "width": 600,
-          "height": 1051,
+          "height": 877,
           "font_size": 75
         },
         "k2064xpd": {
@@ -177,7 +177,35 @@
           "height": 555
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-communion-colombes-lys-et-rameaux-d-olivier-50-60.webp",
+        "zones": {
+          "k2064xt0": {
+            "x": 1138,
+            "y": 59,
+            "width": 680,
+            "height": 1019,
+            "font_size": 75
+          },
+          "k2064xt1": {
+            "x": 193,
+            "y": 47,
+            "width": 600,
+            "height": 1051,
+            "font_size": 75
+          },
+          "k2064xpd": {
+            "x": 216,
+            "y": 295,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

@@ -179,7 +179,7 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlande-sapin-baies-roses-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlande-sapin-baies-roses-50-60-deco.webp",
       "zones": {
         "mw3m04l9dkto": {
           "x": 1178,
@@ -197,9 +197,9 @@
         },
         "mw3m04l9k8dp": {
           "x": 193,
-          "y": 77,
+          "y": 147,
           "width": 600,
-          "height": 987,
+          "height": 872,
           "font_size": 170
         },
         "mw3m04l994t1": {
@@ -209,7 +209,42 @@
           "height": 555
         }
       },
-      "rotation_y": -0.153
+      "rotation_y": -0.153,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlande-sapin-baies-roses-50-60.webp",
+        "zones": {
+          "mw3m04l9dkto": {
+            "x": 1178,
+            "y": 187,
+            "width": 600,
+            "height": 640,
+            "font_size": 185
+          },
+          "mw3m04l9xyyg": {
+            "x": 1158,
+            "y": 867,
+            "width": 640,
+            "height": 120,
+            "font_size": 66
+          },
+          "mw3m04l9k8dp": {
+            "x": 193,
+            "y": 77,
+            "width": 600,
+            "height": 987,
+            "font_size": 170
+          },
+          "mw3m04l994t1": {
+            "x": 216,
+            "y": 293,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": -0.153
+      }
     }
   }
 }

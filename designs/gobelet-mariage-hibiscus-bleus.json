@@ -153,13 +153,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-hibiscus-bleus-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-hibiscus-bleus-50-60-deco.webp",
       "zones": {
         "tzmy6o40rqmv41": {
           "x": 1088,
-          "y": 113,
+          "y": 202,
           "width": 780,
-          "height": 917,
+          "height": 738,
           "font_size": 169,
           "lineHeight": 1.43
         },
@@ -171,13 +171,42 @@
         },
         "txdosmy7dr4pndyjr4e": {
           "x": 193,
-          "y": 147,
+          "y": 202,
           "width": 600,
-          "height": 847,
+          "height": 738,
           "font_size": 170
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-hibiscus-bleus-50-60.webp",
+        "zones": {
+          "tzmy6o40rqmv41": {
+            "x": 1088,
+            "y": 113,
+            "width": 780,
+            "height": 917,
+            "font_size": 169,
+            "lineHeight": 1.43
+          },
+          "pz247dos": {
+            "x": 216,
+            "y": 356,
+            "width": 555,
+            "height": 428
+          },
+          "txdosmy7dr4pndyjr4e": {
+            "x": 193,
+            "y": 147,
+            "width": 600,
+            "height": 847,
+            "font_size": 170
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

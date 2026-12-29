@@ -194,27 +194,27 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-valise-carnet-de-voyage-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-valise-carnet-de-voyage-50-60-deco.webp",
       "zones": {
         "k2177xt0": {
           "x": 1133,
-          "y": -65,
+          "y": 23,
           "width": 690,
-          "height": 200,
+          "height": 112,
           "font_size": 72
         },
         "k2177xt1": {
           "x": 1133,
           "y": 1005,
           "width": 690,
-          "height": 200,
+          "height": 116,
           "font_size": 72
         },
         "k2177xt2": {
           "x": 193,
-          "y": -202,
+          "y": 23,
           "width": 600,
-          "height": 1545,
+          "height": 1098,
           "font_size": 94
         },
         "k2177xp0": {
@@ -230,7 +230,48 @@
           "height": 639
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-valise-carnet-de-voyage-50-60.webp",
+        "zones": {
+          "k2177xt0": {
+            "x": 1133,
+            "y": -65,
+            "width": 690,
+            "height": 200,
+            "font_size": 72
+          },
+          "k2177xt1": {
+            "x": 1133,
+            "y": 1005,
+            "width": 690,
+            "height": 200,
+            "font_size": 72
+          },
+          "k2177xt2": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 94
+          },
+          "k2177xp0": {
+            "x": 1212.1,
+            "y": 191.7,
+            "width": 531.7,
+            "height": 639.4
+          },
+          "k2177xpd": {
+            "x": 227,
+            "y": 250,
+            "width": 532,
+            "height": 639
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

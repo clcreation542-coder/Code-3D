@@ -153,13 +153,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-hibiscus-ananas-et-cocktail-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-hibiscus-ananas-et-cocktail-50-60-deco.webp",
       "zones": {
         "tzmy6o468ne5ki": {
           "x": 1088,
-          "y": 132,
+          "y": 204,
           "width": 780,
-          "height": 873,
+          "height": 704,
           "font_size": 220,
           "lineHeight": 1.43
         },
@@ -171,13 +171,42 @@
         },
         "txdosmy7dr4pimjo0bg": {
           "x": 193,
-          "y": 110,
+          "y": 204,
           "width": 600,
-          "height": 849,
+          "height": 704,
           "font_size": 170
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-hibiscus-ananas-et-cocktail-50-60.webp",
+        "zones": {
+          "tzmy6o468ne5ki": {
+            "x": 1088,
+            "y": 132,
+            "width": 780,
+            "height": 873,
+            "font_size": 220,
+            "lineHeight": 1.43
+          },
+          "pz801dos": {
+            "x": 216,
+            "y": 257,
+            "width": 555,
+            "height": 555
+          },
+          "txdosmy7dr4pimjo0bg": {
+            "x": 193,
+            "y": 110,
+            "width": 600,
+            "height": 849,
+            "font_size": 170
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

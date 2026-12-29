@@ -153,13 +153,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-potager-brouette-fleurie-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-potager-brouette-fleurie-50-60-deco.webp",
       "zones": {
         "tzmy6nr20otk8i": {
           "x": 1138,
-          "y": -180,
+          "y": 24,
           "width": 680,
-          "height": 1304,
+          "height": 1100,
           "font_size": 238
         },
         "pz717dos": {
@@ -170,10 +170,37 @@
         },
         "tzmy6nr20o4kh9": {
           "x": 193,
-          "y": -202,
+          "y": 24,
           "width": 600,
-          "height": 1273,
+          "height": 1047,
           "font_size": 170
+        }
+      },
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-potager-brouette-fleurie-50-60.webp",
+        "zones": {
+          "tzmy6nr20otk8i": {
+            "x": 1138,
+            "y": -180,
+            "width": 680,
+            "height": 1304,
+            "font_size": 238
+          },
+          "pz717dos": {
+            "x": 216,
+            "y": 157,
+            "width": 555,
+            "height": 555
+          },
+          "tzmy6nr20o4kh9": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1273,
+            "font_size": 170
+          }
         }
       }
     }

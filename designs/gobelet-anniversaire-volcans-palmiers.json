@@ -118,20 +118,20 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-volcans-palmiers-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-volcans-palmiers-50-60-deco.webp",
       "zones": {
         "mv6symagszgs": {
           "x": 1158,
-          "y": 204,
+          "y": 247,
           "width": 640,
-          "height": 700,
+          "height": 657,
           "font_size": 192
         },
         "mv6symagyukr": {
           "x": 193,
-          "y": 142,
+          "y": 247,
           "width": 600,
-          "height": 857,
+          "height": 670,
           "font_size": 170
         },
         "pzdosmy6jpgz17ylb": {
@@ -141,7 +141,35 @@
           "height": 438
         }
       },
-      "rotation_y": -0.153
+      "rotation_y": -0.153,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-volcans-palmiers-50-60.webp",
+        "zones": {
+          "mv6symagszgs": {
+            "x": 1158,
+            "y": 204,
+            "width": 640,
+            "height": 700,
+            "font_size": 192
+          },
+          "mv6symagyukr": {
+            "x": 193,
+            "y": 142,
+            "width": 600,
+            "height": 857,
+            "font_size": 170
+          },
+          "pzdosmy6jpgz17ylb": {
+            "x": 216,
+            "y": 352,
+            "width": 555,
+            "height": 438
+          }
+        },
+        "rotation_y": -0.153
+      }
     }
   }
 }

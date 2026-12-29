@@ -153,31 +153,60 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-colombe-et-vieux-oliviers-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-colombe-et-vieux-oliviers-50-60-deco.webp",
       "zones": {
         "tzmy6o47k4ptnm": {
           "x": 1088,
-          "y": 174,
+          "y": 286,
           "width": 780,
-          "height": 885,
+          "height": 666,
           "font_size": 183,
           "lineHeight": 1.43
         },
         "pz839dos": {
-          "x": 216,
-          "y": 272,
-          "width": 555,
-          "height": 596
+          "x": 223,
+          "y": 286,
+          "width": 542,
+          "height": 582
         },
         "txdosmy7dr4pgsdj44s": {
           "x": 193,
-          "y": 223,
+          "y": 286,
           "width": 600,
-          "height": 695,
+          "height": 632,
           "font_size": 170
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-colombe-et-vieux-oliviers-50-60.webp",
+        "zones": {
+          "tzmy6o47k4ptnm": {
+            "x": 1088,
+            "y": 174,
+            "width": 780,
+            "height": 885,
+            "font_size": 183,
+            "lineHeight": 1.43
+          },
+          "pz839dos": {
+            "x": 216,
+            "y": 272,
+            "width": 555,
+            "height": 596
+          },
+          "txdosmy7dr4pgsdj44s": {
+            "x": 193,
+            "y": 223,
+            "width": 600,
+            "height": 695,
+            "font_size": 170
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

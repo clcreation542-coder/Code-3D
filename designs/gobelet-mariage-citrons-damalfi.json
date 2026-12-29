@@ -110,13 +110,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-citrons-damalfi-r2-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-citrons-damalfi-50-60-deco.webp",
       "zones": {
         "texte_mqhaa1w0z8cz": {
           "x": 1015,
-          "y": 12,
+          "y": 84,
           "width": 600,
-          "height": 1105,
+          "height": 991,
           "font_size": 170
         },
         "pzdosmy7epxm0zrpdhn": {
@@ -127,9 +127,9 @@
         },
         "texte_mqhae2rhnbcn": {
           "x": 193,
-          "y": 22,
+          "y": 84,
           "width": 600,
-          "height": 1097
+          "height": 991
         },
         "pzdosmy6l63qa1e92": {
           "x": 193,
@@ -138,7 +138,40 @@
           "height": 555
         }
       },
-      "rotation_y": 0.4014257279586957
+      "rotation_y": 0.4014257279586957,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-citrons-damalfi-r2-50-60.webp",
+        "zones": {
+          "texte_mqhaa1w0z8cz": {
+            "x": 1015,
+            "y": 12,
+            "width": 600,
+            "height": 1105,
+            "font_size": 170
+          },
+          "pzdosmy7epxm0zrpdhn": {
+            "x": 1037,
+            "y": 346,
+            "width": 555,
+            "height": 438
+          },
+          "texte_mqhae2rhnbcn": {
+            "x": 193,
+            "y": 22,
+            "width": 600,
+            "height": 1097
+          },
+          "pzdosmy6l63qa1e92": {
+            "x": 193,
+            "y": 293,
+            "width": 600,
+            "height": 555
+          }
+        },
+        "rotation_y": 0.4014257279586957
+      }
     }
   }
 }

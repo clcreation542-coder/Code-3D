@@ -153,13 +153,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-cerisier-et-inseparables-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-cerisier-et-inseparables-50-60-deco.webp",
       "zones": {
         "tzmy6o3z2wnkfc": {
           "x": 1088,
-          "y": 65,
+          "y": 135,
           "width": 780,
-          "height": 978,
+          "height": 823,
           "font_size": 172,
           "lineHeight": 1.43
         },
@@ -171,13 +171,42 @@
         },
         "txdosmy7dr4pmdta9cr": {
           "x": 193,
-          "y": 79,
+          "y": 135,
           "width": 600,
-          "height": 873,
+          "height": 817,
           "font_size": 170
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-cerisier-et-inseparables-50-60.webp",
+        "zones": {
+          "tzmy6o3z2wnkfc": {
+            "x": 1088,
+            "y": 65,
+            "width": 780,
+            "height": 978,
+            "font_size": 172,
+            "lineHeight": 1.43
+          },
+          "pz238dos": {
+            "x": 216,
+            "y": 272,
+            "width": 555,
+            "height": 487
+          },
+          "txdosmy7dr4pmdta9cr": {
+            "x": 193,
+            "y": 79,
+            "width": 600,
+            "height": 873,
+            "font_size": 170
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

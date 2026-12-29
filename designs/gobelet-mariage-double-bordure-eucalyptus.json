@@ -184,13 +184,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-double-bordure-eucalyptus-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-double-bordure-eucalyptus-50-60-deco.webp",
       "zones": {
         "texte_mvb541i4vchg": {
           "x": 1053,
-          "y": 58,
+          "y": 111,
           "width": 850,
-          "height": 800,
+          "height": 747,
           "font_size": 180
         },
         "texte_mvb541i4vchgd": {
@@ -202,9 +202,9 @@
         },
         "texte_mvb541i4vcf6": {
           "x": 193,
-          "y": 39,
+          "y": 111,
           "width": 600,
-          "height": 1059,
+          "height": 919,
           "font_size": 170
         },
         "pzdosmy6jpgz2t0q1": {
@@ -214,7 +214,42 @@
           "height": 555
         }
       },
-      "rotation_y": -0.153
+      "rotation_y": -0.153,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-double-bordure-eucalyptus-50-60.webp",
+        "zones": {
+          "texte_mvb541i4vchg": {
+            "x": 1053,
+            "y": 58,
+            "width": 850,
+            "height": 800,
+            "font_size": 180
+          },
+          "texte_mvb541i4vchgd": {
+            "x": 1118,
+            "y": 858,
+            "width": 720,
+            "height": 150,
+            "font_size": 118
+          },
+          "texte_mvb541i4vcf6": {
+            "x": 193,
+            "y": 39,
+            "width": 600,
+            "height": 1059,
+            "font_size": 170
+          },
+          "pzdosmy6jpgz2t0q1": {
+            "x": 216,
+            "y": 291,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": -0.153
+      }
     }
   }
 }

@@ -153,13 +153,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-montagnes-bleues-et-sapins-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-montagnes-bleues-et-sapins-50-60-deco.webp",
       "zones": {
         "tzmy6nqxlzsxrc": {
           "x": 1108,
-          "y": -180,
+          "y": 12,
           "width": 740,
-          "height": 1300,
+          "height": 1108,
           "font_size": 134
         },
         "pz207dos": {
@@ -170,10 +170,37 @@
         },
         "tzmy6nqxlz6o1r": {
           "x": 193,
-          "y": -202,
+          "y": 12,
           "width": 600,
-          "height": 1272,
+          "height": 1058,
           "font_size": 170
+        }
+      },
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-montagnes-bleues-et-sapins-50-60.webp",
+        "zones": {
+          "tzmy6nqxlzsxrc": {
+            "x": 1108,
+            "y": -180,
+            "width": 740,
+            "height": 1300,
+            "font_size": 134
+          },
+          "pz207dos": {
+            "x": 216,
+            "y": 156,
+            "width": 555,
+            "height": 555
+          },
+          "tzmy6nqxlz6o1r": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1272,
+            "font_size": 170
+          }
         }
       }
     }

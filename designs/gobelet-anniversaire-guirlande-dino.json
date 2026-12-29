@@ -128,7 +128,7 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-guirlande-dino-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-guirlande-dino-50-60-deco.webp",
       "zones": {
         "mw46yehppi1l": {
           "x": 1128,
@@ -146,9 +146,9 @@
         },
         "mw46yehqd8nk": {
           "x": 193,
-          "y": 80,
+          "y": 166,
           "width": 600,
-          "height": 981,
+          "height": 866,
           "font_size": 170
         },
         "mw46yehqyylt": {
@@ -158,7 +158,42 @@
           "height": 555
         }
       },
-      "rotation_y": -0.153
+      "rotation_y": -0.153,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-guirlande-dino-50-60.webp",
+        "zones": {
+          "mw46yehppi1l": {
+            "x": 1128,
+            "y": 197,
+            "width": 700,
+            "height": 320,
+            "font_size": 265
+          },
+          "mw46yehp5eot": {
+            "x": 1168,
+            "y": 693,
+            "width": 620,
+            "height": 250,
+            "font_size": 205
+          },
+          "mw46yehqd8nk": {
+            "x": 193,
+            "y": 80,
+            "width": 600,
+            "height": 981,
+            "font_size": 170
+          },
+          "mw46yehqyylt": {
+            "x": 216,
+            "y": 293,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": -0.153
+      }
     }
   }
 }

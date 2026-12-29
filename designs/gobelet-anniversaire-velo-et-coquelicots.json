@@ -153,13 +153,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-velo-et-coquelicots-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-velo-et-coquelicots-50-60-deco.webp",
       "zones": {
         "tzmy6o474el6fr": {
           "x": 1088,
-          "y": 119,
+          "y": 210,
           "width": 780,
-          "height": 916,
+          "height": 751,
           "font_size": 238,
           "lineHeight": 1.43
         },
@@ -171,13 +171,42 @@
         },
         "txdosmy7dr4pk3og4z0": {
           "x": 193,
-          "y": 156,
+          "y": 210,
           "width": 600,
-          "height": 829,
+          "height": 751,
           "font_size": 170
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-velo-et-coquelicots-50-60.webp",
+        "zones": {
+          "tzmy6o474el6fr": {
+            "x": 1088,
+            "y": 119,
+            "width": 780,
+            "height": 916,
+            "font_size": 238,
+            "lineHeight": 1.43
+          },
+          "pz820dos": {
+            "x": 216,
+            "y": 360,
+            "width": 555,
+            "height": 421
+          },
+          "txdosmy7dr4pk3og4z0": {
+            "x": 193,
+            "y": 156,
+            "width": 600,
+            "height": 829,
+            "font_size": 170
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

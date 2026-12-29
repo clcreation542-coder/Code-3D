@@ -154,20 +154,20 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-oursons-et-lapin-sur-un-nuage-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-oursons-et-lapin-sur-un-nuage-50-60-deco.webp",
       "zones": {
         "k2005xt0": {
           "x": 1138,
-          "y": 46,
+          "y": 103,
           "width": 680,
-          "height": 1083,
+          "height": 852,
           "font_size": 183
         },
         "k2005xt1": {
           "x": 193,
-          "y": 43,
+          "y": 103,
           "width": 600,
-          "height": 964,
+          "height": 852,
           "font_size": 170
         },
         "k2005xpd": {
@@ -177,7 +177,35 @@
           "height": 555
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-oursons-et-lapin-sur-un-nuage-50-60.webp",
+        "zones": {
+          "k2005xt0": {
+            "x": 1138,
+            "y": 46,
+            "width": 680,
+            "height": 1083,
+            "font_size": 183
+          },
+          "k2005xt1": {
+            "x": 193,
+            "y": 43,
+            "width": 600,
+            "height": 964,
+            "font_size": 170
+          },
+          "k2005xpd": {
+            "x": 216,
+            "y": 247,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

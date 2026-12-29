@@ -153,13 +153,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-camping-car-moto-et-velo-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-camping-car-moto-et-velo-50-60-deco.webp",
       "zones": {
         "tzmy6o4ajrxa25": {
           "x": 1088,
-          "y": 81,
+          "y": 180,
           "width": 780,
-          "height": 1046,
+          "height": 804,
           "font_size": 313,
           "lineHeight": 1.43
         },
@@ -171,13 +171,42 @@
         },
         "txdosmy7dr4pf7200h6": {
           "x": 193,
-          "y": 110,
+          "y": 180,
           "width": 600,
-          "height": 921,
+          "height": 804,
           "font_size": 170
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-camping-car-moto-et-velo-50-60.webp",
+        "zones": {
+          "tzmy6o4ajrxa25": {
+            "x": 1088,
+            "y": 81,
+            "width": 780,
+            "height": 1046,
+            "font_size": 313,
+            "lineHeight": 1.43
+          },
+          "pz1051dos": {
+            "x": 216,
+            "y": 361,
+            "width": 555,
+            "height": 418
+          },
+          "txdosmy7dr4pf7200h6": {
+            "x": 193,
+            "y": 110,
+            "width": 600,
+            "height": 921,
+            "font_size": 170
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

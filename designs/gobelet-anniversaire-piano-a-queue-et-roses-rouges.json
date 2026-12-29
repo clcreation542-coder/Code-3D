@@ -153,13 +153,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-piano-a-queue-et-roses-rouges-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-piano-a-queue-et-roses-rouges-50-60-deco.webp",
       "zones": {
         "tzmy6o49l5g49e": {
           "x": 1088,
-          "y": 186,
+          "y": 288,
           "width": 780,
-          "height": 842,
+          "height": 605,
           "font_size": 191,
           "lineHeight": 1.43
         },
@@ -171,13 +171,42 @@
         },
         "txdosmy7dr4pju6whfh": {
           "x": 193,
-          "y": 187,
+          "y": 288,
           "width": 600,
-          "height": 767,
+          "height": 605,
           "font_size": 170
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-piano-a-queue-et-roses-rouges-50-60.webp",
+        "zones": {
+          "tzmy6o49l5g49e": {
+            "x": 1088,
+            "y": 186,
+            "width": 780,
+            "height": 842,
+            "font_size": 191,
+            "lineHeight": 1.43
+          },
+          "pz960dos": {
+            "x": 216,
+            "y": 365,
+            "width": 555,
+            "height": 411
+          },
+          "txdosmy7dr4pju6whfh": {
+            "x": 193,
+            "y": 187,
+            "width": 600,
+            "height": 767,
+            "font_size": 170
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

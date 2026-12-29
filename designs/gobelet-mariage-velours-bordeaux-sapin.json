@@ -179,7 +179,7 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-velours-bordeaux-sapin-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-velours-bordeaux-sapin-50-60-deco.webp",
       "zones": {
         "mw3nf2niu085": {
           "x": 1178,
@@ -197,9 +197,9 @@
         },
         "mw3nf2nior1u": {
           "x": 193,
-          "y": 113,
+          "y": 164,
           "width": 600,
-          "height": 914,
+          "height": 805,
           "font_size": 170
         },
         "mw3nf2niryxv": {
@@ -209,7 +209,42 @@
           "height": 574
         }
       },
-      "rotation_y": -0.153
+      "rotation_y": -0.153,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-velours-bordeaux-sapin-50-60.webp",
+        "zones": {
+          "mw3nf2niu085": {
+            "x": 1178,
+            "y": 175,
+            "width": 600,
+            "height": 640,
+            "font_size": 205
+          },
+          "mw3nf2niq2mr": {
+            "x": 1138,
+            "y": 845,
+            "width": 680,
+            "height": 120,
+            "font_size": 84
+          },
+          "mw3nf2nior1u": {
+            "x": 193,
+            "y": 113,
+            "width": 600,
+            "height": 914,
+            "font_size": 170
+          },
+          "mw3nf2niryxv": {
+            "x": 216,
+            "y": 283,
+            "width": 555,
+            "height": 574
+          }
+        },
+        "rotation_y": -0.153
+      }
     }
   }
 }

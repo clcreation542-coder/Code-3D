@@ -153,7 +153,7 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-fanions-pastel-a-pois-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-fanions-pastel-a-pois-50-60-deco.webp",
       "zones": {
         "my6f3k3jotpr": {
           "x": 1088,
@@ -176,7 +176,35 @@
           "font_size": 170
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-fanions-pastel-a-pois-50-60.webp",
+        "zones": {
+          "my6f3k3jotpr": {
+            "x": 1088,
+            "y": 73,
+            "width": 780,
+            "height": 994,
+            "font_size": 234
+          },
+          "pz614dos": {
+            "x": 216,
+            "y": 293,
+            "width": 555,
+            "height": 555
+          },
+          "my6f3k3jz4kp": {
+            "x": 193,
+            "y": 82,
+            "width": 600,
+            "height": 977,
+            "font_size": 170
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

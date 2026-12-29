@@ -154,20 +154,20 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-irlande-trefles-harpe-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-irlande-trefles-harpe-50-60-deco.webp",
       "zones": {
         "k2087xt0": {
           "x": 1138,
-          "y": -170,
+          "y": 25,
           "width": 680,
-          "height": 1197,
+          "height": 1002,
           "font_size": 222
         },
         "k2087xt1": {
           "x": 193,
-          "y": -202,
+          "y": 25,
           "width": 600,
-          "height": 1226,
+          "height": 999,
           "font_size": 170
         },
         "k2087xpd": {
@@ -177,7 +177,35 @@
           "height": 555
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-irlande-trefles-harpe-50-60.webp",
+        "zones": {
+          "k2087xt0": {
+            "x": 1138,
+            "y": -170,
+            "width": 680,
+            "height": 1197,
+            "font_size": 222
+          },
+          "k2087xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1226,
+            "font_size": 170
+          },
+          "k2087xpd": {
+            "x": 216,
+            "y": 136,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

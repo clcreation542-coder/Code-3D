@@ -153,13 +153,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-fleurs-bleues-double-frise-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-fleurs-bleues-double-frise-50-60-deco.webp",
       "zones": {
         "tzmy6o43wf28zs": {
           "x": 1088,
-          "y": 92,
+          "y": 179,
           "width": 780,
-          "height": 981,
+          "height": 778,
           "font_size": 156,
           "lineHeight": 1.43
         },
@@ -171,13 +171,42 @@
         },
         "txdosmy7dr4plh065i3": {
           "x": 193,
-          "y": 136,
+          "y": 179,
           "width": 600,
-          "height": 869,
+          "height": 778,
           "font_size": 170
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-fleurs-bleues-double-frise-50-60.webp",
+        "zones": {
+          "tzmy6o43wf28zs": {
+            "x": 1088,
+            "y": 92,
+            "width": 780,
+            "height": 981,
+            "font_size": 156,
+            "lineHeight": 1.43
+          },
+          "pz303dos": {
+            "x": 216,
+            "y": 356,
+            "width": 555,
+            "height": 428
+          },
+          "txdosmy7dr4plh065i3": {
+            "x": 193,
+            "y": 136,
+            "width": 600,
+            "height": 869,
+            "font_size": 170
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

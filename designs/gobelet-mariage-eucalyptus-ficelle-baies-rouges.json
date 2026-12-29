@@ -153,31 +153,60 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-eucalyptus-ficelle-baies-rouges-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-eucalyptus-ficelle-baies-rouges-50-60-deco.webp",
       "zones": {
         "tzmy6o4c2bvh0b": {
           "x": 1088,
-          "y": 182,
+          "y": 276,
           "width": 780,
-          "height": 900,
+          "height": 710,
           "font_size": 235,
           "lineHeight": 1.12
         },
         "pz1396dos": {
-          "x": 216,
-          "y": 272,
-          "width": 555,
-          "height": 598
+          "x": 218,
+          "y": 276,
+          "width": 551,
+          "height": 594
         },
         "txdosmy7dr4pm7u5x5l": {
           "x": 193,
-          "y": 169,
+          "y": 276,
           "width": 600,
-          "height": 803,
+          "height": 696,
           "font_size": 170
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-eucalyptus-ficelle-baies-rouges-50-60.webp",
+        "zones": {
+          "tzmy6o4c2bvh0b": {
+            "x": 1088,
+            "y": 182,
+            "width": 780,
+            "height": 900,
+            "font_size": 235,
+            "lineHeight": 1.12
+          },
+          "pz1396dos": {
+            "x": 216,
+            "y": 272,
+            "width": 555,
+            "height": 598
+          },
+          "txdosmy7dr4pm7u5x5l": {
+            "x": 193,
+            "y": 169,
+            "width": 600,
+            "height": 803,
+            "font_size": 170
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

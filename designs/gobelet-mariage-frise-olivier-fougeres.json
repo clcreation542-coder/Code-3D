@@ -179,7 +179,7 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-frise-olivier-fougeres-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-frise-olivier-fougeres-50-60-deco.webp",
       "zones": {
         "mw3r2cnqkbnq": {
           "x": 1128,
@@ -197,9 +197,9 @@
         },
         "mw3r2cnqfg7v": {
           "x": 193,
-          "y": 134,
+          "y": 180,
           "width": 600,
-          "height": 873,
+          "height": 782,
           "font_size": 170
         },
         "mw3r2cnqn7eh": {
@@ -209,7 +209,42 @@
           "height": 648
         }
       },
-      "rotation_y": -0.153
+      "rotation_y": -0.153,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-frise-olivier-fougeres-50-60.webp",
+        "zones": {
+          "mw3r2cnqkbnq": {
+            "x": 1128,
+            "y": 219,
+            "width": 700,
+            "height": 500,
+            "font_size": 145
+          },
+          "mw3r2cnqy8hv": {
+            "x": 1138,
+            "y": 802,
+            "width": 680,
+            "height": 120,
+            "font_size": 76
+          },
+          "mw3r2cnqfg7v": {
+            "x": 193,
+            "y": 134,
+            "width": 600,
+            "height": 873,
+            "font_size": 170
+          },
+          "mw3r2cnqn7eh": {
+            "x": 216,
+            "y": 247,
+            "width": 555,
+            "height": 648
+          }
+        },
+        "rotation_y": -0.153
+      }
     }
   }
 }

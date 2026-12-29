@@ -153,13 +153,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-dahlias-et-plumes-de-pampa-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-dahlias-et-plumes-de-pampa-50-60-deco.webp",
       "zones": {
         "tzmy6o45558uz5": {
           "x": 1088,
-          "y": 112,
+          "y": 216,
           "width": 780,
-          "height": 920,
+          "height": 721,
           "font_size": 208,
           "lineHeight": 1.43
         },
@@ -171,13 +171,42 @@
         },
         "txdosmy7dr4ph8ufkmj": {
           "x": 193,
-          "y": 148,
+          "y": 216,
           "width": 600,
-          "height": 845,
+          "height": 721,
           "font_size": 170
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-dahlias-et-plumes-de-pampa-50-60.webp",
+        "zones": {
+          "tzmy6o45558uz5": {
+            "x": 1088,
+            "y": 112,
+            "width": 780,
+            "height": 920,
+            "font_size": 208,
+            "lineHeight": 1.43
+          },
+          "pz760dos": {
+            "x": 216,
+            "y": 356,
+            "width": 555,
+            "height": 428
+          },
+          "txdosmy7dr4ph8ufkmj": {
+            "x": 193,
+            "y": 148,
+            "width": 600,
+            "height": 845,
+            "font_size": 170
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

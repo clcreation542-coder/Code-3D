@@ -153,13 +153,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-bateaux-de-papier-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-bateaux-de-papier-50-60-deco.webp",
       "zones": {
         "tzmy6nqywnfip9": {
           "x": 1138,
-          "y": -180,
+          "y": 37,
           "width": 680,
-          "height": 1297,
+          "height": 1080,
           "font_size": 155
         },
         "pz279dos": {
@@ -170,10 +170,37 @@
         },
         "tzmy6nqywnswxg": {
           "x": 193,
-          "y": -202,
+          "y": 37,
           "width": 600,
-          "height": 1319,
+          "height": 1080,
           "font_size": 170
+        }
+      },
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-bateaux-de-papier-50-60.webp",
+        "zones": {
+          "tzmy6nqywnfip9": {
+            "x": 1138,
+            "y": -180,
+            "width": 680,
+            "height": 1297,
+            "font_size": 155
+          },
+          "pz279dos": {
+            "x": 216,
+            "y": 180,
+            "width": 555,
+            "height": 555
+          },
+          "tzmy6nqywnswxg": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1319,
+            "font_size": 170
+          }
         }
       }
     }

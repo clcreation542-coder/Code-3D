@@ -120,7 +120,7 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bandes-d-eucalyptus-fleurs-blanches-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bandes-d-eucalyptus-fleurs-blanches-50-60-deco.webp",
       "zones": {
         "mw47itaov81f": {
           "x": 1093,
@@ -138,9 +138,9 @@
         },
         "mw47itap100p": {
           "x": 193,
-          "y": 171,
+          "y": 242,
           "width": 600,
-          "height": 765,
+          "height": 624,
           "font_size": 170
         },
         "mw47itapu6jr": {
@@ -150,7 +150,42 @@
           "height": 417
         }
       },
-      "rotation_y": -0.153
+      "rotation_y": -0.153,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bandes-d-eucalyptus-fleurs-blanches-50-60.webp",
+        "zones": {
+          "mw47itaov81f": {
+            "x": 1093,
+            "y": 291,
+            "width": 770,
+            "height": 301,
+            "font_size": 215
+          },
+          "mw47itaos51k": {
+            "x": 1148,
+            "y": 622,
+            "width": 660,
+            "height": 206,
+            "font_size": 165
+          },
+          "mw47itap100p": {
+            "x": 193,
+            "y": 171,
+            "width": 600,
+            "height": 765,
+            "font_size": 170
+          },
+          "mw47itapu6jr": {
+            "x": 271,
+            "y": 345,
+            "width": 444,
+            "height": 417
+          }
+        },
+        "rotation_y": -0.153
+      }
     }
   }
 }

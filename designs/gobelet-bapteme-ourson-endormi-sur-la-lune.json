@@ -177,7 +177,35 @@
           "height": 597
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "epure": {
+        "plein": true,
+        "zones": {
+          "k2004xt0": {
+            "x": 1138,
+            "y": 75,
+            "width": 680,
+            "height": 961,
+            "font_size": 167
+          },
+          "k2004xt1": {
+            "x": 193,
+            "y": 34,
+            "width": 600,
+            "height": 1012,
+            "font_size": 167
+          },
+          "k2004xpd": {
+            "x": 216,
+            "y": 241,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-ourson-endormi-sur-la-lune-50-60-epure.webp"
+      },
+      "choix": true
     }
   }
 }

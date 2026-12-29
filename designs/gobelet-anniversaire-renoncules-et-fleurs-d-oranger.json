@@ -153,31 +153,60 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-renoncules-et-fleurs-d-oranger-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-renoncules-et-fleurs-d-oranger-50-60-deco.webp",
       "zones": {
         "tzmy6o46dm5ptr": {
           "x": 1088,
-          "y": 214,
+          "y": 322,
           "width": 780,
-          "height": 803,
+          "height": 595,
           "font_size": 185,
           "lineHeight": 1.43
         },
         "pz818dos": {
-          "x": 216,
-          "y": 293,
-          "width": 555,
-          "height": 555
+          "x": 231,
+          "y": 322,
+          "width": 526,
+          "height": 526
         },
         "txdosmy7dr4pjkrfdgt": {
           "x": 193,
-          "y": 169,
+          "y": 322,
           "width": 600,
-          "height": 803,
+          "height": 595,
           "font_size": 170
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-renoncules-et-fleurs-d-oranger-50-60.webp",
+        "zones": {
+          "tzmy6o46dm5ptr": {
+            "x": 1088,
+            "y": 214,
+            "width": 780,
+            "height": 803,
+            "font_size": 185,
+            "lineHeight": 1.43
+          },
+          "pz818dos": {
+            "x": 216,
+            "y": 293,
+            "width": 555,
+            "height": 555
+          },
+          "txdosmy7dr4pjkrfdgt": {
+            "x": 193,
+            "y": 169,
+            "width": 600,
+            "height": 803,
+            "font_size": 170
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

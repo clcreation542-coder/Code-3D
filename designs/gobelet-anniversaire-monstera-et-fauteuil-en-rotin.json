@@ -153,13 +153,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-monstera-et-fauteuil-en-rotin-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-monstera-et-fauteuil-en-rotin-50-60-deco.webp",
       "zones": {
         "tzmy6o486e6x1w": {
           "x": 1088,
-          "y": 141,
+          "y": 197,
           "width": 780,
-          "height": 893,
+          "height": 740,
           "font_size": 205,
           "lineHeight": 1.43
         },
@@ -171,13 +171,42 @@
         },
         "txdosmy7dr4piualvck": {
           "x": 193,
-          "y": 179,
+          "y": 197,
           "width": 600,
-          "height": 783,
+          "height": 740,
           "font_size": 170
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-monstera-et-fauteuil-en-rotin-50-60.webp",
+        "zones": {
+          "tzmy6o486e6x1w": {
+            "x": 1088,
+            "y": 141,
+            "width": 780,
+            "height": 893,
+            "font_size": 205,
+            "lineHeight": 1.43
+          },
+          "pz840dos": {
+            "x": 216,
+            "y": 365,
+            "width": 555,
+            "height": 411
+          },
+          "txdosmy7dr4piualvck": {
+            "x": 193,
+            "y": 179,
+            "width": 600,
+            "height": 783,
+            "font_size": 170
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

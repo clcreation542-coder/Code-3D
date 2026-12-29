@@ -128,7 +128,7 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-gateau-ballons-cadeaux-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-gateau-ballons-cadeaux-50-60-deco.webp",
       "zones": {
         "mw47nk86i94t": {
           "x": 1128,
@@ -141,14 +141,14 @@
           "x": 1198,
           "y": 459,
           "width": 560,
-          "height": 560,
+          "height": 414,
           "font_size": 530
         },
         "mw47nk867ndx": {
           "x": 193,
-          "y": 20,
+          "y": 113,
           "width": 600,
-          "height": 956,
+          "height": 760,
           "font_size": 170
         },
         "mw47nk86l5f5": {
@@ -156,6 +156,40 @@
           "y": 238,
           "width": 555,
           "height": 521
+        }
+      },
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-gateau-ballons-cadeaux-50-60.webp",
+        "zones": {
+          "mw47nk86i94t": {
+            "x": 1128,
+            "y": 124,
+            "width": 700,
+            "height": 290,
+            "font_size": 185
+          },
+          "mw47nk861osh": {
+            "x": 1198,
+            "y": 459,
+            "width": 560,
+            "height": 560,
+            "font_size": 530
+          },
+          "mw47nk867ndx": {
+            "x": 193,
+            "y": 20,
+            "width": 600,
+            "height": 956,
+            "font_size": 170
+          },
+          "mw47nk86l5f5": {
+            "x": 216,
+            "y": 238,
+            "width": 555,
+            "height": 521
+          }
         }
       }
     }

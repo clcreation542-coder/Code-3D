@@ -179,7 +179,7 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-chateaux-de-princesse-pastel-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-chateaux-de-princesse-pastel-50-60-deco.webp",
       "zones": {
         "mw3i7lsoxeqt": {
           "x": 1128,
@@ -197,9 +197,9 @@
         },
         "mw3i7lsokdj8": {
           "x": 193,
-          "y": 220,
+          "y": 283,
           "width": 600,
-          "height": 701,
+          "height": 607,
           "font_size": 170
         },
         "mw3i7lsob2vq": {
@@ -209,7 +209,42 @@
           "height": 399
         }
       },
-      "rotation_y": -0.153
+      "rotation_y": -0.153,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-chateaux-de-princesse-pastel-50-60.webp",
+        "zones": {
+          "mw3i7lsoxeqt": {
+            "x": 1128,
+            "y": 362,
+            "width": 700,
+            "height": 290,
+            "font_size": 222
+          },
+          "mw3i7lsohl0q": {
+            "x": 1148,
+            "y": 657,
+            "width": 660,
+            "height": 140,
+            "font_size": 88
+          },
+          "mw3i7lsokdj8": {
+            "x": 193,
+            "y": 220,
+            "width": 600,
+            "height": 701,
+            "font_size": 170
+          },
+          "mw3i7lsob2vq": {
+            "x": 224,
+            "y": 371,
+            "width": 538,
+            "height": 399
+          }
+        },
+        "rotation_y": -0.153
+      }
     }
   }
 }

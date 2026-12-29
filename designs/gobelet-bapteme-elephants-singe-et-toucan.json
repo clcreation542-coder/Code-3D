@@ -154,20 +154,20 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-elephants-singe-et-toucan-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-elephants-singe-et-toucan-50-60-deco.webp",
       "zones": {
         "k2035xt0": {
           "x": 1138,
-          "y": 72,
+          "y": 100,
           "width": 680,
-          "height": 975,
+          "height": 800,
           "font_size": 145
         },
         "k2035xt1": {
           "x": 193,
-          "y": 55,
+          "y": 100,
           "width": 600,
-          "height": 912,
+          "height": 800,
           "font_size": 145
         },
         "k2035xpd": {
@@ -177,7 +177,35 @@
           "height": 555
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-elephants-singe-et-toucan-50-60.webp",
+        "zones": {
+          "k2035xt0": {
+            "x": 1138,
+            "y": 72,
+            "width": 680,
+            "height": 975,
+            "font_size": 145
+          },
+          "k2035xt1": {
+            "x": 193,
+            "y": 55,
+            "width": 600,
+            "height": 912,
+            "font_size": 145
+          },
+          "k2035xpd": {
+            "x": 216,
+            "y": 233,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

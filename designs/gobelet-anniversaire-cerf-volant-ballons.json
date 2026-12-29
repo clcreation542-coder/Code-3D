@@ -153,7 +153,7 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-cerf-volant-ballons-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-cerf-volant-ballons-50-60-deco.webp",
       "zones": {
         "my6fbmxln8mw": {
           "x": 1088,
@@ -176,7 +176,35 @@
           "font_size": 170
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-cerf-volant-ballons-50-60.webp",
+        "zones": {
+          "my6fbmxln8mw": {
+            "x": 1088,
+            "y": 155,
+            "width": 780,
+            "height": 830,
+            "font_size": 234
+          },
+          "pz1077dos": {
+            "x": 216,
+            "y": 327,
+            "width": 555,
+            "height": 487
+          },
+          "my6fbmxllkcv": {
+            "x": 193,
+            "y": 176,
+            "width": 600,
+            "height": 789,
+            "font_size": 170
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

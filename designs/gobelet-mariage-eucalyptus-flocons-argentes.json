@@ -179,7 +179,7 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-eucalyptus-flocons-argentes-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-eucalyptus-flocons-argentes-50-60-deco.webp",
       "zones": {
         "mw3m04l96f5c": {
           "x": 1198,
@@ -197,9 +197,9 @@
         },
         "mw3m04l9354b": {
           "x": 193,
-          "y": 100,
+          "y": 170,
           "width": 600,
-          "height": 941,
+          "height": 811,
           "font_size": 170
         },
         "mw3m04l96ltw": {
@@ -207,6 +207,40 @@
           "y": 247,
           "width": 551,
           "height": 648
+        }
+      },
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-eucalyptus-flocons-argentes-50-60.webp",
+        "zones": {
+          "mw3m04l96f5c": {
+            "x": 1198,
+            "y": 173,
+            "width": 560,
+            "height": 560,
+            "font_size": 158
+          },
+          "mw3m04l9bw2q": {
+            "x": 1148,
+            "y": 812,
+            "width": 660,
+            "height": 140,
+            "font_size": 92
+          },
+          "mw3m04l9354b": {
+            "x": 193,
+            "y": 100,
+            "width": 600,
+            "height": 941,
+            "font_size": 170
+          },
+          "mw3m04l96ltw": {
+            "x": 217,
+            "y": 247,
+            "width": 551,
+            "height": 648
+          }
         }
       }
     }
