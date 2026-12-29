@@ -255943,6 +255943,2874 @@
     }
   },
   {
+    "id": "gobelet-retraite-personnalise-bande-toile-de-transat-my87lojjf4k9",
+    "name": "Gobelet Retraite Personnalisé – Bande Toile de Transat",
+    "shopify_handle": "gobelet-retraite-bande-toile-de-transat",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-bande-toile-de-transat.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 84,
+        "color": "#2f4f78",
+        "multiline": true,
+        "id": "k2521xt0",
+        "label": "Texte principal",
+        "order": 1,
+        "x": 1208,
+        "y": 477,
+        "width": 540,
+        "height": 94,
+        "shape": "rectangle",
+        "placeholder": "Vive la retraite",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 92,
+        "color": "#2f4f78",
+        "multiline": true,
+        "id": "k2521xt1",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1302,
+        "y": 579,
+        "width": 352,
+        "height": 103,
+        "shape": "rectangle",
+        "placeholder": "Patrick !",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 95,
+        "color": "#2f4f78",
+        "multiline": true,
+        "id": "k2521xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 465,
+        "width": 600,
+        "height": 207,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-bande-toile-de-transat-50-60-deco.webp",
+        "zones": {
+          "k2521xt0": {
+            "x": 1208,
+            "y": 478,
+            "width": 540,
+            "height": 94,
+            "font_size": 84
+          },
+          "k2521xt1": {
+            "x": 1302,
+            "y": 580,
+            "width": 352,
+            "height": 103,
+            "font_size": 92
+          },
+          "k2521xt2": {
+            "x": 193,
+            "y": 468,
+            "width": 600,
+            "height": 207,
+            "font_size": 95
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-bande-toile-de-transat-50-60.webp",
+          "zones": {
+            "k2521xt0": {
+              "x": 1208,
+              "y": 478,
+              "width": 540,
+              "height": 94,
+              "font_size": 84
+            },
+            "k2521xt1": {
+              "x": 1302,
+              "y": 580,
+              "width": 352,
+              "height": 103,
+              "font_size": 92
+            },
+            "k2521xt2": {
+              "x": 193,
+              "y": 468,
+              "width": 600,
+              "height": 207,
+              "font_size": 95
+            }
+          },
+          "rotation_y": 6.14
+        }
+      }
+    }
+  },
+  {
+    "id": "gobelet-retraite-personnalise-chapeaux-de-paille-fanions-my87lojj79st",
+    "name": "Gobelet Retraite Personnalisé – Chapeaux de Paille & Fanions",
+    "shopify_handle": "gobelet-retraite-chapeaux-de-paille-fanions",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-chapeaux-de-paille-fanions.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 0.825,
+        "font_size": 197,
+        "color": "#2f4f78",
+        "multiline": true,
+        "id": "k2522xt0",
+        "label": "Texte principal",
+        "order": 1,
+        "x": 1125,
+        "y": 395,
+        "width": 706,
+        "height": 325,
+        "shape": "rectangle",
+        "placeholder": "En\nvacances",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.385,
+        "font_size": 118,
+        "color": "#2f4f78",
+        "multiline": true,
+        "id": "k2522xt1",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1125,
+        "y": 708,
+        "width": 706,
+        "height": 327,
+        "shape": "rectangle",
+        "placeholder": "pour toujours,\nRégine !",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 77,
+        "color": "#2f4f78",
+        "multiline": true,
+        "id": "k2522xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 319,
+        "width": 600,
+        "height": 781,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2522xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 387,
+        "width": 600,
+        "height": 645,
+        "shape": "arch",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-chapeaux-de-paille-fanions-50-60-deco.webp",
+        "zones": {
+          "k2522xt0": {
+            "x": 1122,
+            "y": 383,
+            "width": 713,
+            "height": 328,
+            "font_size": 199
+          },
+          "k2522xt1": {
+            "x": 1122,
+            "y": 699,
+            "width": 712,
+            "height": 330,
+            "font_size": 119
+          },
+          "k2522xt2": {
+            "x": 193,
+            "y": 84,
+            "width": 600,
+            "height": 1040,
+            "font_size": 75
+          },
+          "k2522xpd": {
+            "x": 216,
+            "y": 387,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-chapeaux-de-paille-fanions-50-60.webp",
+          "zones": {
+            "k2522xt0": {
+              "x": 1122,
+              "y": 383,
+              "width": 713,
+              "height": 328,
+              "font_size": 199
+            },
+            "k2522xt1": {
+              "x": 1122,
+              "y": 699,
+              "width": 712,
+              "height": 330,
+              "font_size": 119
+            },
+            "k2522xt2": {
+              "x": 193,
+              "y": 84,
+              "width": 600,
+              "height": 1202,
+              "font_size": 75
+            },
+            "k2522xpd": {
+              "x": 216,
+              "y": 387,
+              "width": 555,
+              "height": 597
+            }
+          },
+          "rotation_y": 6.14
+        }
+      }
+    }
+  },
+  {
+    "id": "gobelet-evg-personnalise-lunettes-n-uds-papillon-my87lojj46wr",
+    "name": "Gobelet EVG Personnalisé – Lunettes & Nœuds Papillon",
+    "shopify_handle": "gobelet-evg-lunettes-n-uds-papillon",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-evg-lunettes-n-uds-papillon.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.595,
+        "font_size": 174,
+        "color": "#22405a",
+        "multiline": true,
+        "id": "k2523xt0",
+        "label": "Texte principal",
+        "order": 1,
+        "x": 1123,
+        "y": 330,
+        "width": 711,
+        "height": 555,
+        "shape": "rectangle",
+        "placeholder": "EVG\nd'Adrien",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 111,
+        "color": "#22405a",
+        "multiline": true,
+        "id": "k2523xt1",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1151,
+        "y": 830,
+        "width": 654,
+        "height": 124,
+        "shape": "rectangle",
+        "placeholder": "22 mai 2027",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 107,
+        "color": "#22405a",
+        "multiline": true,
+        "id": "k2523xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 238,
+        "width": 600,
+        "height": 862,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2523xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 369,
+        "width": 600,
+        "height": 600,
+        "shape": "rectangle",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-evg-lunettes-n-uds-papillon-50-60-deco.webp",
+        "zones": {
+          "k2523xt0": {
+            "x": 1123,
+            "y": 322,
+            "width": 711,
+            "height": 555,
+            "font_size": 174
+          },
+          "k2523xt1": {
+            "x": 1151,
+            "y": 821,
+            "width": 654,
+            "height": 124,
+            "font_size": 111
+          },
+          "k2523xt2": {
+            "x": 193,
+            "y": 3,
+            "width": 600,
+            "height": 1119,
+            "font_size": 104
+          },
+          "k2523xpd": {
+            "x": 216,
+            "y": 367,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-evg-lunettes-n-uds-papillon-50-60.webp",
+          "zones": {
+            "k2523xt0": {
+              "x": 1123,
+              "y": 322,
+              "width": 711,
+              "height": 555,
+              "font_size": 174
+            },
+            "k2523xt1": {
+              "x": 1151,
+              "y": 821,
+              "width": 654,
+              "height": 124,
+              "font_size": 111
+            },
+            "k2523xt2": {
+              "x": 193,
+              "y": 3,
+              "width": 600,
+              "height": 1283,
+              "font_size": 104
+            },
+            "k2523xpd": {
+              "x": 216,
+              "y": 367,
+              "width": 555,
+              "height": 555
+            }
+          },
+          "rotation_y": 6.14
+        }
+      }
+    }
+  },
+  {
+    "id": "gobelet-anniversaire-personnalise-funambule-guirlande-lumineuse-my87lojjwm0y",
+    "name": "Gobelet Anniversaire Personnalisé – Funambule & Guirlande Lumineuse",
+    "shopify_handle": "gobelet-anniversaire-funambule-guirlande-lumineuse",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-funambule-guirlande-lumineuse.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 206,
+        "color": "#4a3c26",
+        "multiline": true,
+        "id": "k2524xt0",
+        "label": "Texte principal",
+        "order": 1,
+        "x": 1121,
+        "y": 322,
+        "width": 714,
+        "height": 231,
+        "shape": "rectangle",
+        "placeholder": "Valentin",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 0.68,
+        "font_size": 268,
+        "color": "#4a3c26",
+        "multiline": true,
+        "id": "k2524xt1",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1286,
+        "y": 633,
+        "width": 384,
+        "height": 364,
+        "shape": "rectangle",
+        "placeholder": "30\nans",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 150,
+        "color": "#4a3c26",
+        "multiline": true,
+        "id": "k2524xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 227,
+        "width": 600,
+        "height": 873,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2524xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 341,
+        "width": 600,
+        "height": 645,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-funambule-guirlande-lumineuse-50-60-deco.webp",
+        "zones": {
+          "k2524xt0": {
+            "x": 1121,
+            "y": 315,
+            "width": 714,
+            "height": 231,
+            "font_size": 206
+          },
+          "k2524xt1": {
+            "x": 1286,
+            "y": 626,
+            "width": 384,
+            "height": 364,
+            "font_size": 268
+          },
+          "k2524xt2": {
+            "x": 193,
+            "y": -8,
+            "width": 600,
+            "height": 1136,
+            "font_size": 150
+          },
+          "k2524xpd": {
+            "x": 216,
+            "y": 340,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-funambule-guirlande-lumineuse-50-60.webp",
+          "zones": {
+            "k2524xt0": {
+              "x": 1121,
+              "y": 315,
+              "width": 714,
+              "height": 231,
+              "font_size": 206
+            },
+            "k2524xt1": {
+              "x": 1286,
+              "y": 626,
+              "width": 384,
+              "height": 364,
+              "font_size": 268
+            },
+            "k2524xt2": {
+              "x": 193,
+              "y": -8,
+              "width": 600,
+              "height": 1294,
+              "font_size": 150
+            },
+            "k2524xpd": {
+              "x": 216,
+              "y": 340,
+              "width": 555,
+              "height": 597
+            }
+          },
+          "rotation_y": 6.14
+        }
+      }
+    }
+  },
+  {
+    "id": "gobelet-anniversaire-personnalise-parapentes-nuages-my87lojjvbts",
+    "name": "Gobelet Anniversaire Personnalisé – Parapentes & Nuages",
+    "shopify_handle": "gobelet-anniversaire-parapentes-nuages",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-parapentes-nuages.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 202,
+        "color": "#2f5a86",
+        "multiline": true,
+        "id": "k2525xt0",
+        "label": "Texte principal",
+        "order": 1,
+        "x": 1121,
+        "y": 364,
+        "width": 714,
+        "height": 226,
+        "shape": "rectangle",
+        "placeholder": "Laurent",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 0.68,
+        "font_size": 263,
+        "color": "#2f5a86",
+        "multiline": true,
+        "id": "k2525xt1",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1289,
+        "y": 668,
+        "width": 377,
+        "height": 358,
+        "shape": "rectangle",
+        "placeholder": "45\nans",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 150,
+        "color": "#2f5a86",
+        "multiline": true,
+        "id": "k2525xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 254,
+        "width": 600,
+        "height": 846,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2525xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 377,
+        "width": 600,
+        "height": 600,
+        "shape": "rounded",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-parapentes-nuages-50-60-deco.webp",
+        "zones": {
+          "k2525xt0": {
+            "x": 1121,
+            "y": 356,
+            "width": 714,
+            "height": 226,
+            "font_size": 202
+          },
+          "k2525xt1": {
+            "x": 1289,
+            "y": 660,
+            "width": 377,
+            "height": 358,
+            "font_size": 263
+          },
+          "k2525xt2": {
+            "x": 193,
+            "y": 19,
+            "width": 600,
+            "height": 1120,
+            "font_size": 150
+          },
+          "k2525xpd": {
+            "x": 216,
+            "y": 375,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-parapentes-nuages-50-60.webp",
+          "zones": {
+            "k2525xt0": {
+              "x": 1121,
+              "y": 356,
+              "width": 714,
+              "height": 226,
+              "font_size": 202
+            },
+            "k2525xt1": {
+              "x": 1289,
+              "y": 660,
+              "width": 377,
+              "height": 358,
+              "font_size": 263
+            },
+            "k2525xt2": {
+              "x": 193,
+              "y": 19,
+              "width": 600,
+              "height": 1267,
+              "font_size": 150
+            },
+            "k2525xpd": {
+              "x": 216,
+              "y": 375,
+              "width": 555,
+              "height": 555
+            }
+          },
+          "rotation_y": 6.14
+        }
+      }
+    }
+  },
+  {
+    "id": "gobelet-retraite-personnalise-bande-van-carte-routiere-my87lojjfafd",
+    "name": "Gobelet Retraite Personnalisé – Bande Van & Carte Routière",
+    "shopify_handle": "gobelet-retraite-bande-van-carte-routiere",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-bande-van-carte-routiere.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 81,
+        "color": "#2c5a86",
+        "multiline": true,
+        "id": "k2526xt0",
+        "label": "Texte principal",
+        "order": 1,
+        "x": 1183,
+        "y": 509,
+        "width": 590,
+        "height": 91,
+        "shape": "rectangle",
+        "placeholder": "En route Michel !",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 89,
+        "color": "#2c5a86",
+        "multiline": true,
+        "id": "k2526xt1",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1219,
+        "y": 606,
+        "width": 517,
+        "height": 100,
+        "shape": "rectangle",
+        "placeholder": "Retraite 2027",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 66,
+        "color": "#2c5a86",
+        "multiline": true,
+        "id": "k2526xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 488,
+        "width": 600,
+        "height": 223,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-bande-van-carte-routiere-50-60-deco.webp",
+        "zones": {
+          "k2526xt0": {
+            "x": 1183,
+            "y": 488,
+            "width": 590,
+            "height": 91,
+            "font_size": 81
+          },
+          "k2526xt1": {
+            "x": 1219,
+            "y": 585,
+            "width": 517,
+            "height": 100,
+            "font_size": 89
+          },
+          "k2526xt2": {
+            "x": 193,
+            "y": 468,
+            "width": 600,
+            "height": 223,
+            "font_size": 66
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-bande-van-carte-routiere-50-60.webp",
+          "zones": {
+            "k2526xt0": {
+              "x": 1183,
+              "y": 488,
+              "width": 590,
+              "height": 91,
+              "font_size": 81
+            },
+            "k2526xt1": {
+              "x": 1219,
+              "y": 585,
+              "width": 517,
+              "height": 100,
+              "font_size": 89
+            },
+            "k2526xt2": {
+              "x": 193,
+              "y": 468,
+              "width": 600,
+              "height": 223,
+              "font_size": 66
+            }
+          },
+          "rotation_y": 6.14
+        }
+      }
+    }
+  },
+  {
+    "id": "gobelet-anniversaire-personnalise-bande-coucher-de-soleil-fanions-my87lojkkanc",
+    "name": "Gobelet Anniversaire Personnalisé – Bande Coucher de Soleil & Fanions",
+    "shopify_handle": "gobelet-anniversaire-bande-coucher-de-soleil-fanions",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bande-coucher-de-soleil-fanions.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 109,
+        "color": "#96481f",
+        "multiline": true,
+        "id": "k2527xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1111,
+        "y": 519,
+        "width": 734,
+        "height": 122,
+        "shape": "rectangle",
+        "placeholder": "Nathalie, 50 ans",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 95,
+        "color": "#96481f",
+        "multiline": true,
+        "id": "k2527xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 457,
+        "width": 600,
+        "height": 211,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bande-coucher-de-soleil-fanions-50-60-deco.webp",
+        "zones": {
+          "k2527xt0": {
+            "x": 1111,
+            "y": 514,
+            "width": 734,
+            "height": 122,
+            "font_size": 109
+          },
+          "k2527xt1": {
+            "x": 193,
+            "y": 454,
+            "width": 600,
+            "height": 211,
+            "font_size": 95
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bande-coucher-de-soleil-fanions-50-60.webp",
+          "zones": {
+            "k2527xt0": {
+              "x": 1111,
+              "y": 514,
+              "width": 734,
+              "height": 122,
+              "font_size": 109
+            },
+            "k2527xt1": {
+              "x": 193,
+              "y": 454,
+              "width": 600,
+              "height": 211,
+              "font_size": 95
+            }
+          },
+          "rotation_y": 6.14
+        }
+      }
+    }
+  },
+  {
+    "id": "gobelet-anniversaire-personnalise-bande-jazz-musiciens-my87lojkxldp",
+    "name": "Gobelet Anniversaire Personnalisé – Bande Jazz & Musiciens",
+    "shopify_handle": "gobelet-anniversaire-bande-jazz-musiciens",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bande-jazz-musiciens.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 132,
+        "color": "#3a2a1c",
+        "multiline": true,
+        "id": "k2528xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1111,
+        "y": 503,
+        "width": 735,
+        "height": 148,
+        "shape": "rectangle",
+        "placeholder": "Boris, 40 ans",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 79,
+        "color": "#3a2a1c",
+        "multiline": true,
+        "id": "k2528xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 474,
+        "width": 600,
+        "height": 160,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bande-jazz-musiciens-50-60-deco.webp",
+        "zones": {
+          "k2528xt0": {
+            "x": 1111,
+            "y": 503,
+            "width": 735,
+            "height": 148,
+            "font_size": 132
+          },
+          "k2528xt1": {
+            "x": 193,
+            "y": 476,
+            "width": 600,
+            "height": 160,
+            "font_size": 79
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bande-jazz-musiciens-50-60.webp",
+          "zones": {
+            "k2528xt0": {
+              "x": 1111,
+              "y": 503,
+              "width": 735,
+              "height": 148,
+              "font_size": 132
+            },
+            "k2528xt1": {
+              "x": 193,
+              "y": 476,
+              "width": 600,
+              "height": 160,
+              "font_size": 79
+            }
+          },
+          "rotation_y": 6.14
+        }
+      }
+    }
+  },
+  {
+    "id": "gobelet-remise-de-diplome-personnalise-toque-livres-diplome-my87lojkinyx",
+    "name": "Gobelet Remise de Diplôme Personnalisé – Toque, Livres & Diplôme",
+    "shopify_handle": "gobelet-remise-de-diplome-toque-livres-diplome",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-toque-livres-diplome.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 74,
+        "color": "#7a1f24",
+        "multiline": true,
+        "id": "k2529xt0",
+        "label": "Texte au-dessus",
+        "order": 1,
+        "x": 1108,
+        "y": 132,
+        "width": 740,
+        "height": 94,
+        "shape": "rectangle",
+        "placeholder": "Félicitations Inès !",
+        "font_family": "Playfair Display",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 74,
+        "color": "#7a1f24",
+        "multiline": true,
+        "id": "k2529xt1",
+        "label": "Texte en dessous",
+        "order": 2,
+        "x": 1108,
+        "y": 914,
+        "width": 740,
+        "height": 94,
+        "shape": "rectangle",
+        "placeholder": "Licence 2027",
+        "font_family": "Playfair Display",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 74,
+        "color": "#7a1f24",
+        "multiline": true,
+        "id": "k2529xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Playfair Display",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2529xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 270,
+        "width": 600,
+        "height": 600,
+        "shape": "rounded",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-toque-livres-diplome-50-60-deco.webp",
+        "zones": {
+          "k2529xt0": {
+            "x": 1108,
+            "y": 38,
+            "width": 740,
+            "height": 98,
+            "font_size": 78
+          },
+          "k2529xt1": {
+            "x": 1108,
+            "y": 1004,
+            "width": 740,
+            "height": 98,
+            "font_size": 78
+          },
+          "k2529xt2": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 78
+          },
+          "k2529xpd": {
+            "x": 216,
+            "y": 292,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-anniversaire-personnalise-danseurs-notes-de-musique-my87lojktx2p",
+    "name": "Gobelet Anniversaire Personnalisé – Danseurs & Notes de Musique",
+    "shopify_handle": "gobelet-anniversaire-danseurs-notes-de-musique",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-danseurs-notes-de-musique.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 0.805,
+        "font_size": 195,
+        "color": "#96681c",
+        "multiline": true,
+        "id": "k2532xt0",
+        "label": "Texte principal",
+        "order": 1,
+        "x": 1185,
+        "y": 337,
+        "width": 586,
+        "height": 314,
+        "shape": "rectangle",
+        "placeholder": "Les\n30 ans",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 107,
+        "color": "#96681c",
+        "multiline": true,
+        "id": "k2532xt1",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1193,
+        "y": 699,
+        "width": 570,
+        "height": 120,
+        "shape": "rectangle",
+        "placeholder": "de Déborah",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-danseurs-notes-de-musique-50-60-deco.webp",
+        "zones": {
+          "k2532xt0": {
+            "x": 1116,
+            "y": 276,
+            "width": 725,
+            "height": 390,
+            "font_size": 242
+          },
+          "k2532xt1": {
+            "x": 1125,
+            "y": 725,
+            "width": 706,
+            "height": 149,
+            "font_size": 133
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-danseurs-notes-de-musique-50-60.webp",
+          "zones": {
+            "k2532xt0": {
+              "x": 1116,
+              "y": 276,
+              "width": 725,
+              "height": 390,
+              "font_size": 242
+            },
+            "k2532xt1": {
+              "x": 1125,
+              "y": 725,
+              "width": 706,
+              "height": 149,
+              "font_size": 133
+            }
+          },
+          "rotation_y": 6.14
+        }
+      }
+    }
+  },
+  {
+    "id": "gobelet-remise-de-diplome-personnalise-toques-livres-bleu-et-or-my87lojkums4",
+    "name": "Gobelet Remise de Diplôme Personnalisé – Toques & Livres Bleu et Or",
+    "shopify_handle": "gobelet-remise-de-diplome-toques-livres-bleu-et-or",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-toques-livres-bleu-et-or.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 0.96,
+        "font_size": 136,
+        "color": "#1f3f66",
+        "multiline": true,
+        "id": "k2533xt0",
+        "label": "Texte principal",
+        "order": 1,
+        "x": 1123,
+        "y": 253,
+        "width": 710,
+        "height": 261,
+        "shape": "rectangle",
+        "placeholder": "Bravo\nNolwenn !",
+        "font_family": "Lora",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 0.93,
+        "font_size": 142,
+        "color": "#1f3f66",
+        "multiline": true,
+        "id": "k2533xt1",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1218,
+        "y": 520,
+        "width": 519,
+        "height": 264,
+        "shape": "rectangle",
+        "placeholder": "Master\n2027",
+        "font_family": "Lora",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 87,
+        "color": "#1f3f66",
+        "multiline": true,
+        "id": "k2533xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 243,
+        "width": 600,
+        "height": 618,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Lora",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2533xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 253,
+        "width": 600,
+        "height": 598,
+        "shape": "rounded",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-toques-livres-bleu-et-or-50-60-deco.webp",
+        "zones": {
+          "k2533xt0": {
+            "x": 1123,
+            "y": 251,
+            "width": 710,
+            "height": 261,
+            "font_size": 136
+          },
+          "k2533xt1": {
+            "x": 1217,
+            "y": 518,
+            "width": 523,
+            "height": 266,
+            "font_size": 143
+          },
+          "k2533xt2": {
+            "x": 193,
+            "y": 85,
+            "width": 600,
+            "height": 939,
+            "font_size": 85
+          },
+          "k2533xpd": {
+            "x": 216,
+            "y": 277,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-toques-livres-bleu-et-or-50-60.webp",
+          "zones": {
+            "k2533xt0": {
+              "x": 1123,
+              "y": 251,
+              "width": 710,
+              "height": 261,
+              "font_size": 136
+            },
+            "k2533xt1": {
+              "x": 1217,
+              "y": 518,
+              "width": 523,
+              "height": 266,
+              "font_size": 143
+            },
+            "k2533xt2": {
+              "x": 193,
+              "y": 8,
+              "width": 600,
+              "height": 1093,
+              "font_size": 85
+            },
+            "k2533xpd": {
+              "x": 216,
+              "y": 277,
+              "width": 555,
+              "height": 555
+            }
+          },
+          "rotation_y": 6.14
+        }
+      }
+    }
+  },
+  {
+    "id": "gobelet-remise-de-diplome-personnalise-lauriers-globe-compas-my87lojkfck2",
+    "name": "Gobelet Remise de Diplôme Personnalisé – Lauriers, Globe & Compas",
+    "shopify_handle": "gobelet-remise-de-diplome-lauriers-globe-compas",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-lauriers-globe-compas.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 0.92,
+        "font_size": 182,
+        "color": "#1f3f66",
+        "multiline": true,
+        "id": "k2534xt0",
+        "label": "Texte principal",
+        "order": 1,
+        "x": 1122,
+        "y": 277,
+        "width": 712,
+        "height": 335,
+        "shape": "rectangle",
+        "placeholder": "Bravo\nErwan !",
+        "font_family": "Lora",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 144,
+        "color": "#1f3f66",
+        "multiline": true,
+        "id": "k2534xt1",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1150,
+        "y": 613,
+        "width": 657,
+        "height": 161,
+        "shape": "rectangle",
+        "placeholder": "Bac 2027",
+        "font_family": "Lora",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 103,
+        "color": "#1f3f66",
+        "multiline": true,
+        "id": "k2534xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 232,
+        "width": 600,
+        "height": 621,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Lora",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2534xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 242,
+        "width": 600,
+        "height": 601,
+        "shape": "arch",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-lauriers-globe-compas-50-60-deco.webp",
+        "zones": {
+          "k2534xt0": {
+            "x": 1122,
+            "y": 277,
+            "width": 712,
+            "height": 335,
+            "font_size": 182
+          },
+          "k2534xt1": {
+            "x": 1152,
+            "y": 614,
+            "width": 652,
+            "height": 160,
+            "font_size": 143
+          },
+          "k2534xt2": {
+            "x": 193,
+            "y": 44,
+            "width": 600,
+            "height": 1049,
+            "font_size": 100
+          },
+          "k2534xpd": {
+            "x": 216,
+            "y": 267,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-lauriers-globe-compas-50-60.webp",
+          "zones": {
+            "k2534xt0": {
+              "x": 1122,
+              "y": 277,
+              "width": 712,
+              "height": 335,
+              "font_size": 182
+            },
+            "k2534xt1": {
+              "x": 1152,
+              "y": 614,
+              "width": 652,
+              "height": 160,
+              "font_size": 143
+            },
+            "k2534xt2": {
+              "x": 193,
+              "y": -3,
+              "width": 600,
+              "height": 1096,
+              "font_size": 100
+            },
+            "k2534xpd": {
+              "x": 216,
+              "y": 267,
+              "width": 555,
+              "height": 555
+            }
+          },
+          "rotation_y": 6.14
+        }
+      }
+    }
+  },
+  {
+    "id": "gobelet-anniversaire-personnalise-basketteurs-ballons-my87lojk9mk6",
+    "name": "Gobelet Anniversaire Personnalisé – Basketteurs & Ballons",
+    "shopify_handle": "gobelet-anniversaire-basketteurs-ballons",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-basketteurs-ballons.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 242,
+        "color": "#1f2a38",
+        "multiline": true,
+        "id": "k2535xt0",
+        "label": "Texte principal",
+        "order": 1,
+        "x": 1116,
+        "y": 341,
+        "width": 724,
+        "height": 271,
+        "shape": "rectangle",
+        "placeholder": "Malik",
+        "font_family": "Montserrat",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 184,
+        "color": "#1f2a38",
+        "multiline": true,
+        "id": "k2535xt1",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1145,
+        "y": 586,
+        "width": 667,
+        "height": 206,
+        "shape": "rectangle",
+        "placeholder": "20 ans",
+        "font_family": "Montserrat",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-basketteurs-ballons-50-60-deco.webp",
+        "zones": {
+          "k2535xt0": {
+            "x": 1116,
+            "y": 341,
+            "width": 724,
+            "height": 271,
+            "font_size": 242
+          },
+          "k2535xt1": {
+            "x": 1145,
+            "y": 586,
+            "width": 667,
+            "height": 206,
+            "font_size": 184
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-basketteurs-ballons-50-60.webp",
+          "zones": {
+            "k2535xt0": {
+              "x": 1116,
+              "y": 341,
+              "width": 724,
+              "height": 271,
+              "font_size": 242
+            },
+            "k2535xt1": {
+              "x": 1145,
+              "y": 586,
+              "width": 667,
+              "height": 206,
+              "font_size": 184
+            }
+          },
+          "rotation_y": 6.14
+        }
+      }
+    }
+  },
+  {
     "id": "gobelet-anniversaire-personnalise-cadre-noir-feuillage-or-my88ju5qvqe9",
     "name": "Gobelet Anniversaire Personnalisé – Cadre Noir & Feuillage Or",
     "shopify_handle": "gobelet-anniversaire-cadre-noir-feuillage-or",
@@ -257590,6 +260458,480 @@
             "height": 701
           },
           "k2479xpd": {
+            "x": 216,
+            "y": 272,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-anniversaire-personnalise-cadre-bal-guinguette-my88jz8s9o48",
+    "name": "Gobelet Anniversaire Personnalisé – Cadre Bal Guinguette",
+    "shopify_handle": "gobelet-anniversaire-cadre-bal-guinguette",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-cadre-bal-guinguette.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 125,
+        "color": "#96381f",
+        "multiline": true,
+        "id": "k2530xt0",
+        "label": "Texte au-dessus",
+        "order": 1,
+        "x": 1158,
+        "y": 63,
+        "width": 640,
+        "height": 150,
+        "shape": "rectangle",
+        "placeholder": "Christelle",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 120,
+        "color": "#96381f",
+        "multiline": true,
+        "id": "k2530xt1",
+        "label": "Texte en dessous",
+        "order": 2,
+        "x": 1158,
+        "y": 927,
+        "width": 640,
+        "height": 150,
+        "shape": "rectangle",
+        "placeholder": "50 ans",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 125,
+        "color": "#96381f",
+        "multiline": true,
+        "id": "k2530xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2530xp0",
+        "label": "Photo dans le cadre",
+        "order": 1,
+        "x": 1262,
+        "y": 306,
+        "width": 433,
+        "height": 531,
+        "shape": "rectangle",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false,
+        "photo": "/img/1798520308042-3d62d658ab9ad77c04c46a0f.webp",
+        "photo_fit": {
+          "scale": 1,
+          "offx": 0,
+          "offy": 0
+        }
+      },
+      {
+        "id": "k2530xpd",
+        "label": "Photo au dos",
+        "order": 2,
+        "x": 192,
+        "y": 270,
+        "width": 600,
+        "height": 600,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-cadre-bal-guinguette-50-60-deco.webp",
+        "zones": {
+          "k2530xt0": {
+            "x": 1158,
+            "y": -39,
+            "width": 640,
+            "height": 200,
+            "font_size": 130
+          },
+          "k2530xt1": {
+            "x": 1158,
+            "y": 979,
+            "width": 640,
+            "height": 200,
+            "font_size": 120
+          },
+          "k2530xt2": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 130
+          },
+          "k2530xp0": {
+            "x": 1229,
+            "y": 266,
+            "width": 497,
+            "height": 610
+          },
+          "k2530xpd": {
+            "x": 216,
+            "y": 292,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-anniversaire-personnalise-cadre-randonneur-montagnes-my88jzhq3sm7",
+    "name": "Gobelet Anniversaire Personnalisé – Cadre Randonneur & Montagnes",
+    "shopify_handle": "gobelet-anniversaire-cadre-randonneur-montagnes",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-cadre-randonneur-montagnes.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 124,
+        "color": "#2c4a36",
+        "multiline": true,
+        "id": "k2531xt0",
+        "label": "Texte au-dessus",
+        "order": 1,
+        "x": 1158,
+        "y": 63,
+        "width": 640,
+        "height": 150,
+        "shape": "rectangle",
+        "placeholder": "Sébastien",
+        "font_family": "Lora",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 120,
+        "color": "#2c4a36",
+        "multiline": true,
+        "id": "k2531xt1",
+        "label": "Texte en dessous",
+        "order": 2,
+        "x": 1158,
+        "y": 927,
+        "width": 640,
+        "height": 150,
+        "shape": "rectangle",
+        "placeholder": "45 ans",
+        "font_family": "Lora",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 124,
+        "color": "#2c4a36",
+        "multiline": true,
+        "id": "k2531xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Lora",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2531xp0",
+        "label": "Photo dans le cadre",
+        "order": 1,
+        "x": 1264,
+        "y": 323,
+        "width": 427,
+        "height": 525,
+        "shape": "rectangle",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false,
+        "photo": "/img/1798520308393-3a5313ddb7ba7a3e17489e84.webp",
+        "photo_fit": {
+          "scale": 1,
+          "offx": 0,
+          "offy": 0
+        }
+      },
+      {
+        "id": "k2531xpd",
+        "label": "Photo au dos",
+        "order": 2,
+        "x": 192,
+        "y": 248,
+        "width": 600,
+        "height": 645,
+        "shape": "arch",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-cadre-randonneur-montagnes-50-60-deco.webp",
+        "zones": {
+          "k2531xt0": {
+            "x": 1158,
+            "y": -39,
+            "width": 640,
+            "height": 200,
+            "font_size": 124
+          },
+          "k2531xt1": {
+            "x": 1158,
+            "y": 979,
+            "width": 640,
+            "height": 200,
+            "font_size": 120
+          },
+          "k2531xt2": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 124
+          },
+          "k2531xp0": {
+            "x": 1232,
+            "y": 285,
+            "width": 491,
+            "height": 603
+          },
+          "k2531xpd": {
             "x": 216,
             "y": 272,
             "width": 555,

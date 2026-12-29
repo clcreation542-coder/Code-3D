@@ -1,0 +1,246 @@
+{
+  "id": "gobelet-remise-de-diplome-personnalise-lauriers-globe-compas-my87lojkfck2",
+  "name": "Gobelet Remise de Diplôme Personnalisé – Lauriers, Globe & Compas",
+  "shopify_handle": "gobelet-remise-de-diplome-lauriers-globe-compas",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-lauriers-globe-compas.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 0.92,
+      "font_size": 182,
+      "color": "#1f3f66",
+      "multiline": true,
+      "id": "k2534xt0",
+      "label": "Texte principal",
+      "order": 1,
+      "x": 1122,
+      "y": 277,
+      "width": 712,
+      "height": 335,
+      "shape": "rectangle",
+      "placeholder": "Bravo\nErwan !",
+      "font_family": "Lora",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 144,
+      "color": "#1f3f66",
+      "multiline": true,
+      "id": "k2534xt1",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1150,
+      "y": 613,
+      "width": 657,
+      "height": 161,
+      "shape": "rectangle",
+      "placeholder": "Bac 2027",
+      "font_family": "Lora",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 103,
+      "color": "#1f3f66",
+      "multiline": true,
+      "id": "k2534xt2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 192,
+      "y": 232,
+      "width": 600,
+      "height": 621,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Lora",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "k2534xpd",
+      "label": "Photo au dos",
+      "order": 1,
+      "x": 192,
+      "y": 242,
+      "width": 600,
+      "height": 601,
+      "shape": "arch",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-lauriers-globe-compas-50-60-deco.webp",
+      "zones": {
+        "k2534xt0": {
+          "x": 1122,
+          "y": 277,
+          "width": 712,
+          "height": 335,
+          "font_size": 182
+        },
+        "k2534xt1": {
+          "x": 1152,
+          "y": 614,
+          "width": 652,
+          "height": 160,
+          "font_size": 143
+        },
+        "k2534xt2": {
+          "x": 193,
+          "y": 44,
+          "width": 600,
+          "height": 1049,
+          "font_size": 100
+        },
+        "k2534xpd": {
+          "x": 216,
+          "y": 267,
+          "width": 555,
+          "height": 555
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-lauriers-globe-compas-50-60.webp",
+        "zones": {
+          "k2534xt0": {
+            "x": 1122,
+            "y": 277,
+            "width": 712,
+            "height": 335,
+            "font_size": 182
+          },
+          "k2534xt1": {
+            "x": 1152,
+            "y": 614,
+            "width": 652,
+            "height": 160,
+            "font_size": 143
+          },
+          "k2534xt2": {
+            "x": 193,
+            "y": -3,
+            "width": 600,
+            "height": 1096,
+            "font_size": 100
+          },
+          "k2534xpd": {
+            "x": 216,
+            "y": 267,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "id": "gobelet-retraite-personnalise-chapeaux-de-paille-fanions-my87lojj79st",
+  "name": "Gobelet Retraite Personnalisé – Chapeaux de Paille & Fanions",
+  "shopify_handle": "gobelet-retraite-chapeaux-de-paille-fanions",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-chapeaux-de-paille-fanions.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 0.825,
+      "font_size": 197,
+      "color": "#2f4f78",
+      "multiline": true,
+      "id": "k2522xt0",
+      "label": "Texte principal",
+      "order": 1,
+      "x": 1125,
+      "y": 395,
+      "width": 706,
+      "height": 325,
+      "shape": "rectangle",
+      "placeholder": "En\nvacances",
+      "font_family": "Satisfy",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.385,
+      "font_size": 118,
+      "color": "#2f4f78",
+      "multiline": true,
+      "id": "k2522xt1",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1125,
+      "y": 708,
+      "width": 706,
+      "height": 327,
+      "shape": "rectangle",
+      "placeholder": "pour toujours,\nRégine !",
+      "font_family": "Satisfy",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 77,
+      "color": "#2f4f78",
+      "multiline": true,
+      "id": "k2522xt2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 192,
+      "y": 319,
+      "width": 600,
+      "height": 781,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Satisfy",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "k2522xpd",
+      "label": "Photo au dos",
+      "order": 1,
+      "x": 192,
+      "y": 387,
+      "width": 600,
+      "height": 645,
+      "shape": "arch",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-chapeaux-de-paille-fanions-50-60-deco.webp",
+      "zones": {
+        "k2522xt0": {
+          "x": 1122,
+          "y": 383,
+          "width": 713,
+          "height": 328,
+          "font_size": 199
+        },
+        "k2522xt1": {
+          "x": 1122,
+          "y": 699,
+          "width": 712,
+          "height": 330,
+          "font_size": 119
+        },
+        "k2522xt2": {
+          "x": 193,
+          "y": 84,
+          "width": 600,
+          "height": 1040,
+          "font_size": 75
+        },
+        "k2522xpd": {
+          "x": 216,
+          "y": 387,
+          "width": 555,
+          "height": 597
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-chapeaux-de-paille-fanions-50-60.webp",
+        "zones": {
+          "k2522xt0": {
+            "x": 1122,
+            "y": 383,
+            "width": 713,
+            "height": 328,
+            "font_size": 199
+          },
+          "k2522xt1": {
+            "x": 1122,
+            "y": 699,
+            "width": 712,
+            "height": 330,
+            "font_size": 119
+          },
+          "k2522xt2": {
+            "x": 193,
+            "y": 84,
+            "width": 600,
+            "height": 1202,
+            "font_size": 75
+          },
+          "k2522xpd": {
+            "x": 216,
+            "y": 387,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  }
+}
