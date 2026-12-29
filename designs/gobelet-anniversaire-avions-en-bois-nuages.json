@@ -94,16 +94,16 @@
   "text_zones": [
     {
       "lineHeight": 1.12,
-      "font_size": 196,
+      "font_size": 181,
       "color": "#29527a",
       "multiline": true,
       "id": "k2434xt0",
       "label": "Texte principal",
       "order": 1,
       "x": 1122,
-      "y": 325,
+      "y": 253,
       "width": 713,
-      "height": 220,
+      "height": 203,
       "shape": "rectangle",
       "placeholder": "Gaspard",
       "font_family": "Satisfy",
@@ -115,16 +115,16 @@
     },
     {
       "lineHeight": 0.68,
-      "font_size": 255,
+      "font_size": 235,
       "color": "#29527a",
       "multiline": true,
       "id": "k2434xt1",
       "label": "Texte secondaire",
       "order": 2,
       "x": 1295,
-      "y": 664,
+      "y": 566,
       "width": 366,
-      "height": 347,
+      "height": 321,
       "shape": "rectangle",
       "placeholder": "5\nans",
       "font_family": "Satisfy",
@@ -143,9 +143,9 @@
       "label": "Texte au dos",
       "order": 3,
       "x": 192,
-      "y": 253,
+      "y": 252,
       "width": 600,
-      "height": 847,
+      "height": 636,
       "shape": "rectangle",
       "placeholder": "",
       "font_family": "Satisfy",
@@ -179,14 +179,14 @@
       "zones": {
         "k2434xt0": {
           "x": 1122,
-          "y": 316,
+          "y": 226,
           "width": 713,
           "height": 220,
           "font_size": 196
         },
         "k2434xt1": {
           "x": 1295,
-          "y": 656,
+          "y": 566,
           "width": 366,
           "height": 347,
           "font_size": 255
@@ -195,7 +195,7 @@
           "x": 193,
           "y": 18,
           "width": 600,
-          "height": 1113,
+          "height": 1104,
           "font_size": 150
         },
         "k2434xpd": {
@@ -213,23 +213,23 @@
         "zones": {
           "k2434xt0": {
             "x": 1122,
-            "y": 316,
+            "y": 226,
             "width": 713,
             "height": 220,
             "font_size": 196
           },
           "k2434xt1": {
             "x": 1295,
-            "y": 656,
+            "y": 566,
             "width": 366,
             "height": 347,
             "font_size": 255
           },
           "k2434xt2": {
             "x": 193,
-            "y": 18,
+            "y": 11,
             "width": 600,
-            "height": 1268,
+            "height": 1118,
             "font_size": 150
           },
           "k2434xpd": {

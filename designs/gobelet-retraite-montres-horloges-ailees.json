@@ -94,16 +94,16 @@
   "text_zones": [
     {
       "lineHeight": 1.325,
-      "font_size": 171,
+      "font_size": 135,
       "color": "#7a5a26",
       "multiline": true,
       "id": "k2509xt0",
       "label": "Texte principal",
       "order": 1,
       "x": 1149,
-      "y": 268,
+      "y": 261,
       "width": 658,
-      "height": 453,
+      "height": 358,
       "shape": "rectangle",
       "placeholder": "Le temps\nlibre",
       "font_family": "Satisfy",
@@ -115,16 +115,16 @@
     },
     {
       "lineHeight": 1.065,
-      "font_size": 170,
+      "font_size": 134,
       "color": "#7a5a26",
       "multiline": true,
       "id": "k2509xt1",
       "label": "Texte secondaire",
       "order": 2,
       "x": 1173,
-      "y": 688,
+      "y": 593,
       "width": 610,
-      "height": 362,
+      "height": 286,
       "shape": "rectangle",
       "placeholder": "est à toi,\nAlain !",
       "font_family": "Satisfy",
@@ -143,9 +143,9 @@
       "label": "Texte au dos",
       "order": 3,
       "x": 192,
-      "y": 245,
+      "y": 244,
       "width": 600,
-      "height": 855,
+      "height": 652,
       "shape": "rectangle",
       "placeholder": "",
       "font_family": "Satisfy",
@@ -179,23 +179,23 @@
       "zones": {
         "k2509xt0": {
           "x": 1121,
-          "y": 224,
+          "y": 144,
           "width": 714,
           "height": 493,
           "font_size": 186
         },
         "k2509xt1": {
           "x": 1147,
-          "y": 682,
+          "y": 602,
           "width": 661,
           "height": 394,
           "font_size": 185
         },
         "k2509xt2": {
           "x": 193,
-          "y": 10,
+          "y": 40,
           "width": 600,
-          "height": 1091,
+          "height": 1060,
           "font_size": 108
         },
         "k2509xpd": {
@@ -213,23 +213,23 @@
         "zones": {
           "k2509xt0": {
             "x": 1121,
-            "y": 224,
+            "y": 144,
             "width": 714,
             "height": 493,
             "font_size": 186
           },
           "k2509xt1": {
             "x": 1147,
-            "y": 682,
+            "y": 602,
             "width": 661,
             "height": 394,
             "font_size": 185
           },
           "k2509xt2": {
             "x": 193,
-            "y": 10,
+            "y": 3,
             "width": 600,
-            "height": 1276,
+            "height": 1134,
             "font_size": 108
           },
           "k2509xpd": {

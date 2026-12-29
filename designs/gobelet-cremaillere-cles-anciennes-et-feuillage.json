@@ -94,18 +94,18 @@
   "text_zones": [
     {
       "lineHeight": 1.12,
-      "font_size": 84,
+      "font_size": 122,
       "color": "#7a5a26",
       "multiline": true,
       "id": "k2345xt0",
       "label": "Texte devant",
       "order": 1,
       "x": 1127,
-      "y": 239,
+      "y": 226,
       "width": 700,
-      "height": 846,
+      "height": 688,
       "shape": "rectangle",
-      "placeholder": "Enfin chez nous !\nInna & Joss",
+      "placeholder": "Enfin\nchez nous !\nInna & Joss",
       "font_family": "Playfair Display",
       "align": "center",
       "rotation": 0,
@@ -122,9 +122,9 @@
       "label": "Texte au dos",
       "order": 2,
       "x": 192,
-      "y": 226,
+      "y": 221,
       "width": 600,
-      "height": 874,
+      "height": 698,
       "shape": "rectangle",
       "placeholder": "",
       "font_family": "Playfair Display",
@@ -158,16 +158,16 @@
       "zones": {
         "k2345xt0": {
           "x": 1138,
-          "y": 4,
+          "y": 30,
           "width": 680,
-          "height": 1032,
-          "font_size": 82
+          "height": 1080,
+          "font_size": 119
         },
         "k2345xt1": {
           "x": 193,
-          "y": -9,
+          "y": 25,
           "width": 600,
-          "height": 1055,
+          "height": 1090,
           "font_size": 82
         },
         "k2345xpd": {
@@ -183,16 +183,16 @@
         "zones": {
           "k2345xt0": {
             "x": 1138,
-            "y": 4,
+            "y": -15,
             "width": 680,
-            "height": 1032,
-            "font_size": 82
+            "height": 1170,
+            "font_size": 119
           },
           "k2345xt1": {
             "x": 193,
-            "y": -9,
+            "y": -19,
             "width": 600,
-            "height": 1055,
+            "height": 1178,
             "font_size": 82
           },
           "k2345xpd": {

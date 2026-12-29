@@ -94,16 +94,16 @@
   "text_zones": [
     {
       "lineHeight": 1.595,
-      "font_size": 174,
+      "font_size": 172,
       "color": "#22405a",
       "multiline": true,
       "id": "k2523xt0",
       "label": "Texte principal",
       "order": 1,
       "x": 1123,
-      "y": 330,
+      "y": 261,
       "width": 711,
-      "height": 555,
+      "height": 550,
       "shape": "rectangle",
       "placeholder": "EVG\nd'Adrien",
       "font_family": "Pacifico",
@@ -115,16 +115,16 @@
     },
     {
       "lineHeight": 1.12,
-      "font_size": 111,
+      "font_size": 109,
       "color": "#22405a",
       "multiline": true,
       "id": "k2523xt1",
       "label": "Texte secondaire",
       "order": 2,
       "x": 1151,
-      "y": 830,
+      "y": 756,
       "width": 654,
-      "height": 124,
+      "height": 123,
       "shape": "rectangle",
       "placeholder": "22 mai 2027",
       "font_family": "Pacifico",
@@ -143,9 +143,9 @@
       "label": "Texte au dos",
       "order": 3,
       "x": 192,
-      "y": 238,
+      "y": 237,
       "width": 600,
-      "height": 862,
+      "height": 666,
       "shape": "rectangle",
       "placeholder": "",
       "font_family": "Pacifico",
@@ -179,23 +179,23 @@
       "zones": {
         "k2523xt0": {
           "x": 1123,
-          "y": 322,
+          "y": 258,
           "width": 711,
           "height": 555,
           "font_size": 174
         },
         "k2523xt1": {
           "x": 1151,
-          "y": 821,
+          "y": 758,
           "width": 654,
           "height": 124,
           "font_size": 111
         },
         "k2523xt2": {
           "x": 193,
-          "y": 3,
+          "y": 32,
           "width": 600,
-          "height": 1119,
+          "height": 1076,
           "font_size": 104
         },
         "k2523xpd": {
@@ -213,23 +213,23 @@
         "zones": {
           "k2523xt0": {
             "x": 1123,
-            "y": 322,
+            "y": 258,
             "width": 711,
             "height": 555,
             "font_size": 174
           },
           "k2523xt1": {
             "x": 1151,
-            "y": 821,
+            "y": 758,
             "width": 654,
             "height": 124,
             "font_size": 111
           },
           "k2523xt2": {
             "x": 193,
-            "y": 3,
+            "y": -4,
             "width": 600,
-            "height": 1283,
+            "height": 1148,
             "font_size": 104
           },
           "k2523xpd": {

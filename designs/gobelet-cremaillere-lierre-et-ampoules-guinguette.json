@@ -94,18 +94,18 @@
   "text_zones": [
     {
       "lineHeight": 1.12,
-      "font_size": 87,
+      "font_size": 131,
       "color": "#5f7527",
       "multiline": true,
       "id": "k2341xt0",
       "label": "Texte devant",
       "order": 1,
       "x": 1127,
-      "y": 272,
+      "y": 255,
       "width": 700,
-      "height": 813,
+      "height": 630,
       "shape": "rectangle",
-      "placeholder": "Bienvenue\nchez Tara & Marcus",
+      "placeholder": "Bienvenue\nchez Tara\n& Marcus",
       "font_family": "Satisfy",
       "align": "center",
       "rotation": 0,
@@ -122,9 +122,9 @@
       "label": "Texte au dos",
       "order": 2,
       "x": 192,
-      "y": 263,
+      "y": 243,
       "width": 600,
-      "height": 837,
+      "height": 654,
       "shape": "rectangle",
       "placeholder": "",
       "font_family": "Satisfy",
@@ -158,16 +158,16 @@
       "zones": {
         "k2341xt0": {
           "x": 1138,
-          "y": 37,
+          "y": 35,
           "width": 680,
-          "height": 999,
-          "font_size": 85
+          "height": 1070,
+          "font_size": 128
         },
         "k2341xt1": {
           "x": 193,
-          "y": 28,
+          "y": 35,
           "width": 600,
-          "height": 1018,
+          "height": 1070,
           "font_size": 85
         },
         "k2341xpd": {
@@ -183,16 +183,16 @@
         "zones": {
           "k2341xt0": {
             "x": 1138,
-            "y": 37,
+            "y": 15,
             "width": 680,
-            "height": 999,
-            "font_size": 85
+            "height": 1110,
+            "font_size": 128
           },
           "k2341xt1": {
             "x": 193,
-            "y": 28,
+            "y": 3,
             "width": 600,
-            "height": 1018,
+            "height": 1134,
             "font_size": 85
           },
           "k2341xpd": {

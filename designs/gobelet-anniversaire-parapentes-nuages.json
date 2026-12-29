@@ -94,16 +94,16 @@
   "text_zones": [
     {
       "lineHeight": 1.12,
-      "font_size": 202,
+      "font_size": 168,
       "color": "#2f5a86",
       "multiline": true,
       "id": "k2525xt0",
       "label": "Texte principal",
       "order": 1,
       "x": 1121,
-      "y": 364,
+      "y": 294,
       "width": 714,
-      "height": 226,
+      "height": 188,
       "shape": "rectangle",
       "placeholder": "Laurent",
       "font_family": "Satisfy",
@@ -115,16 +115,16 @@
     },
     {
       "lineHeight": 0.68,
-      "font_size": 263,
+      "font_size": 219,
       "color": "#2f5a86",
       "multiline": true,
       "id": "k2525xt1",
       "label": "Texte secondaire",
       "order": 2,
       "x": 1289,
-      "y": 668,
+      "y": 547,
       "width": 377,
-      "height": 358,
+      "height": 299,
       "shape": "rectangle",
       "placeholder": "45\nans",
       "font_family": "Satisfy",
@@ -143,9 +143,9 @@
       "label": "Texte au dos",
       "order": 3,
       "x": 192,
-      "y": 254,
+      "y": 253,
       "width": 600,
-      "height": 846,
+      "height": 634,
       "shape": "rectangle",
       "placeholder": "",
       "font_family": "Satisfy",
@@ -179,23 +179,23 @@
       "zones": {
         "k2525xt0": {
           "x": 1121,
-          "y": 356,
+          "y": 239,
           "width": 714,
           "height": 226,
           "font_size": 202
         },
         "k2525xt1": {
           "x": 1289,
-          "y": 660,
+          "y": 543,
           "width": 377,
           "height": 358,
           "font_size": 263
         },
         "k2525xt2": {
           "x": 193,
-          "y": 19,
+          "y": 16,
           "width": 600,
-          "height": 1120,
+          "height": 1108,
           "font_size": 150
         },
         "k2525xpd": {
@@ -213,23 +213,23 @@
         "zones": {
           "k2525xt0": {
             "x": 1121,
-            "y": 356,
+            "y": 239,
             "width": 714,
             "height": 226,
             "font_size": 202
           },
           "k2525xt1": {
             "x": 1289,
-            "y": 660,
+            "y": 543,
             "width": 377,
             "height": 358,
             "font_size": 263
           },
           "k2525xt2": {
             "x": 193,
-            "y": 19,
+            "y": 12,
             "width": 600,
-            "height": 1267,
+            "height": 1116,
             "font_size": 150
           },
           "k2525xpd": {
