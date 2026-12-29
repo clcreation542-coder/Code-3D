@@ -169979,6 +169979,1104 @@
     }
   },
   {
+    "id": "gobelet-mariage-personnalise-herbes-folles-au-trait-my7t05xqcw79",
+    "name": "Gobelet Mariage Personnalisé – Herbes Folles au Trait",
+    "shopify_handle": "gobelet-mariage-herbes-folles-au-trait",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-herbes-folles-au-trait.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 158,
+        "color": "#3a352e",
+        "multiline": true,
+        "id": "k2155xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 70,
+        "width": 700,
+        "height": 793,
+        "shape": "rectangle",
+        "placeholder": "Alizée\n& Gautier\n10.07.27",
+        "font_family": "Jost",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 158,
+        "color": "#3a352e",
+        "multiline": true,
+        "id": "k2155xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 776,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Jost",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2155xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 125,
+        "width": 600,
+        "height": 600,
+        "shape": "rectangle",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-herbes-folles-au-trait-50-60.webp",
+        "zones": {
+          "k2155xt0": {
+            "x": 1138,
+            "y": -170,
+            "width": 680,
+            "height": 1263,
+            "font_size": 153
+          },
+          "k2155xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1252,
+            "font_size": 153
+          },
+          "k2155xpd": {
+            "x": 216,
+            "y": 149,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
+    "id": "gobelet-mariage-personnalise-rameaux-olivier-legers-my7t064nxmba",
+    "name": "Gobelet Mariage Personnalisé – Rameaux d’Olivier Légers",
+    "shopify_handle": "gobelet-mariage-rameaux-olivier-legers",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-rameaux-olivier-legers.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 173,
+        "color": "#5c6433",
+        "multiline": true,
+        "id": "k2157xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 70,
+        "width": 700,
+        "height": 829,
+        "shape": "rectangle",
+        "placeholder": "Oriana\n& Florian\n4.09.27",
+        "font_family": "Cormorant Garamond",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 170,
+        "color": "#5c6433",
+        "multiline": true,
+        "id": "k2157xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 862,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Cormorant Garamond",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2157xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 168,
+        "width": 600,
+        "height": 600,
+        "shape": "rounded",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-rameaux-olivier-legers-50-60.webp",
+        "zones": {
+          "k2157xt0": {
+            "x": 1138,
+            "y": -170,
+            "width": 680,
+            "height": 1298,
+            "font_size": 168
+          },
+          "k2157xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1338,
+            "font_size": 168
+          },
+          "k2157xpd": {
+            "x": 216,
+            "y": 192,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
+    "id": "gobelet-mariage-personnalise-montagnes-au-lever-du-soleil-my7t06d7wxzq",
+    "name": "Gobelet Mariage Personnalisé – Montagnes au Lever du Soleil",
+    "shopify_handle": "gobelet-mariage-montagnes-au-lever-du-soleil",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-montagnes-au-lever-du-soleil.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 172,
+        "color": "#5a4738",
+        "multiline": true,
+        "id": "k2158xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 70,
+        "width": 700,
+        "height": 770,
+        "shape": "rectangle",
+        "placeholder": "Sybille\n& Aurèle\n18.09.27",
+        "font_family": "Jost",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 170,
+        "color": "#5a4738",
+        "multiline": true,
+        "id": "k2158xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 912,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Jost",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2158xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 171,
+        "width": 600,
+        "height": 645,
+        "shape": "arch",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-montagnes-au-lever-du-soleil-50-60.webp",
+        "zones": {
+          "k2158xt0": {
+            "x": 1138,
+            "y": -170,
+            "width": 680,
+            "height": 1239,
+            "font_size": 167
+          },
+          "k2158xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1389,
+            "font_size": 167
+          },
+          "k2158xpd": {
+            "x": 216,
+            "y": 196,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
+    "id": "gobelet-mariage-personnalise-lys-blancs-hortensias-bleus-my7t06me8njf",
+    "name": "Gobelet Mariage Personnalisé – Lys Blancs & Hortensias Bleus",
+    "shopify_handle": "gobelet-mariage-lys-blancs-hortensias-bleus",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-lys-blancs-hortensias-bleus.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 149,
+        "color": "#274a9a",
+        "multiline": true,
+        "id": "k2159xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 70,
+        "width": 700,
+        "height": 740,
+        "shape": "rectangle",
+        "placeholder": "Adeline\n& Gaétan\n26.06.27",
+        "font_family": "Parisienne",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 149,
+        "color": "#274a9a",
+        "multiline": true,
+        "id": "k2159xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 760,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Parisienne",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2159xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 118,
+        "width": 600,
+        "height": 600,
+        "shape": "rectangle",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-lys-blancs-hortensias-bleus-50-60.webp",
+        "zones": {
+          "k2159xt0": {
+            "x": 1138,
+            "y": 25,
+            "width": 680,
+            "height": 1015,
+            "font_size": 145
+          },
+          "k2159xt1": {
+            "x": 193,
+            "y": 25,
+            "width": 600,
+            "height": 1010,
+            "font_size": 145
+          },
+          "k2159xpd": {
+            "x": 216,
+            "y": 255,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
+    "id": "gobelet-mariage-personnalise-pivoines-bleu-nuit-or-my7t06wb162b",
+    "name": "Gobelet Mariage Personnalisé – Pivoines Bleu Nuit & Or",
+    "shopify_handle": "gobelet-mariage-pivoines-bleu-nuit-or",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-pivoines-bleu-nuit-or.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 146,
+        "color": "#1f3a80",
+        "multiline": true,
+        "id": "k2160xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 70,
+        "width": 700,
+        "height": 722,
+        "shape": "rectangle",
+        "placeholder": "Bénédicte\n& Alexis\n2.10.27",
+        "font_family": "Playfair Display",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 146,
+        "color": "#1f3a80",
+        "multiline": true,
+        "id": "k2160xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 788,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Playfair Display",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2160xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 109,
+        "width": 600,
+        "height": 645,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-pivoines-bleu-nuit-or-50-60.webp",
+        "zones": {
+          "k2160xt0": {
+            "x": 1138,
+            "y": 25,
+            "width": 680,
+            "height": 997,
+            "font_size": 142
+          },
+          "k2160xt1": {
+            "x": 193,
+            "y": 25,
+            "width": 600,
+            "height": 1038,
+            "font_size": 142
+          },
+          "k2160xpd": {
+            "x": 216,
+            "y": 248,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
+    "id": "gobelet-mariage-personnalise-chateau-et-jardins-bleus-my7t074qt3hi",
+    "name": "Gobelet Mariage Personnalisé – Château & Jardins Bleus",
+    "shopify_handle": "gobelet-mariage-chateau-et-jardins-bleus",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-chateau-et-jardins-bleus.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 103,
+        "color": "#27468a",
+        "multiline": true,
+        "id": "k2161xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 70,
+        "width": 700,
+        "height": 735,
+        "shape": "rectangle",
+        "placeholder": "Clémentine\n& Édouard\n11.09.27",
+        "font_family": "Cinzel",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 103,
+        "color": "#27468a",
+        "multiline": true,
+        "id": "k2161xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 758,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Cinzel",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2161xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 117,
+        "width": 600,
+        "height": 600,
+        "shape": "rounded",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-chateau-et-jardins-bleus-50-60.webp",
+        "zones": {
+          "k2161xt0": {
+            "x": 1138,
+            "y": -170,
+            "width": 680,
+            "height": 1205,
+            "font_size": 101
+          },
+          "k2161xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1235,
+            "font_size": 101
+          },
+          "k2161xpd": {
+            "x": 216,
+            "y": 140,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
     "id": "gobelet-bapteme-personnalise-ourson-endormi-sur-la-lune-my7tv7maprec",
     "name": "Gobelet Baptême Personnalisé – Ourson Endormi sur la Lune",
     "shopify_handle": "gobelet-bapteme-ourson-endormi-sur-la-lune",
@@ -172933,6 +174031,189 @@
     }
   },
   {
+    "id": "gobelet-mariage-personnalise-fine-guirlande-doree-my7tvivp8ewl",
+    "name": "Gobelet Mariage Personnalisé – Fine Guirlande Dorée",
+    "shopify_handle": "gobelet-mariage-fine-guirlande-doree",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-fine-guirlande-doree.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 190,
+        "color": "#a67c1e",
+        "multiline": true,
+        "id": "k2156xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 283,
+        "width": 700,
+        "height": 802,
+        "shape": "rectangle",
+        "placeholder": "Clélia\n& Aurian\n18.09.27",
+        "font_family": "Great Vibes",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 170,
+        "color": "#a67c1e",
+        "multiline": true,
+        "id": "k2156xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 268,
+        "width": 600,
+        "height": 832,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Great Vibes",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2156xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 361,
+        "width": 600,
+        "height": 645,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-fine-guirlande-doree-50-60.webp",
+        "zones": {
+          "k2156xt0": {
+            "x": 1138,
+            "y": 48,
+            "width": 680,
+            "height": 988,
+            "font_size": 211
+          },
+          "k2156xt1": {
+            "x": 193,
+            "y": 33,
+            "width": 600,
+            "height": 1013,
+            "font_size": 170
+          },
+          "k2156xpd": {
+            "x": 216,
+            "y": 241,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
     "id": "gobelet-mariage-personnalise-guirlande-de-coeurs-rouges-et-dores-my7tvin345hf",
     "name": "Gobelet Mariage Personnalisé – Guirlande de Cœurs Rouges & Dorés",
     "shopify_handle": "gobelet-mariage-guirlande-de-coeurs-rouges-et-dores",
@@ -173140,6 +174421,555 @@
           "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlande-de-coeurs-rouges-et-dores-50-60-epure.webp"
         },
         "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-mariage-personnalise-glycine-bleue-et-etoiles-dorees-my7tvj4nliu7",
+    "name": "Gobelet Mariage Personnalisé – Glycine Bleue & Étoiles Dorées",
+    "shopify_handle": "gobelet-mariage-glycine-bleue-et-etoiles-dorees",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-glycine-bleue-et-etoiles-dorees.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 119,
+        "color": "#27479c",
+        "multiline": true,
+        "id": "k2162xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 298,
+        "width": 700,
+        "height": 787,
+        "shape": "rectangle",
+        "placeholder": "Albertine\n& Guerric\n3 juillet 2027",
+        "font_family": "Playfair Display",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 119,
+        "color": "#27479c",
+        "multiline": true,
+        "id": "k2162xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 269,
+        "width": 600,
+        "height": 831,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Playfair Display",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2162xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 362,
+        "width": 600,
+        "height": 645,
+        "shape": "arch",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-glycine-bleue-et-etoiles-dorees-50-60.webp",
+        "zones": {
+          "k2162xt0": {
+            "x": 1138,
+            "y": 63,
+            "width": 680,
+            "height": 973,
+            "font_size": 115
+          },
+          "k2162xt1": {
+            "x": 193,
+            "y": 34,
+            "width": 600,
+            "height": 1012,
+            "font_size": 115
+          },
+          "k2162xpd": {
+            "x": 216,
+            "y": 242,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
+    "id": "gobelet-mariage-personnalise-feuilles-d-automne-et-dahlias-my7tvjgvbe57",
+    "name": "Gobelet Mariage Personnalisé – Feuilles d'Automne & Dahlias",
+    "shopify_handle": "gobelet-mariage-feuilles-d-automne-et-dahlias",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-feuilles-d-automne-et-dahlias.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 102,
+        "color": "#a84f2f",
+        "multiline": true,
+        "id": "k2167xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 257,
+        "width": 700,
+        "height": 538,
+        "shape": "rectangle",
+        "placeholder": "Faustina\n& Eudes\n2 octobre 2027",
+        "font_family": "Playfair Display",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 102,
+        "color": "#a84f2f",
+        "multiline": true,
+        "id": "k2167xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 198,
+        "width": 600,
+        "height": 608,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Playfair Display",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2167xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 208,
+        "width": 600,
+        "height": 588,
+        "shape": "rectangle",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-feuilles-d-automne-et-dahlias-50-60.webp",
+        "zones": {
+          "k2167xt0": {
+            "x": 1138,
+            "y": 22,
+            "width": 680,
+            "height": 1018,
+            "font_size": 99
+          },
+          "k2167xt1": {
+            "x": 193,
+            "y": -37,
+            "width": 600,
+            "height": 1083,
+            "font_size": 99
+          },
+          "k2167xpd": {
+            "x": 216,
+            "y": 227,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
+    "id": "gobelet-mariage-personnalise-desert-cactus-et-fraises-des-bois-my7tvjuydri6",
+    "name": "Gobelet Mariage Personnalisé – Désert, Cactus & Fraises des Bois",
+    "shopify_handle": "gobelet-mariage-desert-cactus-et-fraises-des-bois",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-desert-cactus-et-fraises-des-bois.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 161,
+        "color": "#a3522f",
+        "multiline": true,
+        "id": "k2168xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 236,
+        "width": 700,
+        "height": 576,
+        "shape": "rectangle",
+        "placeholder": "Shirley\n& Olaf\n11.09.27",
+        "font_family": "Lora",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 161,
+        "color": "#a3522f",
+        "multiline": true,
+        "id": "k2168xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 216,
+        "width": 600,
+        "height": 603,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Lora",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2168xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 226,
+        "width": 600,
+        "height": 583,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-desert-cactus-et-fraises-des-bois-50-60.webp",
+        "zones": {
+          "k2168xt0": {
+            "x": 1138,
+            "y": 1,
+            "width": 680,
+            "height": 1056,
+            "font_size": 186
+          },
+          "k2168xt1": {
+            "x": 193,
+            "y": -19,
+            "width": 600,
+            "height": 1078,
+            "font_size": 170
+          },
+          "k2168xpd": {
+            "x": 216,
+            "y": 243,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
       }
     }
   },
@@ -177587,6 +179417,558 @@
     }
   },
   {
+    "id": "gobelet-mariage-personnalise-cercle-dore-et-gypsophile-my7uyk0ugn2m",
+    "name": "Gobelet Mariage Personnalisé – Cercle Doré & Gypsophile",
+    "shopify_handle": "gobelet-mariage-cercle-dore-et-gypsophile",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-cercle-dore-et-gypsophile.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 99,
+        "color": "#9a7a2a",
+        "multiline": true,
+        "id": "k2152xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1149,
+        "y": 402,
+        "width": 471,
+        "height": 357,
+        "shape": "rectangle",
+        "placeholder": "Aglaé\n& Joachin\n19 juin 2027",
+        "font_family": "Cormorant Garamond",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 99,
+        "color": "#9a7a2a",
+        "multiline": true,
+        "id": "k2152xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Cormorant Garamond",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2152xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 270,
+        "width": 600,
+        "height": 600,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-cercle-dore-et-gypsophile-50-60.webp",
+        "zones": {
+          "k2152xt0": {
+            "x": 1122,
+            "y": 386,
+            "width": 500,
+            "height": 387,
+            "font_size": 108
+          },
+          "k2152xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 108
+          },
+          "k2152xpd": {
+            "x": 216,
+            "y": 292,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-mariage-personnalise-couronne-legere-de-feuilles-et-fleurs-my7uykakmih3",
+    "name": "Gobelet Mariage Personnalisé – Couronne Légère de Feuilles & Fleurs",
+    "shopify_handle": "gobelet-mariage-couronne-legere-de-feuilles-et-fleurs",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-couronne-legere-de-feuilles-et-fleurs.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 108,
+        "color": "#6f7a42",
+        "multiline": true,
+        "id": "k2153xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1216,
+        "y": 332,
+        "width": 493,
+        "height": 363,
+        "shape": "rectangle",
+        "placeholder": "Isaline\n& Gaspardin\n26.06.27",
+        "font_family": "Dancing Script",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 108,
+        "color": "#6f7a42",
+        "multiline": true,
+        "id": "k2153xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Dancing Script",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2153xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 270,
+        "width": 600,
+        "height": 600,
+        "shape": "rounded",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-couronne-legere-de-feuilles-et-fleurs-50-60.webp",
+        "zones": {
+          "k2153xt0": {
+            "x": 1208,
+            "y": 317,
+            "width": 520,
+            "height": 383,
+            "font_size": 114
+          },
+          "k2153xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 114
+          },
+          "k2153xpd": {
+            "x": 216,
+            "y": 292,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-mariage-personnalise-blason-royal-et-lions-bleus-my7uykjd0vdv",
+    "name": "Gobelet Mariage Personnalisé – Blason Royal & Lions Bleus",
+    "shopify_handle": "gobelet-mariage-blason-royal-et-lions-bleus",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-blason-royal-et-lions-bleus.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.15,
+        "font_size": 76,
+        "color": "#2d4884",
+        "multiline": true,
+        "id": "k2165xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1328,
+        "y": 417,
+        "width": 309,
+        "height": 358,
+        "shape": "rectangle",
+        "placeholder": "Aliénore\n&\nThibald\n11.09.27",
+        "font_family": "Cormorant Garamond",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 76,
+        "color": "#2d4884",
+        "multiline": true,
+        "id": "k2165xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Cormorant Garamond",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2165xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 270,
+        "width": 600,
+        "height": 600,
+        "shape": "rounded",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-blason-royal-et-lions-bleus-50-60.webp",
+        "zones": {
+          "k2165xt0": {
+            "x": 1318,
+            "y": 406,
+            "width": 331,
+            "height": 383,
+            "font_size": 81
+          },
+          "k2165xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 81
+          },
+          "k2165xpd": {
+            "x": 216,
+            "y": 292,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
     "id": "gobelet-bapteme-personnalise-oursons-nuages-et-ballons-bleus-my7vcrhr5ojn",
     "name": "Gobelet Baptême Personnalisé – Oursons, Nuages & Ballons Bleus",
     "shopify_handle": "gobelet-bapteme-oursons-nuages-et-ballons-bleus",
@@ -179071,6 +181453,927 @@
           "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-citrons-olives-et-fleurs-blanches-50-60-epure.webp"
         },
         "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-mariage-personnalise-feuilles-dorees-my7vditlmwwl",
+    "name": "Gobelet Mariage Personnalisé – Feuilles Dorées",
+    "shopify_handle": "gobelet-mariage-feuilles-dorees",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-feuilles-dorees.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 136,
+        "color": "#8a6a1a",
+        "multiline": true,
+        "id": "k2154xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 328,
+        "width": 700,
+        "height": 484,
+        "shape": "rectangle",
+        "placeholder": "Clothilde\n& Armance\n4.09.27",
+        "font_family": "Cormorant Garamond",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-feuilles-dorees-50-60.webp",
+        "zones": {
+          "k2154xt0": {
+            "x": 1127,
+            "y": 270,
+            "width": 700,
+            "height": 600,
+            "font_size": 148
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
+    "id": "gobelet-mariage-personnalise-couronnes-et-fleurs-bleues-my7vdmclx9kz",
+    "name": "Gobelet Mariage Personnalisé – Couronnes & Fleurs Bleues",
+    "shopify_handle": "gobelet-mariage-couronnes-et-fleurs-bleues",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-couronnes-et-fleurs-bleues.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 136,
+        "color": "#2f528c",
+        "multiline": true,
+        "id": "k2166xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 328,
+        "width": 700,
+        "height": 484,
+        "shape": "rectangle",
+        "placeholder": "Augusta\n& Tibald\n21.08.27",
+        "font_family": "Great Vibes",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-couronnes-et-fleurs-bleues-50-60.webp",
+        "zones": {
+          "k2166xt0": {
+            "x": 1127,
+            "y": 270,
+            "width": 700,
+            "height": 600,
+            "font_size": 169
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
+    "id": "gobelet-anniversaire-personnalise-chiens-chats-stethoscope-my87loj9mjus",
+    "name": "Gobelet Anniversaire Personnalisé – Chiens, Chats & Stéthoscope",
+    "shopify_handle": "gobelet-anniversaire-chiens-chats-stethoscope",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-chiens-chats-stethoscope.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 185,
+        "color": "#5a3a26",
+        "multiline": true,
+        "id": "k2394xt0",
+        "label": "Texte principal",
+        "order": 1,
+        "x": 1116,
+        "y": 368,
+        "width": 725,
+        "height": 207,
+        "shape": "rectangle",
+        "placeholder": "Clémence",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 213,
+        "color": "#5a3a26",
+        "multiline": true,
+        "id": "k2394xt1",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1183,
+        "y": 589,
+        "width": 590,
+        "height": 239,
+        "shape": "rectangle",
+        "placeholder": "40 ans",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-chiens-chats-stethoscope-50-60-deco.webp",
+        "zones": {
+          "k2394xt0": {
+            "x": 1116,
+            "y": 368,
+            "width": 725,
+            "height": 207,
+            "font_size": 185
+          },
+          "k2394xt1": {
+            "x": 1183,
+            "y": 589,
+            "width": 590,
+            "height": 239,
+            "font_size": 213
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-chiens-chats-stethoscope-50-60.webp",
+          "zones": {
+            "k2394xt0": {
+              "x": 1116,
+              "y": 368,
+              "width": 725,
+              "height": 207,
+              "font_size": 185
+            },
+            "k2394xt1": {
+              "x": 1183,
+              "y": 589,
+              "width": 590,
+              "height": 239,
+              "font_size": 213
+            }
+          },
+          "rotation_y": 6.14
+        }
+      }
+    }
+  },
+  {
+    "id": "gobelet-anniversaire-personnalise-bande-camouflage-my87lojaf3t8",
+    "name": "Gobelet Anniversaire Personnalisé – Bande Camouflage",
+    "shopify_handle": "gobelet-anniversaire-bande-camouflage",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bande-camouflage.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 78,
+        "color": "#3b4426",
+        "multiline": true,
+        "id": "k2407xt0",
+        "label": "Texte principal",
+        "order": 1,
+        "x": 1118,
+        "y": 474,
+        "width": 720,
+        "height": 87,
+        "shape": "rectangle",
+        "placeholder": "Sergent Damien",
+        "font_family": "Montserrat",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 90,
+        "color": "#3b4426",
+        "multiline": true,
+        "id": "k2407xt1",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1312,
+        "y": 564,
+        "width": 331,
+        "height": 101,
+        "shape": "rectangle",
+        "placeholder": "30 ans",
+        "font_family": "Montserrat",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 80,
+        "color": "#3b4426",
+        "multiline": true,
+        "id": "k2407xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 464,
+        "width": 600,
+        "height": 206,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Montserrat",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bande-camouflage-50-60-deco.webp",
+        "zones": {
+          "k2407xt0": {
+            "x": 1118,
+            "y": 476,
+            "width": 720,
+            "height": 87,
+            "font_size": 78
+          },
+          "k2407xt1": {
+            "x": 1312,
+            "y": 566,
+            "width": 331,
+            "height": 101,
+            "font_size": 90
+          },
+          "k2407xt2": {
+            "x": 193,
+            "y": 467,
+            "width": 600,
+            "height": 206,
+            "font_size": 80
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bande-camouflage-50-60.webp",
+          "zones": {
+            "k2407xt0": {
+              "x": 1118,
+              "y": 476,
+              "width": 720,
+              "height": 87,
+              "font_size": 78
+            },
+            "k2407xt1": {
+              "x": 1312,
+              "y": 566,
+              "width": 331,
+              "height": 101,
+              "font_size": 90
+            },
+            "k2407xt2": {
+              "x": 193,
+              "y": 467,
+              "width": 600,
+              "height": 206,
+              "font_size": 80
+            }
+          },
+          "rotation_y": 6.14
+        }
+      }
+    }
+  },
+  {
+    "id": "gobelet-mariage-personnalise-voilage-roses-maries-my87lojefgcz",
+    "name": "Gobelet Mariage Personnalisé – Voilage, Roses & Mariés",
+    "shopify_handle": "gobelet-mariage-voilage-roses-maries",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-voilage-roses-maries.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.18,
+        "font_size": 166,
+        "color": "#4a4a3c",
+        "multiline": true,
+        "id": "k2458xt0",
+        "label": "Texte principal",
+        "order": 1,
+        "x": 1255,
+        "y": 329,
+        "width": 446,
+        "height": 588,
+        "shape": "rectangle",
+        "placeholder": "Ophélie\n&\nSamy",
+        "font_family": "Great Vibes",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 96,
+        "color": "#4a4a3c",
+        "multiline": true,
+        "id": "k2458xt1",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1255,
+        "y": 933,
+        "width": 447,
+        "height": 108,
+        "shape": "rectangle",
+        "placeholder": "3 juillet 2027",
+        "font_family": "Great Vibes",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 122,
+        "color": "#4a4a3c",
+        "multiline": true,
+        "id": "k2458xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 342,
+        "width": 600,
+        "height": 758,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Great Vibes",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2458xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 398,
+        "width": 600,
+        "height": 645,
+        "shape": "arch",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-voilage-roses-maries-50-60-deco.webp",
+        "zones": {
+          "k2458xt0": {
+            "x": 1134,
+            "y": 121,
+            "width": 689,
+            "height": 780,
+            "font_size": 218
+          },
+          "k2458xt1": {
+            "x": 1132,
+            "y": 912,
+            "width": 692,
+            "height": 168,
+            "font_size": 150
+          },
+          "k2458xt2": {
+            "x": 193,
+            "y": 107,
+            "width": 600,
+            "height": 1017,
+            "font_size": 118
+          },
+          "k2458xpd": {
+            "x": 216,
+            "y": 398,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-voilage-roses-maries-50-60.webp",
+          "zones": {
+            "k2458xt0": {
+              "x": 1134,
+              "y": 121,
+              "width": 689,
+              "height": 917,
+              "font_size": 259
+            },
+            "k2458xt1": {
+              "x": 1132,
+              "y": 1062,
+              "width": 692,
+              "height": 168,
+              "font_size": 150
+            },
+            "k2458xt2": {
+              "x": 193,
+              "y": 107,
+              "width": 600,
+              "height": 1179,
+              "font_size": 118
+            },
+            "k2458xpd": {
+              "x": 216,
+              "y": 398,
+              "width": 555,
+              "height": 597
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   }

@@ -1,0 +1,183 @@
+{
+  "id": "gobelet-mariage-personnalise-herbes-folles-au-trait-my7t05xqcw79",
+  "name": "Gobelet Mariage Personnalisé – Herbes Folles au Trait",
+  "shopify_handle": "gobelet-mariage-herbes-folles-au-trait",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-herbes-folles-au-trait.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.12,
+      "font_size": 158,
+      "color": "#3a352e",
+      "multiline": true,
+      "id": "k2155xt0",
+      "label": "Texte devant",
+      "order": 1,
+      "x": 1127,
+      "y": 70,
+      "width": 700,
+      "height": 793,
+      "shape": "rectangle",
+      "placeholder": "Alizée\n& Gautier\n10.07.27",
+      "font_family": "Jost",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 158,
+      "color": "#3a352e",
+      "multiline": true,
+      "id": "k2155xt1",
+      "label": "Texte au dos",
+      "order": 2,
+      "x": 192,
+      "y": 35,
+      "width": 600,
+      "height": 776,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Jost",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "k2155xpd",
+      "label": "Photo au dos",
+      "order": 1,
+      "x": 192,
+      "y": 125,
+      "width": 600,
+      "height": 600,
+      "shape": "rectangle",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-herbes-folles-au-trait-50-60.webp",
+      "zones": {
+        "k2155xt0": {
+          "x": 1138,
+          "y": -170,
+          "width": 680,
+          "height": 1263,
+          "font_size": 153
+        },
+        "k2155xt1": {
+          "x": 193,
+          "y": -202,
+          "width": 600,
+          "height": 1252,
+          "font_size": 153
+        },
+        "k2155xpd": {
+          "x": 216,
+          "y": 149,
+          "width": 555,
+          "height": 555
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
+}
