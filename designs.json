@@ -151946,6 +151946,1191 @@
     }
   },
   {
+    "id": "gobelet-bapteme-personnalise-colombe-couronne-olivier-my7rzn9yq4i1",
+    "name": "Gobelet Baptême Personnalisé – Colombe & Couronne d’Olivier",
+    "shopify_handle": "gobelet-bapteme-colombe-couronne-olivier",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-colombe-couronne-olivier.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.05,
+        "font_size": 59,
+        "color": "#5f7038",
+        "multiline": false,
+        "id": "k2060xt0",
+        "label": "Texte au-dessus de la photo",
+        "order": 1,
+        "x": 1158,
+        "y": 103,
+        "width": 640,
+        "height": 150,
+        "shape": "rectangle",
+        "placeholder": "Baptême de Pétronille",
+        "font_family": "Lora",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.05,
+        "font_size": 59,
+        "color": "#5f7038",
+        "multiline": false,
+        "id": "k2060xt1",
+        "label": "Texte sous la photo",
+        "order": 2,
+        "x": 1158,
+        "y": 887,
+        "width": 640,
+        "height": 150,
+        "shape": "rectangle",
+        "placeholder": "6 juin 2027",
+        "font_family": "Lora",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.05,
+        "font_size": 77,
+        "color": "#5f7038",
+        "multiline": true,
+        "id": "k2060xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Lora",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2060xp0",
+        "label": "Photo dans le cadre",
+        "order": 1,
+        "x": 1186.9,
+        "y": 302.1,
+        "width": 582.3,
+        "height": 526,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false,
+        "photo": "/img/1798492486117-7986333e73a1c3b225fc9a6b.webp",
+        "photo_fit": {
+          "scale": 1,
+          "offx": 0,
+          "offy": 0
+        }
+      },
+      {
+        "id": "k2060xpd",
+        "label": "Photo au dos",
+        "order": 2,
+        "x": 201,
+        "y": 307,
+        "width": 582,
+        "height": 526,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-colombe-couronne-olivier-50-60.webp",
+        "zones": {
+          "k2060xt0": {
+            "x": 1133,
+            "y": 23,
+            "width": 690,
+            "height": 200,
+            "font_size": 62
+          },
+          "k2060xt1": {
+            "x": 1133,
+            "y": 918,
+            "width": 690,
+            "height": 200,
+            "font_size": 62
+          },
+          "k2060xt2": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 81
+          },
+          "k2060xp0": {
+            "x": 1166.5,
+            "y": 283.29999999999995,
+            "width": 623.1,
+            "height": 562.8
+          },
+          "k2060xpd": {
+            "x": 193,
+            "y": 299,
+            "width": 600,
+            "height": 542
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-communion-personnalise-lys-blancs-cadre-dore-my7rznjlacrl",
+    "name": "Gobelet Communion Personnalisé – Lys Blancs & Cadre Doré",
+    "shopify_handle": "gobelet-communion-lys-blancs-cadre-dore",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-communion-lys-blancs-cadre-dore.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.05,
+        "font_size": 55,
+        "color": "#8a6a1e",
+        "multiline": false,
+        "id": "k2065xt0",
+        "label": "Texte au-dessus de la photo",
+        "order": 1,
+        "x": 1158,
+        "y": 63,
+        "width": 640,
+        "height": 150,
+        "shape": "rectangle",
+        "placeholder": "Communion d’Agnès",
+        "font_family": "Cinzel",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.05,
+        "font_size": 55,
+        "color": "#8a6a1e",
+        "multiline": false,
+        "id": "k2065xt1",
+        "label": "Texte sous la photo",
+        "order": 2,
+        "x": 1158,
+        "y": 927,
+        "width": 640,
+        "height": 150,
+        "shape": "rectangle",
+        "placeholder": "23 mai 2027",
+        "font_family": "Cinzel",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.05,
+        "font_size": 72,
+        "color": "#8a6a1e",
+        "multiline": true,
+        "id": "k2065xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Cinzel",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2065xp0",
+        "label": "Photo dans le cadre",
+        "order": 1,
+        "x": 1279.6,
+        "y": 259.8,
+        "width": 450,
+        "height": 588.4,
+        "shape": "rectangle",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false,
+        "photo": "/img/1798492486639-aaedbed7738b26f54d01e443.webp",
+        "photo_fit": {
+          "scale": 1,
+          "offx": 0,
+          "offy": 0
+        }
+      },
+      {
+        "id": "k2065xpd",
+        "label": "Photo au dos",
+        "order": 2,
+        "x": 267,
+        "y": 276,
+        "width": 450,
+        "height": 588,
+        "shape": "rectangle",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-communion-lys-blancs-cadre-dore-50-60.webp",
+        "zones": {
+          "k2065xt0": {
+            "x": 1133,
+            "y": 6,
+            "width": 690,
+            "height": 192,
+            "font_size": 58
+          },
+          "k2065xt1": {
+            "x": 1133,
+            "y": 943,
+            "width": 690,
+            "height": 192,
+            "font_size": 58
+          },
+          "k2065xt2": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 75
+          },
+          "k2065xp0": {
+            "x": 1265.7,
+            "y": 238.10000000000002,
+            "width": 481.5,
+            "height": 629.6
+          },
+          "k2065xpd": {
+            "x": 252,
+            "y": 255,
+            "width": 482,
+            "height": 630
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-communion-personnalise-colombe-et-roses-blanches-my7rznxqnho1",
+    "name": "Gobelet Communion Personnalisé – Colombe & Roses Blanches",
+    "shopify_handle": "gobelet-communion-colombe-et-roses-blanches",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-communion-colombe-et-roses-blanches.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.05,
+        "font_size": 53,
+        "color": "#66703a",
+        "multiline": false,
+        "id": "k2066xt0",
+        "label": "Texte au-dessus de la photo",
+        "order": 1,
+        "x": 1158,
+        "y": 113,
+        "width": 640,
+        "height": 150,
+        "shape": "rectangle",
+        "placeholder": "Communion de Foucauld",
+        "font_family": "Playfair Display",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.05,
+        "font_size": 53,
+        "color": "#66703a",
+        "multiline": false,
+        "id": "k2066xt1",
+        "label": "Texte sous la photo",
+        "order": 2,
+        "x": 1158,
+        "y": 877,
+        "width": 640,
+        "height": 150,
+        "shape": "rectangle",
+        "placeholder": "30 mai 2027",
+        "font_family": "Playfair Display",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.05,
+        "font_size": 69,
+        "color": "#66703a",
+        "multiline": true,
+        "id": "k2066xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Playfair Display",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2066xp0",
+        "label": "Photo dans le cadre",
+        "order": 1,
+        "x": 1190.2,
+        "y": 305.2,
+        "width": 575.6,
+        "height": 513.8,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false,
+        "photo": "/img/1798492487035-75d07302b612ff88d195558e.webp",
+        "photo_fit": {
+          "scale": 1,
+          "offx": 0,
+          "offy": 0
+        }
+      },
+      {
+        "id": "k2066xpd",
+        "label": "Photo au dos",
+        "order": 2,
+        "x": 204,
+        "y": 313,
+        "width": 576,
+        "height": 514,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-communion-colombe-et-roses-blanches-50-60.webp",
+        "zones": {
+          "k2066xt0": {
+            "x": 1133,
+            "y": 29,
+            "width": 690,
+            "height": 200,
+            "font_size": 56
+          },
+          "k2066xt1": {
+            "x": 1133,
+            "y": 912,
+            "width": 690,
+            "height": 200,
+            "font_size": 56
+          },
+          "k2066xt2": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 73
+          },
+          "k2066xp0": {
+            "x": 1170.1,
+            "y": 286.6,
+            "width": 615.9,
+            "height": 549.8
+          },
+          "k2066xpd": {
+            "x": 193,
+            "y": 302,
+            "width": 600,
+            "height": 536
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-bapteme-personnalise-couronne-marine-et-etoiles-my7rzo9c4sji",
+    "name": "Gobelet Baptême Personnalisé – Couronne Marine & Étoiles",
+    "shopify_handle": "gobelet-bapteme-couronne-marine-et-etoiles",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-couronne-marine-et-etoiles.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.05,
+        "font_size": 65,
+        "color": "#24477a",
+        "multiline": false,
+        "id": "k2075xt0",
+        "label": "Texte au-dessus de la photo",
+        "order": 1,
+        "x": 1158,
+        "y": 70,
+        "width": 640,
+        "height": 150,
+        "shape": "rectangle",
+        "placeholder": "Baptême de Kilian",
+        "font_family": "Montserrat",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.05,
+        "font_size": 65,
+        "color": "#24477a",
+        "multiline": false,
+        "id": "k2075xt1",
+        "label": "Texte sous la photo",
+        "order": 2,
+        "x": 1158,
+        "y": 920,
+        "width": 640,
+        "height": 150,
+        "shape": "rectangle",
+        "placeholder": "9 octobre 2027",
+        "font_family": "Montserrat",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.05,
+        "font_size": 85,
+        "color": "#24477a",
+        "multiline": true,
+        "id": "k2075xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Montserrat",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2075xp0",
+        "label": "Photo dans le cadre",
+        "order": 1,
+        "x": 1175.8,
+        "y": 281.6,
+        "width": 604.4,
+        "height": 586.4,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false,
+        "photo": "/img/1798492487652-3517b38003be54a46669b37b.webp",
+        "photo_fit": {
+          "scale": 1,
+          "offx": 0,
+          "offy": 0
+        }
+      },
+      {
+        "id": "k2075xpd",
+        "label": "Photo au dos",
+        "order": 2,
+        "x": 192,
+        "y": 279,
+        "width": 600,
+        "height": 582,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-couronne-marine-et-etoiles-50-60.webp",
+        "zones": {
+          "k2075xt0": {
+            "x": 1133,
+            "y": 6,
+            "width": 690,
+            "height": 200,
+            "font_size": 69
+          },
+          "k2075xt1": {
+            "x": 1133,
+            "y": 935,
+            "width": 690,
+            "height": 200,
+            "font_size": 69
+          },
+          "k2075xt2": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 90
+          },
+          "k2075xp0": {
+            "x": 1154.6,
+            "y": 261.4,
+            "width": 646.8,
+            "height": 627.5
+          },
+          "k2075xpd": {
+            "x": 193,
+            "y": 279,
+            "width": 600,
+            "height": 582
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-bapteme-personnalise-montgolfieres-bleues-nuages-my7rzopvmygp",
+    "name": "Gobelet Baptême Personnalisé – Montgolfières Bleues & Nuages",
+    "shopify_handle": "gobelet-bapteme-montgolfieres-bleues-nuages",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-montgolfieres-bleues-nuages.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.05,
+        "font_size": 81,
+        "color": "#4d7096",
+        "multiline": false,
+        "id": "k2076xt0",
+        "label": "Texte au-dessus de la photo",
+        "order": 1,
+        "x": 1158,
+        "y": 63,
+        "width": 640,
+        "height": 150,
+        "shape": "rectangle",
+        "placeholder": "Baptême de Lancelin",
+        "font_family": "Dancing Script",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.05,
+        "font_size": 81,
+        "color": "#4d7096",
+        "multiline": false,
+        "id": "k2076xt1",
+        "label": "Texte sous la photo",
+        "order": 2,
+        "x": 1158,
+        "y": 927,
+        "width": 640,
+        "height": 150,
+        "shape": "rectangle",
+        "placeholder": "21 mars 2027",
+        "font_family": "Dancing Script",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.05,
+        "font_size": 105,
+        "color": "#4d7096",
+        "multiline": true,
+        "id": "k2076xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Dancing Script",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2076xp0",
+        "label": "Photo dans le cadre",
+        "order": 1,
+        "x": 1280.8,
+        "y": 305.3,
+        "width": 394.4,
+        "height": 539.9,
+        "shape": "rectangle",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false,
+        "photo": "/img/1798492488049-9f7b4bdccbf4f24748baa6db.webp",
+        "photo_fit": {
+          "scale": 1,
+          "offx": 0,
+          "offy": 0
+        }
+      },
+      {
+        "id": "k2076xpd",
+        "label": "Photo au dos",
+        "order": 2,
+        "x": 295,
+        "y": 300,
+        "width": 394,
+        "height": 540,
+        "shape": "rectangle",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-montgolfieres-bleues-nuages-50-60.webp",
+        "zones": {
+          "k2076xt0": {
+            "x": 1133,
+            "y": 6,
+            "width": 690,
+            "height": 192,
+            "font_size": 85
+          },
+          "k2076xt1": {
+            "x": 1133,
+            "y": 943,
+            "width": 690,
+            "height": 192,
+            "font_size": 85
+          },
+          "k2076xt2": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 111
+          },
+          "k2076xp0": {
+            "x": 1267,
+            "y": 286.79999999999995,
+            "width": 422,
+            "height": 577.7
+          },
+          "k2076xpd": {
+            "x": 282,
+            "y": 281,
+            "width": 422,
+            "height": 578
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
     "id": "gobelet-bapteme-personnalise-oursons-sur-les-nuages-my7szuq8kju1",
     "name": "Gobelet Baptême Personnalisé – Oursons sur les Nuages",
     "shopify_handle": "gobelet-bapteme-oursons-sur-les-nuages",
@@ -153401,6 +154586,372 @@
           "k2077xpd": {
             "x": 216,
             "y": 124,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
+    "id": "gobelet-anniversaire-personnalise-espagne-guitare-eventail-my7szx6cqyea",
+    "name": "Gobelet Anniversaire Personnalisé – Espagne, Guitare & Éventail",
+    "shopify_handle": "gobelet-anniversaire-espagne-guitare-eventail",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-espagne-guitare-eventail.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 187,
+        "color": "#a8231c",
+        "multiline": true,
+        "id": "k2078xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 70,
+        "width": 700,
+        "height": 713,
+        "shape": "rectangle",
+        "placeholder": "Dolores\n60 ans",
+        "font_family": "Playfair Display",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 170,
+        "color": "#a8231c",
+        "multiline": true,
+        "id": "k2078xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 788,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Playfair Display",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2078xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 109,
+        "width": 600,
+        "height": 645,
+        "shape": "arch",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-espagne-guitare-eventail-50-60.webp",
+        "zones": {
+          "k2078xt0": {
+            "x": 1138,
+            "y": -170,
+            "width": 680,
+            "height": 1182,
+            "font_size": 182
+          },
+          "k2078xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1265,
+            "font_size": 170
+          },
+          "k2078xpd": {
+            "x": 216,
+            "y": 135,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
+    "id": "gobelet-anniversaire-personnalise-lisbonne-tram-azulejos-my7szxk1ij9h",
+    "name": "Gobelet Anniversaire Personnalisé – Lisbonne, Tram & Azulejos",
+    "shopify_handle": "gobelet-anniversaire-lisbonne-tram-azulejos",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-lisbonne-tram-azulejos.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 190,
+        "color": "#1f6b3a",
+        "multiline": true,
+        "id": "k2079xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 70,
+        "width": 700,
+        "height": 688,
+        "shape": "rectangle",
+        "placeholder": "Manuel\n55 ans",
+        "font_family": "Playfair Display",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 170,
+        "color": "#1f6b3a",
+        "multiline": true,
+        "id": "k2079xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 759,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Playfair Display",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2079xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 117,
+        "width": 600,
+        "height": 600,
+        "shape": "rectangle",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-lisbonne-tram-azulejos-50-60.webp",
+        "zones": {
+          "k2079xt0": {
+            "x": 1138,
+            "y": -170,
+            "width": 680,
+            "height": 1158,
+            "font_size": 189
+          },
+          "k2079xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1236,
+            "font_size": 170
+          },
+          "k2079xpd": {
+            "x": 216,
+            "y": 141,
             "width": 555,
             "height": 555
           }
@@ -155240,6 +156791,372 @@
     }
   },
   {
+    "id": "gobelet-communion-personnalise-calice-pain-et-raisins-my7tvg11kq2y",
+    "name": "Gobelet Communion Personnalisé – Calice, Pain & Raisins",
+    "shopify_handle": "gobelet-communion-calice-pain-et-raisins",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-communion-calice-pain-et-raisins.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 98,
+        "color": "#7a5a1c",
+        "multiline": true,
+        "id": "k2063xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 299,
+        "width": 700,
+        "height": 506,
+        "shape": "rectangle",
+        "placeholder": "Communion\nde Priam\n30.05.27",
+        "font_family": "Cinzel",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 98,
+        "color": "#7a5a1c",
+        "multiline": true,
+        "id": "k2063xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 288,
+        "width": 600,
+        "height": 538,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Cinzel",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2063xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 298,
+        "width": 600,
+        "height": 518,
+        "shape": "rectangle",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-communion-calice-pain-et-raisins-50-60.webp",
+        "zones": {
+          "k2063xt0": {
+            "x": 1138,
+            "y": 64,
+            "width": 680,
+            "height": 986,
+            "font_size": 95
+          },
+          "k2063xt1": {
+            "x": 193,
+            "y": 53,
+            "width": 600,
+            "height": 1013,
+            "font_size": 95
+          },
+          "k2063xpd": {
+            "x": 216,
+            "y": 282,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
+    "id": "gobelet-communion-personnalise-colombes-lys-et-rameaux-d-olivier-my7tvhjgh94m",
+    "name": "Gobelet Communion Personnalisé – Colombes, Lys & Rameaux d'Olivier",
+    "shopify_handle": "gobelet-communion-colombes-lys-et-rameaux-d-olivier",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-communion-colombes-lys-et-rameaux-d-olivier.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 77,
+        "color": "#6d6a2c",
+        "multiline": true,
+        "id": "k2064xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 294,
+        "width": 700,
+        "height": 539,
+        "shape": "rectangle",
+        "placeholder": "Première communion\nde Judicaël\n6 juin 2027",
+        "font_family": "Cormorant Garamond",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 77,
+        "color": "#6d6a2c",
+        "multiline": true,
+        "id": "k2064xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 282,
+        "width": 600,
+        "height": 576,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Cormorant Garamond",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2064xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 292,
+        "width": 600,
+        "height": 556,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-communion-colombes-lys-et-rameaux-d-olivier-50-60.webp",
+        "zones": {
+          "k2064xt0": {
+            "x": 1138,
+            "y": 59,
+            "width": 680,
+            "height": 1019,
+            "font_size": 75
+          },
+          "k2064xt1": {
+            "x": 193,
+            "y": 47,
+            "width": 600,
+            "height": 1051,
+            "font_size": 75
+          },
+          "k2064xpd": {
+            "x": 216,
+            "y": 295,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
     "id": "gobelet-bapteme-personnalise-cercle-lune-et-ourson-my7uxuoznatc",
     "name": "Gobelet Baptême Personnalisé – Cercle Lune & Ourson",
     "shopify_handle": "gobelet-bapteme-cercle-lune-et-ourson",
@@ -156708,6 +158625,914 @@
         },
         "rotation_y": 6.14,
         "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-bapteme-personnalise-croix-doree-et-couronne-de-lys-my7uydhn1ko0",
+    "name": "Gobelet Baptême Personnalisé – Croix Dorée & Couronne de Lys",
+    "shopify_handle": "gobelet-bapteme-croix-doree-et-couronne-de-lys",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-croix-doree-et-couronne-de-lys.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 72,
+        "color": "#8a6a1e",
+        "multiline": true,
+        "id": "k2062xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1313,
+        "y": 439,
+        "width": 335,
+        "height": 242,
+        "shape": "rectangle",
+        "placeholder": "Baptême\nde Blaise\n5.09.27",
+        "font_family": "Cinzel",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 72,
+        "color": "#8a6a1e",
+        "multiline": true,
+        "id": "k2062xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Cinzel",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2062xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 270,
+        "width": 600,
+        "height": 600,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-croix-doree-et-couronne-de-lys-50-60.webp",
+        "zones": {
+          "k2062xt0": {
+            "x": 1298,
+            "y": 428,
+            "width": 363,
+            "height": 262,
+            "font_size": 78
+          },
+          "k2062xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 78
+          },
+          "k2062xpd": {
+            "x": 216,
+            "y": 292,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-bapteme-personnalise-ailes-d-ange-et-fleur-blanche-my7uyc1hwsau",
+    "name": "Gobelet Baptême Personnalisé – Ailes d'Ange & Fleur Blanche",
+    "shopify_handle": "gobelet-bapteme-ailes-d-ange-et-fleur-blanche",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-ailes-d-ange-et-fleur-blanche.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 114,
+        "color": "#9a7a30",
+        "multiline": true,
+        "id": "k2061xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1273,
+        "y": 277,
+        "width": 403,
+        "height": 407,
+        "shape": "rectangle",
+        "placeholder": "Baptême\nde Célestin\n15.08.27",
+        "font_family": "Great Vibes",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 114,
+        "color": "#9a7a30",
+        "multiline": true,
+        "id": "k2061xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Great Vibes",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2061xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 270,
+        "width": 600,
+        "height": 600,
+        "shape": "rounded",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-ailes-d-ange-et-fleur-blanche-50-60.webp",
+        "zones": {
+          "k2061xt0": {
+            "x": 1264,
+            "y": 254,
+            "width": 432,
+            "height": 437,
+            "font_size": 123
+          },
+          "k2061xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 123
+          },
+          "k2061xpd": {
+            "x": 216,
+            "y": 292,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-bapteme-personnalise-oursons-nuages-et-ballons-bleus-my7vcrhr5ojn",
+    "name": "Gobelet Baptême Personnalisé – Oursons, Nuages & Ballons Bleus",
+    "shopify_handle": "gobelet-bapteme-oursons-nuages-et-ballons-bleus",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-oursons-nuages-et-ballons-bleus.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 136,
+        "color": "#5f86a8",
+        "multiline": true,
+        "id": "k2069xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 328,
+        "width": 700,
+        "height": 484,
+        "shape": "rectangle",
+        "placeholder": "Baptême\nd’Ellio\n9.05.27",
+        "font_family": "Dancing Script",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-oursons-nuages-et-ballons-bleus-50-60.webp",
+        "zones": {
+          "k2069xt0": {
+            "x": 1127,
+            "y": 270,
+            "width": 700,
+            "height": 600,
+            "font_size": 169
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
+    "id": "gobelet-bapteme-personnalise-plumes-perles-et-fleurs-sechees-my7vcupf5x67",
+    "name": "Gobelet Baptême Personnalisé – Plumes, Perles & Fleurs Séchées",
+    "shopify_handle": "gobelet-bapteme-plumes-perles-et-fleurs-sechees",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-plumes-perles-et-fleurs-sechees.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 136,
+        "color": "#a5694a",
+        "multiline": true,
+        "id": "k2071xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 328,
+        "width": 700,
+        "height": 484,
+        "shape": "rectangle",
+        "placeholder": "Baptême\nde Salomène\n13.06.27",
+        "font_family": "Sacramento",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-plumes-perles-et-fleurs-sechees-50-60.webp",
+        "zones": {
+          "k2071xt0": {
+            "x": 1127,
+            "y": 270,
+            "width": 700,
+            "height": 600,
+            "font_size": 158
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
+    "id": "gobelet-bapteme-personnalise-ronde-des-petits-animaux-my7vcta4r9mz",
+    "name": "Gobelet Baptême Personnalisé – Ronde des Petits Animaux",
+    "shopify_handle": "gobelet-bapteme-ronde-des-petits-animaux",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-ronde-des-petits-animaux.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 136,
+        "color": "#6d7a48",
+        "multiline": true,
+        "id": "k2070xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 328,
+        "width": 700,
+        "height": 484,
+        "shape": "rectangle",
+        "placeholder": "Baptême\nde Livya\n23.05.27",
+        "font_family": "Lora",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-ronde-des-petits-animaux-50-60.webp",
+        "zones": {
+          "k2070xt0": {
+            "x": 1127,
+            "y": 270,
+            "width": 700,
+            "height": 600,
+            "font_size": 163
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
+    "id": "gobelet-bapteme-personnalise-croix-colombes-et-lys-my7vcz48ncj3",
+    "name": "Gobelet Baptême Personnalisé – Croix, Colombes & Lys",
+    "shopify_handle": "gobelet-bapteme-croix-colombes-et-lys",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-croix-colombes-et-lys.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 119,
+        "color": "#8a6a1e",
+        "multiline": true,
+        "id": "k2072xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 328,
+        "width": 700,
+        "height": 484,
+        "shape": "rectangle",
+        "placeholder": "Baptême\nd’Ézéchiel\n20.06.27",
+        "font_family": "Cinzel",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-croix-colombes-et-lys-50-60.webp",
+        "zones": {
+          "k2072xt0": {
+            "x": 1127,
+            "y": 270,
+            "width": 700,
+            "height": 600,
+            "font_size": 120
+          }
+        },
+        "rotation_y": 6.14
       }
     }
   }
