@@ -1,0 +1,183 @@
+{
+  "id": "gobelet-anniversaire-personnalise-lamas-a-lunettes-my7t0e3l90mk",
+  "name": "Gobelet Anniversaire Personnalisé – Lamas à Lunettes",
+  "shopify_handle": "gobelet-anniversaire-lamas-a-lunettes",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-lamas-a-lunettes.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.12,
+      "font_size": 168,
+      "color": "#a3431f",
+      "multiline": true,
+      "id": "k2264xt0",
+      "label": "Texte devant",
+      "order": 1,
+      "x": 1127,
+      "y": 70,
+      "width": 700,
+      "height": 708,
+      "shape": "rectangle",
+      "placeholder": "Sandra\n30 ans,\nno drama",
+      "font_family": "Pacifico",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 168,
+      "color": "#a3431f",
+      "multiline": true,
+      "id": "k2264xt1",
+      "label": "Texte au dos",
+      "order": 2,
+      "x": 192,
+      "y": 35,
+      "width": 600,
+      "height": 741,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Pacifico",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "k2264xpd",
+      "label": "Photo au dos",
+      "order": 1,
+      "x": 192,
+      "y": 86,
+      "width": 600,
+      "height": 645,
+      "shape": "oval",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-lamas-a-lunettes-50-60.webp",
+      "zones": {
+        "k2264xt0": {
+          "x": 1138,
+          "y": -170,
+          "width": 680,
+          "height": 1177,
+          "font_size": 164
+        },
+        "k2264xt1": {
+          "x": 193,
+          "y": -202,
+          "width": 600,
+          "height": 1218,
+          "font_size": 164
+        },
+        "k2264xpd": {
+          "x": 216,
+          "y": 111,
+          "width": 555,
+          "height": 597
+        }
+      },
+      "rotation_y": 6.14
+    }
+  }
+}
