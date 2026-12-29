@@ -194,7 +194,7 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-cremaillere-petite-maison-et-lavande-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-cremaillere-petite-maison-et-lavande-50-60-deco.webp",
       "zones": {
         "k2352xt0": {
           "x": 1133,
@@ -212,9 +212,9 @@
         },
         "k2352xt2": {
           "x": 193,
-          "y": -202,
+          "y": -91,
           "width": 600,
-          "height": 1545,
+          "height": 1324,
           "font_size": 105
         },
         "k2352xp0": {
@@ -230,7 +230,48 @@
           "height": 527
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-cremaillere-petite-maison-et-lavande-50-60.webp",
+        "zones": {
+          "k2352xt0": {
+            "x": 1133,
+            "y": -17,
+            "width": 690,
+            "height": 200,
+            "font_size": 81
+          },
+          "k2352xt1": {
+            "x": 1133,
+            "y": 957,
+            "width": 690,
+            "height": 200,
+            "font_size": 81
+          },
+          "k2352xt2": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 105
+          },
+          "k2352xp0": {
+            "x": 1234.5,
+            "y": 352.20000000000005,
+            "width": 487,
+            "height": 527.2
+          },
+          "k2352xpd": {
+            "x": 250,
+            "y": 306,
+            "width": 487,
+            "height": 527
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

@@ -154,20 +154,20 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-perroquet-et-fanions-pirates-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-perroquet-et-fanions-pirates-50-60-deco.webp",
       "zones": {
         "k2308xt0": {
           "x": 1138,
           "y": 85,
           "width": 680,
-          "height": 1191,
+          "height": 1038,
           "font_size": 230
         },
         "k2308xt1": {
           "x": 193,
           "y": 57,
           "width": 600,
-          "height": 1229,
+          "height": 1066,
           "font_size": 170
         },
         "k2308xpd": {
@@ -177,7 +177,35 @@
           "height": 597
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-perroquet-et-fanions-pirates-50-60.webp",
+        "zones": {
+          "k2308xt0": {
+            "x": 1138,
+            "y": 85,
+            "width": 680,
+            "height": 1191,
+            "font_size": 230
+          },
+          "k2308xt1": {
+            "x": 193,
+            "y": 57,
+            "width": 600,
+            "height": 1229,
+            "font_size": 170
+          },
+          "k2308xpd": {
+            "x": 216,
+            "y": 373,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

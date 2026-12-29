@@ -194,7 +194,7 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-moto-vintage-pneu-crante-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-moto-vintage-pneu-crante-50-60-deco.webp",
       "zones": {
         "k2296xt0": {
           "x": 1133,
@@ -212,9 +212,9 @@
         },
         "k2296xt2": {
           "x": 193,
-          "y": -202,
+          "y": -91,
           "width": 600,
-          "height": 1545,
+          "height": 1324,
           "font_size": 134
         },
         "k2296xp0": {
@@ -230,7 +230,48 @@
           "height": 598
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-moto-vintage-pneu-crante-50-60.webp",
+        "zones": {
+          "k2296xt0": {
+            "x": 1133,
+            "y": -60,
+            "width": 690,
+            "height": 200,
+            "font_size": 103
+          },
+          "k2296xt1": {
+            "x": 1133,
+            "y": 1000,
+            "width": 690,
+            "height": 200,
+            "font_size": 89
+          },
+          "k2296xt2": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 134
+          },
+          "k2296xp0": {
+            "x": 1174.1,
+            "y": 255,
+            "width": 607.9,
+            "height": 606.3
+          },
+          "k2296xpd": {
+            "x": 193,
+            "y": 271,
+            "width": 600,
+            "height": 598
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

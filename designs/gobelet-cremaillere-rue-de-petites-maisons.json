@@ -154,20 +154,20 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-cremaillere-rue-de-petites-maisons-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-cremaillere-rue-de-petites-maisons-50-60-deco.webp",
       "zones": {
         "k2339xt0": {
           "x": 1138,
-          "y": -170,
+          "y": -4,
           "width": 680,
-          "height": 1180,
+          "height": 1014,
           "font_size": 208
         },
         "k2339xt1": {
           "x": 193,
-          "y": -202,
+          "y": -4,
           "width": 600,
-          "height": 1259,
+          "height": 1061,
           "font_size": 170
         },
         "k2339xpd": {
@@ -177,7 +177,35 @@
           "height": 555
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-cremaillere-rue-de-petites-maisons-50-60.webp",
+        "zones": {
+          "k2339xt0": {
+            "x": 1138,
+            "y": -170,
+            "width": 680,
+            "height": 1180,
+            "font_size": 208
+          },
+          "k2339xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1259,
+            "font_size": 170
+          },
+          "k2339xpd": {
+            "x": 216,
+            "y": 152,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

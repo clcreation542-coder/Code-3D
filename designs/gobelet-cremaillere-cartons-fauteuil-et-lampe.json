@@ -154,20 +154,20 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-cremaillere-cartons-fauteuil-et-lampe-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-cremaillere-cartons-fauteuil-et-lampe-50-60-deco.webp",
       "zones": {
         "k2344xt0": {
           "x": 1138,
-          "y": -170,
+          "y": 28,
           "width": 680,
-          "height": 1208,
+          "height": 1010,
           "font_size": 170
         },
         "k2344xt1": {
           "x": 193,
-          "y": -202,
+          "y": 28,
           "width": 600,
-          "height": 1219,
+          "height": 989,
           "font_size": 170
         },
         "k2344xpd": {
@@ -177,7 +177,35 @@
           "height": 597
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-cremaillere-cartons-fauteuil-et-lampe-50-60.webp",
+        "zones": {
+          "k2344xt0": {
+            "x": 1138,
+            "y": -170,
+            "width": 680,
+            "height": 1208,
+            "font_size": 170
+          },
+          "k2344xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1219,
+            "font_size": 170
+          },
+          "k2344xpd": {
+            "x": 216,
+            "y": 112,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

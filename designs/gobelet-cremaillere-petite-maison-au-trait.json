@@ -175,20 +175,20 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-cremaillere-petite-maison-au-trait-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-cremaillere-petite-maison-au-trait-50-60-deco.webp",
       "zones": {
         "k2355xt0": {
           "x": 1108,
-          "y": 7,
+          "y": 13,
           "width": 740,
-          "height": 140,
+          "height": 134,
           "font_size": 112
         },
         "k2355xt1": {
           "x": 193,
-          "y": -202,
+          "y": 13,
           "width": 600,
-          "height": 1545,
+          "height": 1115,
           "font_size": 112
         },
         "k2355xpd": {
@@ -201,11 +201,46 @@
           "x": 1108,
           "y": 993,
           "width": 740,
-          "height": 140,
+          "height": 135,
           "font_size": 112
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-cremaillere-petite-maison-au-trait-50-60.webp",
+        "zones": {
+          "k2355xt0": {
+            "x": 1108,
+            "y": 7,
+            "width": 740,
+            "height": 140,
+            "font_size": 112
+          },
+          "k2355xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 112
+          },
+          "k2355xpd": {
+            "x": 216,
+            "y": 272,
+            "width": 555,
+            "height": 597
+          },
+          "k2355xt9": {
+            "x": 1108,
+            "y": 993,
+            "width": 740,
+            "height": 140,
+            "font_size": 112
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

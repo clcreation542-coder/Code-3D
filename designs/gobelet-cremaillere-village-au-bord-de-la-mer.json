@@ -154,20 +154,20 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-cremaillere-village-au-bord-de-la-mer-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-cremaillere-village-au-bord-de-la-mer-50-60-deco.webp",
       "zones": {
         "k2346xt0": {
           "x": 1138,
-          "y": -170,
+          "y": -11,
           "width": 680,
-          "height": 1135,
+          "height": 976,
           "font_size": 135
         },
         "k2346xt1": {
           "x": 193,
-          "y": -202,
+          "y": -11,
           "width": 600,
-          "height": 1204,
+          "height": 1013,
           "font_size": 135
         },
         "k2346xpd": {
@@ -177,7 +177,35 @@
           "height": 597
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-cremaillere-village-au-bord-de-la-mer-50-60.webp",
+        "zones": {
+          "k2346xt0": {
+            "x": 1138,
+            "y": -170,
+            "width": 680,
+            "height": 1135,
+            "font_size": 135
+          },
+          "k2346xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1204,
+            "font_size": 135
+          },
+          "k2346xpd": {
+            "x": 216,
+            "y": 104,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

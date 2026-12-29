@@ -154,20 +154,20 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-queue-de-sirene-et-meduses-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-queue-de-sirene-et-meduses-50-60-deco.webp",
       "zones": {
         "k2310xt0": {
           "x": 1138,
-          "y": 29,
+          "y": 79,
           "width": 680,
-          "height": 984,
+          "height": 934,
           "font_size": 197
         },
         "k2310xt1": {
           "x": 193,
-          "y": 40,
+          "y": 79,
           "width": 600,
-          "height": 1090,
+          "height": 939,
           "font_size": 170
         },
         "k2310xpd": {
@@ -177,7 +177,35 @@
           "height": 555
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-queue-de-sirene-et-meduses-50-60.webp",
+        "zones": {
+          "k2310xt0": {
+            "x": 1138,
+            "y": 29,
+            "width": 680,
+            "height": 984,
+            "font_size": 197
+          },
+          "k2310xt1": {
+            "x": 193,
+            "y": 40,
+            "width": 600,
+            "height": 1090,
+            "font_size": 170
+          },
+          "k2310xpd": {
+            "x": 216,
+            "y": 307,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

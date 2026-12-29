@@ -154,7 +154,7 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-compteur-de-voiture-ancienne-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-compteur-de-voiture-ancienne-50-60-deco.webp",
       "zones": {
         "k2298xt0": {
           "x": 1194,
@@ -165,9 +165,9 @@
         },
         "k2298xt1": {
           "x": 193,
-          "y": -202,
+          "y": -91,
           "width": 600,
-          "height": 1545,
+          "height": 1324,
           "font_size": 90
         },
         "k2298xpd": {
@@ -177,7 +177,35 @@
           "height": 555
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-compteur-de-voiture-ancienne-50-60.webp",
+        "zones": {
+          "k2298xt0": {
+            "x": 1194,
+            "y": 374,
+            "width": 575,
+            "height": 265,
+            "font_size": 102
+          },
+          "k2298xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 90
+          },
+          "k2298xpd": {
+            "x": 216,
+            "y": 292,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

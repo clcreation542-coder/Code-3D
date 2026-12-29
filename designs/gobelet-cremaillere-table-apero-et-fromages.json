@@ -154,20 +154,20 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-cremaillere-table-apero-et-fromages-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-cremaillere-table-apero-et-fromages-50-60-deco.webp",
       "zones": {
         "k2342xt0": {
           "x": 1138,
-          "y": -170,
+          "y": 29,
           "width": 680,
-          "height": 1104,
+          "height": 905,
           "font_size": 95
         },
         "k2342xt1": {
           "x": 193,
-          "y": -202,
+          "y": 29,
           "width": 600,
-          "height": 1309,
+          "height": 1078,
           "font_size": 95
         },
         "k2342xpd": {
@@ -177,7 +177,35 @@
           "height": 597
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-cremaillere-table-apero-et-fromages-50-60.webp",
+        "zones": {
+          "k2342xt0": {
+            "x": 1138,
+            "y": -170,
+            "width": 680,
+            "height": 1104,
+            "font_size": 95
+          },
+          "k2342xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1309,
+            "font_size": 95
+          },
+          "k2342xpd": {
+            "x": 216,
+            "y": 157,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }
