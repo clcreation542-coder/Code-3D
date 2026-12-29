@@ -154,20 +154,20 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ligne-d-eau-et-lunettes-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ligne-d-eau-et-lunettes-50-60-deco.webp",
       "zones": {
         "k2249xt0": {
           "x": 1138,
-          "y": -170,
+          "y": 13,
           "width": 680,
-          "height": 1201,
+          "height": 1018,
           "font_size": 154
         },
         "k2249xt1": {
           "x": 193,
-          "y": -202,
+          "y": 13,
           "width": 600,
-          "height": 1250,
+          "height": 1035,
           "font_size": 154
         },
         "k2249xpd": {
@@ -177,7 +177,35 @@
           "height": 555
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ligne-d-eau-et-lunettes-50-60.webp",
+        "zones": {
+          "k2249xt0": {
+            "x": 1138,
+            "y": -170,
+            "width": 680,
+            "height": 1201,
+            "font_size": 154
+          },
+          "k2249xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1250,
+            "font_size": 154
+          },
+          "k2249xpd": {
+            "x": 216,
+            "y": 148,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

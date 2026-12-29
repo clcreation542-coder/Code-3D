@@ -154,20 +154,20 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-baby-shower-canard-et-ses-canetons-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-baby-shower-canard-et-ses-canetons-50-60-deco.webp",
       "zones": {
         "k2225xt0": {
           "x": 1138,
-          "y": -170,
+          "y": -2,
           "width": 680,
-          "height": 1212,
+          "height": 1044,
           "font_size": 174
         },
         "k2225xt1": {
           "x": 193,
-          "y": -202,
+          "y": -2,
           "width": 600,
-          "height": 1234,
+          "height": 1034,
           "font_size": 170
         },
         "k2225xpd": {
@@ -177,7 +177,35 @@
           "height": 555
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-baby-shower-canard-et-ses-canetons-50-60.webp",
+        "zones": {
+          "k2225xt0": {
+            "x": 1138,
+            "y": -170,
+            "width": 680,
+            "height": 1212,
+            "font_size": 174
+          },
+          "k2225xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1234,
+            "font_size": 170
+          },
+          "k2225xpd": {
+            "x": 216,
+            "y": 140,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

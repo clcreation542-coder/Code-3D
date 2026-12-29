@@ -154,20 +154,20 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-baby-shower-ballons-et-grands-rubans-gender-reveal-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-baby-shower-ballons-et-grands-rubans-gender-reveal-50-60-deco.webp",
       "zones": {
         "k2226xt0": {
           "x": 1138,
           "y": 114,
           "width": 680,
-          "height": 1162,
+          "height": 1008,
           "font_size": 137
         },
         "k2226xt1": {
           "x": 193,
           "y": 106,
           "width": 600,
-          "height": 1180,
+          "height": 1016,
           "font_size": 137
         },
         "k2226xpd": {
@@ -177,7 +177,35 @@
           "height": 597
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-baby-shower-ballons-et-grands-rubans-gender-reveal-50-60.webp",
+        "zones": {
+          "k2226xt0": {
+            "x": 1138,
+            "y": 114,
+            "width": 680,
+            "height": 1162,
+            "font_size": 137
+          },
+          "k2226xt1": {
+            "x": 193,
+            "y": 106,
+            "width": 600,
+            "height": 1180,
+            "font_size": 137
+          },
+          "k2226xpd": {
+            "x": 216,
+            "y": 397,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

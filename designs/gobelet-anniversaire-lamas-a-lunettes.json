@@ -154,20 +154,20 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-lamas-a-lunettes-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-lamas-a-lunettes-50-60-deco.webp",
       "zones": {
         "k2264xt0": {
           "x": 1138,
-          "y": -170,
+          "y": 21,
           "width": 680,
-          "height": 1177,
+          "height": 986,
           "font_size": 164
         },
         "k2264xt1": {
           "x": 193,
-          "y": -202,
+          "y": 21,
           "width": 600,
-          "height": 1218,
+          "height": 995,
           "font_size": 164
         },
         "k2264xpd": {
@@ -177,7 +177,35 @@
           "height": 597
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-lamas-a-lunettes-50-60.webp",
+        "zones": {
+          "k2264xt0": {
+            "x": 1138,
+            "y": -170,
+            "width": 680,
+            "height": 1177,
+            "font_size": 164
+          },
+          "k2264xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1218,
+            "font_size": 164
+          },
+          "k2264xpd": {
+            "x": 216,
+            "y": 111,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

@@ -154,20 +154,20 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-baby-shower-petits-vetements-sur-un-fil-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-baby-shower-petits-vetements-sur-un-fil-50-60-deco.webp",
       "zones": {
         "k2224xt0": {
           "x": 1138,
           "y": 110,
           "width": 680,
-          "height": 1166,
+          "height": 1033,
           "font_size": 174
         },
         "k2224xt1": {
           "x": 193,
           "y": 84,
           "width": 600,
-          "height": 1202,
+          "height": 1059,
           "font_size": 170
         },
         "k2224xpd": {
@@ -177,7 +177,35 @@
           "height": 597
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-baby-shower-petits-vetements-sur-un-fil-50-60.webp",
+        "zones": {
+          "k2224xt0": {
+            "x": 1138,
+            "y": 110,
+            "width": 680,
+            "height": 1166,
+            "font_size": 174
+          },
+          "k2224xt1": {
+            "x": 193,
+            "y": 84,
+            "width": 600,
+            "height": 1202,
+            "font_size": 170
+          },
+          "k2224xpd": {
+            "x": 216,
+            "y": 387,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

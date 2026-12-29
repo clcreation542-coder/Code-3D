@@ -154,7 +154,7 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-medaille-du-survivant-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-medaille-du-survivant-50-60-deco.webp",
       "zones": {
         "k2269xt0": {
           "x": 1294,
@@ -165,9 +165,9 @@
         },
         "k2269xt1": {
           "x": 193,
-          "y": -202,
+          "y": -91,
           "width": 600,
-          "height": 1545,
+          "height": 1324,
           "font_size": 96
         },
         "k2269xpd": {
@@ -177,7 +177,35 @@
           "height": 555
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-medaille-du-survivant-50-60.webp",
+        "zones": {
+          "k2269xt0": {
+            "x": 1294,
+            "y": 273,
+            "width": 373,
+            "height": 379,
+            "font_size": 110
+          },
+          "k2269xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 96
+          },
+          "k2269xpd": {
+            "x": 216,
+            "y": 292,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }
