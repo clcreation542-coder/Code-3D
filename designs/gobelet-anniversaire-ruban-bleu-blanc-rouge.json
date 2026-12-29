@@ -1,0 +1,246 @@
+{
+  "id": "gobelet-anniversaire-personnalise-ruban-bleu-blanc-rouge-my87loj9f8eq",
+  "name": "Gobelet Anniversaire Personnalisé – Ruban Bleu Blanc Rouge",
+  "shopify_handle": "gobelet-anniversaire-ruban-bleu-blanc-rouge",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ruban-bleu-blanc-rouge.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.12,
+      "font_size": 173,
+      "color": "#1f3f7a",
+      "multiline": true,
+      "id": "k2396xt0",
+      "label": "Texte principal",
+      "order": 1,
+      "x": 1121,
+      "y": 333,
+      "width": 714,
+      "height": 194,
+      "shape": "rectangle",
+      "placeholder": "Fabrice",
+      "font_family": "Montserrat",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 0.74,
+      "font_size": 226,
+      "color": "#1f3f7a",
+      "multiline": true,
+      "id": "k2396xt1",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1255,
+      "y": 541,
+      "width": 446,
+      "height": 334,
+      "shape": "rectangle",
+      "placeholder": "50\nans",
+      "font_family": "Montserrat",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 150,
+      "color": "#1f3f7a",
+      "multiline": true,
+      "id": "k2396xt2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 192,
+      "y": 168,
+      "width": 600,
+      "height": 932,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Montserrat",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "k2396xpd",
+      "label": "Photo au dos",
+      "order": 1,
+      "x": 192,
+      "y": 311,
+      "width": 600,
+      "height": 645,
+      "shape": "oval",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ruban-bleu-blanc-rouge-50-60-deco.webp",
+      "zones": {
+        "k2396xt0": {
+          "x": 1121,
+          "y": 326,
+          "width": 714,
+          "height": 194,
+          "font_size": 173
+        },
+        "k2396xt1": {
+          "x": 1256,
+          "y": 533,
+          "width": 445,
+          "height": 333,
+          "font_size": 225
+        },
+        "k2396xt2": {
+          "x": 193,
+          "y": -67,
+          "width": 600,
+          "height": 1269,
+          "font_size": 150
+        },
+        "k2396xpd": {
+          "x": 216,
+          "y": 311,
+          "width": 555,
+          "height": 597
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ruban-bleu-blanc-rouge-50-60.webp",
+        "zones": {
+          "k2396xt0": {
+            "x": 1121,
+            "y": 326,
+            "width": 714,
+            "height": 194,
+            "font_size": 173
+          },
+          "k2396xt1": {
+            "x": 1256,
+            "y": 533,
+            "width": 445,
+            "height": 333,
+            "font_size": 225
+          },
+          "k2396xt2": {
+            "x": 193,
+            "y": -67,
+            "width": 600,
+            "height": 1353,
+            "font_size": 150
+          },
+          "k2396xpd": {
+            "x": 216,
+            "y": 311,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  }
+}

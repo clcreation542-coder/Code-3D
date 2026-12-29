@@ -1,0 +1,246 @@
+{
+  "id": "gobelet-anniversaire-personnalise-italie-drapeau-basilic-my87loj9ddif",
+  "name": "Gobelet Anniversaire Personnalisé – Italie, Drapeau & Basilic",
+  "shopify_handle": "gobelet-anniversaire-italie-drapeau-basilic",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-italie-drapeau-basilic.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.12,
+      "font_size": 170,
+      "color": "#9c2620",
+      "multiline": true,
+      "id": "k2399xt0",
+      "label": "Texte principal",
+      "order": 1,
+      "x": 1122,
+      "y": 314,
+      "width": 712,
+      "height": 190,
+      "shape": "rectangle",
+      "placeholder": "Giuliana",
+      "font_family": "Playfair Display",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 196,
+      "color": "#9c2620",
+      "multiline": true,
+      "id": "k2399xt1",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1160,
+      "y": 481,
+      "width": 637,
+      "height": 220,
+      "shape": "rectangle",
+      "placeholder": "60 ans",
+      "font_family": "Playfair Display",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 150,
+      "color": "#9c2620",
+      "multiline": true,
+      "id": "k2399xt2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 192,
+      "y": 207,
+      "width": 600,
+      "height": 627,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Playfair Display",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "k2399xpd",
+      "label": "Photo au dos",
+      "order": 1,
+      "x": 192,
+      "y": 221,
+      "width": 600,
+      "height": 600,
+      "shape": "rectangle",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-italie-drapeau-basilic-50-60-deco.webp",
+      "zones": {
+        "k2399xt0": {
+          "x": 1122,
+          "y": 313,
+          "width": 712,
+          "height": 190,
+          "font_size": 170
+        },
+        "k2399xt1": {
+          "x": 1160,
+          "y": 480,
+          "width": 637,
+          "height": 220,
+          "font_size": 196
+        },
+        "k2399xt2": {
+          "x": 193,
+          "y": 51,
+          "width": 600,
+          "height": 1023,
+          "font_size": 150
+        },
+        "k2399xpd": {
+          "x": 216,
+          "y": 246,
+          "width": 555,
+          "height": 555
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-italie-drapeau-basilic-50-60.webp",
+        "zones": {
+          "k2399xt0": {
+            "x": 1122,
+            "y": 313,
+            "width": 712,
+            "height": 190,
+            "font_size": 170
+          },
+          "k2399xt1": {
+            "x": 1160,
+            "y": 480,
+            "width": 637,
+            "height": 220,
+            "font_size": 196
+          },
+          "k2399xt2": {
+            "x": 193,
+            "y": -28,
+            "width": 600,
+            "height": 1102,
+            "font_size": 150
+          },
+          "k2399xpd": {
+            "x": 216,
+            "y": 246,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  }
+}

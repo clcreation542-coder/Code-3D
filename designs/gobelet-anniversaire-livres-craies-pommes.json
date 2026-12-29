@@ -1,0 +1,185 @@
+{
+  "id": "gobelet-anniversaire-personnalise-livres-craies-pommes-my87loj9mm6n",
+  "name": "Gobelet Anniversaire Personnalisé – Livres, Craies & Pommes",
+  "shopify_handle": "gobelet-anniversaire-livres-craies-pommes",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-livres-craies-pommes.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 0.985,
+      "font_size": 142,
+      "color": "#1d3557",
+      "multiline": true,
+      "id": "k2401xt0",
+      "label": "Texte principal",
+      "order": 1,
+      "x": 1117,
+      "y": 348,
+      "width": 722,
+      "height": 280,
+      "shape": "rectangle",
+      "placeholder": "Merci\nMaîtresse",
+      "font_family": "Lora",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 156,
+      "color": "#1d3557",
+      "multiline": true,
+      "id": "k2401xt1",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1207,
+      "y": 626,
+      "width": 542,
+      "height": 175,
+      "shape": "rectangle",
+      "placeholder": "Estelle",
+      "font_family": "Lora",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-livres-craies-pommes-50-60-deco.webp",
+      "zones": {
+        "k2401xt0": {
+          "x": 1117,
+          "y": 348,
+          "width": 722,
+          "height": 280,
+          "font_size": 142
+        },
+        "k2401xt1": {
+          "x": 1207,
+          "y": 626,
+          "width": 542,
+          "height": 175,
+          "font_size": 156
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-livres-craies-pommes-50-60.webp",
+        "zones": {
+          "k2401xt0": {
+            "x": 1117,
+            "y": 348,
+            "width": 722,
+            "height": 280,
+            "font_size": 142
+          },
+          "k2401xt1": {
+            "x": 1207,
+            "y": 626,
+            "width": 542,
+            "height": 175,
+            "font_size": 156
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  }
+}

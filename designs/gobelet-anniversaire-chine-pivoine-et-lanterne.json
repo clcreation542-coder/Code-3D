@@ -1,0 +1,212 @@
+{
+  "id": "gobelet-anniversaire-personnalise-chine-pivoine-et-lanterne-my7uz55yx6f6",
+  "name": "Gobelet Anniversaire Personnalisé – Chine, Pivoine & Lanterne",
+  "shopify_handle": "gobelet-anniversaire-chine-pivoine-et-lanterne",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-chine-pivoine-et-lanterne.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.12,
+      "font_size": 165,
+      "color": "#b51f1c",
+      "multiline": true,
+      "id": "k2383xt0",
+      "label": "Texte du haut",
+      "order": 1,
+      "x": 1349,
+      "y": 381,
+      "width": 351,
+      "height": 193,
+      "shape": "rectangle",
+      "placeholder": "Wei",
+      "font_family": "Cinzel",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 120,
+      "color": "#b51f1c",
+      "multiline": true,
+      "id": "k2383xt9",
+      "label": "Texte du bas",
+      "order": 2,
+      "x": 1294,
+      "y": 549,
+      "width": 451,
+      "height": 142,
+      "shape": "rectangle",
+      "placeholder": "60 ans",
+      "font_family": "Cinzel",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 150,
+      "color": "#b51f1c",
+      "multiline": true,
+      "id": "k2383xt1",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 192,
+      "y": 35,
+      "width": 600,
+      "height": 1070,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Cinzel",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "k2383xpd",
+      "label": "Photo au dos",
+      "order": 1,
+      "x": 192,
+      "y": 248,
+      "width": 600,
+      "height": 645,
+      "shape": "arch",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-chine-pivoine-et-lanterne-50-60.webp",
+      "zones": {
+        "k2383xt0": {
+          "x": 1340,
+          "y": 368,
+          "width": 376,
+          "height": 206,
+          "font_size": 177
+        },
+        "k2383xt1": {
+          "x": 193,
+          "y": -202,
+          "width": 600,
+          "height": 1545,
+          "font_size": 150
+        },
+        "k2383xpd": {
+          "x": 216,
+          "y": 272,
+          "width": 555,
+          "height": 597
+        },
+        "k2383xt9": {
+          "x": 1281,
+          "y": 548,
+          "width": 483,
+          "height": 152,
+          "font_size": 128
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true
+    }
+  }
+}
