@@ -1,0 +1,246 @@
+{
+  "id": "gobelet-mariage-personnalise-c-urs-suspendus-roses-my87lojh9wcg",
+  "name": "Gobelet Mariage Personnalisé – Cœurs Suspendus & Roses",
+  "shopify_handle": "gobelet-mariage-c-urs-suspendus-roses",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-c-urs-suspendus-roses.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 0.87,
+      "font_size": 192,
+      "color": "#a0505c",
+      "multiline": true,
+      "id": "k2498xt0",
+      "label": "Texte principal",
+      "order": 1,
+      "x": 1122,
+      "y": 338,
+      "width": 713,
+      "height": 334,
+      "shape": "rectangle",
+      "placeholder": "Océane\n& Killian",
+      "font_family": "Allura",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 103,
+      "color": "#a0505c",
+      "multiline": true,
+      "id": "k2498xt1",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1151,
+      "y": 676,
+      "width": 654,
+      "height": 115,
+      "shape": "rectangle",
+      "placeholder": "24 juillet 2027",
+      "font_family": "Allura",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 111,
+      "color": "#a0505c",
+      "multiline": true,
+      "id": "k2498xt2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 192,
+      "y": 278,
+      "width": 600,
+      "height": 575,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Allura",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "k2498xpd",
+      "label": "Photo au dos",
+      "order": 1,
+      "x": 192,
+      "y": 288,
+      "width": 600,
+      "height": 555,
+      "shape": "arch",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-c-urs-suspendus-roses-50-60-deco.webp",
+      "zones": {
+        "k2498xt0": {
+          "x": 1124,
+          "y": 339,
+          "width": 708,
+          "height": 332,
+          "font_size": 191
+        },
+        "k2498xt1": {
+          "x": 1151,
+          "y": 676,
+          "width": 654,
+          "height": 115,
+          "font_size": 103
+        },
+        "k2498xt2": {
+          "x": 193,
+          "y": 106,
+          "width": 600,
+          "height": 935,
+          "font_size": 107
+        },
+        "k2498xpd": {
+          "x": 216,
+          "y": 290,
+          "width": 555,
+          "height": 555
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-c-urs-suspendus-roses-50-60.webp",
+        "zones": {
+          "k2498xt0": {
+            "x": 1124,
+            "y": 339,
+            "width": 708,
+            "height": 332,
+            "font_size": 191
+          },
+          "k2498xt1": {
+            "x": 1151,
+            "y": 676,
+            "width": 654,
+            "height": 115,
+            "font_size": 103
+          },
+          "k2498xt2": {
+            "x": 193,
+            "y": 43,
+            "width": 600,
+            "height": 1050,
+            "font_size": 107
+          },
+          "k2498xpd": {
+            "x": 216,
+            "y": 290,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  }
+}

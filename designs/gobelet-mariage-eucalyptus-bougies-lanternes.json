@@ -1,0 +1,246 @@
+{
+  "id": "gobelet-mariage-personnalise-eucalyptus-bougies-lanternes-my87lojg6e2n",
+  "name": "Gobelet Mariage Personnalisé – Eucalyptus, Bougies & Lanternes",
+  "shopify_handle": "gobelet-mariage-eucalyptus-bougies-lanternes",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-eucalyptus-bougies-lanternes.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.09,
+      "font_size": 183,
+      "color": "#4a5f4c",
+      "multiline": true,
+      "id": "k2494xt0",
+      "label": "Texte principal",
+      "order": 1,
+      "x": 1191,
+      "y": 103,
+      "width": 573,
+      "height": 598,
+      "shape": "rectangle",
+      "placeholder": "Hélène\n&\nVincent",
+      "font_family": "Great Vibes",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 106,
+      "color": "#4a5f4c",
+      "multiline": true,
+      "id": "k2494xt1",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1212,
+      "y": 685,
+      "width": 532,
+      "height": 119,
+      "shape": "rectangle",
+      "placeholder": "2 octobre 2027",
+      "font_family": "Great Vibes",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 105,
+      "color": "#4a5f4c",
+      "multiline": true,
+      "id": "k2494xt2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 192,
+      "y": 35,
+      "width": 600,
+      "height": 795,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Great Vibes",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "k2494xpd",
+      "label": "Photo au dos",
+      "order": 1,
+      "x": 192,
+      "y": 113,
+      "width": 600,
+      "height": 645,
+      "shape": "arch",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-eucalyptus-bougies-lanternes-50-60-deco.webp",
+      "zones": {
+        "k2494xt0": {
+          "x": 1123,
+          "y": 33,
+          "width": 711,
+          "height": 746,
+          "font_size": 228
+        },
+        "k2494xt1": {
+          "x": 1148,
+          "y": 760,
+          "width": 660,
+          "height": 148,
+          "font_size": 132
+        },
+        "k2494xt2": {
+          "x": 193,
+          "y": 34,
+          "width": 600,
+          "height": 1036,
+          "font_size": 102
+        },
+        "k2494xpd": {
+          "x": 216,
+          "y": 138,
+          "width": 555,
+          "height": 597
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-eucalyptus-bougies-lanternes-50-60.webp",
+        "zones": {
+          "k2494xt0": {
+            "x": 1123,
+            "y": 33,
+            "width": 711,
+            "height": 746,
+            "font_size": 228
+          },
+          "k2494xt1": {
+            "x": 1148,
+            "y": 760,
+            "width": 660,
+            "height": 148,
+            "font_size": 132
+          },
+          "k2494xt2": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1272,
+            "font_size": 102
+          },
+          "k2494xpd": {
+            "x": 216,
+            "y": 138,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "id": "gobelet-anniversaire-personnalise-avions-grue-camions-de-chantier-my87loje49zn",
+  "name": "Gobelet Anniversaire Personnalisé – Avions, Grue & Camions de Chantier",
+  "shopify_handle": "gobelet-anniversaire-avions-grue-camions-de-chantier",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-avions-grue-camions-de-chantier.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.12,
+      "font_size": 264,
+      "color": "#2c4a66",
+      "multiline": true,
+      "id": "k2466xt0",
+      "label": "Texte principal",
+      "order": 1,
+      "x": 1171,
+      "y": 327,
+      "width": 614,
+      "height": 296,
+      "shape": "rectangle",
+      "placeholder": "Évan",
+      "font_family": "Pacifico",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 229,
+      "color": "#2c4a66",
+      "multiline": true,
+      "id": "k2466xt1",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1196,
+      "y": 564,
+      "width": 564,
+      "height": 256,
+      "shape": "rectangle",
+      "placeholder": "4 ans",
+      "font_family": "Pacifico",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 150,
+      "color": "#2c4a66",
+      "multiline": true,
+      "id": "k2466xt2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 192,
+      "y": 258,
+      "width": 600,
+      "height": 587,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Pacifico",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "k2466xpd",
+      "label": "Photo au dos",
+      "order": 1,
+      "x": 192,
+      "y": 268,
+      "width": 600,
+      "height": 567,
+      "shape": "arch",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-avions-grue-camions-de-chantier-50-60-deco.webp",
+      "zones": {
+        "k2466xt0": {
+          "x": 1122,
+          "y": 291,
+          "width": 712,
+          "height": 344,
+          "font_size": 307
+        },
+        "k2466xt1": {
+          "x": 1150,
+          "y": 567,
+          "width": 657,
+          "height": 299,
+          "font_size": 267
+        },
+        "k2466xt2": {
+          "x": 193,
+          "y": 88,
+          "width": 600,
+          "height": 942,
+          "font_size": 150
+        },
+        "k2466xpd": {
+          "x": 216,
+          "y": 277,
+          "width": 555,
+          "height": 555
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-avions-grue-camions-de-chantier-50-60.webp",
+        "zones": {
+          "k2466xt0": {
+            "x": 1122,
+            "y": 291,
+            "width": 712,
+            "height": 344,
+            "font_size": 307
+          },
+          "k2466xt1": {
+            "x": 1150,
+            "y": 567,
+            "width": 657,
+            "height": 299,
+            "font_size": 267
+          },
+          "k2466xt2": {
+            "x": 193,
+            "y": 23,
+            "width": 600,
+            "height": 1062,
+            "font_size": 150
+          },
+          "k2466xpd": {
+            "x": 216,
+            "y": 277,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  }
+}

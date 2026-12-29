@@ -1,0 +1,246 @@
+{
+  "id": "gobelet-cremaillere-personnalise-tasses-suspendues-pain-my87lojiyx44",
+  "name": "Gobelet Crémaillère Personnalisé – Tasses Suspendues & Pain",
+  "shopify_handle": "gobelet-cremaillere-tasses-suspendues-pain",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-cremaillere-tasses-suspendues-pain.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.12,
+      "font_size": 140,
+      "color": "#2f5a86",
+      "multiline": true,
+      "id": "k2517xt0",
+      "label": "Texte principal",
+      "order": 1,
+      "x": 1168,
+      "y": 309,
+      "width": 619,
+      "height": 157,
+      "shape": "rectangle",
+      "placeholder": "La cuisine",
+      "font_family": "Satisfy",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.13,
+      "font_size": 147,
+      "color": "#2f5a86",
+      "multiline": true,
+      "id": "k2517xt1",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1194,
+      "y": 477,
+      "width": 569,
+      "height": 332,
+      "shape": "rectangle",
+      "placeholder": "de Marie\n& Luc",
+      "font_family": "Satisfy",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 116,
+      "color": "#2f5a86",
+      "multiline": true,
+      "id": "k2517xt2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 192,
+      "y": 299,
+      "width": 600,
+      "height": 489,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Satisfy",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "k2517xpd",
+      "label": "Photo au dos",
+      "order": 1,
+      "x": 192,
+      "y": 309,
+      "width": 600,
+      "height": 469,
+      "shape": "rounded",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-cremaillere-tasses-suspendues-pain-50-60-deco.webp",
+      "zones": {
+        "k2517xt0": {
+          "x": 1122,
+          "y": 274,
+          "width": 712,
+          "height": 180,
+          "font_size": 161
+        },
+        "k2517xt1": {
+          "x": 1152,
+          "y": 467,
+          "width": 651,
+          "height": 382,
+          "font_size": 169
+        },
+        "k2517xt2": {
+          "x": 193,
+          "y": 139,
+          "width": 600,
+          "height": 860,
+          "font_size": 113
+        },
+        "k2517xpd": {
+          "x": 216,
+          "y": 269,
+          "width": 555,
+          "height": 555
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-cremaillere-tasses-suspendues-pain-50-60.webp",
+        "zones": {
+          "k2517xt0": {
+            "x": 1122,
+            "y": 274,
+            "width": 712,
+            "height": 180,
+            "font_size": 161
+          },
+          "k2517xt1": {
+            "x": 1152,
+            "y": 467,
+            "width": 651,
+            "height": 382,
+            "font_size": 169
+          },
+          "k2517xt2": {
+            "x": 193,
+            "y": 64,
+            "width": 600,
+            "height": 964,
+            "font_size": 113
+          },
+          "k2517xpd": {
+            "x": 216,
+            "y": 269,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  }
+}

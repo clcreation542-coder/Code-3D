@@ -1,0 +1,246 @@
+{
+  "id": "gobelet-mariage-personnalise-fil-d-or-rameaux-my87lojiijqd",
+  "name": "Gobelet Mariage Personnalisé – Fil d'Or & Rameaux",
+  "shopify_handle": "gobelet-mariage-fil-d-or-rameaux",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-fil-d-or-rameaux.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 0.835,
+      "font_size": 155,
+      "color": "#8a6414",
+      "multiline": true,
+      "id": "k2510xt0",
+      "label": "Texte principal",
+      "order": 1,
+      "x": 1121,
+      "y": 272,
+      "width": 714,
+      "height": 388,
+      "shape": "rectangle",
+      "placeholder": "Emma\n&\nPaul-Henri",
+      "font_family": "Allura",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 122,
+      "color": "#8a6414",
+      "multiline": true,
+      "id": "k2510xt1",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1149,
+      "y": 660,
+      "width": 658,
+      "height": 137,
+      "shape": "rectangle",
+      "placeholder": "19 juin 2027",
+      "font_family": "Allura",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 88,
+      "color": "#8a6414",
+      "multiline": true,
+      "id": "k2510xt2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 192,
+      "y": 199,
+      "width": 600,
+      "height": 681,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Allura",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "k2510xpd",
+      "label": "Photo au dos",
+      "order": 1,
+      "x": 192,
+      "y": 217,
+      "width": 600,
+      "height": 645,
+      "shape": "arch",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-fil-d-or-rameaux-50-60-deco.webp",
+      "zones": {
+        "k2510xt0": {
+          "x": 1123,
+          "y": 273,
+          "width": 710,
+          "height": 386,
+          "font_size": 154
+        },
+        "k2510xt1": {
+          "x": 1152,
+          "y": 661,
+          "width": 651,
+          "height": 136,
+          "font_size": 121
+        },
+        "k2510xt2": {
+          "x": 193,
+          "y": 32,
+          "width": 600,
+          "height": 1011,
+          "font_size": 85
+        },
+        "k2510xpd": {
+          "x": 216,
+          "y": 243,
+          "width": 555,
+          "height": 597
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-fil-d-or-rameaux-50-60.webp",
+        "zones": {
+          "k2510xt0": {
+            "x": 1123,
+            "y": 273,
+            "width": 710,
+            "height": 386,
+            "font_size": 154
+          },
+          "k2510xt1": {
+            "x": 1152,
+            "y": 661,
+            "width": 651,
+            "height": 136,
+            "font_size": 121
+          },
+          "k2510xt2": {
+            "x": 193,
+            "y": -36,
+            "width": 600,
+            "height": 1156,
+            "font_size": 85
+          },
+          "k2510xpd": {
+            "x": 216,
+            "y": 243,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  }
+}

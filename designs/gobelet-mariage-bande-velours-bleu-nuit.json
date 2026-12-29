@@ -1,0 +1,220 @@
+{
+  "id": "gobelet-mariage-personnalise-bande-velours-bleu-nuit-my87lojg18wk",
+  "name": "Gobelet Mariage Personnalisé – Bande Velours Bleu Nuit",
+  "shopify_handle": "gobelet-mariage-bande-velours-bleu-nuit",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-bande-velours-bleu-nuit.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.12,
+      "font_size": 99,
+      "color": "#e6bd5c",
+      "multiline": true,
+      "id": "k2489xt0",
+      "label": "Texte principal",
+      "order": 1,
+      "x": 1170,
+      "y": 467,
+      "width": 616,
+      "height": 111,
+      "shape": "rectangle",
+      "placeholder": "Victoire & Louis",
+      "font_family": "Great Vibes",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 84,
+      "color": "#e6bd5c",
+      "multiline": true,
+      "id": "k2489xt1",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1222,
+      "y": 588,
+      "width": 513,
+      "height": 94,
+      "shape": "rectangle",
+      "placeholder": "18 septembre 2027",
+      "font_family": "Great Vibes",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 108,
+      "color": "#e6bd5c",
+      "multiline": true,
+      "id": "k2489xt2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 192,
+      "y": 456,
+      "width": 600,
+      "height": 224,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Great Vibes",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-bande-velours-bleu-nuit-50-60-deco.webp",
+      "zones": {
+        "k2489xt0": {
+          "x": 1170,
+          "y": 467,
+          "width": 616,
+          "height": 111,
+          "font_size": 99
+        },
+        "k2489xt1": {
+          "x": 1222,
+          "y": 588,
+          "width": 513,
+          "height": 94,
+          "font_size": 84
+        },
+        "k2489xt2": {
+          "x": 193,
+          "y": 458,
+          "width": 600,
+          "height": 224,
+          "font_size": 108
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-bande-velours-bleu-nuit-50-60.webp",
+        "zones": {
+          "k2489xt0": {
+            "x": 1170,
+            "y": 467,
+            "width": 616,
+            "height": 111,
+            "font_size": 99
+          },
+          "k2489xt1": {
+            "x": 1222,
+            "y": 588,
+            "width": 513,
+            "height": 94,
+            "font_size": 84
+          },
+          "k2489xt2": {
+            "x": 193,
+            "y": 458,
+            "width": 600,
+            "height": 224,
+            "font_size": 108
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  }
+}

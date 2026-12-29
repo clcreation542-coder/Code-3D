@@ -1,0 +1,237 @@
+{
+  "id": "gobelet-mariage-personnalise-cadre-dore-danse-des-maries-my88jywv1jzz",
+  "name": "Gobelet Mariage Personnalisé – Cadre Doré & Danse des Mariés",
+  "shopify_handle": "gobelet-mariage-cadre-dore-danse-des-maries",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-cadre-dore-danse-des-maries.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.12,
+      "font_size": 99,
+      "color": "#8a6414",
+      "multiline": true,
+      "id": "k2479xt0",
+      "label": "Texte au-dessus",
+      "order": 1,
+      "x": 1158,
+      "y": 63,
+      "width": 640,
+      "height": 150,
+      "shape": "rectangle",
+      "placeholder": "Noémie & Arthur",
+      "font_family": "Great Vibes",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 120,
+      "color": "#8a6414",
+      "multiline": true,
+      "id": "k2479xt1",
+      "label": "Texte en dessous",
+      "order": 2,
+      "x": 1158,
+      "y": 927,
+      "width": 640,
+      "height": 150,
+      "shape": "rectangle",
+      "placeholder": "26 juin 2027",
+      "font_family": "Great Vibes",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 99,
+      "color": "#8a6414",
+      "multiline": true,
+      "id": "k2479xt2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 192,
+      "y": 35,
+      "width": 600,
+      "height": 1070,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Great Vibes",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "k2479xp0",
+      "label": "Photo dans le cadre",
+      "order": 1,
+      "x": 1235,
+      "y": 270,
+      "width": 485,
+      "height": 610,
+      "shape": "rectangle",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false,
+      "photo": "/img/1798520307670-4f5b2f1a34e970e04416eadd.webp",
+      "photo_fit": {
+        "scale": 1,
+        "offx": 0,
+        "offy": 0
+      }
+    },
+    {
+      "id": "k2479xpd",
+      "label": "Photo au dos",
+      "order": 2,
+      "x": 192,
+      "y": 248,
+      "width": 600,
+      "height": 645,
+      "shape": "arch",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-cadre-dore-danse-des-maries-50-60-deco.webp",
+      "zones": {
+        "k2479xt0": {
+          "x": 1158,
+          "y": -39,
+          "width": 640,
+          "height": 200,
+          "font_size": 99
+        },
+        "k2479xt1": {
+          "x": 1158,
+          "y": 979,
+          "width": 640,
+          "height": 200,
+          "font_size": 120
+        },
+        "k2479xt2": {
+          "x": 193,
+          "y": -202,
+          "width": 600,
+          "height": 1545,
+          "font_size": 99
+        },
+        "k2479xp0": {
+          "x": 1199,
+          "y": 225,
+          "width": 558,
+          "height": 701
+        },
+        "k2479xpd": {
+          "x": 216,
+          "y": 272,
+          "width": 555,
+          "height": 597
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true
+    }
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "id": "gobelet-cremaillere-personnalise-bande-papier-peint-fleuri-cles-my87lojjl41j",
+  "name": "Gobelet Crémaillère Personnalisé – Bande Papier Peint Fleuri & Clés",
+  "shopify_handle": "gobelet-cremaillere-bande-papier-peint-fleuri-cles",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-cremaillere-bande-papier-peint-fleuri-cles.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.12,
+      "font_size": 75,
+      "color": "#94465a",
+      "multiline": true,
+      "id": "k2519xt0",
+      "label": "Texte devant",
+      "order": 1,
+      "x": 1112,
+      "y": 521,
+      "width": 733,
+      "height": 84,
+      "shape": "rectangle",
+      "placeholder": "Chez Julie & Max 2027",
+      "font_family": "Dancing Script",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 78,
+      "color": "#94465a",
+      "multiline": true,
+      "id": "k2519xt1",
+      "label": "Texte au dos",
+      "order": 2,
+      "x": 192,
+      "y": 486,
+      "width": 600,
+      "height": 165,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Dancing Script",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-cremaillere-bande-papier-peint-fleuri-cles-50-60-deco.webp",
+      "zones": {
+        "k2519xt0": {
+          "x": 1112,
+          "y": 520,
+          "width": 733,
+          "height": 84,
+          "font_size": 75
+        },
+        "k2519xt1": {
+          "x": 193,
+          "y": 488,
+          "width": 600,
+          "height": 165,
+          "font_size": 78
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-cremaillere-bande-papier-peint-fleuri-cles-50-60.webp",
+        "zones": {
+          "k2519xt0": {
+            "x": 1112,
+            "y": 520,
+            "width": 733,
+            "height": 84,
+            "font_size": 75
+          },
+          "k2519xt1": {
+            "x": 193,
+            "y": 488,
+            "width": 600,
+            "height": 165,
+            "font_size": 78
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  }
+}

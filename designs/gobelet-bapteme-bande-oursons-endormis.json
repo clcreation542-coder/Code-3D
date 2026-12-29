@@ -1,0 +1,220 @@
+{
+  "id": "gobelet-bapteme-personnalise-bande-oursons-endormis-my87lojfpnjo",
+  "name": "Gobelet Baptême Personnalisé – Bande Oursons Endormis",
+  "shopify_handle": "gobelet-bapteme-bande-oursons-endormis",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-bande-oursons-endormis.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.12,
+      "font_size": 64,
+      "color": "#3a6288",
+      "multiline": true,
+      "id": "k2476xt0",
+      "label": "Texte principal",
+      "order": 1,
+      "x": 1191,
+      "y": 510,
+      "width": 573,
+      "height": 72,
+      "shape": "rectangle",
+      "placeholder": "Baptême de Marceau",
+      "font_family": "Satisfy",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 58,
+      "color": "#3a6288",
+      "multiline": true,
+      "id": "k2476xt1",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1336,
+      "y": 602,
+      "width": 285,
+      "height": 65,
+      "shape": "rectangle",
+      "placeholder": "2 mai 2027",
+      "font_family": "Satisfy",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 73,
+      "color": "#3a6288",
+      "multiline": true,
+      "id": "k2476xt2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 192,
+      "y": 500,
+      "width": 600,
+      "height": 151,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Satisfy",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-bande-oursons-endormis-50-60-deco.webp",
+      "zones": {
+        "k2476xt0": {
+          "x": 1191,
+          "y": 510,
+          "width": 573,
+          "height": 72,
+          "font_size": 64
+        },
+        "k2476xt1": {
+          "x": 1336,
+          "y": 602,
+          "width": 285,
+          "height": 65,
+          "font_size": 58
+        },
+        "k2476xt2": {
+          "x": 193,
+          "y": 502,
+          "width": 600,
+          "height": 151,
+          "font_size": 73
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-bande-oursons-endormis-50-60.webp",
+        "zones": {
+          "k2476xt0": {
+            "x": 1191,
+            "y": 510,
+            "width": 573,
+            "height": 72,
+            "font_size": 64
+          },
+          "k2476xt1": {
+            "x": 1336,
+            "y": 602,
+            "width": 285,
+            "height": 65,
+            "font_size": 58
+          },
+          "k2476xt2": {
+            "x": 193,
+            "y": 502,
+            "width": 600,
+            "height": 151,
+            "font_size": 73
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  }
+}

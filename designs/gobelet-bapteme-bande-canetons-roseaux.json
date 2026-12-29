@@ -1,0 +1,220 @@
+{
+  "id": "gobelet-bapteme-personnalise-bande-canetons-roseaux-my87lojejwm8",
+  "name": "Gobelet Baptême Personnalisé – Bande Canetons & Roseaux",
+  "shopify_handle": "gobelet-bapteme-bande-canetons-roseaux",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-bande-canetons-roseaux.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.12,
+      "font_size": 80,
+      "color": "#2f5f82",
+      "multiline": true,
+      "id": "k2468xt0",
+      "label": "Texte principal",
+      "order": 1,
+      "x": 1139,
+      "y": 479,
+      "width": 679,
+      "height": 90,
+      "shape": "rectangle",
+      "placeholder": "Baptême de Louison",
+      "font_family": "Satisfy",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 72,
+      "color": "#2f5f82",
+      "multiline": true,
+      "id": "k2468xt1",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1303,
+      "y": 595,
+      "width": 350,
+      "height": 81,
+      "shape": "rectangle",
+      "placeholder": "9 mai 2027",
+      "font_family": "Satisfy",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 86,
+      "color": "#2f5f82",
+      "multiline": true,
+      "id": "k2468xt2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 192,
+      "y": 471,
+      "width": 600,
+      "height": 188,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Satisfy",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-bande-canetons-roseaux-50-60-deco.webp",
+      "zones": {
+        "k2468xt0": {
+          "x": 1139,
+          "y": 475,
+          "width": 679,
+          "height": 90,
+          "font_size": 80
+        },
+        "k2468xt1": {
+          "x": 1303,
+          "y": 591,
+          "width": 350,
+          "height": 81,
+          "font_size": 72
+        },
+        "k2468xt2": {
+          "x": 193,
+          "y": 468,
+          "width": 600,
+          "height": 188,
+          "font_size": 86
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-bande-canetons-roseaux-50-60.webp",
+        "zones": {
+          "k2468xt0": {
+            "x": 1139,
+            "y": 475,
+            "width": 679,
+            "height": 90,
+            "font_size": 80
+          },
+          "k2468xt1": {
+            "x": 1303,
+            "y": 591,
+            "width": 350,
+            "height": 81,
+            "font_size": 72
+          },
+          "k2468xt2": {
+            "x": 193,
+            "y": 468,
+            "width": 600,
+            "height": 188,
+            "font_size": 86
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  }
+}

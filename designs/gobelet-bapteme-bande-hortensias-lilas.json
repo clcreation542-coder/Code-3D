@@ -1,0 +1,220 @@
+{
+  "id": "gobelet-bapteme-personnalise-bande-hortensias-lilas-my87lojfn4h0",
+  "name": "Gobelet Baptême Personnalisé – Bande Hortensias & Lilas",
+  "shopify_handle": "gobelet-bapteme-bande-hortensias-lilas",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-bande-hortensias-lilas.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.12,
+      "font_size": 77,
+      "color": "#6a4a8a",
+      "multiline": true,
+      "id": "k2474xt0",
+      "label": "Texte principal",
+      "order": 1,
+      "x": 1191,
+      "y": 479,
+      "width": 573,
+      "height": 86,
+      "shape": "rectangle",
+      "placeholder": "Baptême de Violette",
+      "font_family": "Allura",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 70,
+      "color": "#6a4a8a",
+      "multiline": true,
+      "id": "k2474xt1",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1297,
+      "y": 571,
+      "width": 362,
+      "height": 78,
+      "shape": "rectangle",
+      "placeholder": "5 juin 2027",
+      "font_family": "Allura",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 78,
+      "color": "#6a4a8a",
+      "multiline": true,
+      "id": "k2474xt2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 192,
+      "y": 488,
+      "width": 600,
+      "height": 166,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Allura",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-bande-hortensias-lilas-50-60-deco.webp",
+      "zones": {
+        "k2474xt0": {
+          "x": 1191,
+          "y": 472,
+          "width": 573,
+          "height": 86,
+          "font_size": 77
+        },
+        "k2474xt1": {
+          "x": 1297,
+          "y": 564,
+          "width": 362,
+          "height": 78,
+          "font_size": 70
+        },
+        "k2474xt2": {
+          "x": 193,
+          "y": 483,
+          "width": 600,
+          "height": 166,
+          "font_size": 78
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-bande-hortensias-lilas-50-60.webp",
+        "zones": {
+          "k2474xt0": {
+            "x": 1191,
+            "y": 472,
+            "width": 573,
+            "height": 86,
+            "font_size": 77
+          },
+          "k2474xt1": {
+            "x": 1297,
+            "y": 564,
+            "width": 362,
+            "height": 78,
+            "font_size": 70
+          },
+          "k2474xt2": {
+            "x": 193,
+            "y": 483,
+            "width": 600,
+            "height": 166,
+            "font_size": 78
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  }
+}

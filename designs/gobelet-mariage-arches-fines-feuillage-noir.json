@@ -1,0 +1,246 @@
+{
+  "id": "gobelet-mariage-personnalise-arches-fines-feuillage-noir-my87loji46v6",
+  "name": "Gobelet Mariage Personnalisé – Arches Fines & Feuillage Noir",
+  "shopify_handle": "gobelet-mariage-arches-fines-feuillage-noir",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-arches-fines-feuillage-noir.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.03,
+      "font_size": 163,
+      "color": "#2b2b2e",
+      "multiline": true,
+      "id": "k2511xt0",
+      "label": "Texte principal",
+      "order": 1,
+      "x": 1121,
+      "y": 250,
+      "width": 714,
+      "height": 504,
+      "shape": "rectangle",
+      "placeholder": "Alix\n&\nGrégoire",
+      "font_family": "Playfair Display",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 119,
+      "color": "#2b2b2e",
+      "multiline": true,
+      "id": "k2511xt1",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1150,
+      "y": 782,
+      "width": 657,
+      "height": 133,
+      "shape": "rectangle",
+      "placeholder": "11 juin 2027",
+      "font_family": "Playfair Display",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 95,
+      "color": "#2b2b2e",
+      "multiline": true,
+      "id": "k2511xt2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 192,
+      "y": 241,
+      "width": 600,
+      "height": 696,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Playfair Display",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "k2511xpd",
+      "label": "Photo au dos",
+      "order": 1,
+      "x": 192,
+      "y": 289,
+      "width": 600,
+      "height": 600,
+      "shape": "rectangle",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-arches-fines-feuillage-noir-50-60-deco.webp",
+      "zones": {
+        "k2511xt0": {
+          "x": 1121,
+          "y": 249,
+          "width": 714,
+          "height": 504,
+          "font_size": 163
+        },
+        "k2511xt1": {
+          "x": 1150,
+          "y": 782,
+          "width": 657,
+          "height": 133,
+          "font_size": 119
+        },
+        "k2511xt2": {
+          "x": 193,
+          "y": 42,
+          "width": 600,
+          "height": 1085,
+          "font_size": 92
+        },
+        "k2511xpd": {
+          "x": 216,
+          "y": 314,
+          "width": 555,
+          "height": 555
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-arches-fines-feuillage-noir-50-60.webp",
+        "zones": {
+          "k2511xt0": {
+            "x": 1121,
+            "y": 249,
+            "width": 714,
+            "height": 504,
+            "font_size": 163
+          },
+          "k2511xt1": {
+            "x": 1150,
+            "y": 782,
+            "width": 657,
+            "height": 133,
+            "font_size": 119
+          },
+          "k2511xt2": {
+            "x": 193,
+            "y": 6,
+            "width": 600,
+            "height": 1171,
+            "font_size": 92
+          },
+          "k2511xpd": {
+            "x": 216,
+            "y": 314,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  }
+}
