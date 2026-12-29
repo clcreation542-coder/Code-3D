@@ -1,0 +1,185 @@
+{
+  "id": "gobelet-nouvel-an-personnalise-coupes-etoiles-chapeaux-de-fete-my87lojle8ah",
+  "name": "Gobelet Nouvel An Personnalisé – Coupes, Étoiles & Chapeaux de Fête",
+  "shopify_handle": "gobelet-nouvel-an-coupes-etoiles-chapeaux-de-fete",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-coupes-etoiles-chapeaux-de-fete.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.09,
+      "font_size": 166,
+      "color": "#22405a",
+      "multiline": true,
+      "id": "k2553xt0",
+      "label": "Texte principal",
+      "order": 1,
+      "x": 1229,
+      "y": 306,
+      "width": 498,
+      "height": 362,
+      "shape": "rectangle",
+      "placeholder": "Bonne\nannée",
+      "font_family": "Pacifico",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 182,
+      "color": "#22405a",
+      "multiline": true,
+      "id": "k2553xt1",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1255,
+      "y": 622,
+      "width": 446,
+      "height": 204,
+      "shape": "rectangle",
+      "placeholder": "2028",
+      "font_family": "Pacifico",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-coupes-etoiles-chapeaux-de-fete-50-60-deco.webp",
+      "zones": {
+        "k2553xt0": {
+          "x": 1178,
+          "y": 258,
+          "width": 601,
+          "height": 438,
+          "font_size": 201
+        },
+        "k2553xt1": {
+          "x": 1208,
+          "y": 642,
+          "width": 539,
+          "height": 248,
+          "font_size": 221
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-coupes-etoiles-chapeaux-de-fete-50-60.webp",
+        "zones": {
+          "k2553xt0": {
+            "x": 1178,
+            "y": 258,
+            "width": 601,
+            "height": 438,
+            "font_size": 201
+          },
+          "k2553xt1": {
+            "x": 1208,
+            "y": 642,
+            "width": 539,
+            "height": 248,
+            "font_size": 221
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  }
+}

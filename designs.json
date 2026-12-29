@@ -261544,6 +261544,2989 @@
     }
   },
   {
+    "id": "gobelet-nouvel-an-personnalise-champagne-confettis-dores-my87lojlqd6j",
+    "name": "Gobelet Nouvel An Personnalisé – Champagne & Confettis Dorés",
+    "shopify_handle": "gobelet-nouvel-an-champagne-confettis-dores",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-champagne-confettis-dores.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 104,
+        "color": "#22405a",
+        "multiline": true,
+        "id": "k2551xt0",
+        "label": "Texte au-dessus",
+        "order": 1,
+        "x": 1108,
+        "y": 95,
+        "width": 740,
+        "height": 131,
+        "shape": "rectangle",
+        "placeholder": "Bonne année !",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 104,
+        "color": "#22405a",
+        "multiline": true,
+        "id": "k2551xt1",
+        "label": "Texte en dessous",
+        "order": 2,
+        "x": 1108,
+        "y": 914,
+        "width": 740,
+        "height": 131,
+        "shape": "rectangle",
+        "placeholder": "2028",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 104,
+        "color": "#22405a",
+        "multiline": true,
+        "id": "k2551xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2551xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 248,
+        "width": 600,
+        "height": 645,
+        "shape": "arch",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-champagne-confettis-dores-50-60-deco.webp",
+        "zones": {
+          "k2551xt0": {
+            "x": 1108,
+            "y": -60,
+            "width": 740,
+            "height": 138,
+            "font_size": 110
+          },
+          "k2551xt1": {
+            "x": 1108,
+            "y": 1062,
+            "width": 740,
+            "height": 138,
+            "font_size": 110
+          },
+          "k2551xt2": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 110
+          },
+          "k2551xpd": {
+            "x": 216,
+            "y": 272,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-nouvel-an-personnalise-trompettes-de-fete-serpentins-my87lojl9n12",
+    "name": "Gobelet Nouvel An Personnalisé – Trompettes de Fête & Serpentins",
+    "shopify_handle": "gobelet-nouvel-an-trompettes-de-fete-serpentins",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-trompettes-de-fete-serpentins.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 104,
+        "color": "#22405a",
+        "multiline": true,
+        "id": "k2552xt0",
+        "label": "Texte au-dessus",
+        "order": 1,
+        "x": 1108,
+        "y": 95,
+        "width": 740,
+        "height": 131,
+        "shape": "rectangle",
+        "placeholder": "Bonne année !",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 104,
+        "color": "#22405a",
+        "multiline": true,
+        "id": "k2552xt1",
+        "label": "Texte en dessous",
+        "order": 2,
+        "x": 1108,
+        "y": 914,
+        "width": 740,
+        "height": 131,
+        "shape": "rectangle",
+        "placeholder": "2028",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 104,
+        "color": "#22405a",
+        "multiline": true,
+        "id": "k2552xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2552xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 270,
+        "width": 600,
+        "height": 600,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-trompettes-de-fete-serpentins-50-60-deco.webp",
+        "zones": {
+          "k2552xt0": {
+            "x": 1108,
+            "y": -40,
+            "width": 740,
+            "height": 138,
+            "font_size": 110
+          },
+          "k2552xt1": {
+            "x": 1108,
+            "y": 1042,
+            "width": 740,
+            "height": 138,
+            "font_size": 110
+          },
+          "k2552xt2": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 110
+          },
+          "k2552xpd": {
+            "x": 216,
+            "y": 292,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-nouvel-an-personnalise-coupes-etoiles-chapeaux-de-fete-my87lojle8ah",
+    "name": "Gobelet Nouvel An Personnalisé – Coupes, Étoiles & Chapeaux de Fête",
+    "shopify_handle": "gobelet-nouvel-an-coupes-etoiles-chapeaux-de-fete",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-coupes-etoiles-chapeaux-de-fete.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.09,
+        "font_size": 166,
+        "color": "#22405a",
+        "multiline": true,
+        "id": "k2553xt0",
+        "label": "Texte principal",
+        "order": 1,
+        "x": 1229,
+        "y": 306,
+        "width": 498,
+        "height": 362,
+        "shape": "rectangle",
+        "placeholder": "Bonne\nannée",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 182,
+        "color": "#22405a",
+        "multiline": true,
+        "id": "k2553xt1",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1255,
+        "y": 622,
+        "width": 446,
+        "height": 204,
+        "shape": "rectangle",
+        "placeholder": "2028",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-coupes-etoiles-chapeaux-de-fete-50-60-deco.webp",
+        "zones": {
+          "k2553xt0": {
+            "x": 1178,
+            "y": 258,
+            "width": 601,
+            "height": 438,
+            "font_size": 201
+          },
+          "k2553xt1": {
+            "x": 1208,
+            "y": 642,
+            "width": 539,
+            "height": 248,
+            "font_size": 221
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-coupes-etoiles-chapeaux-de-fete-50-60.webp",
+          "zones": {
+            "k2553xt0": {
+              "x": 1178,
+              "y": 258,
+              "width": 601,
+              "height": 438,
+              "font_size": 201
+            },
+            "k2553xt1": {
+              "x": 1208,
+              "y": 642,
+              "width": 539,
+              "height": 248,
+              "font_size": 221
+            }
+          },
+          "rotation_y": 6.14
+        }
+      }
+    }
+  },
+  {
+    "id": "gobelet-nouvel-an-personnalise-eclats-de-feux-d-artifice-my87lojlbdfa",
+    "name": "Gobelet Nouvel An Personnalisé – Éclats de Feux d'Artifice",
+    "shopify_handle": "gobelet-nouvel-an-eclats-de-feux-d-artifice",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-eclats-de-feux-d-artifice.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 157,
+        "color": "#22405a",
+        "multiline": true,
+        "id": "k2554xt0",
+        "label": "Texte principal",
+        "order": 1,
+        "x": 1116,
+        "y": 399,
+        "width": 724,
+        "height": 176,
+        "shape": "rectangle",
+        "placeholder": "Réveillon",
+        "font_family": "Playfair Display",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 173,
+        "color": "#22405a",
+        "multiline": true,
+        "id": "k2554xt1",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1286,
+        "y": 523,
+        "width": 384,
+        "height": 194,
+        "shape": "rectangle",
+        "placeholder": "2027",
+        "font_family": "Playfair Display",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-eclats-de-feux-d-artifice-50-60-deco.webp",
+        "zones": {
+          "k2554xt0": {
+            "x": 1116,
+            "y": 399,
+            "width": 724,
+            "height": 176,
+            "font_size": 157
+          },
+          "k2554xt1": {
+            "x": 1286,
+            "y": 523,
+            "width": 384,
+            "height": 194,
+            "font_size": 173
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-eclats-de-feux-d-artifice-50-60.webp",
+          "zones": {
+            "k2554xt0": {
+              "x": 1116,
+              "y": 399,
+              "width": 724,
+              "height": 176,
+              "font_size": 157
+            },
+            "k2554xt1": {
+              "x": 1286,
+              "y": 523,
+              "width": 384,
+              "height": 194,
+              "font_size": 173
+            }
+          },
+          "rotation_y": 6.14
+        }
+      }
+    }
+  },
+  {
+    "id": "gobelet-nouvel-an-personnalise-masques-venitiens-plumes-my87lojl1bdy",
+    "name": "Gobelet Nouvel An Personnalisé – Masques Vénitiens & Plumes",
+    "shopify_handle": "gobelet-nouvel-an-masques-venitiens-plumes",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-masques-venitiens-plumes.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 87,
+        "color": "#26262a",
+        "multiline": true,
+        "id": "k2555xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1335,
+        "y": 448,
+        "width": 339,
+        "height": 292,
+        "shape": "rectangle",
+        "placeholder": "Bal masqué\n31 décembre\n2027",
+        "font_family": "Great Vibes",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 87,
+        "color": "#26262a",
+        "multiline": true,
+        "id": "k2555xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Great Vibes",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2555xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 248,
+        "width": 600,
+        "height": 645,
+        "shape": "arch",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-masques-venitiens-plumes-50-60-deco.webp",
+        "zones": {
+          "k2555xt0": {
+            "x": 1318,
+            "y": 427,
+            "width": 386,
+            "height": 190,
+            "font_size": 99
+          },
+          "k2555xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 99
+          },
+          "k2555xpd": {
+            "x": 216,
+            "y": 272,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-nouvel-an-personnalise-chapeau-haut-de-forme-etoiles-my87lojmjmk9",
+    "name": "Gobelet Nouvel An Personnalisé – Chapeau Haut-de-Forme & Étoiles",
+    "shopify_handle": "gobelet-nouvel-an-chapeau-haut-de-forme-etoiles",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-chapeau-haut-de-forme-etoiles.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 104,
+        "color": "#26303c",
+        "multiline": true,
+        "id": "k2557xt0",
+        "label": "Texte au-dessus",
+        "order": 1,
+        "x": 1108,
+        "y": 95,
+        "width": 740,
+        "height": 131,
+        "shape": "rectangle",
+        "placeholder": "Bonne année",
+        "font_family": "Playfair Display",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 104,
+        "color": "#26303c",
+        "multiline": true,
+        "id": "k2557xt1",
+        "label": "Texte en dessous",
+        "order": 2,
+        "x": 1108,
+        "y": 914,
+        "width": 740,
+        "height": 131,
+        "shape": "rectangle",
+        "placeholder": "2028",
+        "font_family": "Playfair Display",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 104,
+        "color": "#26303c",
+        "multiline": true,
+        "id": "k2557xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Playfair Display",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2557xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 270,
+        "width": 600,
+        "height": 600,
+        "shape": "rounded",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-chapeau-haut-de-forme-etoiles-50-60-deco.webp",
+        "zones": {
+          "k2557xt0": {
+            "x": 1108,
+            "y": -59,
+            "width": 740,
+            "height": 137,
+            "font_size": 109
+          },
+          "k2557xt1": {
+            "x": 1108,
+            "y": 1062,
+            "width": 740,
+            "height": 137,
+            "font_size": 109
+          },
+          "k2557xt2": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 109
+          },
+          "k2557xpd": {
+            "x": 216,
+            "y": 292,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-nouvel-an-personnalise-lune-etoiles-cometes-my87lojl9tfp",
+    "name": "Gobelet Nouvel An Personnalisé – Lune, Étoiles & Comètes",
+    "shopify_handle": "gobelet-nouvel-an-lune-etoiles-cometes",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-lune-etoiles-cometes.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 105,
+        "color": "#96681c",
+        "multiline": true,
+        "id": "k2556xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1341,
+        "y": 418,
+        "width": 267,
+        "height": 377,
+        "shape": "rectangle",
+        "placeholder": "Bonne année\n2028",
+        "font_family": "Great Vibes",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 105,
+        "color": "#96681c",
+        "multiline": true,
+        "id": "k2556xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Great Vibes",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2556xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 270,
+        "width": 600,
+        "height": 600,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-lune-etoiles-cometes-50-60-deco.webp",
+        "zones": {
+          "k2556xt0": {
+            "x": 1318,
+            "y": 421,
+            "width": 314,
+            "height": 336,
+            "font_size": 120
+          },
+          "k2556xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 120
+          },
+          "k2556xpd": {
+            "x": 216,
+            "y": 292,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-nouvel-an-personnalise-boules-a-facettes-rubans-bleus-my87lojmek5j",
+    "name": "Gobelet Nouvel An Personnalisé – Boules à Facettes & Rubans Bleus",
+    "shopify_handle": "gobelet-nouvel-an-boules-a-facettes-rubans-bleus",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-boules-a-facettes-rubans-bleus.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 162,
+        "color": "#3a4f7c",
+        "multiline": true,
+        "id": "k2559xt0",
+        "label": "Texte principal",
+        "order": 1,
+        "x": 1123,
+        "y": 531,
+        "width": 711,
+        "height": 181,
+        "shape": "rectangle",
+        "placeholder": "Réveillon",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 136,
+        "color": "#3a4f7c",
+        "multiline": true,
+        "id": "k2559xt1",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1152,
+        "y": 727,
+        "width": 651,
+        "height": 152,
+        "shape": "rectangle",
+        "placeholder": "chez Sonia",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 150,
+        "color": "#3a4f7c",
+        "multiline": true,
+        "id": "k2559xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 311,
+        "width": 600,
+        "height": 789,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2559xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 405,
+        "width": 600,
+        "height": 600,
+        "shape": "rectangle",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-boules-a-facettes-rubans-bleus-50-60-deco.webp",
+        "zones": {
+          "k2559xt0": {
+            "x": 1123,
+            "y": 522,
+            "width": 711,
+            "height": 181,
+            "font_size": 162
+          },
+          "k2559xt1": {
+            "x": 1150,
+            "y": 718,
+            "width": 656,
+            "height": 153,
+            "font_size": 137
+          },
+          "k2559xt2": {
+            "x": 193,
+            "y": 76,
+            "width": 600,
+            "height": 1047,
+            "font_size": 150
+          },
+          "k2559xpd": {
+            "x": 216,
+            "y": 403,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-boules-a-facettes-rubans-bleus-50-60.webp",
+          "zones": {
+            "k2559xt0": {
+              "x": 1123,
+              "y": 522,
+              "width": 711,
+              "height": 181,
+              "font_size": 162
+            },
+            "k2559xt1": {
+              "x": 1150,
+              "y": 718,
+              "width": 656,
+              "height": 153,
+              "font_size": 137
+            },
+            "k2559xt2": {
+              "x": 193,
+              "y": 76,
+              "width": 600,
+              "height": 1210,
+              "font_size": 150
+            },
+            "k2559xpd": {
+              "x": 216,
+              "y": 403,
+              "width": 555,
+              "height": 555
+            }
+          },
+          "rotation_y": 6.14
+        }
+      }
+    }
+  },
+  {
+    "id": "gobelet-nouvel-an-personnalise-village-enneige-feux-d-artifice-my87lojm6opu",
+    "name": "Gobelet Nouvel An Personnalisé – Village Enneigé & Feux d'Artifice",
+    "shopify_handle": "gobelet-nouvel-an-village-enneige-feux-d-artifice",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-village-enneige-feux-d-artifice.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 0.99,
+        "font_size": 226,
+        "color": "#28446a",
+        "multiline": true,
+        "id": "k2560xt0",
+        "label": "Texte principal",
+        "order": 1,
+        "x": 1177,
+        "y": 103,
+        "width": 603,
+        "height": 447,
+        "shape": "rectangle",
+        "placeholder": "Bonne\nannée",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 249,
+        "color": "#28446a",
+        "multiline": true,
+        "id": "k2560xt1",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1218,
+        "y": 548,
+        "width": 520,
+        "height": 279,
+        "shape": "rectangle",
+        "placeholder": "2028",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 142,
+        "color": "#28446a",
+        "multiline": true,
+        "id": "k2560xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 740,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2560xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 85,
+        "width": 600,
+        "height": 645,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-village-enneige-feux-d-artifice-50-60-deco.webp",
+        "zones": {
+          "k2560xt0": {
+            "x": 1122,
+            "y": 55,
+            "width": 713,
+            "height": 531,
+            "font_size": 268
+          },
+          "k2560xt1": {
+            "x": 1171,
+            "y": 582,
+            "width": 614,
+            "height": 330,
+            "font_size": 295
+          },
+          "k2560xt2": {
+            "x": 193,
+            "y": 19,
+            "width": 600,
+            "height": 996,
+            "font_size": 138
+          },
+          "k2560xpd": {
+            "x": 216,
+            "y": 110,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-village-enneige-feux-d-artifice-50-60.webp",
+          "zones": {
+            "k2560xt0": {
+              "x": 1122,
+              "y": 55,
+              "width": 713,
+              "height": 531,
+              "font_size": 268
+            },
+            "k2560xt1": {
+              "x": 1171,
+              "y": 582,
+              "width": 614,
+              "height": 330,
+              "font_size": 295
+            },
+            "k2560xt2": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1217,
+              "font_size": 138
+            },
+            "k2560xpd": {
+              "x": 216,
+              "y": 110,
+              "width": 555,
+              "height": 597
+            }
+          },
+          "rotation_y": 6.14
+        }
+      }
+    }
+  },
+  {
+    "id": "gobelet-nouvel-an-personnalise-lampions-dores-my87lojmqwso",
+    "name": "Gobelet Nouvel An Personnalisé – Lampions Dorés",
+    "shopify_handle": "gobelet-nouvel-an-lampions-dores",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-lampions-dores.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 166,
+        "color": "#8a6414",
+        "multiline": true,
+        "id": "k2561xt0",
+        "label": "Texte principal",
+        "order": 1,
+        "x": 1123,
+        "y": 435,
+        "width": 710,
+        "height": 186,
+        "shape": "rectangle",
+        "placeholder": "Nouvel An",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.385,
+        "font_size": 134,
+        "color": "#8a6414",
+        "multiline": true,
+        "id": "k2561xt1",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1152,
+        "y": 622,
+        "width": 652,
+        "height": 371,
+        "shape": "rectangle",
+        "placeholder": "chez Karim\n& Lucie",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 91,
+        "color": "#8a6414",
+        "multiline": true,
+        "id": "k2561xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 312,
+        "width": 600,
+        "height": 788,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2561xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 406,
+        "width": 600,
+        "height": 600,
+        "shape": "rounded",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-lampions-dores-50-60-deco.webp",
+        "zones": {
+          "k2561xt0": {
+            "x": 1125,
+            "y": 427,
+            "width": 706,
+            "height": 185,
+            "font_size": 165
+          },
+          "k2561xt1": {
+            "x": 1152,
+            "y": 613,
+            "width": 652,
+            "height": 371,
+            "font_size": 134
+          },
+          "k2561xt2": {
+            "x": 193,
+            "y": 77,
+            "width": 600,
+            "height": 1037,
+            "font_size": 89
+          },
+          "k2561xpd": {
+            "x": 216,
+            "y": 404,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-lampions-dores-50-60.webp",
+          "zones": {
+            "k2561xt0": {
+              "x": 1125,
+              "y": 427,
+              "width": 706,
+              "height": 185,
+              "font_size": 165
+            },
+            "k2561xt1": {
+              "x": 1152,
+              "y": 613,
+              "width": 652,
+              "height": 371,
+              "font_size": 134
+            },
+            "k2561xt2": {
+              "x": 193,
+              "y": 77,
+              "width": 600,
+              "height": 1209,
+              "font_size": 89
+            },
+            "k2561xpd": {
+              "x": 216,
+              "y": 404,
+              "width": 555,
+              "height": 555
+            }
+          },
+          "rotation_y": 6.14
+        }
+      }
+    }
+  },
+  {
+    "id": "gobelet-nouvel-an-personnalise-serpentins-piste-de-danse-my87lojm9gzu",
+    "name": "Gobelet Nouvel An Personnalisé – Serpentins & Piste de Danse",
+    "shopify_handle": "gobelet-nouvel-an-serpentins-piste-de-danse",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-serpentins-piste-de-danse.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.16,
+        "font_size": 159,
+        "color": "#8a6414",
+        "multiline": true,
+        "id": "k2562xt0",
+        "label": "Texte principal",
+        "order": 1,
+        "x": 1155,
+        "y": 266,
+        "width": 646,
+        "height": 369,
+        "shape": "rectangle",
+        "placeholder": "Tous sur\nla piste !",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 87,
+        "color": "#8a6414",
+        "multiline": true,
+        "id": "k2562xt1",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1167,
+        "y": 716,
+        "width": 622,
+        "height": 97,
+        "shape": "rectangle",
+        "placeholder": "Réveillon 2027",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 89,
+        "color": "#8a6414",
+        "multiline": true,
+        "id": "k2562xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 268,
+        "width": 600,
+        "height": 547,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Pacifico",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2562xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 278,
+        "width": 600,
+        "height": 527,
+        "shape": "arch",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-serpentins-piste-de-danse-50-60-deco.webp",
+        "zones": {
+          "k2562xt0": {
+            "x": 1123,
+            "y": 239,
+            "width": 710,
+            "height": 406,
+            "font_size": 175
+          },
+          "k2562xt1": {
+            "x": 1136,
+            "y": 734,
+            "width": 684,
+            "height": 108,
+            "font_size": 96
+          },
+          "k2562xt2": {
+            "x": 193,
+            "y": 91,
+            "width": 600,
+            "height": 916,
+            "font_size": 86
+          },
+          "k2562xpd": {
+            "x": 216,
+            "y": 266,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-serpentins-piste-de-danse-50-60.webp",
+          "zones": {
+            "k2562xt0": {
+              "x": 1123,
+              "y": 239,
+              "width": 710,
+              "height": 406,
+              "font_size": 175
+            },
+            "k2562xt1": {
+              "x": 1136,
+              "y": 734,
+              "width": 684,
+              "height": 108,
+              "font_size": 96
+            },
+            "k2562xt2": {
+              "x": 193,
+              "y": 33,
+              "width": 600,
+              "height": 1022,
+              "font_size": 86
+            },
+            "k2562xpd": {
+              "x": 216,
+              "y": 266,
+              "width": 555,
+              "height": 555
+            }
+          },
+          "rotation_y": 6.14
+        }
+      }
+    }
+  },
+  {
+    "id": "gobelet-nouvel-an-personnalise-bande-noire-pailletee-etoiles-d-or-my87lojm1bai",
+    "name": "Gobelet Nouvel An Personnalisé – Bande Noire Pailletée & Étoiles d'Or",
+    "shopify_handle": "gobelet-nouvel-an-bande-noire-pailletee-etoiles-d-or",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-bande-noire-pailletee-etoiles-d-or.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 123,
+        "color": "#ecc55e",
+        "multiline": true,
+        "id": "k2563xt0",
+        "label": "Texte principal",
+        "order": 1,
+        "x": 1195,
+        "y": 467,
+        "width": 567,
+        "height": 138,
+        "shape": "rectangle",
+        "placeholder": "Bonne année",
+        "font_family": "Great Vibes",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 135,
+        "color": "#ecc55e",
+        "multiline": true,
+        "id": "k2563xt1",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1343,
+        "y": 577,
+        "width": 271,
+        "height": 151,
+        "shape": "rectangle",
+        "placeholder": "2028",
+        "font_family": "Great Vibes",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 99,
+        "color": "#ecc55e",
+        "multiline": true,
+        "id": "k2563xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 464,
+        "width": 600,
+        "height": 207,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Great Vibes",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-bande-noire-pailletee-etoiles-d-or-50-60-deco.webp",
+        "zones": {
+          "k2563xt0": {
+            "x": 1195,
+            "y": 468,
+            "width": 567,
+            "height": 138,
+            "font_size": 123
+          },
+          "k2563xt1": {
+            "x": 1343,
+            "y": 578,
+            "width": 271,
+            "height": 151,
+            "font_size": 135
+          },
+          "k2563xt2": {
+            "x": 193,
+            "y": 467,
+            "width": 600,
+            "height": 207,
+            "font_size": 99
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-bande-noire-pailletee-etoiles-d-or-50-60.webp",
+          "zones": {
+            "k2563xt0": {
+              "x": 1195,
+              "y": 468,
+              "width": 567,
+              "height": 138,
+              "font_size": 123
+            },
+            "k2563xt1": {
+              "x": 1343,
+              "y": 578,
+              "width": 271,
+              "height": 151,
+              "font_size": 135
+            },
+            "k2563xt2": {
+              "x": 193,
+              "y": 467,
+              "width": 600,
+              "height": 207,
+              "font_size": 99
+            }
+          },
+          "rotation_y": 6.14
+        }
+      }
+    }
+  },
+  {
+    "id": "gobelet-nouvel-an-personnalise-bande-bleu-nuit-etoiles-d-argent-my87lojmton6",
+    "name": "Gobelet Nouvel An Personnalisé – Bande Bleu Nuit & Étoiles d'Argent",
+    "shopify_handle": "gobelet-nouvel-an-bande-bleu-nuit-etoiles-d-argent",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-bande-bleu-nuit-etoiles-d-argent.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 108,
+        "color": "#f2f4f8",
+        "multiline": true,
+        "id": "k2564xt0",
+        "label": "Texte principal",
+        "order": 1,
+        "x": 1229,
+        "y": 499,
+        "width": 498,
+        "height": 121,
+        "shape": "rectangle",
+        "placeholder": "Bonne année",
+        "font_family": "Great Vibes",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 118,
+        "color": "#f2f4f8",
+        "multiline": true,
+        "id": "k2564xt1",
+        "label": "Texte secondaire",
+        "order": 2,
+        "x": 1359,
+        "y": 596,
+        "width": 239,
+        "height": 132,
+        "shape": "rectangle",
+        "placeholder": "2028",
+        "font_family": "Great Vibes",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 98,
+        "color": "#f2f4f8",
+        "multiline": true,
+        "id": "k2564xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 465,
+        "width": 600,
+        "height": 206,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Great Vibes",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-bande-bleu-nuit-etoiles-d-argent-50-60-deco.webp",
+        "zones": {
+          "k2564xt0": {
+            "x": 1229,
+            "y": 499,
+            "width": 498,
+            "height": 121,
+            "font_size": 108
+          },
+          "k2564xt1": {
+            "x": 1359,
+            "y": 596,
+            "width": 239,
+            "height": 132,
+            "font_size": 118
+          },
+          "k2564xt2": {
+            "x": 193,
+            "y": 467,
+            "width": 600,
+            "height": 206,
+            "font_size": 98
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-bande-bleu-nuit-etoiles-d-argent-50-60.webp",
+          "zones": {
+            "k2564xt0": {
+              "x": 1229,
+              "y": 499,
+              "width": 498,
+              "height": 121,
+              "font_size": 108
+            },
+            "k2564xt1": {
+              "x": 1359,
+              "y": 596,
+              "width": 239,
+              "height": 132,
+              "font_size": 118
+            },
+            "k2564xt2": {
+              "x": 193,
+              "y": 467,
+              "width": 600,
+              "height": 206,
+              "font_size": 98
+            }
+          },
+          "rotation_y": 6.14
+        }
+      }
+    }
+  },
+  {
+    "id": "gobelet-nouvel-an-personnalise-bande-argentee-bulles-my87lojm4jpn",
+    "name": "Gobelet Nouvel An Personnalisé – Bande Argentée & Bulles",
+    "shopify_handle": "gobelet-nouvel-an-bande-argentee-bulles",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-bande-argentee-bulles.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 131,
+        "color": "#3c4250",
+        "multiline": true,
+        "id": "k2565xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1112,
+        "y": 514,
+        "width": 732,
+        "height": 147,
+        "shape": "rectangle",
+        "placeholder": "Réveillon 2027",
+        "font_family": "Great Vibes",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 100,
+        "color": "#3c4250",
+        "multiline": true,
+        "id": "k2565xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 462,
+        "width": 600,
+        "height": 211,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Great Vibes",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-bande-argentee-bulles-50-60-deco.webp",
+        "zones": {
+          "k2565xt0": {
+            "x": 1112,
+            "y": 515,
+            "width": 732,
+            "height": 147,
+            "font_size": 131
+          },
+          "k2565xt1": {
+            "x": 193,
+            "y": 464,
+            "width": 600,
+            "height": 211,
+            "font_size": 100
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-bande-argentee-bulles-50-60.webp",
+          "zones": {
+            "k2565xt0": {
+              "x": 1112,
+              "y": 515,
+              "width": 732,
+              "height": 147,
+              "font_size": 131
+            },
+            "k2565xt1": {
+              "x": 193,
+              "y": 464,
+              "width": 600,
+              "height": 211,
+              "font_size": 100
+            }
+          },
+          "rotation_y": 6.14
+        }
+      }
+    }
+  },
+  {
     "id": "gobelet-anniversaire-personnalise-cadre-noir-feuillage-or-my88ju5qvqe9",
     "name": "Gobelet Anniversaire Personnalisé – Cadre Noir & Feuillage Or",
     "shopify_handle": "gobelet-anniversaire-cadre-noir-feuillage-or",
@@ -264376,6 +267359,243 @@
             "height": 586
           },
           "k2544xpd": {
+            "x": 216,
+            "y": 292,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-nouvel-an-personnalise-cadre-argente-serpentins-my88k1d0h4dm",
+    "name": "Gobelet Nouvel An Personnalisé – Cadre Argenté & Serpentins",
+    "shopify_handle": "gobelet-nouvel-an-cadre-argente-serpentins",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-cadre-argente-serpentins.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 125,
+        "color": "#5a5f6a",
+        "multiline": true,
+        "id": "k2558xt0",
+        "label": "Texte au-dessus",
+        "order": 1,
+        "x": 1158,
+        "y": 63,
+        "width": 640,
+        "height": 150,
+        "shape": "rectangle",
+        "placeholder": "Réveillon",
+        "font_family": "Playfair Display",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 120,
+        "color": "#5a5f6a",
+        "multiline": true,
+        "id": "k2558xt1",
+        "label": "Texte en dessous",
+        "order": 2,
+        "x": 1158,
+        "y": 927,
+        "width": 640,
+        "height": 150,
+        "shape": "rectangle",
+        "placeholder": "2027",
+        "font_family": "Playfair Display",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 125,
+        "color": "#5a5f6a",
+        "multiline": true,
+        "id": "k2558xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Playfair Display",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2558xp0",
+        "label": "Photo dans le cadre",
+        "order": 1,
+        "x": 1255,
+        "y": 278,
+        "width": 445,
+        "height": 591,
+        "shape": "rectangle",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false,
+        "photo": "/img/1798520310831-4c798b564d78f3d5c16a1d80.webp",
+        "photo_fit": {
+          "scale": 1,
+          "offx": 0,
+          "offy": 0
+        }
+      },
+      {
+        "id": "k2558xpd",
+        "label": "Photo au dos",
+        "order": 2,
+        "x": 192,
+        "y": 270,
+        "width": 600,
+        "height": 600,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-cadre-argente-serpentins-50-60-deco.webp",
+        "zones": {
+          "k2558xt0": {
+            "x": 1158,
+            "y": -39,
+            "width": 640,
+            "height": 200,
+            "font_size": 130
+          },
+          "k2558xt1": {
+            "x": 1158,
+            "y": 979,
+            "width": 640,
+            "height": 200,
+            "font_size": 120
+          },
+          "k2558xt2": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 130
+          },
+          "k2558xp0": {
+            "x": 1222,
+            "y": 235,
+            "width": 512,
+            "height": 679
+          },
+          "k2558xpd": {
             "x": 216,
             "y": 292,
             "width": 555,

@@ -1,0 +1,246 @@
+{
+  "id": "gobelet-nouvel-an-personnalise-serpentins-piste-de-danse-my87lojm9gzu",
+  "name": "Gobelet Nouvel An Personnalisé – Serpentins & Piste de Danse",
+  "shopify_handle": "gobelet-nouvel-an-serpentins-piste-de-danse",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-serpentins-piste-de-danse.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.16,
+      "font_size": 159,
+      "color": "#8a6414",
+      "multiline": true,
+      "id": "k2562xt0",
+      "label": "Texte principal",
+      "order": 1,
+      "x": 1155,
+      "y": 266,
+      "width": 646,
+      "height": 369,
+      "shape": "rectangle",
+      "placeholder": "Tous sur\nla piste !",
+      "font_family": "Pacifico",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 87,
+      "color": "#8a6414",
+      "multiline": true,
+      "id": "k2562xt1",
+      "label": "Texte secondaire",
+      "order": 2,
+      "x": 1167,
+      "y": 716,
+      "width": 622,
+      "height": 97,
+      "shape": "rectangle",
+      "placeholder": "Réveillon 2027",
+      "font_family": "Pacifico",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 89,
+      "color": "#8a6414",
+      "multiline": true,
+      "id": "k2562xt2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 192,
+      "y": 268,
+      "width": 600,
+      "height": 547,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Pacifico",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "k2562xpd",
+      "label": "Photo au dos",
+      "order": 1,
+      "x": 192,
+      "y": 278,
+      "width": 600,
+      "height": 527,
+      "shape": "arch",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-serpentins-piste-de-danse-50-60-deco.webp",
+      "zones": {
+        "k2562xt0": {
+          "x": 1123,
+          "y": 239,
+          "width": 710,
+          "height": 406,
+          "font_size": 175
+        },
+        "k2562xt1": {
+          "x": 1136,
+          "y": 734,
+          "width": 684,
+          "height": 108,
+          "font_size": 96
+        },
+        "k2562xt2": {
+          "x": 193,
+          "y": 91,
+          "width": 600,
+          "height": 916,
+          "font_size": 86
+        },
+        "k2562xpd": {
+          "x": 216,
+          "y": 266,
+          "width": 555,
+          "height": 555
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-nouvel-an-serpentins-piste-de-danse-50-60.webp",
+        "zones": {
+          "k2562xt0": {
+            "x": 1123,
+            "y": 239,
+            "width": 710,
+            "height": 406,
+            "font_size": 175
+          },
+          "k2562xt1": {
+            "x": 1136,
+            "y": 734,
+            "width": 684,
+            "height": 108,
+            "font_size": 96
+          },
+          "k2562xt2": {
+            "x": 193,
+            "y": 33,
+            "width": 600,
+            "height": 1022,
+            "font_size": 86
+          },
+          "k2562xpd": {
+            "x": 216,
+            "y": 266,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  }
+}
