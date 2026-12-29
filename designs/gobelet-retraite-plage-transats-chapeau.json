@@ -154,20 +154,20 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-plage-transats-chapeau-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-plage-transats-chapeau-50-60-deco.webp",
       "zones": {
         "k2173xt0": {
           "x": 1138,
-          "y": -170,
+          "y": -15,
           "width": 680,
-          "height": 1208,
+          "height": 1053,
           "font_size": 186
         },
         "k2173xt1": {
           "x": 193,
-          "y": -202,
+          "y": -15,
           "width": 600,
-          "height": 1234,
+          "height": 1047,
           "font_size": 170
         },
         "k2173xpd": {
@@ -177,7 +177,35 @@
           "height": 555
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-plage-transats-chapeau-50-60.webp",
+        "zones": {
+          "k2173xt0": {
+            "x": 1138,
+            "y": -170,
+            "width": 680,
+            "height": 1208,
+            "font_size": 186
+          },
+          "k2173xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1234,
+            "font_size": 170
+          },
+          "k2173xpd": {
+            "x": 216,
+            "y": 140,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

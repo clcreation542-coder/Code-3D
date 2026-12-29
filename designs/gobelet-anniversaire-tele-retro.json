@@ -198,13 +198,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-tele-retro-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-tele-retro-50-60-deco.webp",
       "zones": {
         "my65hlynnc0pt0": {
           "x": 1133,
-          "y": -111,
+          "y": -91,
           "width": 690,
-          "height": 200,
+          "height": 180,
           "font_size": 138
         },
         "my65hlynnc0pp0": {
@@ -217,7 +217,7 @@
           "x": 1133,
           "y": 1041,
           "width": 690,
-          "height": 200,
+          "height": 192,
           "font_size": 113
         },
         "my65hlynnc0pp1": {
@@ -228,13 +228,54 @@
         },
         "my65hlynnc0pt2": {
           "x": 193,
-          "y": -202,
+          "y": -91,
           "width": 600,
-          "height": 1545,
+          "height": 1324,
           "font_size": 170
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-tele-retro-50-60.webp",
+        "zones": {
+          "my65hlynnc0pt0": {
+            "x": 1133,
+            "y": -111,
+            "width": 690,
+            "height": 200,
+            "font_size": 138
+          },
+          "my65hlynnc0pp0": {
+            "x": 1227.2,
+            "y": 350.9,
+            "width": 499,
+            "height": 397
+          },
+          "my65hlynnc0pt1": {
+            "x": 1133,
+            "y": 1041,
+            "width": 690,
+            "height": 200,
+            "font_size": 113
+          },
+          "my65hlynnc0pp1": {
+            "x": 243,
+            "y": 372,
+            "width": 498,
+            "height": 397
+          },
+          "my65hlynnc0pt2": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 170
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

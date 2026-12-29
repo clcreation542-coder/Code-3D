@@ -153,13 +153,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-machine-a-coudre-et-tissus-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-machine-a-coudre-et-tissus-50-60-deco.webp",
       "zones": {
         "tzmy6nr0ebnrz0": {
           "x": 1138,
-          "y": -180,
+          "y": 13,
           "width": 680,
-          "height": 1331,
+          "height": 1138,
           "font_size": 206
         },
         "pz704dos": {
@@ -170,10 +170,37 @@
         },
         "tzmy6nr0eb9rj5": {
           "x": 193,
-          "y": -202,
+          "y": 13,
           "width": 600,
-          "height": 1316,
+          "height": 1101,
           "font_size": 170
+        }
+      },
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-machine-a-coudre-et-tissus-50-60.webp",
+        "zones": {
+          "tzmy6nr0ebnrz0": {
+            "x": 1138,
+            "y": -180,
+            "width": 680,
+            "height": 1331,
+            "font_size": 206
+          },
+          "pz704dos": {
+            "x": 216,
+            "y": 178,
+            "width": 555,
+            "height": 555
+          },
+          "tzmy6nr0eb9rj5": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1316,
+            "font_size": 170
+          }
         }
       }
     }

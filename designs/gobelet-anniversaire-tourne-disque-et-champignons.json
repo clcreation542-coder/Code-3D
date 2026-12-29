@@ -153,13 +153,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-tourne-disque-et-champignons-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-tourne-disque-et-champignons-50-60-deco.webp",
       "zones": {
         "tzmy6o48uee0ya": {
           "x": 1088,
-          "y": 93,
+          "y": 182,
           "width": 780,
-          "height": 966,
+          "height": 777,
           "font_size": 304,
           "lineHeight": 1.43
         },
@@ -171,13 +171,42 @@
         },
         "txdosmy7dr4pkajzko2": {
           "x": 193,
-          "y": 101,
+          "y": 182,
           "width": 600,
-          "height": 920,
+          "height": 777,
           "font_size": 170
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-tourne-disque-et-champignons-50-60.webp",
+        "zones": {
+          "tzmy6o48uee0ya": {
+            "x": 1088,
+            "y": 93,
+            "width": 780,
+            "height": 966,
+            "font_size": 304,
+            "lineHeight": 1.43
+          },
+          "pz861dos": {
+            "x": 216,
+            "y": 284,
+            "width": 555,
+            "height": 555
+          },
+          "txdosmy7dr4pkajzko2": {
+            "x": 193,
+            "y": 101,
+            "width": 600,
+            "height": 920,
+            "font_size": 170
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

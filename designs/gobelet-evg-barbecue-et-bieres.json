@@ -154,20 +154,20 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-evg-barbecue-et-bieres-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-evg-barbecue-et-bieres-50-60-deco.webp",
       "zones": {
         "k2208xt0": {
           "x": 1138,
-          "y": -170,
+          "y": -4,
           "width": 680,
-          "height": 1308,
+          "height": 1142,
           "font_size": 163
         },
         "k2208xt1": {
           "x": 193,
-          "y": -202,
+          "y": -4,
           "width": 600,
-          "height": 1242,
+          "height": 1044,
           "font_size": 163
         },
         "k2208xpd": {
@@ -177,7 +177,35 @@
           "height": 597
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-evg-barbecue-et-bieres-50-60.webp",
+        "zones": {
+          "k2208xt0": {
+            "x": 1138,
+            "y": -170,
+            "width": 680,
+            "height": 1308,
+            "font_size": 163
+          },
+          "k2208xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1242,
+            "font_size": 163
+          },
+          "k2208xpd": {
+            "x": 216,
+            "y": 123,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

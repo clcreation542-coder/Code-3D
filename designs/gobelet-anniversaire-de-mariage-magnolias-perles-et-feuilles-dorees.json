@@ -154,20 +154,20 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-de-mariage-magnolias-perles-et-feuilles-dorees-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-de-mariage-magnolias-perles-et-feuilles-dorees-50-60-deco.webp",
       "zones": {
         "k2203xt0": {
           "x": 1138,
-          "y": 3,
+          "y": 72,
           "width": 680,
-          "height": 1063,
+          "height": 944,
           "font_size": 99
         },
         "k2203xt1": {
           "x": 193,
-          "y": -5,
+          "y": 72,
           "width": 600,
-          "height": 1086,
+          "height": 944,
           "font_size": 99
         },
         "k2203xpd": {
@@ -177,7 +177,35 @@
           "height": 555
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-de-mariage-magnolias-perles-et-feuilles-dorees-50-60.webp",
+        "zones": {
+          "k2203xt0": {
+            "x": 1138,
+            "y": 3,
+            "width": 680,
+            "height": 1063,
+            "font_size": 99
+          },
+          "k2203xt1": {
+            "x": 193,
+            "y": -5,
+            "width": 600,
+            "height": 1086,
+            "font_size": 99
+          },
+          "k2203xpd": {
+            "x": 216,
+            "y": 260,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

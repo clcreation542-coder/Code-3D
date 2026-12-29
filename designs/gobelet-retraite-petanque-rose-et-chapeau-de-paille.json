@@ -154,20 +154,20 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-petanque-rose-et-chapeau-de-paille-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-petanque-rose-et-chapeau-de-paille-50-60-deco.webp",
       "zones": {
         "k2186xt0": {
           "x": 1138,
-          "y": 8,
+          "y": 76,
           "width": 680,
-          "height": 1046,
+          "height": 920,
           "font_size": 111
         },
         "k2186xt1": {
           "x": 193,
-          "y": -37,
+          "y": 76,
           "width": 600,
-          "height": 1140,
+          "height": 920,
           "font_size": 111
         },
         "k2186xpd": {
@@ -177,7 +177,35 @@
           "height": 597
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-petanque-rose-et-chapeau-de-paille-50-60.webp",
+        "zones": {
+          "k2186xt0": {
+            "x": 1138,
+            "y": 8,
+            "width": 680,
+            "height": 1046,
+            "font_size": 111
+          },
+          "k2186xt1": {
+            "x": 193,
+            "y": -37,
+            "width": 600,
+            "height": 1140,
+            "font_size": 111
+          },
+          "k2186xpd": {
+            "x": 216,
+            "y": 235,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

@@ -154,20 +154,20 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-de-mariage-roses-rouges-rubis-et-bougies-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-de-mariage-roses-rouges-rubis-et-bougies-50-60-deco.webp",
       "zones": {
         "k2202xt0": {
           "x": 1138,
-          "y": 16,
+          "y": 98,
           "width": 680,
-          "height": 1037,
+          "height": 879,
           "font_size": 87
         },
         "k2202xt1": {
           "x": 193,
-          "y": -2,
+          "y": 98,
           "width": 600,
-          "height": 1057,
+          "height": 879,
           "font_size": 87
         },
         "k2202xpd": {
@@ -177,7 +177,35 @@
           "height": 555
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-de-mariage-roses-rouges-rubis-et-bougies-50-60.webp",
+        "zones": {
+          "k2202xt0": {
+            "x": 1138,
+            "y": 16,
+            "width": 680,
+            "height": 1037,
+            "font_size": 87
+          },
+          "k2202xt1": {
+            "x": 193,
+            "y": -2,
+            "width": 600,
+            "height": 1057,
+            "font_size": 87
+          },
+          "k2202xpd": {
+            "x": 216,
+            "y": 249,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

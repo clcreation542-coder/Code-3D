@@ -153,13 +153,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-coin-lecture-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-coin-lecture-50-60-deco.webp",
       "zones": {
         "tzmy6nr1jer6q2": {
           "x": 1138,
-          "y": -180,
+          "y": -2,
           "width": 680,
-          "height": 1287,
+          "height": 1109,
           "font_size": 224
         },
         "pz712dos": {
@@ -170,10 +170,37 @@
         },
         "tzmy6nr1jetjo1": {
           "x": 193,
-          "y": -202,
+          "y": -2,
           "width": 600,
-          "height": 1257,
+          "height": 1057,
           "font_size": 170
+        }
+      },
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-coin-lecture-50-60.webp",
+        "zones": {
+          "tzmy6nr1jer6q2": {
+            "x": 1138,
+            "y": -180,
+            "width": 680,
+            "height": 1287,
+            "font_size": 224
+          },
+          "pz712dos": {
+            "x": 216,
+            "y": 128,
+            "width": 555,
+            "height": 597
+          },
+          "tzmy6nr1jetjo1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1257,
+            "font_size": 170
+          }
         }
       }
     }

@@ -153,13 +153,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-grande-parade-des-animaux-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-grande-parade-des-animaux-50-60-deco.webp",
       "zones": {
         "tzmy6nr9ehr73n": {
           "x": 1138,
-          "y": -180,
+          "y": 20,
           "width": 680,
-          "height": 1261,
+          "height": 1061,
           "font_size": 238
         },
         "pz1003dos": {
@@ -170,10 +170,37 @@
         },
         "tzmy6nr9ehawsb": {
           "x": 193,
-          "y": -202,
+          "y": 20,
           "width": 600,
-          "height": 1285,
+          "height": 1063,
           "font_size": 170
+        }
+      },
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-grande-parade-des-animaux-50-60.webp",
+        "zones": {
+          "tzmy6nr9ehr73n": {
+            "x": 1138,
+            "y": -180,
+            "width": 680,
+            "height": 1261,
+            "font_size": 238
+          },
+          "pz1003dos": {
+            "x": 216,
+            "y": 163,
+            "width": 555,
+            "height": 555
+          },
+          "tzmy6nr9ehawsb": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1285,
+            "font_size": 170
+          }
         }
       }
     }

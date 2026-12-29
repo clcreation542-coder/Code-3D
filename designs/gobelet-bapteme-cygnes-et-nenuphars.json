@@ -153,13 +153,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-cygnes-et-nenuphars-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-cygnes-et-nenuphars-50-60-deco.webp",
       "zones": {
         "tzmy6nqyt2loyy": {
           "x": 1108,
-          "y": -180,
+          "y": -2,
           "width": 740,
-          "height": 1234,
+          "height": 1056,
           "font_size": 238
         },
         "pz272dos": {
@@ -170,10 +170,37 @@
         },
         "tzmy6nqyt2mit4": {
           "x": 193,
-          "y": -202,
+          "y": -2,
           "width": 600,
-          "height": 1256,
+          "height": 1056,
           "font_size": 170
+        }
+      },
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-cygnes-et-nenuphars-50-60.webp",
+        "zones": {
+          "tzmy6nqyt2loyy": {
+            "x": 1108,
+            "y": -180,
+            "width": 740,
+            "height": 1234,
+            "font_size": 238
+          },
+          "pz272dos": {
+            "x": 216,
+            "y": 182,
+            "width": 555,
+            "height": 487
+          },
+          "tzmy6nqyt2mit4": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1256,
+            "font_size": 170
+          }
         }
       }
     }

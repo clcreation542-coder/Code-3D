@@ -7004,7 +7004,8 @@
             "height": 218
           }
         },
-        "rotation_y": 6.060890857495842
+        "rotation_y": 6.060890857495842,
+        "choix": true
       }
     }
   },
@@ -9685,7 +9686,8 @@
             "font_size": 108
           }
         },
-        "rotation_y": 1.4193910438779371
+        "rotation_y": 1.4193910438779371,
+        "choix": true
       }
     }
   },
@@ -17789,7 +17791,8 @@
             "height": 200,
             "font_size": 150
           }
-        }
+        },
+        "choix": true
       }
     }
   },
@@ -20277,7 +20280,8 @@
             "height": 617
           }
         },
-        "rotation_y": -0.153
+        "rotation_y": -0.153,
+        "choix": true
       }
     }
   },
@@ -24653,7 +24657,8 @@
             "height": 604,
             "font_size": 116
           }
-        }
+        },
+        "choix": true
       }
     }
   },
@@ -25381,7 +25386,8 @@
             "font_size": 160
           }
         },
-        "rotation_y": 1.4193910438779371
+        "rotation_y": 1.4193910438779371,
+        "choix": true
       }
     }
   },
@@ -26245,7 +26251,8 @@
             "font_size": 130
           }
         },
-        "rotation_y": -0.153
+        "rotation_y": -0.153,
+        "choix": true
       }
     }
   },
@@ -28491,7 +28498,8 @@
             "height": 150,
             "font_size": 150
           }
-        }
+        },
+        "choix": true
       }
     }
   },
@@ -28922,7 +28930,8 @@
             "font_size": 140
           }
         },
-        "rotation_y": 1.393875570549289
+        "rotation_y": 1.393875570549289,
+        "choix": true
       }
     }
   },
@@ -29447,7 +29456,8 @@
             "font_size": 250
           }
         },
-        "rotation_y": 1.4193910438779371
+        "rotation_y": 1.4193910438779371,
+        "choix": true
       }
     }
   },
@@ -29710,7 +29720,8 @@
             "height": 135,
             "font_size": 130
           }
-        }
+        },
+        "choix": true
       }
     }
   },
@@ -29823,7 +29834,8 @@
             "font_size": 150
           }
         },
-        "rotation_y": 1.43116998663535
+        "rotation_y": 1.43116998663535,
+        "choix": true
       }
     }
   },
@@ -30609,7 +30621,8 @@
             "font_size": 130
           }
         },
-        "rotation_y": 1.4991268980299621
+        "rotation_y": 1.4991268980299621,
+        "choix": true
       }
     }
   },
@@ -31038,7 +31051,8 @@
             "font_size": 262
           }
         },
-        "rotation_y": 1.355602360556317
+        "rotation_y": 1.355602360556317,
+        "choix": true
       }
     }
   },
@@ -31121,7 +31135,8 @@
             "height": 307,
             "font_size": 157
           }
-        }
+        },
+        "choix": true
       }
     }
   },
@@ -32905,7 +32920,8 @@
             "height": 150,
             "font_size": 108
           }
-        }
+        },
+        "choix": true
       }
     }
   },
@@ -34539,7 +34555,8 @@
             "font_size": 100
           }
         },
-        "rotation_y": 1.4193910438779371
+        "rotation_y": 1.4193910438779371,
+        "choix": true
       }
     }
   },
@@ -34857,7 +34874,8 @@
             "font_size": 190
           }
         },
-        "rotation_y": 1.4193910438779371
+        "rotation_y": 1.4193910438779371,
+        "choix": true
       }
     }
   },
@@ -34949,7 +34967,8 @@
             "font_size": 162
           }
         },
-        "rotation_y": 1.4193910438779371
+        "rotation_y": 1.4193910438779371,
+        "choix": true
       }
     }
   },
@@ -39662,7 +39681,29 @@
     "arch_zones": [],
     "tailles": {
       "50-60": {
-        "ruban": true
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-noel-personnalise-tricot-rennes-sapins-50-60-deco.webp",
+        "choix": true,
+        "zones": {
+          "mw3bwedsokur": {
+            "x": 1178,
+            "y": 180,
+            "width": 600,
+            "height": 170
+          },
+          "mw3bwedspr9d": {
+            "x": 1203,
+            "y": 790,
+            "width": 550,
+            "height": 100
+          },
+          "mw3bweds4lz5": {
+            "x": 193,
+            "y": 35,
+            "width": 600,
+            "height": 297
+          }
+        }
       }
     }
   },
@@ -42614,7 +42655,8 @@
             "height": 580
           }
         },
-        "rotation_y": -0.153
+        "rotation_y": -0.153,
+        "choix": true
       }
     }
   },
@@ -42857,7 +42899,8 @@
             "height": 610
           }
         },
-        "rotation_y": -0.153
+        "rotation_y": -0.153,
+        "choix": true
       }
     }
   },
@@ -43049,7 +43092,35 @@
     "arch_zones": [],
     "tailles": {
       "50-60": {
-        "ruban": true
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-etiquette-paillettes-dorees-50-60-deco.webp",
+        "choix": true,
+        "zones": {
+          "mw3hfqwqtfhz": {
+            "x": 1138,
+            "y": 190,
+            "width": 680,
+            "height": 120
+          },
+          "mw3hfqwqnwha": {
+            "x": 1068,
+            "y": 465,
+            "width": 820,
+            "height": 190
+          },
+          "mw3hfqwquvmt": {
+            "x": 1228,
+            "y": 830,
+            "width": 500,
+            "height": 140
+          },
+          "mw3hfqwqgtwn": {
+            "x": 212,
+            "y": 430,
+            "width": 560,
+            "height": 280
+          }
+        }
       }
     }
   },
@@ -44476,7 +44547,8 @@
             "height": 593
           }
         },
-        "rotation_y": -0.153
+        "rotation_y": -0.153,
+        "choix": true
       }
     }
   },
@@ -48269,7 +48341,8 @@
             "height": 637
           }
         },
-        "rotation_y": -0.153
+        "rotation_y": -0.153,
+        "choix": true
       }
     }
   },
@@ -51458,7 +51531,8 @@
             "height": 648
           }
         },
-        "rotation_y": -0.153
+        "rotation_y": -0.153,
+        "choix": true
       }
     }
   },
@@ -52279,7 +52353,23 @@
     "arch_zones": [],
     "tailles": {
       "50-60": {
-        "ruban": true
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-bande-ivoire-eucalyptus-50-60-deco.webp",
+        "choix": true,
+        "zones": {
+          "mw3r2cnrxpb0": {
+            "x": 1147,
+            "y": 500,
+            "width": 660,
+            "height": 170
+          },
+          "mw3r2cnr2gez": {
+            "x": 262,
+            "y": 525,
+            "width": 460,
+            "height": 130
+          }
+        }
       }
     }
   },
@@ -53572,7 +53662,8 @@
             "width": 555,
             "height": 555
           }
-        }
+        },
+        "choix": true
       }
     }
   },
@@ -53885,7 +53976,8 @@
             "height": 521
           }
         },
-        "rotation_y": -0.153
+        "rotation_y": -0.153,
+        "choix": true
       }
     }
   },
@@ -54048,7 +54140,8 @@
             "width": 555,
             "height": 555
           }
-        }
+        },
+        "choix": true
       }
     }
   },
@@ -54403,7 +54496,8 @@
             "height": 555
           }
         },
-        "rotation_y": -0.153
+        "rotation_y": -0.153,
+        "choix": true
       }
     }
   },
@@ -55457,7 +55551,8 @@
             "height": 521
           }
         },
-        "rotation_y": -0.153
+        "rotation_y": -0.153,
+        "choix": true
       }
     }
   },
@@ -56515,13 +56610,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-parade-des-animaux-en-fete-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-parade-des-animaux-en-fete-50-60-deco.webp",
         "zones": {
           "mw47nk86mp95": {
             "x": 1178,
-            "y": -65,
+            "y": 18,
             "width": 600,
-            "height": 560,
+            "height": 477,
             "font_size": 610
           },
           "mw47nk86jlvm": {
@@ -56533,9 +56628,9 @@
           },
           "mw47nk861dkc": {
             "x": 193,
-            "y": -202,
+            "y": 18,
             "width": 600,
-            "height": 1149,
+            "height": 929,
             "font_size": 170
           },
           "mw47nk86l33b": {
@@ -56545,7 +56640,42 @@
             "height": 521
           }
         },
-        "rotation_y": -0.153
+        "rotation_y": -0.153,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-parade-des-animaux-en-fete-50-60.webp",
+          "zones": {
+            "mw47nk86mp95": {
+              "x": 1178,
+              "y": -65,
+              "width": 600,
+              "height": 560,
+              "font_size": 610
+            },
+            "mw47nk86jlvm": {
+              "x": 1118,
+              "y": 587,
+              "width": 720,
+              "height": 290,
+              "font_size": 240
+            },
+            "mw47nk861dkc": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1149,
+              "font_size": 170
+            },
+            "mw47nk86l33b": {
+              "x": 216,
+              "y": 112,
+              "width": 555,
+              "height": 521
+            }
+          },
+          "rotation_y": -0.153
+        }
       }
     }
   },
@@ -80049,13 +80179,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-tele-retro-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-tele-retro-50-60-deco.webp",
         "zones": {
           "my65hlynnc0pt0": {
             "x": 1133,
-            "y": -111,
+            "y": -91,
             "width": 690,
-            "height": 200,
+            "height": 180,
             "font_size": 138
           },
           "my65hlynnc0pp0": {
@@ -80068,7 +80198,7 @@
             "x": 1133,
             "y": 1041,
             "width": 690,
-            "height": 200,
+            "height": 192,
             "font_size": 113
           },
           "my65hlynnc0pp1": {
@@ -80079,13 +80209,54 @@
           },
           "my65hlynnc0pt2": {
             "x": 193,
-            "y": -202,
+            "y": -91,
             "width": 600,
-            "height": 1545,
+            "height": 1324,
             "font_size": 170
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-tele-retro-50-60.webp",
+          "zones": {
+            "my65hlynnc0pt0": {
+              "x": 1133,
+              "y": -111,
+              "width": 690,
+              "height": 200,
+              "font_size": 138
+            },
+            "my65hlynnc0pp0": {
+              "x": 1227.2,
+              "y": 350.9,
+              "width": 499,
+              "height": 397
+            },
+            "my65hlynnc0pt1": {
+              "x": 1133,
+              "y": 1041,
+              "width": 690,
+              "height": 200,
+              "font_size": 113
+            },
+            "my65hlynnc0pp1": {
+              "x": 243,
+              "y": 372,
+              "width": 498,
+              "height": 397
+            },
+            "my65hlynnc0pt2": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1545,
+              "font_size": 170
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   },
@@ -86491,7 +86662,23 @@
     "arch_zones": [],
     "tailles": {
       "50-60": {
-        "ruban": true
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ruban-noir-filets-or-50-60-deco.webp",
+        "choix": true,
+        "zones": {
+          "my6b6n5ts9ro": {
+            "x": 1147,
+            "y": 428,
+            "width": 660,
+            "height": 282
+          },
+          "my6b6n5t4jev": {
+            "x": 162,
+            "y": 428,
+            "width": 660,
+            "height": 282
+          }
+        }
       }
     }
   },
@@ -86958,7 +87145,23 @@
     "arch_zones": [],
     "tailles": {
       "50-60": {
-        "ruban": true
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-ruban-bordeaux-lauriers-50-60-deco.webp",
+        "choix": true,
+        "zones": {
+          "my6b6ndosbzk": {
+            "x": 1147,
+            "y": 428,
+            "width": 660,
+            "height": 282
+          },
+          "my6b6ndoy7kx": {
+            "x": 162,
+            "y": 428,
+            "width": 660,
+            "height": 282
+          }
+        }
       }
     }
   },
@@ -88069,7 +88272,23 @@
     "arch_zones": [],
     "tailles": {
       "50-60": {
-        "ruban": true
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ruban-chantier-enfant-50-60-deco.webp",
+        "choix": true,
+        "zones": {
+          "my6b6nus8l5x": {
+            "x": 1147,
+            "y": 428,
+            "width": 660,
+            "height": 282
+          },
+          "my6b6nusxqdo": {
+            "x": 162,
+            "y": 428,
+            "width": 660,
+            "height": 282
+          }
+        }
       }
     }
   },
@@ -89019,7 +89238,23 @@
     "arch_zones": [],
     "tailles": {
       "50-60": {
-        "ruban": true
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ruban-carreaux-bleus-50-60-deco.webp",
+        "choix": true,
+        "zones": {
+          "my6b6oc0vxl0": {
+            "x": 1147,
+            "y": 428,
+            "width": 660,
+            "height": 282
+          },
+          "my6b6oc04frr": {
+            "x": 162,
+            "y": 428,
+            "width": 660,
+            "height": 282
+          }
+        }
       }
     }
   },
@@ -89325,7 +89560,23 @@
     "arch_zones": [],
     "tailles": {
       "50-60": {
-        "ruban": true
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ruban-noir-eclat-dore-50-60-deco.webp",
+        "choix": true,
+        "zones": {
+          "my6b6omwsitq": {
+            "x": 1147,
+            "y": 422,
+            "width": 660,
+            "height": 298
+          },
+          "my6b6omwqs1e": {
+            "x": 162,
+            "y": 422,
+            "width": 660,
+            "height": 298
+          }
+        }
       }
     }
   },
@@ -89470,7 +89721,23 @@
     "arch_zones": [],
     "tailles": {
       "50-60": {
-        "ruban": true
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ruban-satin-vert-sauge-50-60-deco.webp",
+        "choix": true,
+        "zones": {
+          "my6b6p3gxkag": {
+            "x": 1147,
+            "y": 424,
+            "width": 660,
+            "height": 290
+          },
+          "my6b6p3glwu5": {
+            "x": 162,
+            "y": 424,
+            "width": 660,
+            "height": 290
+          }
+        }
       }
     }
   },
@@ -89615,7 +89882,23 @@
     "arch_zones": [],
     "tailles": {
       "50-60": {
-        "ruban": true
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ruban-vert-olive-pampa-50-60-deco.webp",
+        "choix": true,
+        "zones": {
+          "my6b6p9azao8": {
+            "x": 1147,
+            "y": 412,
+            "width": 660,
+            "height": 292
+          },
+          "my6b6p9a15cl": {
+            "x": 162,
+            "y": 412,
+            "width": 660,
+            "height": 292
+          }
+        }
       }
     }
   },
@@ -89921,7 +90204,23 @@
     "arch_zones": [],
     "tailles": {
       "50-60": {
-        "ruban": true
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ruban-route-asphalte-50-60-deco.webp",
+        "choix": true,
+        "zones": {
+          "my6b6q3rj9qi": {
+            "x": 1147,
+            "y": 392,
+            "width": 660,
+            "height": 350
+          },
+          "my6b6q3r4gue": {
+            "x": 162,
+            "y": 392,
+            "width": 660,
+            "height": 350
+          }
+        }
       }
     }
   },
@@ -90066,7 +90365,23 @@
     "arch_zones": [],
     "tailles": {
       "50-60": {
-        "ruban": true
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ruban-rouge-damier-50-60-deco.webp",
+        "choix": true,
+        "zones": {
+          "my6b6qpolioh": {
+            "x": 1147,
+            "y": 406,
+            "width": 660,
+            "height": 322
+          },
+          "my6b6qpo3v9g": {
+            "x": 162,
+            "y": 406,
+            "width": 660,
+            "height": 322
+          }
+        }
       }
     }
   },
@@ -90694,7 +91009,23 @@
     "arch_zones": [],
     "tailles": {
       "50-60": {
-        "ruban": true
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ruban-orange-seventies-50-60-deco.webp",
+        "choix": true,
+        "zones": {
+          "my6b6ru4drq0": {
+            "x": 1147,
+            "y": 420,
+            "width": 660,
+            "height": 298
+          },
+          "my6b6ru4y6ml": {
+            "x": 162,
+            "y": 420,
+            "width": 660,
+            "height": 298
+          }
+        }
       }
     }
   },
@@ -91000,7 +91331,23 @@
     "arch_zones": [],
     "tailles": {
       "50-60": {
-        "ruban": true
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ruban-turquoise-etoiles-retro-50-60-deco.webp",
+        "choix": true,
+        "zones": {
+          "my6b6s9cz6rj": {
+            "x": 1147,
+            "y": 420,
+            "width": 660,
+            "height": 298
+          },
+          "my6b6s9cuofv": {
+            "x": 162,
+            "y": 420,
+            "width": 660,
+            "height": 298
+          }
+        }
       }
     }
   },
@@ -91145,7 +91492,23 @@
     "arch_zones": [],
     "tailles": {
       "50-60": {
-        "ruban": true
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ruban-chantier-humour-50-60-deco.webp",
+        "choix": true,
+        "zones": {
+          "my6b6sxv1toz": {
+            "x": 1147,
+            "y": 420,
+            "width": 660,
+            "height": 298
+          },
+          "my6b6sxv8hpb": {
+            "x": 162,
+            "y": 420,
+            "width": 660,
+            "height": 298
+          }
+        }
       }
     }
   },
@@ -91290,7 +91653,23 @@
     "arch_zones": [],
     "tailles": {
       "50-60": {
-        "ruban": true
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ruban-rouge-faience-50-60-deco.webp",
+        "choix": true,
+        "zones": {
+          "my6b6stnr2z7": {
+            "x": 1147,
+            "y": 428,
+            "width": 660,
+            "height": 282
+          },
+          "my6b6stnrvux": {
+            "x": 162,
+            "y": 428,
+            "width": 660,
+            "height": 282
+          }
+        }
       }
     }
   },
@@ -91435,7 +91814,23 @@
     "arch_zones": [],
     "tailles": {
       "50-60": {
-        "ruban": true
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ruban-touches-de-piano-50-60-deco.webp",
+        "choix": true,
+        "zones": {
+          "my6b6t1mbdy3": {
+            "x": 1147,
+            "y": 428,
+            "width": 660,
+            "height": 282
+          },
+          "my6b6t1ma1st": {
+            "x": 162,
+            "y": 428,
+            "width": 660,
+            "height": 282
+          }
+        }
       }
     }
   },
@@ -91580,7 +91975,23 @@
     "arch_zones": [],
     "tailles": {
       "50-60": {
-        "ruban": true
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ruban-ondes-sonores-50-60-deco.webp",
+        "choix": true,
+        "zones": {
+          "my6b6tmqveyr": {
+            "x": 1147,
+            "y": 430,
+            "width": 660,
+            "height": 276
+          },
+          "my6b6tmqbsum": {
+            "x": 162,
+            "y": 430,
+            "width": 660,
+            "height": 276
+          }
+        }
       }
     }
   },
@@ -91725,7 +92136,23 @@
     "arch_zones": [],
     "tailles": {
       "50-60": {
-        "ruban": true
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ruban-scene-projecteurs-50-60-deco.webp",
+        "choix": true,
+        "zones": {
+          "my6b6u6op5xu": {
+            "x": 1147,
+            "y": 432,
+            "width": 660,
+            "height": 292
+          },
+          "my6b6u6oubq8": {
+            "x": 162,
+            "y": 432,
+            "width": 660,
+            "height": 292
+          }
+        }
       }
     }
   },
@@ -102098,7 +102525,7 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-oiseaux-sur-un-fil-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-oiseaux-sur-un-fil-50-60-deco.webp",
         "zones": {
           "my6f3mqkamc8": {
             "x": 1088,
@@ -102121,7 +102548,35 @@
             "font_size": 170
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-oiseaux-sur-un-fil-50-60.webp",
+          "zones": {
+            "my6f3mqkamc8": {
+              "x": 1088,
+              "y": 197,
+              "width": 780,
+              "height": 746,
+              "font_size": 234
+            },
+            "pz1038dos": {
+              "x": 216,
+              "y": 272,
+              "width": 555,
+              "height": 597
+            },
+            "my6f3mqks9l0": {
+              "x": 193,
+              "y": 157,
+              "width": 600,
+              "height": 827,
+              "font_size": 170
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   },
@@ -102303,7 +102758,8 @@
             "font_size": 170
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true
       }
     }
   },
@@ -102882,7 +103338,7 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-pterodactyle-en-vol-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-pterodactyle-en-vol-50-60-deco.webp",
         "zones": {
           "my6fbkvgzhhi": {
             "x": 1088,
@@ -102905,7 +103361,35 @@
             "font_size": 170
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-pterodactyle-en-vol-50-60.webp",
+          "zones": {
+            "my6fbkvgzhhi": {
+              "x": 1088,
+              "y": 172,
+              "width": 780,
+              "height": 796,
+              "font_size": 217
+            },
+            "pz1024dos": {
+              "x": 216,
+              "y": 293,
+              "width": 555,
+              "height": 555
+            },
+            "my6fbkvgefds": {
+              "x": 193,
+              "y": 188,
+              "width": 600,
+              "height": 765,
+              "font_size": 170
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   },
@@ -105556,7 +106040,7 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-avions-anciens-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-avions-anciens-50-60-deco.webp",
         "zones": {
           "my6fbn42l5wy": {
             "x": 1088,
@@ -105579,7 +106063,35 @@
             "font_size": 170
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-avions-anciens-50-60.webp",
+          "zones": {
+            "my6fbn42l5wy": {
+              "x": 1088,
+              "y": 206,
+              "width": 780,
+              "height": 728,
+              "font_size": 201
+            },
+            "pz782dos": {
+              "x": 216,
+              "y": 293,
+              "width": 555,
+              "height": 555
+            },
+            "my6fbn42youj": {
+              "x": 193,
+              "y": 234,
+              "width": 600,
+              "height": 673,
+              "font_size": 170
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   },
@@ -112042,7 +112554,8 @@
             "font_size": 129
           }
         },
-        "rotation_y": 5.696
+        "rotation_y": 5.696,
+        "choix": true
       }
     }
   },
@@ -115111,13 +115624,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-chapelle-de-provence-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-chapelle-de-provence-50-60-deco.webp",
         "zones": {
           "tzmy6nc85mpl17": {
             "x": 1108,
-            "y": -180,
+            "y": 18,
             "width": 740,
-            "height": 1287,
+            "height": 1089,
             "font_size": 174
           },
           "pz288dos": {
@@ -115128,10 +115641,37 @@
           },
           "tzmy6nc85mysf5": {
             "x": 193,
-            "y": -202,
+            "y": 18,
             "width": 600,
-            "height": 1346,
+            "height": 1126,
             "font_size": 170
+          }
+        },
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-chapelle-de-provence-50-60.webp",
+          "zones": {
+            "tzmy6nc85mpl17": {
+              "x": 1108,
+              "y": -180,
+              "width": 740,
+              "height": 1287,
+              "font_size": 174
+            },
+            "pz288dos": {
+              "x": 216,
+              "y": 173,
+              "width": 555,
+              "height": 597
+            },
+            "tzmy6nc85mysf5": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1346,
+              "font_size": 170
+            }
           }
         }
       }
@@ -117993,13 +118533,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ribambelle-de-dinosaures-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ribambelle-de-dinosaures-50-60-deco.webp",
         "zones": {
           "tzmy6nc9kb3u7j": {
             "x": 1108,
-            "y": -180,
+            "y": 5,
             "width": 740,
-            "height": 1217,
+            "height": 1032,
             "font_size": 238
           },
           "pz1026dos": {
@@ -118010,10 +118550,37 @@
           },
           "tzmy6nc9kbeq7r": {
             "x": 193,
-            "y": -202,
+            "y": 5,
             "width": 600,
-            "height": 1269,
+            "height": 1062,
             "font_size": 170
+          }
+        },
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ribambelle-de-dinosaures-50-60.webp",
+          "zones": {
+            "tzmy6nc9kb3u7j": {
+              "x": 1108,
+              "y": -180,
+              "width": 740,
+              "height": 1217,
+              "font_size": 238
+            },
+            "pz1026dos": {
+              "x": 216,
+              "y": 155,
+              "width": 555,
+              "height": 555
+            },
+            "tzmy6nc9kbeq7r": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1269,
+              "font_size": 170
+            }
           }
         }
       }
@@ -119634,13 +120201,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-voiliers-a-l-horizon-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-voiliers-a-l-horizon-50-60-deco.webp",
         "zones": {
           "tzmy6nqyew8map": {
             "x": 1108,
-            "y": -180,
+            "y": 20,
             "width": 740,
-            "height": 1337,
+            "height": 1137,
             "font_size": 184
           },
           "pz256dos": {
@@ -119651,10 +120218,37 @@
           },
           "tzmy6nqyew62h8": {
             "x": 193,
-            "y": -202,
+            "y": 20,
             "width": 600,
-            "height": 1350,
+            "height": 1128,
             "font_size": 170
+          }
+        },
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-voiliers-a-l-horizon-50-60.webp",
+          "zones": {
+            "tzmy6nqyew8map": {
+              "x": 1108,
+              "y": -180,
+              "width": 740,
+              "height": 1337,
+              "font_size": 184
+            },
+            "pz256dos": {
+              "x": 216,
+              "y": 196,
+              "width": 555,
+              "height": 555
+            },
+            "tzmy6nqyew62h8": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1350,
+              "font_size": 170
+            }
           }
         }
       }
@@ -119815,13 +120409,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-vagues-et-coquillages-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-vagues-et-coquillages-50-60-deco.webp",
         "zones": {
           "tzmy6nqy06f6pb": {
             "x": 1108,
-            "y": -180,
+            "y": 5,
             "width": 740,
-            "height": 1288,
+            "height": 1103,
             "font_size": 214
           },
           "pz251dos": {
@@ -119832,10 +120426,37 @@
           },
           "tzmy6nqy062adm": {
             "x": 193,
-            "y": -202,
+            "y": 5,
             "width": 600,
-            "height": 1316,
+            "height": 1109,
             "font_size": 170
+          }
+        },
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-vagues-et-coquillages-50-60.webp",
+          "zones": {
+            "tzmy6nqy06f6pb": {
+              "x": 1108,
+              "y": -180,
+              "width": 740,
+              "height": 1288,
+              "font_size": 214
+            },
+            "pz251dos": {
+              "x": 216,
+              "y": 158,
+              "width": 555,
+              "height": 597
+            },
+            "tzmy6nqy062adm": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1316,
+              "font_size": 170
+            }
           }
         }
       }
@@ -120416,13 +121037,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-cygnes-et-nenuphars-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-cygnes-et-nenuphars-50-60-deco.webp",
         "zones": {
           "tzmy6nqyt2loyy": {
             "x": 1108,
-            "y": -180,
+            "y": -2,
             "width": 740,
-            "height": 1234,
+            "height": 1056,
             "font_size": 238
           },
           "pz272dos": {
@@ -120433,10 +121054,37 @@
           },
           "tzmy6nqyt2mit4": {
             "x": 193,
-            "y": -202,
+            "y": -2,
             "width": 600,
-            "height": 1256,
+            "height": 1056,
             "font_size": 170
+          }
+        },
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-cygnes-et-nenuphars-50-60.webp",
+          "zones": {
+            "tzmy6nqyt2loyy": {
+              "x": 1108,
+              "y": -180,
+              "width": 740,
+              "height": 1234,
+              "font_size": 238
+            },
+            "pz272dos": {
+              "x": 216,
+              "y": 182,
+              "width": 555,
+              "height": 487
+            },
+            "tzmy6nqyt2mit4": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1256,
+              "font_size": 170
+            }
           }
         }
       }
@@ -122449,13 +123097,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-caserne-de-pompiers-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-caserne-de-pompiers-50-60-deco.webp",
         "zones": {
           "tzmy6nr01hu81a": {
             "x": 1138,
-            "y": -180,
+            "y": 17,
             "width": 680,
-            "height": 1215,
+            "height": 1018,
             "font_size": 204
           },
           "pz701dos": {
@@ -122466,10 +123114,37 @@
           },
           "tzmy6nr01hnsme": {
             "x": 193,
-            "y": -202,
+            "y": 17,
             "width": 600,
-            "height": 1267,
+            "height": 1048,
             "font_size": 170
+          }
+        },
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-caserne-de-pompiers-50-60.webp",
+          "zones": {
+            "tzmy6nr01hu81a": {
+              "x": 1138,
+              "y": -180,
+              "width": 680,
+              "height": 1215,
+              "font_size": 204
+            },
+            "pz701dos": {
+              "x": 216,
+              "y": 154,
+              "width": 555,
+              "height": 555
+            },
+            "tzmy6nr01hnsme": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1267,
+              "font_size": 170
+            }
           }
         }
       }
@@ -122838,13 +123513,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-salon-de-coiffure-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-salon-de-coiffure-50-60-deco.webp",
         "zones": {
           "tzmy6nr0a5g9tm": {
             "x": 1138,
-            "y": -180,
+            "y": 19,
             "width": 680,
-            "height": 1222,
+            "height": 1023,
             "font_size": 238
           },
           "pz703dos": {
@@ -122855,10 +123530,37 @@
           },
           "tzmy6nr0a5cevs": {
             "x": 193,
-            "y": -202,
+            "y": 19,
             "width": 600,
-            "height": 1291,
+            "height": 1070,
             "font_size": 170
+          }
+        },
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-salon-de-coiffure-50-60.webp",
+          "zones": {
+            "tzmy6nr0a5g9tm": {
+              "x": 1138,
+              "y": -180,
+              "width": 680,
+              "height": 1222,
+              "font_size": 238
+            },
+            "pz703dos": {
+              "x": 216,
+              "y": 145,
+              "width": 555,
+              "height": 597
+            },
+            "tzmy6nr0a5cevs": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1291,
+              "font_size": 170
+            }
           }
         }
       }
@@ -123019,13 +123721,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-sacoche-du-medecin-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-sacoche-du-medecin-50-60-deco.webp",
         "zones": {
           "tzmy6nr0ndl12n": {
             "x": 1138,
-            "y": -180,
+            "y": 20,
             "width": 680,
-            "height": 1238,
+            "height": 1038,
             "font_size": 230
           },
           "pz706dos": {
@@ -123036,10 +123738,37 @@
           },
           "tzmy6nr0nd9vjv": {
             "x": 193,
-            "y": -202,
+            "y": 20,
             "width": 600,
-            "height": 1311,
+            "height": 1089,
             "font_size": 170
+          }
+        },
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-sacoche-du-medecin-50-60.webp",
+          "zones": {
+            "tzmy6nr0ndl12n": {
+              "x": 1138,
+              "y": -180,
+              "width": 680,
+              "height": 1238,
+              "font_size": 230
+            },
+            "pz706dos": {
+              "x": 216,
+              "y": 176,
+              "width": 555,
+              "height": 555
+            },
+            "tzmy6nr0nd9vjv": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1311,
+              "font_size": 170
+            }
           }
         }
       }
@@ -123200,13 +123929,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-etabli-du-menuisier-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-etabli-du-menuisier-50-60-deco.webp",
         "zones": {
           "tzmy6nr0iv92ip": {
             "x": 1138,
-            "y": -180,
+            "y": 18,
             "width": 680,
-            "height": 1282,
+            "height": 1084,
             "font_size": 238
           },
           "pz705dos": {
@@ -123217,10 +123946,37 @@
           },
           "tzmy6nr0iv7r2p": {
             "x": 193,
-            "y": -202,
+            "y": 18,
             "width": 600,
-            "height": 1275,
+            "height": 1055,
             "font_size": 170
+          }
+        },
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-etabli-du-menuisier-50-60.webp",
+          "zones": {
+            "tzmy6nr0iv92ip": {
+              "x": 1138,
+              "y": -180,
+              "width": 680,
+              "height": 1282,
+              "font_size": 238
+            },
+            "pz705dos": {
+              "x": 216,
+              "y": 158,
+              "width": 555,
+              "height": 555
+            },
+            "tzmy6nr0iv7r2p": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1275,
+              "font_size": 170
+            }
           }
         }
       }
@@ -123381,13 +124137,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-machine-a-coudre-et-tissus-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-machine-a-coudre-et-tissus-50-60-deco.webp",
         "zones": {
           "tzmy6nr0ebnrz0": {
             "x": 1138,
-            "y": -180,
+            "y": 13,
             "width": 680,
-            "height": 1331,
+            "height": 1138,
             "font_size": 206
           },
           "pz704dos": {
@@ -123398,10 +124154,37 @@
           },
           "tzmy6nr0eb9rj5": {
             "x": 193,
-            "y": -202,
+            "y": 13,
             "width": 600,
-            "height": 1316,
+            "height": 1101,
             "font_size": 170
+          }
+        },
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-machine-a-coudre-et-tissus-50-60.webp",
+          "zones": {
+            "tzmy6nr0ebnrz0": {
+              "x": 1138,
+              "y": -180,
+              "width": 680,
+              "height": 1331,
+              "font_size": 206
+            },
+            "pz704dos": {
+              "x": 216,
+              "y": 178,
+              "width": 555,
+              "height": 555
+            },
+            "tzmy6nr0eb9rj5": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1316,
+              "font_size": 170
+            }
           }
         }
       }
@@ -123562,13 +124345,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-materiel-du-photographe-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-materiel-du-photographe-50-60-deco.webp",
         "zones": {
           "tzmy6nr0rcccyh": {
             "x": 1138,
-            "y": -180,
+            "y": 13,
             "width": 680,
-            "height": 1213,
+            "height": 1020,
             "font_size": 238
           },
           "pz707dos": {
@@ -123579,10 +124362,37 @@
           },
           "tzmy6nr0rc1ylf": {
             "x": 193,
-            "y": -202,
+            "y": 13,
             "width": 600,
-            "height": 1264,
+            "height": 1049,
             "font_size": 170
+          }
+        },
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-materiel-du-photographe-50-60.webp",
+          "zones": {
+            "tzmy6nr0rcccyh": {
+              "x": 1138,
+              "y": -180,
+              "width": 680,
+              "height": 1213,
+              "font_size": 238
+            },
+            "pz707dos": {
+              "x": 216,
+              "y": 152,
+              "width": 555,
+              "height": 555
+            },
+            "tzmy6nr0rc1ylf": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1264,
+              "font_size": 170
+            }
           }
         }
       }
@@ -123743,13 +124553,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-table-du-peintre-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-table-du-peintre-50-60-deco.webp",
         "zones": {
           "tzmy6nr0y891ob": {
             "x": 1138,
-            "y": -180,
+            "y": 18,
             "width": 680,
-            "height": 1284,
+            "height": 1086,
             "font_size": 238
           },
           "pz708dos": {
@@ -123760,10 +124570,37 @@
           },
           "tzmy6nr0y880fd": {
             "x": 193,
-            "y": -202,
+            "y": 18,
             "width": 600,
-            "height": 1221,
+            "height": 1001,
             "font_size": 170
+          }
+        },
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-table-du-peintre-50-60.webp",
+          "zones": {
+            "tzmy6nr0y891ob": {
+              "x": 1138,
+              "y": -180,
+              "width": 680,
+              "height": 1284,
+              "font_size": 238
+            },
+            "pz708dos": {
+              "x": 216,
+              "y": 131,
+              "width": 555,
+              "height": 555
+            },
+            "tzmy6nr0y880fd": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1221,
+              "font_size": 170
+            }
           }
         }
       }
@@ -123924,13 +124761,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-partie-de-peche-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-partie-de-peche-50-60-deco.webp",
         "zones": {
           "tzmy6nr129y5kg": {
             "x": 1138,
-            "y": -180,
+            "y": 0,
             "width": 680,
-            "height": 1227,
+            "height": 1047,
             "font_size": 238
           },
           "pz709dos": {
@@ -123941,10 +124778,37 @@
           },
           "tzmy6nr12977ql": {
             "x": 193,
-            "y": -202,
+            "y": 0,
             "width": 600,
-            "height": 1243,
+            "height": 1041,
             "font_size": 170
+          }
+        },
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-partie-de-peche-50-60.webp",
+          "zones": {
+            "tzmy6nr129y5kg": {
+              "x": 1138,
+              "y": -180,
+              "width": 680,
+              "height": 1227,
+              "font_size": 238
+            },
+            "pz709dos": {
+              "x": 216,
+              "y": 142,
+              "width": 555,
+              "height": 555
+            },
+            "tzmy6nr12977ql": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1243,
+              "font_size": 170
+            }
           }
         }
       }
@@ -124105,13 +124969,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-coffret-electricien-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-coffret-electricien-50-60-deco.webp",
         "zones": {
           "tzmy6nr1ev7rzb": {
             "x": 1138,
-            "y": -180,
+            "y": 22,
             "width": 680,
-            "height": 1221,
+            "height": 1019,
             "font_size": 209
           },
           "pz711dos": {
@@ -124122,10 +124986,37 @@
           },
           "tzmy6nr1evpdzd": {
             "x": 193,
-            "y": -202,
+            "y": 22,
             "width": 600,
-            "height": 1210,
+            "height": 986,
             "font_size": 170
+          }
+        },
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-coffret-electricien-50-60.webp",
+          "zones": {
+            "tzmy6nr1ev7rzb": {
+              "x": 1138,
+              "y": -180,
+              "width": 680,
+              "height": 1221,
+              "font_size": 209
+            },
+            "pz711dos": {
+              "x": 216,
+              "y": 126,
+              "width": 555,
+              "height": 555
+            },
+            "tzmy6nr1evpdzd": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1210,
+              "font_size": 170
+            }
           }
         }
       }
@@ -124286,13 +125177,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-coin-lecture-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-coin-lecture-50-60-deco.webp",
         "zones": {
           "tzmy6nr1jer6q2": {
             "x": 1138,
-            "y": -180,
+            "y": -2,
             "width": 680,
-            "height": 1287,
+            "height": 1109,
             "font_size": 224
           },
           "pz712dos": {
@@ -124303,10 +125194,37 @@
           },
           "tzmy6nr1jetjo1": {
             "x": 193,
-            "y": -202,
+            "y": -2,
             "width": 600,
-            "height": 1257,
+            "height": 1057,
             "font_size": 170
+          }
+        },
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-coin-lecture-50-60.webp",
+          "zones": {
+            "tzmy6nr1jer6q2": {
+              "x": 1138,
+              "y": -180,
+              "width": 680,
+              "height": 1287,
+              "font_size": 224
+            },
+            "pz712dos": {
+              "x": 216,
+              "y": 128,
+              "width": 555,
+              "height": 597
+            },
+            "tzmy6nr1jetjo1": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1257,
+              "font_size": 170
+            }
           }
         }
       }
@@ -124675,13 +125593,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-fournil-du-boulanger-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-fournil-du-boulanger-50-60-deco.webp",
         "zones": {
           "tzmy6nr1urmqnr": {
             "x": 1138,
-            "y": -180,
+            "y": 5,
             "width": 680,
-            "height": 1273,
+            "height": 1088,
             "font_size": 202
           },
           "pz716dos": {
@@ -124692,10 +125610,37 @@
           },
           "tzmy6nr1urwt4e": {
             "x": 193,
-            "y": -202,
+            "y": 5,
             "width": 600,
-            "height": 1251,
+            "height": 1044,
             "font_size": 170
+          }
+        },
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-fournil-du-boulanger-50-60.webp",
+          "zones": {
+            "tzmy6nr1urmqnr": {
+              "x": 1138,
+              "y": -180,
+              "width": 680,
+              "height": 1273,
+              "font_size": 202
+            },
+            "pz716dos": {
+              "x": 216,
+              "y": 146,
+              "width": 555,
+              "height": 555
+            },
+            "tzmy6nr1urwt4e": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1251,
+              "font_size": 170
+            }
           }
         }
       }
@@ -125480,13 +126425,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-randonnee-en-montagne-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-randonnee-en-montagne-50-60-deco.webp",
         "zones": {
           "tzmy6nr32fuc76": {
             "x": 1138,
-            "y": -180,
+            "y": 7,
             "width": 680,
-            "height": 1284,
+            "height": 1097,
             "font_size": 236
           },
           "pz720dos": {
@@ -125497,10 +126442,37 @@
           },
           "tzmy6nr32f41ye": {
             "x": 193,
-            "y": -202,
+            "y": 7,
             "width": 600,
-            "height": 1245,
+            "height": 1036,
             "font_size": 170
+          }
+        },
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-randonnee-en-montagne-50-60.webp",
+          "zones": {
+            "tzmy6nr32fuc76": {
+              "x": 1138,
+              "y": -180,
+              "width": 680,
+              "height": 1284,
+              "font_size": 236
+            },
+            "pz720dos": {
+              "x": 216,
+              "y": 143,
+              "width": 555,
+              "height": 555
+            },
+            "tzmy6nr32f41ye": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1245,
+              "font_size": 170
+            }
           }
         }
       }
@@ -125661,13 +126633,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bureau-de-la-maitresse-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bureau-de-la-maitresse-50-60-deco.webp",
         "zones": {
           "tzmy6nr36fg27k": {
             "x": 1138,
-            "y": -180,
+            "y": 18,
             "width": 680,
-            "height": 1233,
+            "height": 1035,
             "font_size": 229
           },
           "pz721dos": {
@@ -125678,10 +126650,37 @@
           },
           "tzmy6nr36fd226": {
             "x": 193,
-            "y": -202,
+            "y": 18,
             "width": 600,
-            "height": 1255,
+            "height": 1035,
             "font_size": 170
+          }
+        },
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bureau-de-la-maitresse-50-60.webp",
+          "zones": {
+            "tzmy6nr36fg27k": {
+              "x": 1138,
+              "y": -180,
+              "width": 680,
+              "height": 1233,
+              "font_size": 229
+            },
+            "pz721dos": {
+              "x": 216,
+              "y": 148,
+              "width": 555,
+              "height": 555
+            },
+            "tzmy6nr36fd226": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1255,
+              "font_size": 170
+            }
           }
         }
       }
@@ -126050,13 +127049,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-comptoir-a-cafe-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-comptoir-a-cafe-50-60-deco.webp",
         "zones": {
           "tzmy6nr3elz92y": {
             "x": 1138,
-            "y": -180,
+            "y": 17,
             "width": 680,
-            "height": 1228,
+            "height": 1031,
             "font_size": 238
           },
           "pz723dos": {
@@ -126067,10 +127066,37 @@
           },
           "tzmy6nr3elz0lx": {
             "x": 193,
-            "y": -202,
+            "y": 17,
             "width": 600,
-            "height": 1233,
+            "height": 1014,
             "font_size": 170
+          }
+        },
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-comptoir-a-cafe-50-60.webp",
+          "zones": {
+            "tzmy6nr3elz92y": {
+              "x": 1138,
+              "y": -180,
+              "width": 680,
+              "height": 1228,
+              "font_size": 238
+            },
+            "pz723dos": {
+              "x": 216,
+              "y": 137,
+              "width": 555,
+              "height": 555
+            },
+            "tzmy6nr3elz0lx": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1233,
+              "font_size": 170
+            }
           }
         }
       }
@@ -126829,13 +127855,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bateaux-au-port-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bateaux-au-port-50-60-deco.webp",
         "zones": {
           "tzmy6nr49uf9zw": {
             "x": 1138,
-            "y": -180,
+            "y": 17,
             "width": 680,
-            "height": 1254,
+            "height": 1057,
             "font_size": 238
           },
           "pz781dos": {
@@ -126846,10 +127872,37 @@
           },
           "tzmy6nr49usmzz": {
             "x": 193,
-            "y": -202,
+            "y": 17,
             "width": 600,
-            "height": 1265,
+            "height": 1046,
             "font_size": 170
+          }
+        },
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bateaux-au-port-50-60.webp",
+          "zones": {
+            "tzmy6nr49uf9zw": {
+              "x": 1138,
+              "y": -180,
+              "width": 680,
+              "height": 1254,
+              "font_size": 238
+            },
+            "pz781dos": {
+              "x": 216,
+              "y": 153,
+              "width": 555,
+              "height": 555
+            },
+            "tzmy6nr49usmzz": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1265,
+              "font_size": 170
+            }
           }
         }
       }
@@ -127010,13 +128063,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-tracteurs-autrefois-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-tracteurs-autrefois-50-60-deco.webp",
         "zones": {
           "tzmy6nr4ydblj9": {
             "x": 1138,
-            "y": -180,
+            "y": 9,
             "width": 680,
-            "height": 1227,
+            "height": 1038,
             "font_size": 184
           },
           "pz785dos": {
@@ -127027,10 +128080,37 @@
           },
           "tzmy6nr4yd4vrx": {
             "x": 193,
-            "y": -202,
+            "y": 9,
             "width": 600,
-            "height": 1240,
+            "height": 1029,
             "font_size": 170
+          }
+        },
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-tracteurs-autrefois-50-60.webp",
+          "zones": {
+            "tzmy6nr4ydblj9": {
+              "x": 1138,
+              "y": -180,
+              "width": 680,
+              "height": 1227,
+              "font_size": 184
+            },
+            "pz785dos": {
+              "x": 216,
+              "y": 140,
+              "width": 555,
+              "height": 555
+            },
+            "tzmy6nr4yd4vrx": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1240,
+              "font_size": 170
+            }
           }
         }
       }
@@ -127191,13 +128271,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-balade-en-motos-anciennes-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-balade-en-motos-anciennes-50-60-deco.webp",
         "zones": {
           "tzmy6nr4ggg8ui": {
             "x": 1138,
-            "y": -180,
+            "y": 13,
             "width": 680,
-            "height": 1274,
+            "height": 1081,
             "font_size": 204
           },
           "pz783dos": {
@@ -127208,10 +128288,37 @@
           },
           "tzmy6nr4gguuq6": {
             "x": 193,
-            "y": -202,
+            "y": 13,
             "width": 600,
-            "height": 1285,
+            "height": 1070,
             "font_size": 170
+          }
+        },
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-balade-en-motos-anciennes-50-60.webp",
+          "zones": {
+            "tzmy6nr4ggg8ui": {
+              "x": 1138,
+              "y": -180,
+              "width": 680,
+              "height": 1274,
+              "font_size": 204
+            },
+            "pz783dos": {
+              "x": 216,
+              "y": 163,
+              "width": 555,
+              "height": 555
+            },
+            "tzmy6nr4gguuq6": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1285,
+              "font_size": 170
+            }
           }
         }
       }
@@ -127372,13 +128479,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-camions-au-coucher-du-soleil-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-camions-au-coucher-du-soleil-50-60-deco.webp",
         "zones": {
           "tzmy6nr52k4gpn": {
             "x": 1138,
-            "y": -180,
+            "y": 2,
             "width": 680,
-            "height": 1227,
+            "height": 1045,
             "font_size": 175
           },
           "pz786dos": {
@@ -127389,10 +128496,37 @@
           },
           "tzmy6nr52k7mdx": {
             "x": 193,
-            "y": -202,
+            "y": 2,
             "width": 600,
-            "height": 1253,
+            "height": 1049,
             "font_size": 170
+          }
+        },
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-camions-au-coucher-du-soleil-50-60.webp",
+          "zones": {
+            "tzmy6nr52k4gpn": {
+              "x": 1138,
+              "y": -180,
+              "width": 680,
+              "height": 1227,
+              "font_size": 175
+            },
+            "pz786dos": {
+              "x": 216,
+              "y": 147,
+              "width": 555,
+              "height": 555
+            },
+            "tzmy6nr52k7mdx": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1253,
+              "font_size": 170
+            }
           }
         }
       }
@@ -128359,13 +129493,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-cerf-et-foret-de-sapins-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-cerf-et-foret-de-sapins-50-60-deco.webp",
         "zones": {
           "tzmy6nr7qpo5lr": {
             "x": 1138,
-            "y": -180,
+            "y": 14,
             "width": 680,
-            "height": 1224,
+            "height": 1030,
             "font_size": 238
           },
           "pz844dos": {
@@ -128376,10 +129510,37 @@
           },
           "tzmy6nr7qpbgnf": {
             "x": 193,
-            "y": -202,
+            "y": 14,
             "width": 600,
-            "height": 1240,
+            "height": 1024,
             "font_size": 170
+          }
+        },
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-cerf-et-foret-de-sapins-50-60.webp",
+          "zones": {
+            "tzmy6nr7qpo5lr": {
+              "x": 1138,
+              "y": -180,
+              "width": 680,
+              "height": 1224,
+              "font_size": 238
+            },
+            "pz844dos": {
+              "x": 216,
+              "y": 140,
+              "width": 555,
+              "height": 555
+            },
+            "tzmy6nr7qpbgnf": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1240,
+              "font_size": 170
+            }
           }
         }
       }
@@ -129763,13 +130924,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-grande-parade-des-animaux-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-grande-parade-des-animaux-50-60-deco.webp",
         "zones": {
           "tzmy6nr9ehr73n": {
             "x": 1138,
-            "y": -180,
+            "y": 20,
             "width": 680,
-            "height": 1261,
+            "height": 1061,
             "font_size": 238
           },
           "pz1003dos": {
@@ -129780,10 +130941,37 @@
           },
           "tzmy6nr9ehawsb": {
             "x": 193,
-            "y": -202,
+            "y": 20,
             "width": 600,
-            "height": 1285,
+            "height": 1063,
             "font_size": 170
+          }
+        },
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-grande-parade-des-animaux-50-60.webp",
+          "zones": {
+            "tzmy6nr9ehr73n": {
+              "x": 1138,
+              "y": -180,
+              "width": 680,
+              "height": 1261,
+              "font_size": 238
+            },
+            "pz1003dos": {
+              "x": 216,
+              "y": 163,
+              "width": 555,
+              "height": 555
+            },
+            "tzmy6nr9ehawsb": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1285,
+              "font_size": 170
+            }
           }
         }
       }
@@ -130514,13 +131702,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-petit-train-souriant-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-petit-train-souriant-50-60-deco.webp",
         "zones": {
           "tzmy6nra8qy8rt": {
             "x": 1138,
-            "y": -180,
+            "y": -2,
             "width": 680,
-            "height": 1286,
+            "height": 1108,
             "font_size": 238
           },
           "pz1059dos": {
@@ -130531,10 +131719,37 @@
           },
           "tzmy6nra8q55gi": {
             "x": 193,
-            "y": -202,
+            "y": -2,
             "width": 600,
-            "height": 1240,
+            "height": 1040,
             "font_size": 170
+          }
+        },
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-petit-train-souriant-50-60.webp",
+          "zones": {
+            "tzmy6nra8qy8rt": {
+              "x": 1138,
+              "y": -180,
+              "width": 680,
+              "height": 1286,
+              "font_size": 238
+            },
+            "pz1059dos": {
+              "x": 216,
+              "y": 140,
+              "width": 555,
+              "height": 555
+            },
+            "tzmy6nra8q55gi": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1240,
+              "font_size": 170
+            }
           }
         }
       }
@@ -130876,13 +132091,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bateau-et-voilier-souriants-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bateau-et-voilier-souriants-50-60-deco.webp",
         "zones": {
           "tzmy6nrahrqovf": {
             "x": 1138,
-            "y": -180,
+            "y": -5,
             "width": 680,
-            "height": 1216,
+            "height": 1041,
             "font_size": 238
           },
           "pz1061dos": {
@@ -130893,10 +132108,37 @@
           },
           "tzmy6nrahrxhh7": {
             "x": 193,
-            "y": -202,
+            "y": -5,
             "width": 600,
-            "height": 1231,
+            "height": 1034,
             "font_size": 170
+          }
+        },
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bateau-et-voilier-souriants-50-60.webp",
+          "zones": {
+            "tzmy6nrahrqovf": {
+              "x": 1138,
+              "y": -180,
+              "width": 680,
+              "height": 1216,
+              "font_size": 238
+            },
+            "pz1061dos": {
+              "x": 216,
+              "y": 115,
+              "width": 555,
+              "height": 597
+            },
+            "tzmy6nrahrxhh7": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1231,
+              "font_size": 170
+            }
           }
         }
       }
@@ -131265,13 +132507,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-dinosaure-et-cadeaux-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-dinosaure-et-cadeaux-50-60-deco.webp",
         "zones": {
           "tzmy6nrav0devn": {
             "x": 1138,
-            "y": -180,
+            "y": 16,
             "width": 680,
-            "height": 1226,
+            "height": 1030,
             "font_size": 189
           },
           "pz1081dos": {
@@ -131282,10 +132524,37 @@
           },
           "tzmy6nrav02w3p": {
             "x": 193,
-            "y": -202,
+            "y": 16,
             "width": 600,
-            "height": 1284,
+            "height": 1066,
             "font_size": 170
+          }
+        },
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-dinosaure-et-cadeaux-50-60.webp",
+          "zones": {
+            "tzmy6nrav0devn": {
+              "x": 1138,
+              "y": -180,
+              "width": 680,
+              "height": 1226,
+              "font_size": 189
+            },
+            "pz1081dos": {
+              "x": 216,
+              "y": 162,
+              "width": 555,
+              "height": 555
+            },
+            "tzmy6nrav02w3p": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1284,
+              "font_size": 170
+            }
           }
         }
       }
@@ -132930,7 +134199,8 @@
             "font_size": 170
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true
       }
     }
   },
@@ -137512,13 +138782,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-4x4-dans-la-boue-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-4x4-dans-la-boue-50-60-deco.webp",
         "zones": {
           "tzmy6o45erhpuj": {
             "x": 1088,
-            "y": 89,
+            "y": 185,
             "width": 780,
-            "height": 976,
+            "height": 782,
             "font_size": 227,
             "lineHeight": 1.43
           },
@@ -137530,13 +138800,42 @@
           },
           "txdosmy7dr4pevkasmu": {
             "x": 193,
-            "y": 101,
+            "y": 185,
             "width": 600,
-            "height": 939,
+            "height": 782,
             "font_size": 170
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-4x4-dans-la-boue-50-60.webp",
+          "zones": {
+            "tzmy6o45erhpuj": {
+              "x": 1088,
+              "y": 89,
+              "width": 780,
+              "height": 976,
+              "font_size": 227,
+              "lineHeight": 1.43
+            },
+            "pz778dos": {
+              "x": 216,
+              "y": 360,
+              "width": 555,
+              "height": 421
+            },
+            "txdosmy7dr4pevkasmu": {
+              "x": 193,
+              "y": 101,
+              "width": 600,
+              "height": 939,
+              "font_size": 170
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   },
@@ -137695,13 +138994,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bolide-rouge-de-course-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bolide-rouge-de-course-50-60-deco.webp",
         "zones": {
           "tzmy6o45nftt0w": {
             "x": 1088,
-            "y": 127,
+            "y": 243,
             "width": 780,
-            "height": 966,
+            "height": 723,
             "font_size": 223,
             "lineHeight": 1.43
           },
@@ -137713,13 +139012,42 @@
           },
           "txdosmy7dr4pfftocqy": {
             "x": 193,
-            "y": 155,
+            "y": 243,
             "width": 600,
-            "height": 831,
+            "height": 723,
             "font_size": 170
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bolide-rouge-de-course-50-60.webp",
+          "zones": {
+            "tzmy6o45nftt0w": {
+              "x": 1088,
+              "y": 127,
+              "width": 780,
+              "height": 966,
+              "font_size": 223,
+              "lineHeight": 1.43
+            },
+            "pz779dos": {
+              "x": 216,
+              "y": 356,
+              "width": 555,
+              "height": 428
+            },
+            "txdosmy7dr4pfftocqy": {
+              "x": 193,
+              "y": 155,
+              "width": 600,
+              "height": 831,
+              "font_size": 170
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   },
@@ -139757,13 +141085,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-tourne-disque-et-champignons-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-tourne-disque-et-champignons-50-60-deco.webp",
         "zones": {
           "tzmy6o48uee0ya": {
             "x": 1088,
-            "y": 93,
+            "y": 182,
             "width": 780,
-            "height": 966,
+            "height": 777,
             "font_size": 304,
             "lineHeight": 1.43
           },
@@ -139775,13 +141103,42 @@
           },
           "txdosmy7dr4pkajzko2": {
             "x": 193,
-            "y": 101,
+            "y": 182,
             "width": 600,
-            "height": 920,
+            "height": 777,
             "font_size": 170
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-tourne-disque-et-champignons-50-60.webp",
+          "zones": {
+            "tzmy6o48uee0ya": {
+              "x": 1088,
+              "y": 93,
+              "width": 780,
+              "height": 966,
+              "font_size": 304,
+              "lineHeight": 1.43
+            },
+            "pz861dos": {
+              "x": 216,
+              "y": 284,
+              "width": 555,
+              "height": 555
+            },
+            "txdosmy7dr4pkajzko2": {
+              "x": 193,
+              "y": 101,
+              "width": 600,
+              "height": 920,
+              "font_size": 170
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   },
@@ -140150,13 +141507,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-vagues-et-planches-de-surf-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-vagues-et-planches-de-surf-50-60-deco.webp",
         "zones": {
           "tzmy6o498xeuhj": {
             "x": 1088,
-            "y": 66,
+            "y": 183,
             "width": 780,
-            "height": 1050,
+            "height": 785,
             "font_size": 230,
             "lineHeight": 1.43
           },
@@ -140168,13 +141525,42 @@
           },
           "txdosmy7dr4pkjddru7": {
             "x": 193,
-            "y": 86,
+            "y": 183,
             "width": 600,
-            "height": 952,
+            "height": 785,
             "font_size": 170
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-vagues-et-planches-de-surf-50-60.webp",
+          "zones": {
+            "tzmy6o498xeuhj": {
+              "x": 1088,
+              "y": 66,
+              "width": 780,
+              "height": 1050,
+              "font_size": 230,
+              "lineHeight": 1.43
+            },
+            "pz921dos": {
+              "x": 216,
+              "y": 352,
+              "width": 555,
+              "height": 421
+            },
+            "txdosmy7dr4pkjddru7": {
+              "x": 193,
+              "y": 86,
+              "width": 600,
+              "height": 952,
+              "font_size": 170
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   },
@@ -141603,13 +142989,13 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-avions-et-petit-aeroport-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-avions-et-petit-aeroport-50-60-deco.webp",
         "zones": {
           "tzmy6o4arhzxwx": {
             "x": 1088,
-            "y": 170,
+            "y": 263,
             "width": 780,
-            "height": 912,
+            "height": 725,
             "font_size": 201,
             "lineHeight": 1.43
           },
@@ -141621,13 +143007,42 @@
           },
           "txdosmy7dr4pfqrs09k": {
             "x": 193,
-            "y": 186,
+            "y": 263,
             "width": 600,
-            "height": 769,
+            "height": 692,
             "font_size": 170
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-avions-et-petit-aeroport-50-60.webp",
+          "zones": {
+            "tzmy6o4arhzxwx": {
+              "x": 1088,
+              "y": 170,
+              "width": 780,
+              "height": 912,
+              "font_size": 201,
+              "lineHeight": 1.43
+            },
+            "pz1053dos": {
+              "x": 216,
+              "y": 356,
+              "width": 555,
+              "height": 428
+            },
+            "txdosmy7dr4pfqrs09k": {
+              "x": 193,
+              "y": 186,
+              "width": 600,
+              "height": 769,
+              "font_size": 170
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   },
@@ -147533,7 +148948,7 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-vinyle-vagues-retro-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-vinyle-vagues-retro-50-60-deco.webp",
         "zones": {
           "my70ddmhmo8t": {
             "x": 1252,
@@ -147557,13 +148972,48 @@
           },
           "my70ddmhw0ok": {
             "x": 211,
-            "y": -202,
+            "y": -91,
             "width": 600,
-            "height": 1545,
+            "height": 1324,
             "font_size": 170
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-vinyle-vagues-retro-50-60.webp",
+          "zones": {
+            "my70ddmhmo8t": {
+              "x": 1252,
+              "y": 364,
+              "width": 485,
+              "height": 169,
+              "font_size": 158
+            },
+            "my73xg58yrgi": {
+              "x": 1359,
+              "y": 536,
+              "width": 278,
+              "height": 109,
+              "font_size": 98
+            },
+            "my70ddmh210s": {
+              "x": 234,
+              "y": 247,
+              "width": 555,
+              "height": 648
+            },
+            "my70ddmhw0ok": {
+              "x": 211,
+              "y": -202,
+              "width": 600,
+              "height": 1545,
+              "font_size": 170
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   },
@@ -150164,7 +151614,7 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-soleil-seventies-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-soleil-seventies-50-60-deco.webp",
         "zones": {
           "my70df6phf45": {
             "x": 1208,
@@ -150181,13 +151631,41 @@
           },
           "my70df6p8edw": {
             "x": 187,
-            "y": -202,
+            "y": -91,
             "width": 600,
-            "height": 1545,
+            "height": 1324,
             "font_size": 170
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-soleil-seventies-50-60.webp",
+          "zones": {
+            "my70df6phf45": {
+              "x": 1208,
+              "y": 415,
+              "width": 528,
+              "height": 367,
+              "font_size": 140
+            },
+            "my70df6psom5": {
+              "x": 210,
+              "y": 293,
+              "width": 555,
+              "height": 555
+            },
+            "my70df6p8edw": {
+              "x": 187,
+              "y": -202,
+              "width": 600,
+              "height": 1545,
+              "font_size": 170
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   },
@@ -166388,20 +167866,20 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-faon-lapin-et-herisson-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-faon-lapin-et-herisson-50-60-deco.webp",
         "zones": {
           "k2034xt0": {
             "x": 1138,
-            "y": -170,
+            "y": -5,
             "width": 680,
-            "height": 1232,
+            "height": 1067,
             "font_size": 157
           },
           "k2034xt1": {
             "x": 193,
-            "y": -202,
+            "y": -5,
             "width": 600,
-            "height": 1202,
+            "height": 1005,
             "font_size": 157
           },
           "k2034xpd": {
@@ -166411,7 +167889,35 @@
             "height": 597
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-faon-lapin-et-herisson-50-60.webp",
+          "zones": {
+            "k2034xt0": {
+              "x": 1138,
+              "y": -170,
+              "width": 680,
+              "height": 1232,
+              "font_size": 157
+            },
+            "k2034xt1": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1202,
+              "font_size": 157
+            },
+            "k2034xpd": {
+              "x": 216,
+              "y": 103,
+              "width": 555,
+              "height": 597
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   },
@@ -168892,20 +170398,20 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-pays-basque-piment-beret-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-pays-basque-piment-beret-50-60-deco.webp",
         "zones": {
           "k2095xt0": {
             "x": 1138,
-            "y": -170,
+            "y": 6,
             "width": 680,
-            "height": 1115,
+            "height": 939,
             "font_size": 178
           },
           "k2095xt1": {
             "x": 193,
-            "y": -202,
+            "y": 6,
             "width": 600,
-            "height": 1198,
+            "height": 990,
             "font_size": 170
           },
           "k2095xpd": {
@@ -168915,7 +170421,35 @@
             "height": 555
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-pays-basque-piment-beret-50-60.webp",
+          "zones": {
+            "k2095xt0": {
+              "x": 1138,
+              "y": -170,
+              "width": 680,
+              "height": 1115,
+              "font_size": 178
+            },
+            "k2095xt1": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1198,
+              "font_size": 170
+            },
+            "k2095xpd": {
+              "x": 216,
+              "y": 122,
+              "width": 555,
+              "height": 555
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   },
@@ -170341,20 +171875,20 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bresil-toucan-rio-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bresil-toucan-rio-50-60-deco.webp",
         "zones": {
           "k2112xt0": {
             "x": 1138,
-            "y": -170,
+            "y": 21,
             "width": 680,
-            "height": 1202,
+            "height": 1011,
             "font_size": 222
           },
           "k2112xt1": {
             "x": 193,
-            "y": -202,
+            "y": 21,
             "width": 600,
-            "height": 1251,
+            "height": 1028,
             "font_size": 170
           },
           "k2112xpd": {
@@ -170364,7 +171898,35 @@
             "height": 597
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bresil-toucan-rio-50-60.webp",
+          "zones": {
+            "k2112xt0": {
+              "x": 1138,
+              "y": -170,
+              "width": 680,
+              "height": 1202,
+              "font_size": 222
+            },
+            "k2112xt1": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1251,
+              "font_size": 170
+            },
+            "k2112xpd": {
+              "x": 216,
+              "y": 128,
+              "width": 555,
+              "height": 597
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   },
@@ -172972,20 +174534,20 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-rameaux-olivier-legers-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-rameaux-olivier-legers-50-60-deco.webp",
         "zones": {
           "k2157xt0": {
             "x": 1138,
-            "y": -170,
+            "y": 38,
             "width": 680,
-            "height": 1298,
+            "height": 1090,
             "font_size": 168
           },
           "k2157xt1": {
             "x": 193,
-            "y": -202,
+            "y": 38,
             "width": 600,
-            "height": 1338,
+            "height": 1098,
             "font_size": 168
           },
           "k2157xpd": {
@@ -172995,7 +174557,35 @@
             "height": 555
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-rameaux-olivier-legers-50-60.webp",
+          "zones": {
+            "k2157xt0": {
+              "x": 1138,
+              "y": -170,
+              "width": 680,
+              "height": 1298,
+              "font_size": 168
+            },
+            "k2157xt1": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1338,
+              "font_size": 168
+            },
+            "k2157xpd": {
+              "x": 216,
+              "y": 192,
+              "width": 555,
+              "height": 555
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   },
@@ -173361,7 +174951,35 @@
             "height": 555
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "epure": {
+          "plein": true,
+          "zones": {
+            "k2159xt0": {
+              "x": 1138,
+              "y": 25,
+              "width": 680,
+              "height": 1015,
+              "font_size": 145
+            },
+            "k2159xt1": {
+              "x": 193,
+              "y": 25,
+              "width": 600,
+              "height": 1010,
+              "font_size": 145
+            },
+            "k2159xpd": {
+              "x": 216,
+              "y": 255,
+              "width": 555,
+              "height": 555
+            }
+          },
+          "rotation_y": 6.14,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-lys-blancs-hortensias-bleus-50-60-epure.webp"
+        },
+        "choix": true
       }
     }
   },
@@ -173544,7 +175162,35 @@
             "height": 597
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "epure": {
+          "plein": true,
+          "zones": {
+            "k2160xt0": {
+              "x": 1138,
+              "y": 25,
+              "width": 680,
+              "height": 997,
+              "font_size": 142
+            },
+            "k2160xt1": {
+              "x": 193,
+              "y": 25,
+              "width": 600,
+              "height": 1038,
+              "font_size": 142
+            },
+            "k2160xpd": {
+              "x": 216,
+              "y": 248,
+              "width": 555,
+              "height": 597
+            }
+          },
+          "rotation_y": 6.14,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-pivoines-bleu-nuit-or-50-60-epure.webp"
+        },
+        "choix": true
       }
     }
   },
@@ -173887,20 +175533,20 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-plage-transats-chapeau-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-plage-transats-chapeau-50-60-deco.webp",
         "zones": {
           "k2173xt0": {
             "x": 1138,
-            "y": -170,
+            "y": -15,
             "width": 680,
-            "height": 1208,
+            "height": 1053,
             "font_size": 186
           },
           "k2173xt1": {
             "x": 193,
-            "y": -202,
+            "y": -15,
             "width": 600,
-            "height": 1234,
+            "height": 1047,
             "font_size": 170
           },
           "k2173xpd": {
@@ -173910,7 +175556,35 @@
             "height": 555
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-plage-transats-chapeau-50-60.webp",
+          "zones": {
+            "k2173xt0": {
+              "x": 1138,
+              "y": -170,
+              "width": 680,
+              "height": 1208,
+              "font_size": 186
+            },
+            "k2173xt1": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1234,
+              "font_size": 170
+            },
+            "k2173xpd": {
+              "x": 216,
+              "y": 140,
+              "width": 555,
+              "height": 555
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   },
@@ -174070,20 +175744,20 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-potager-et-brouette-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-potager-et-brouette-50-60-deco.webp",
         "zones": {
           "k2174xt0": {
             "x": 1138,
-            "y": -170,
+            "y": 37,
             "width": 680,
-            "height": 1196,
+            "height": 989,
             "font_size": 146
           },
           "k2174xt1": {
             "x": 193,
-            "y": -202,
+            "y": 37,
             "width": 600,
-            "height": 1233,
+            "height": 994,
             "font_size": 146
           },
           "k2174xpd": {
@@ -174093,7 +175767,35 @@
             "height": 597
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-potager-et-brouette-50-60.webp",
+          "zones": {
+            "k2174xt0": {
+              "x": 1138,
+              "y": -170,
+              "width": 680,
+              "height": 1196,
+              "font_size": 146
+            },
+            "k2174xt1": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1233,
+              "font_size": 146
+            },
+            "k2174xpd": {
+              "x": 216,
+              "y": 118,
+              "width": 555,
+              "height": 597
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   },
@@ -174253,20 +175955,20 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-barque-et-canne-a-peche-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-barque-et-canne-a-peche-50-60-deco.webp",
         "zones": {
           "k2175xt0": {
             "x": 1138,
-            "y": -170,
+            "y": 23,
             "width": 680,
-            "height": 1220,
+            "height": 1027,
             "font_size": 158
           },
           "k2175xt1": {
             "x": 193,
-            "y": -202,
+            "y": 23,
             "width": 600,
-            "height": 1243,
+            "height": 1018,
             "font_size": 158
           },
           "k2175xpd": {
@@ -174276,7 +175978,35 @@
             "height": 555
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-barque-et-canne-a-peche-50-60.webp",
+          "zones": {
+            "k2175xt0": {
+              "x": 1138,
+              "y": -170,
+              "width": 680,
+              "height": 1220,
+              "font_size": 158
+            },
+            "k2175xt1": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1243,
+              "font_size": 158
+            },
+            "k2175xpd": {
+              "x": 216,
+              "y": 144,
+              "width": 555,
+              "height": 555
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   },
@@ -174436,20 +176166,20 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-camping-car-feu-de-camp-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-camping-car-feu-de-camp-50-60-deco.webp",
         "zones": {
           "k2176xt0": {
             "x": 1138,
-            "y": -170,
+            "y": 21,
             "width": 680,
-            "height": 1196,
+            "height": 1005,
             "font_size": 160
           },
           "k2176xt1": {
             "x": 193,
-            "y": -202,
+            "y": 21,
             "width": 600,
-            "height": 1248,
+            "height": 1025,
             "font_size": 160
           },
           "k2176xpd": {
@@ -174459,7 +176189,35 @@
             "height": 597
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-camping-car-feu-de-camp-50-60.webp",
+          "zones": {
+            "k2176xt0": {
+              "x": 1138,
+              "y": -170,
+              "width": 680,
+              "height": 1196,
+              "font_size": 160
+            },
+            "k2176xt1": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1248,
+              "font_size": 160
+            },
+            "k2176xpd": {
+              "x": 216,
+              "y": 126,
+              "width": 555,
+              "height": 597
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   },
@@ -174619,20 +176377,20 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-de-mariage-roses-ivoire-et-perles-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-de-mariage-roses-ivoire-et-perles-50-60-deco.webp",
         "zones": {
           "k2194xt0": {
             "x": 1138,
-            "y": -170,
+            "y": 30,
             "width": 680,
-            "height": 1206,
+            "height": 1006,
             "font_size": 206
           },
           "k2194xt1": {
             "x": 193,
-            "y": -202,
+            "y": 30,
             "width": 600,
-            "height": 1226,
+            "height": 994,
             "font_size": 170
           },
           "k2194xpd": {
@@ -174642,7 +176400,35 @@
             "height": 597
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-de-mariage-roses-ivoire-et-perles-50-60.webp",
+          "zones": {
+            "k2194xt0": {
+              "x": 1138,
+              "y": -170,
+              "width": 680,
+              "height": 1206,
+              "font_size": 206
+            },
+            "k2194xt1": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1226,
+              "font_size": 170
+            },
+            "k2194xpd": {
+              "x": 216,
+              "y": 115,
+              "width": 555,
+              "height": 597
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   },
@@ -174802,20 +176588,20 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-de-mariage-fleurs-de-coton-et-ruban-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-de-mariage-fleurs-de-coton-et-ruban-50-60-deco.webp",
         "zones": {
           "k2195xt0": {
             "x": 1138,
-            "y": -170,
+            "y": 26,
             "width": 680,
-            "height": 1222,
+            "height": 1026,
             "font_size": 145
           },
           "k2195xt1": {
             "x": 193,
-            "y": -202,
+            "y": 26,
             "width": 600,
-            "height": 1257,
+            "height": 1029,
             "font_size": 145
           },
           "k2195xpd": {
@@ -174825,7 +176611,35 @@
             "height": 555
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-de-mariage-fleurs-de-coton-et-ruban-50-60.webp",
+          "zones": {
+            "k2195xt0": {
+              "x": 1138,
+              "y": -170,
+              "width": 680,
+              "height": 1222,
+              "font_size": 145
+            },
+            "k2195xt1": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1257,
+              "font_size": 145
+            },
+            "k2195xpd": {
+              "x": 216,
+              "y": 151,
+              "width": 555,
+              "height": 555
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   },
@@ -174985,20 +176799,20 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-evg-poker-et-whisky-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-evg-poker-et-whisky-50-60-deco.webp",
         "zones": {
           "k2207xt0": {
             "x": 1138,
-            "y": -170,
+            "y": 20,
             "width": 680,
-            "height": 1201,
+            "height": 1011,
             "font_size": 146
           },
           "k2207xt1": {
             "x": 193,
-            "y": -202,
+            "y": 20,
             "width": 600,
-            "height": 1260,
+            "height": 1038,
             "font_size": 146
           },
           "k2207xpd": {
@@ -175008,7 +176822,35 @@
             "height": 555
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-evg-poker-et-whisky-50-60.webp",
+          "zones": {
+            "k2207xt0": {
+              "x": 1138,
+              "y": -170,
+              "width": 680,
+              "height": 1201,
+              "font_size": 146
+            },
+            "k2207xt1": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1260,
+              "font_size": 146
+            },
+            "k2207xpd": {
+              "x": 216,
+              "y": 153,
+              "width": 555,
+              "height": 555
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   },
@@ -175191,7 +177033,35 @@
             "height": 555
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "epure": {
+          "plein": true,
+          "zones": {
+            "k2197xt0": {
+              "x": 1138,
+              "y": 25,
+              "width": 680,
+              "height": 1011,
+              "font_size": 196
+            },
+            "k2197xt1": {
+              "x": 193,
+              "y": 25,
+              "width": 600,
+              "height": 1031,
+              "font_size": 170
+            },
+            "k2197xpd": {
+              "x": 216,
+              "y": 266,
+              "width": 555,
+              "height": 555
+            }
+          },
+          "rotation_y": 6.14,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-de-mariage-colombes-et-lavande-50-60-epure.webp"
+        },
+        "choix": true
       }
     }
   },
@@ -175351,20 +177221,20 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-evg-barbecue-et-bieres-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-evg-barbecue-et-bieres-50-60-deco.webp",
         "zones": {
           "k2208xt0": {
             "x": 1138,
-            "y": -170,
+            "y": -4,
             "width": 680,
-            "height": 1308,
+            "height": 1142,
             "font_size": 163
           },
           "k2208xt1": {
             "x": 193,
-            "y": -202,
+            "y": -4,
             "width": 600,
-            "height": 1242,
+            "height": 1044,
             "font_size": 163
           },
           "k2208xpd": {
@@ -175374,7 +177244,35 @@
             "height": 597
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-evg-barbecue-et-bieres-50-60.webp",
+          "zones": {
+            "k2208xt0": {
+              "x": 1138,
+              "y": -170,
+              "width": 680,
+              "height": 1308,
+              "font_size": 163
+            },
+            "k2208xt1": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1242,
+              "font_size": 163
+            },
+            "k2208xpd": {
+              "x": 216,
+              "y": 123,
+              "width": 555,
+              "height": 597
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   },
@@ -175534,20 +177432,20 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-evjf-cocktails-et-flamant-rose-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-evjf-cocktails-et-flamant-rose-50-60-deco.webp",
         "zones": {
           "k2209xt0": {
             "x": 1138,
-            "y": -170,
+            "y": 28,
             "width": 680,
-            "height": 1182,
+            "height": 984,
             "font_size": 154
           },
           "k2209xt1": {
             "x": 193,
-            "y": -202,
+            "y": 28,
             "width": 600,
-            "height": 1236,
+            "height": 1006,
             "font_size": 154
           },
           "k2209xpd": {
@@ -175557,7 +177455,35 @@
             "height": 555
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-evjf-cocktails-et-flamant-rose-50-60.webp",
+          "zones": {
+            "k2209xt0": {
+              "x": 1138,
+              "y": -170,
+              "width": 680,
+              "height": 1182,
+              "font_size": 154
+            },
+            "k2209xt1": {
+              "x": 193,
+              "y": -202,
+              "width": 600,
+              "height": 1236,
+              "font_size": 154
+            },
+            "k2209xpd": {
+              "x": 216,
+              "y": 141,
+              "width": 555,
+              "height": 555
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   },
@@ -178694,7 +180620,35 @@
             "height": 597
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "epure": {
+          "plein": true,
+          "zones": {
+            "k2156xt0": {
+              "x": 1138,
+              "y": 48,
+              "width": 680,
+              "height": 988,
+              "font_size": 211
+            },
+            "k2156xt1": {
+              "x": 193,
+              "y": 33,
+              "width": 600,
+              "height": 1013,
+              "font_size": 170
+            },
+            "k2156xpd": {
+              "x": 216,
+              "y": 241,
+              "width": 555,
+              "height": 597
+            }
+          },
+          "rotation_y": 6.14,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-fine-guirlande-doree-50-60-epure.webp"
+        },
+        "choix": true
       }
     }
   },
@@ -179088,7 +181042,35 @@
             "height": 597
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "epure": {
+          "plein": true,
+          "zones": {
+            "k2162xt0": {
+              "x": 1138,
+              "y": 63,
+              "width": 680,
+              "height": 973,
+              "font_size": 115
+            },
+            "k2162xt1": {
+              "x": 193,
+              "y": 34,
+              "width": 600,
+              "height": 1012,
+              "font_size": 115
+            },
+            "k2162xpd": {
+              "x": 216,
+              "y": 242,
+              "width": 555,
+              "height": 597
+            }
+          },
+          "rotation_y": 6.14,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-glycine-bleue-et-etoiles-dorees-50-60-epure.webp"
+        },
+        "choix": true
       }
     }
   },
@@ -179248,20 +181230,20 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-feuilles-d-automne-et-dahlias-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-feuilles-d-automne-et-dahlias-50-60-deco.webp",
         "zones": {
           "k2167xt0": {
             "x": 1138,
-            "y": 22,
+            "y": 54,
             "width": 680,
-            "height": 1018,
+            "height": 913,
             "font_size": 99
           },
           "k2167xt1": {
             "x": 193,
-            "y": -37,
+            "y": 54,
             "width": 600,
-            "height": 1083,
+            "height": 913,
             "font_size": 99
           },
           "k2167xpd": {
@@ -179271,7 +181253,35 @@
             "height": 555
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-feuilles-d-automne-et-dahlias-50-60.webp",
+          "zones": {
+            "k2167xt0": {
+              "x": 1138,
+              "y": 22,
+              "width": 680,
+              "height": 1018,
+              "font_size": 99
+            },
+            "k2167xt1": {
+              "x": 193,
+              "y": -37,
+              "width": 600,
+              "height": 1083,
+              "font_size": 99
+            },
+            "k2167xpd": {
+              "x": 216,
+              "y": 227,
+              "width": 555,
+              "height": 555
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   },
@@ -179431,20 +181441,20 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-desert-cactus-et-fraises-des-bois-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-desert-cactus-et-fraises-des-bois-50-60-deco.webp",
         "zones": {
           "k2168xt0": {
             "x": 1138,
-            "y": 1,
+            "y": 75,
             "width": 680,
-            "height": 1056,
+            "height": 942,
             "font_size": 186
           },
           "k2168xt1": {
             "x": 193,
-            "y": -19,
+            "y": 75,
             "width": 600,
-            "height": 1078,
+            "height": 942,
             "font_size": 170
           },
           "k2168xpd": {
@@ -179454,7 +181464,35 @@
             "height": 555
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-desert-cactus-et-fraises-des-bois-50-60.webp",
+          "zones": {
+            "k2168xt0": {
+              "x": 1138,
+              "y": 1,
+              "width": 680,
+              "height": 1056,
+              "font_size": 186
+            },
+            "k2168xt1": {
+              "x": 193,
+              "y": -19,
+              "width": 600,
+              "height": 1078,
+              "font_size": 170
+            },
+            "k2168xpd": {
+              "x": 216,
+              "y": 243,
+              "width": 555,
+              "height": 555
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   },
@@ -179614,20 +181652,20 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-cabines-de-plage-et-parasol-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-cabines-de-plage-et-parasol-50-60-deco.webp",
         "zones": {
           "k2185xt0": {
             "x": 1138,
-            "y": 39,
+            "y": 119,
             "width": 680,
-            "height": 1004,
+            "height": 843,
             "font_size": 103
           },
           "k2185xt1": {
             "x": 193,
-            "y": 29,
+            "y": 119,
             "width": 600,
-            "height": 1038,
+            "height": 843,
             "font_size": 103
           },
           "k2185xpd": {
@@ -179637,7 +181675,35 @@
             "height": 555
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-cabines-de-plage-et-parasol-50-60.webp",
+          "zones": {
+            "k2185xt0": {
+              "x": 1138,
+              "y": 39,
+              "width": 680,
+              "height": 1004,
+              "font_size": 103
+            },
+            "k2185xt1": {
+              "x": 193,
+              "y": 29,
+              "width": 600,
+              "height": 1038,
+              "font_size": 103
+            },
+            "k2185xpd": {
+              "x": 216,
+              "y": 270,
+              "width": 555,
+              "height": 555
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   },
@@ -179797,20 +181863,20 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-petanque-rose-et-chapeau-de-paille-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-petanque-rose-et-chapeau-de-paille-50-60-deco.webp",
         "zones": {
           "k2186xt0": {
             "x": 1138,
-            "y": 8,
+            "y": 76,
             "width": 680,
-            "height": 1046,
+            "height": 920,
             "font_size": 111
           },
           "k2186xt1": {
             "x": 193,
-            "y": -37,
+            "y": 76,
             "width": 600,
-            "height": 1140,
+            "height": 920,
             "font_size": 111
           },
           "k2186xpd": {
@@ -179820,7 +181886,35 @@
             "height": 597
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-petanque-rose-et-chapeau-de-paille-50-60.webp",
+          "zones": {
+            "k2186xt0": {
+              "x": 1138,
+              "y": 8,
+              "width": 680,
+              "height": 1046,
+              "font_size": 111
+            },
+            "k2186xt1": {
+              "x": 193,
+              "y": -37,
+              "width": 600,
+              "height": 1140,
+              "font_size": 111
+            },
+            "k2186xpd": {
+              "x": 216,
+              "y": 235,
+              "width": 555,
+              "height": 597
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   },
@@ -180003,7 +182097,35 @@
             "height": 597
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "epure": {
+          "plein": true,
+          "zones": {
+            "k2196xt0": {
+              "x": 1138,
+              "y": 82,
+              "width": 680,
+              "height": 954,
+              "font_size": 131
+            },
+            "k2196xt1": {
+              "x": 193,
+              "y": 100,
+              "width": 600,
+              "height": 946,
+              "font_size": 131
+            },
+            "k2196xpd": {
+              "x": 216,
+              "y": 275,
+              "width": 555,
+              "height": 597
+            }
+          },
+          "rotation_y": 6.14,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-de-mariage-guirlande-de-glycine-mauve-50-60-epure.webp"
+        },
+        "choix": true
       }
     }
   },
@@ -180163,20 +182285,20 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-de-mariage-roses-rouges-rubis-et-bougies-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-de-mariage-roses-rouges-rubis-et-bougies-50-60-deco.webp",
         "zones": {
           "k2202xt0": {
             "x": 1138,
-            "y": 16,
+            "y": 98,
             "width": 680,
-            "height": 1037,
+            "height": 879,
             "font_size": 87
           },
           "k2202xt1": {
             "x": 193,
-            "y": -2,
+            "y": 98,
             "width": 600,
-            "height": 1057,
+            "height": 879,
             "font_size": 87
           },
           "k2202xpd": {
@@ -180186,7 +182308,35 @@
             "height": 555
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-de-mariage-roses-rouges-rubis-et-bougies-50-60.webp",
+          "zones": {
+            "k2202xt0": {
+              "x": 1138,
+              "y": 16,
+              "width": 680,
+              "height": 1037,
+              "font_size": 87
+            },
+            "k2202xt1": {
+              "x": 193,
+              "y": -2,
+              "width": 600,
+              "height": 1057,
+              "font_size": 87
+            },
+            "k2202xpd": {
+              "x": 216,
+              "y": 249,
+              "width": 555,
+              "height": 555
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   },
@@ -180346,20 +182496,20 @@
     "tailles": {
       "50-60": {
         "plein": true,
-        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-de-mariage-magnolias-perles-et-feuilles-dorees-50-60.webp",
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-de-mariage-magnolias-perles-et-feuilles-dorees-50-60-deco.webp",
         "zones": {
           "k2203xt0": {
             "x": 1138,
-            "y": 3,
+            "y": 72,
             "width": 680,
-            "height": 1063,
+            "height": 944,
             "font_size": 99
           },
           "k2203xt1": {
             "x": 193,
-            "y": -5,
+            "y": 72,
             "width": 600,
-            "height": 1086,
+            "height": 944,
             "font_size": 99
           },
           "k2203xpd": {
@@ -180369,7 +182519,35 @@
             "height": 555
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "choix": true,
+        "epure": {
+          "plein": true,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-de-mariage-magnolias-perles-et-feuilles-dorees-50-60.webp",
+          "zones": {
+            "k2203xt0": {
+              "x": 1138,
+              "y": 3,
+              "width": 680,
+              "height": 1063,
+              "font_size": 99
+            },
+            "k2203xt1": {
+              "x": 193,
+              "y": -5,
+              "width": 600,
+              "height": 1086,
+              "font_size": 99
+            },
+            "k2203xpd": {
+              "x": 216,
+              "y": 260,
+              "width": 555,
+              "height": 555
+            }
+          },
+          "rotation_y": 6.14
+        }
       }
     }
   },
@@ -180552,7 +182730,35 @@
             "height": 597
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "epure": {
+          "plein": true,
+          "zones": {
+            "k2210xt0": {
+              "x": 1138,
+              "y": 93,
+              "width": 680,
+              "height": 943,
+              "font_size": 133
+            },
+            "k2210xt1": {
+              "x": 193,
+              "y": 81,
+              "width": 600,
+              "height": 965,
+              "font_size": 133
+            },
+            "k2210xpd": {
+              "x": 216,
+              "y": 265,
+              "width": 555,
+              "height": 597
+            }
+          },
+          "rotation_y": 6.14,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-evjf-noeuds-roses-et-boules-disco-50-60-epure.webp"
+        },
+        "choix": true
       }
     }
   },
@@ -189378,7 +191584,22 @@
             "font_size": 148
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "epure": {
+          "plein": true,
+          "zones": {
+            "k2154xt0": {
+              "x": 1127,
+              "y": 270,
+              "width": 700,
+              "height": 600,
+              "font_size": 148
+            }
+          },
+          "rotation_y": 6.14,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-feuilles-dorees-50-60-epure.webp"
+        },
+        "choix": true
       }
     }
   },
@@ -189513,7 +191734,22 @@
             "font_size": 169
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "epure": {
+          "plein": true,
+          "zones": {
+            "k2166xt0": {
+              "x": 1127,
+              "y": 270,
+              "width": 700,
+              "height": 600,
+              "font_size": 169
+            }
+          },
+          "rotation_y": 6.14,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-couronnes-et-fleurs-bleues-50-60-epure.webp"
+        },
+        "choix": true
       }
     }
   },
@@ -189859,7 +192095,22 @@
             "font_size": 169
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "epure": {
+          "plein": true,
+          "zones": {
+            "k2171xt0": {
+              "x": 1127,
+              "y": 270,
+              "width": 700,
+              "height": 600,
+              "font_size": 169
+            }
+          },
+          "rotation_y": 6.14,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-petales-creme-et-feuilles-d-automne-50-60-epure.webp"
+        },
+        "choix": true
       }
     }
   },
@@ -190205,7 +192456,22 @@
             "font_size": 135
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "epure": {
+          "plein": true,
+          "zones": {
+            "k2188xt0": {
+              "x": 1127,
+              "y": 270,
+              "width": 700,
+              "height": 600,
+              "font_size": 135
+            }
+          },
+          "rotation_y": 6.14,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-voyage-lecture-et-jardin-50-60-epure.webp"
+        },
+        "choix": true
       }
     }
   },
@@ -190340,7 +192606,22 @@
             "font_size": 161
           }
         },
-        "rotation_y": 6.14
+        "rotation_y": 6.14,
+        "epure": {
+          "plein": true,
+          "zones": {
+            "k2206xt0": {
+              "x": 1127,
+              "y": 270,
+              "width": 700,
+              "height": 600,
+              "font_size": 161
+            }
+          },
+          "rotation_y": 6.14,
+          "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-de-mariage-colombes-roses-et-alliances-50-60-epure.webp"
+        },
+        "choix": true
       }
     }
   },

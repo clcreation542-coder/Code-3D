@@ -159,7 +159,7 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-soleil-seventies-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-soleil-seventies-50-60-deco.webp",
       "zones": {
         "my70df6phf45": {
           "x": 1208,
@@ -176,13 +176,41 @@
         },
         "my70df6p8edw": {
           "x": 187,
-          "y": -202,
+          "y": -91,
           "width": 600,
-          "height": 1545,
+          "height": 1324,
           "font_size": 170
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-soleil-seventies-50-60.webp",
+        "zones": {
+          "my70df6phf45": {
+            "x": 1208,
+            "y": 415,
+            "width": 528,
+            "height": 367,
+            "font_size": 140
+          },
+          "my70df6psom5": {
+            "x": 210,
+            "y": 293,
+            "width": 555,
+            "height": 555
+          },
+          "my70df6p8edw": {
+            "x": 187,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 170
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

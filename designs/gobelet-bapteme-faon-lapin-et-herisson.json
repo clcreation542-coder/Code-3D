@@ -154,20 +154,20 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-faon-lapin-et-herisson-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-faon-lapin-et-herisson-50-60-deco.webp",
       "zones": {
         "k2034xt0": {
           "x": 1138,
-          "y": -170,
+          "y": -5,
           "width": 680,
-          "height": 1232,
+          "height": 1067,
           "font_size": 157
         },
         "k2034xt1": {
           "x": 193,
-          "y": -202,
+          "y": -5,
           "width": 600,
-          "height": 1202,
+          "height": 1005,
           "font_size": 157
         },
         "k2034xpd": {
@@ -177,7 +177,35 @@
           "height": 597
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-faon-lapin-et-herisson-50-60.webp",
+        "zones": {
+          "k2034xt0": {
+            "x": 1138,
+            "y": -170,
+            "width": 680,
+            "height": 1232,
+            "font_size": 157
+          },
+          "k2034xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1202,
+            "font_size": 157
+          },
+          "k2034xpd": {
+            "x": 216,
+            "y": 103,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

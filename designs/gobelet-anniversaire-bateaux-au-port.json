@@ -153,13 +153,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bateaux-au-port-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bateaux-au-port-50-60-deco.webp",
       "zones": {
         "tzmy6nr49uf9zw": {
           "x": 1138,
-          "y": -180,
+          "y": 17,
           "width": 680,
-          "height": 1254,
+          "height": 1057,
           "font_size": 238
         },
         "pz781dos": {
@@ -170,10 +170,37 @@
         },
         "tzmy6nr49usmzz": {
           "x": 193,
-          "y": -202,
+          "y": 17,
           "width": 600,
-          "height": 1265,
+          "height": 1046,
           "font_size": 170
+        }
+      },
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bateaux-au-port-50-60.webp",
+        "zones": {
+          "tzmy6nr49uf9zw": {
+            "x": 1138,
+            "y": -180,
+            "width": 680,
+            "height": 1254,
+            "font_size": 238
+          },
+          "pz781dos": {
+            "x": 216,
+            "y": 153,
+            "width": 555,
+            "height": 555
+          },
+          "tzmy6nr49usmzz": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1265,
+            "font_size": 170
+          }
         }
       }
     }

@@ -153,13 +153,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-dinosaure-et-cadeaux-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-dinosaure-et-cadeaux-50-60-deco.webp",
       "zones": {
         "tzmy6nrav0devn": {
           "x": 1138,
-          "y": -180,
+          "y": 16,
           "width": 680,
-          "height": 1226,
+          "height": 1030,
           "font_size": 189
         },
         "pz1081dos": {
@@ -170,10 +170,37 @@
         },
         "tzmy6nrav02w3p": {
           "x": 193,
-          "y": -202,
+          "y": 16,
           "width": 600,
-          "height": 1284,
+          "height": 1066,
           "font_size": 170
+        }
+      },
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-dinosaure-et-cadeaux-50-60.webp",
+        "zones": {
+          "tzmy6nrav0devn": {
+            "x": 1138,
+            "y": -180,
+            "width": 680,
+            "height": 1226,
+            "font_size": 189
+          },
+          "pz1081dos": {
+            "x": 216,
+            "y": 162,
+            "width": 555,
+            "height": 555
+          },
+          "tzmy6nrav02w3p": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1284,
+            "font_size": 170
+          }
         }
       }
     }

@@ -180,7 +180,7 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-vinyle-vagues-retro-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-vinyle-vagues-retro-50-60-deco.webp",
       "zones": {
         "my70ddmhmo8t": {
           "x": 1252,
@@ -204,13 +204,48 @@
         },
         "my70ddmhw0ok": {
           "x": 211,
-          "y": -202,
+          "y": -91,
           "width": 600,
-          "height": 1545,
+          "height": 1324,
           "font_size": 170
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-vinyle-vagues-retro-50-60.webp",
+        "zones": {
+          "my70ddmhmo8t": {
+            "x": 1252,
+            "y": 364,
+            "width": 485,
+            "height": 169,
+            "font_size": 158
+          },
+          "my73xg58yrgi": {
+            "x": 1359,
+            "y": 536,
+            "width": 278,
+            "height": 109,
+            "font_size": 98
+          },
+          "my70ddmh210s": {
+            "x": 234,
+            "y": 247,
+            "width": 555,
+            "height": 648
+          },
+          "my70ddmhw0ok": {
+            "x": 211,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 170
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }

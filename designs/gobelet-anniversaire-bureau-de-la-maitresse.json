@@ -153,13 +153,13 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bureau-de-la-maitresse-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bureau-de-la-maitresse-50-60-deco.webp",
       "zones": {
         "tzmy6nr36fg27k": {
           "x": 1138,
-          "y": -180,
+          "y": 18,
           "width": 680,
-          "height": 1233,
+          "height": 1035,
           "font_size": 229
         },
         "pz721dos": {
@@ -170,10 +170,37 @@
         },
         "tzmy6nr36fd226": {
           "x": 193,
-          "y": -202,
+          "y": 18,
           "width": 600,
-          "height": 1255,
+          "height": 1035,
           "font_size": 170
+        }
+      },
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bureau-de-la-maitresse-50-60.webp",
+        "zones": {
+          "tzmy6nr36fg27k": {
+            "x": 1138,
+            "y": -180,
+            "width": 680,
+            "height": 1233,
+            "font_size": 229
+          },
+          "pz721dos": {
+            "x": 216,
+            "y": 148,
+            "width": 555,
+            "height": 555
+          },
+          "tzmy6nr36fd226": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1255,
+            "font_size": 170
+          }
         }
       }
     }

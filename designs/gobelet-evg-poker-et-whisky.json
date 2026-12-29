@@ -154,20 +154,20 @@
   "tailles": {
     "50-60": {
       "plein": true,
-      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-evg-poker-et-whisky-50-60.webp",
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-evg-poker-et-whisky-50-60-deco.webp",
       "zones": {
         "k2207xt0": {
           "x": 1138,
-          "y": -170,
+          "y": 20,
           "width": 680,
-          "height": 1201,
+          "height": 1011,
           "font_size": 146
         },
         "k2207xt1": {
           "x": 193,
-          "y": -202,
+          "y": 20,
           "width": 600,
-          "height": 1260,
+          "height": 1038,
           "font_size": 146
         },
         "k2207xpd": {
@@ -177,7 +177,35 @@
           "height": 555
         }
       },
-      "rotation_y": 6.14
+      "rotation_y": 6.14,
+      "choix": true,
+      "epure": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-evg-poker-et-whisky-50-60.webp",
+        "zones": {
+          "k2207xt0": {
+            "x": 1138,
+            "y": -170,
+            "width": 680,
+            "height": 1201,
+            "font_size": 146
+          },
+          "k2207xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1260,
+            "font_size": 146
+          },
+          "k2207xpd": {
+            "x": 216,
+            "y": 153,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
     }
   }
 }
