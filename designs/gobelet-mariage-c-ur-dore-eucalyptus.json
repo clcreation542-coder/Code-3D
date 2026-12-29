@@ -98,7 +98,7 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
+      "lineHeight": 1,
       "multiline": true,
       "align": "center",
       "rotation": 0,
@@ -110,13 +110,13 @@
       "label": "Zone de texte 3",
       "order": 3,
       "x": 1148,
-      "y": 129,
+      "y": 374,
       "width": 660,
-      "height": 395,
-      "font_size": 120,
+      "height": 146,
+      "font_size": 111,
       "color": "#2f4a3a",
       "font_family": "Great Vibes",
-      "placeholder": "Léa\n&\nSamuel"
+      "placeholder": "Léa & Samuel"
     },
     {
       "lineHeight": 1,
@@ -131,10 +131,10 @@
       "label": "Zone de texte 4",
       "order": 4,
       "x": 1168,
-      "y": 707,
+      "y": 711,
       "width": 620,
-      "height": 97,
-      "font_size": 86,
+      "height": 89,
+      "font_size": 77,
       "color": "#9a7b3c",
       "font_family": "Cinzel",
       "placeholder": "12 juin 2027"
@@ -183,17 +183,17 @@
       "zones": {
         "mw3r2cnr0elk": {
           "x": 1148,
-          "y": 225,
+          "y": 340,
           "width": 660,
-          "height": 488,
-          "font_size": 150
+          "height": 146,
+          "font_size": 111
         },
         "mw3r2cnrrrqw": {
           "x": 1168,
-          "y": 933,
+          "y": 710,
           "width": 620,
-          "height": 98,
-          "font_size": 87
+          "height": 89,
+          "font_size": 77
         },
         "mw3r2cnr2k1v": {
           "x": 193,

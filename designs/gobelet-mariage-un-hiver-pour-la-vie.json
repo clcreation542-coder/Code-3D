@@ -98,7 +98,7 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
+      "lineHeight": 1,
       "multiline": false,
       "align": "center",
       "rotation": 0,
@@ -110,13 +110,13 @@
       "label": "Zone de texte 1",
       "order": 1,
       "x": 1148,
-      "y": 80,
+      "y": 334,
       "width": 660,
-      "height": 394,
-      "font_size": 120,
+      "height": 136,
+      "font_size": 114,
       "color": "#3d5a6b",
       "font_family": "Rouge Script",
-      "placeholder": "Emma\n&\nLucas"
+      "placeholder": "Emma & Lucas"
     },
     {
       "lineHeight": 1,
@@ -131,10 +131,10 @@
       "label": "Zone de texte 2",
       "order": 2,
       "x": 1168,
-      "y": 645,
+      "y": 649,
       "width": 620,
-      "height": 94,
-      "font_size": 74,
+      "height": 85,
+      "font_size": 65,
       "color": "#b8902f",
       "font_family": "Lora",
       "placeholder": "16 janvier 2027"
@@ -183,17 +183,17 @@
       "zones": {
         "mw3nf2nieehw": {
           "x": 1148,
-          "y": 23,
+          "y": 295,
           "width": 660,
-          "height": 410,
-          "font_size": 125
+          "height": 136,
+          "font_size": 114
         },
         "mw3nf2nianlc": {
           "x": 1168,
-          "y": 626,
+          "y": 628,
           "width": 620,
-          "height": 94,
-          "font_size": 74
+          "height": 85,
+          "font_size": 65
         },
         "mw3nf2ni9onu": {
           "x": 193,
