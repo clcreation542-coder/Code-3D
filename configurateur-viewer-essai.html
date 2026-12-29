@@ -364,6 +364,7 @@ function kzTaillePrint(w, h) {
 
 function getSize() {
   var w = window.innerWidth || 375, ih = window.innerHeight || w;
+  if (!KZG.off && window.innerHeight > w && window.innerHeight < w * 1.35) return { w: window.innerHeight, h: window.innerHeight };   // KZ_GIVRE : cadre un peu plus haut que large, la scène le remplit (débord centré)
   // Ordinateur, cadre moins haut que large (boutons de taille visibles dès l'arrivée) : gobelet entier au lieu d'être coupé en bas.
   if (w >= 500 && ih >= 300 && ih < w - 8) return { w: w, h: ih };
   return { w: w, h: w };
@@ -2974,12 +2975,14 @@ const KZG_FLECHES = {"t": "<svg class=arc viewBox=\"0 0 700 700\"  style=\"filte
 let kzgFini = false, kzgRot0 = null;
 function kzgIndice() {
   const e = document.getElementById('kzg-indice'); if (!e) return;
+  const s = getSize(), gx = Math.round((window.innerWidth - s.w) / 2) + 'px', cv = renderer.domElement; if (cv.style.left !== gx) cv.style.left = gx;
   if (!KZG.ok || KZ_MINI) { e.classList.remove('kzg-on'); return; }
   if (isDragging) { if (kzgRot0 === null) kzgRot0 = rotY; else if (Math.abs(rotY - kzgRot0) > .06) kzgFini = true; } else kzgRot0 = null;
   const u = modele3DCourant().url || '', c = typeof kzContenance !== 'undefined' ? kzContenance : '';
   const cle = /Flute/.test(u) ? 'f' : /Verre/.test(u) ? 'v' : c === '50-60' ? 'p' : c === '12-18' ? 't' : 'c';
   if (e.dataset.k !== cle) { e.dataset.k = cle; e.innerHTML = KZG_FLECHES[cle]; }
-  const s = getSize(), t = Math.min(s.w, s.h) + 'px'; if (e.style.width !== t) { e.style.width = e.style.height = t; e.style.left = Math.max(0, (s.w - s.h) / 2) + 'px'; }
+  const t = Math.min(s.w, s.h) + 'px'; if (e.style.width !== t) { e.style.width = e.style.height = t; }
+  const ex = Math.round((window.innerWidth - Math.min(s.w, s.h)) / 2) + 'px'; if (e.style.left !== ex) e.style.left = ex;
   e.classList.toggle('kzg-on', !kzgFini && kzZoomNiveau === 0 && !photoEditMode);
   const z = document.getElementById('kz-zoom'); if (z) { z.classList.toggle('kzg-loin', kzZoomNiveau <= 0); z.classList.toggle('kzg-max', kzZoomNiveau >= kzZoomNiveauMax); }
 }
