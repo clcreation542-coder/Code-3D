@@ -167472,6 +167472,954 @@
     }
   },
   {
+    "id": "gobelet-remise-de-diplome-personnalise-globe-et-livres-anciens-my7s0095snoz",
+    "name": "Gobelet Remise de Diplôme Personnalisé – Globe & Livres Anciens",
+    "shopify_handle": "gobelet-remise-de-diplome-globe-et-livres-anciens",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-globe-et-livres-anciens.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.05,
+        "font_size": 73,
+        "color": "#6f4f1c",
+        "multiline": false,
+        "id": "k2232xt0",
+        "label": "Texte au-dessus de la photo",
+        "order": 1,
+        "x": 1158,
+        "y": 63,
+        "width": 640,
+        "height": 150,
+        "shape": "rectangle",
+        "placeholder": "Félicitations Gauvain",
+        "font_family": "Cormorant Garamond",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.05,
+        "font_size": 73,
+        "color": "#6f4f1c",
+        "multiline": false,
+        "id": "k2232xt1",
+        "label": "Texte sous la photo",
+        "order": 2,
+        "x": 1158,
+        "y": 927,
+        "width": 640,
+        "height": 150,
+        "shape": "rectangle",
+        "placeholder": "Promotion 2027",
+        "font_family": "Cormorant Garamond",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.05,
+        "font_size": 95,
+        "color": "#6f4f1c",
+        "multiline": true,
+        "id": "k2232xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Cormorant Garamond",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2232xp0",
+        "label": "Photo dans le cadre",
+        "order": 1,
+        "x": 1163,
+        "y": 231.6,
+        "width": 630.1,
+        "height": 630.1,
+        "shape": "circle",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false,
+        "photo": "/img/1798492502967-f0437a4ee7fe97b0781a623e.webp",
+        "photo_fit": {
+          "scale": 1,
+          "offx": 0,
+          "offy": 0
+        }
+      },
+      {
+        "id": "k2232xpd",
+        "label": "Photo au dos",
+        "order": 2,
+        "x": 192,
+        "y": 270,
+        "width": 600,
+        "height": 600,
+        "shape": "circle",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-globe-et-livres-anciens-50-60.webp",
+        "zones": {
+          "k2232xt0": {
+            "x": 1133,
+            "y": 6,
+            "width": 690,
+            "height": 192,
+            "font_size": 77
+          },
+          "k2232xt1": {
+            "x": 1133,
+            "y": 943,
+            "width": 690,
+            "height": 192,
+            "font_size": 77
+          },
+          "k2232xt2": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 100
+          },
+          "k2232xp0": {
+            "x": 1140.9,
+            "y": 207.89999999999998,
+            "width": 674.2,
+            "height": 674.2
+          },
+          "k2232xpd": {
+            "x": 193,
+            "y": 270,
+            "width": 600,
+            "height": 600
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-remise-de-diplome-personnalise-ruban-bleu-etoiles-dorees-my7s00jmyat1",
+    "name": "Gobelet Remise de Diplôme Personnalisé – Ruban Bleu & Étoiles Dorées",
+    "shopify_handle": "gobelet-remise-de-diplome-ruban-bleu-etoiles-dorees",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-ruban-bleu-etoiles-dorees.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.05,
+        "font_size": 74,
+        "color": "#345988",
+        "multiline": false,
+        "id": "k2233xt0",
+        "label": "Texte au-dessus de la photo",
+        "order": 1,
+        "x": 1158,
+        "y": 63,
+        "width": 640,
+        "height": 150,
+        "shape": "rectangle",
+        "placeholder": "Bien joué Tessa !",
+        "font_family": "Montserrat",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.05,
+        "font_size": 72,
+        "color": "#345988",
+        "multiline": false,
+        "id": "k2233xt1",
+        "label": "Texte sous la photo",
+        "order": 2,
+        "x": 1158,
+        "y": 927,
+        "width": 640,
+        "height": 150,
+        "shape": "rectangle",
+        "placeholder": "Brevet 2027",
+        "font_family": "Montserrat",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.05,
+        "font_size": 96,
+        "color": "#345988",
+        "multiline": true,
+        "id": "k2233xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Montserrat",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2233xp0",
+        "label": "Photo dans le cadre",
+        "order": 1,
+        "x": 1246.9,
+        "y": 263.2,
+        "width": 462.2,
+        "height": 564.9,
+        "shape": "rectangle",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false,
+        "photo": "/img/1798492503338-265dbb4388af726d4b71cb3a.webp",
+        "photo_fit": {
+          "scale": 1,
+          "offx": 0,
+          "offy": 0
+        }
+      },
+      {
+        "id": "k2233xpd",
+        "label": "Photo au dos",
+        "order": 2,
+        "x": 261,
+        "y": 288,
+        "width": 462,
+        "height": 565,
+        "shape": "rectangle",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-ruban-bleu-etoiles-dorees-50-60.webp",
+        "zones": {
+          "k2233xt0": {
+            "x": 1133,
+            "y": 6,
+            "width": 690,
+            "height": 192,
+            "font_size": 77
+          },
+          "k2233xt1": {
+            "x": 1133,
+            "y": 943,
+            "width": 690,
+            "height": 192,
+            "font_size": 77
+          },
+          "k2233xt2": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 100
+          },
+          "k2233xp0": {
+            "x": 1230.7,
+            "y": 241.7,
+            "width": 494.5,
+            "height": 604.4
+          },
+          "k2233xpd": {
+            "x": 246,
+            "y": 268,
+            "width": 494,
+            "height": 604
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-remise-de-diplome-personnalise-stethoscope-fleurs-blanches-my7s00u2doxa",
+    "name": "Gobelet Remise de Diplôme Personnalisé – Stéthoscope & Fleurs Blanches",
+    "shopify_handle": "gobelet-remise-de-diplome-stethoscope-fleurs-blanches",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-stethoscope-fleurs-blanches.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.05,
+        "font_size": 108,
+        "color": "#3c4a66",
+        "multiline": false,
+        "id": "k2234xt0",
+        "label": "Texte au-dessus de la photo",
+        "order": 1,
+        "x": 1158,
+        "y": 63,
+        "width": 640,
+        "height": 150,
+        "shape": "rectangle",
+        "placeholder": "Bravo Anaëlle !",
+        "font_family": "Dancing Script",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.05,
+        "font_size": 69,
+        "color": "#3c4a66",
+        "multiline": false,
+        "id": "k2234xt1",
+        "label": "Texte sous la photo",
+        "order": 2,
+        "x": 1158,
+        "y": 927,
+        "width": 640,
+        "height": 150,
+        "shape": "rectangle",
+        "placeholder": "Diplôme infirmier 2027",
+        "font_family": "Dancing Script",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.05,
+        "font_size": 140,
+        "color": "#3c4a66",
+        "multiline": true,
+        "id": "k2234xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Dancing Script",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2234xp0",
+        "label": "Photo dans le cadre",
+        "order": 1,
+        "x": 1166.6,
+        "y": 231,
+        "width": 622.9,
+        "height": 632.9,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false,
+        "photo": "/img/1798492503689-aeb54620ee4d2268542dd569.webp",
+        "photo_fit": {
+          "scale": 1,
+          "offx": 0,
+          "offy": 0
+        }
+      },
+      {
+        "id": "k2234xpd",
+        "label": "Photo au dos",
+        "order": 2,
+        "x": 192,
+        "y": 265,
+        "width": 600,
+        "height": 610,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-stethoscope-fleurs-blanches-50-60.webp",
+        "zones": {
+          "k2234xt0": {
+            "x": 1133,
+            "y": 6,
+            "width": 690,
+            "height": 192,
+            "font_size": 114
+          },
+          "k2234xt1": {
+            "x": 1133,
+            "y": 943,
+            "width": 690,
+            "height": 192,
+            "font_size": 72
+          },
+          "k2234xt2": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 148
+          },
+          "k2234xp0": {
+            "x": 1144.8,
+            "y": 207.3,
+            "width": 666.5,
+            "height": 677.3
+          },
+          "k2234xpd": {
+            "x": 193,
+            "y": 265,
+            "width": 600,
+            "height": 610
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-remise-de-diplome-personnalise-serpentins-et-confettis-or-my7s01397hr9",
+    "name": "Gobelet Remise de Diplôme Personnalisé – Serpentins & Confettis Or",
+    "shopify_handle": "gobelet-remise-de-diplome-serpentins-et-confettis-or",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-serpentins-et-confettis-or.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.05,
+        "font_size": 92,
+        "color": "#2f2a22",
+        "multiline": false,
+        "id": "k2245xt0",
+        "label": "Texte au-dessus de la photo",
+        "order": 1,
+        "x": 1158,
+        "y": 63,
+        "width": 640,
+        "height": 150,
+        "shape": "rectangle",
+        "placeholder": "Diplômée !",
+        "font_family": "Jost",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.05,
+        "font_size": 79,
+        "color": "#2f2a22",
+        "multiline": false,
+        "id": "k2245xt1",
+        "label": "Texte sous la photo",
+        "order": 2,
+        "x": 1158,
+        "y": 927,
+        "width": 640,
+        "height": 150,
+        "shape": "rectangle",
+        "placeholder": "Adélaïde, 2027",
+        "font_family": "Jost",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.05,
+        "font_size": 120,
+        "color": "#2f2a22",
+        "multiline": true,
+        "id": "k2245xt2",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Jost",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2245xp0",
+        "label": "Photo dans le cadre",
+        "order": 1,
+        "x": 1229.1,
+        "y": 244.1,
+        "width": 497.7,
+        "height": 632.7,
+        "shape": "rectangle",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false,
+        "photo": "/img/1798492504121-78fdbdb306ea4535dbfeecd1.webp",
+        "photo_fit": {
+          "scale": 1,
+          "offx": 0,
+          "offy": 0
+        }
+      },
+      {
+        "id": "k2245xpd",
+        "label": "Photo au dos",
+        "order": 2,
+        "x": 243,
+        "y": 254,
+        "width": 498,
+        "height": 633,
+        "shape": "rectangle",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-serpentins-et-confettis-or-50-60.webp",
+        "zones": {
+          "k2245xt0": {
+            "x": 1133,
+            "y": 6,
+            "width": 690,
+            "height": 192,
+            "font_size": 103
+          },
+          "k2245xt1": {
+            "x": 1133,
+            "y": 943,
+            "width": 690,
+            "height": 192,
+            "font_size": 89
+          },
+          "k2245xt2": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 134
+          },
+          "k2245xp0": {
+            "x": 1211.7,
+            "y": 221.3,
+            "width": 532.6,
+            "height": 677
+          },
+          "k2245xpd": {
+            "x": 227,
+            "y": 232,
+            "width": 533,
+            "height": 677
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
     "id": "gobelet-bapteme-personnalise-oursons-sur-les-nuages-my7szuq8kju1",
     "name": "Gobelet Baptême Personnalisé – Oursons sur les Nuages",
     "shopify_handle": "gobelet-bapteme-oursons-sur-les-nuages",
@@ -178670,6 +179618,738 @@
     }
   },
   {
+    "id": "gobelet-remise-de-diplome-personnalise-toque-livres-parchemin-my7t0ant97y7",
+    "name": "Gobelet Remise de Diplôme Personnalisé – Toque, Livres & Parchemin",
+    "shopify_handle": "gobelet-remise-de-diplome-toque-livres-parchemin",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-toque-livres-parchemin.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 118,
+        "color": "#8a2226",
+        "multiline": true,
+        "id": "k2235xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 70,
+        "width": 700,
+        "height": 709,
+        "shape": "rectangle",
+        "placeholder": "Félicitations\nÉlise",
+        "font_family": "Playfair Display",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 118,
+        "color": "#8a2226",
+        "multiline": true,
+        "id": "k2235xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 746,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Playfair Display",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2235xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 111,
+        "width": 600,
+        "height": 600,
+        "shape": "rectangle",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-toque-livres-parchemin-50-60.webp",
+        "zones": {
+          "k2235xt0": {
+            "x": 1138,
+            "y": -170,
+            "width": 680,
+            "height": 1179,
+            "font_size": 114
+          },
+          "k2235xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1223,
+            "font_size": 114
+          },
+          "k2235xpd": {
+            "x": 216,
+            "y": 134,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
+    "id": "gobelet-remise-de-diplome-personnalise-laboratoire-et-microscope-my7t0b20vzjp",
+    "name": "Gobelet Remise de Diplôme Personnalisé – Laboratoire & Microscope",
+    "shopify_handle": "gobelet-remise-de-diplome-laboratoire-et-microscope",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-laboratoire-et-microscope.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 139,
+        "color": "#2f5f8a",
+        "multiline": true,
+        "id": "k2236xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 70,
+        "width": 700,
+        "height": 786,
+        "shape": "rectangle",
+        "placeholder": "Docteure\nNadia\n2027",
+        "font_family": "Montserrat",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 139,
+        "color": "#2f5f8a",
+        "multiline": true,
+        "id": "k2236xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 781,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Montserrat",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2236xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 105,
+        "width": 600,
+        "height": 645,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-laboratoire-et-microscope-50-60.webp",
+        "zones": {
+          "k2236xt0": {
+            "x": 1138,
+            "y": -170,
+            "width": 680,
+            "height": 1256,
+            "font_size": 135
+          },
+          "k2236xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1257,
+            "font_size": 135
+          },
+          "k2236xpd": {
+            "x": 216,
+            "y": 131,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
+    "id": "gobelet-remise-de-diplome-personnalise-pomme-crayons-cahier-my7t0bam2tqf",
+    "name": "Gobelet Remise de Diplôme Personnalisé – Pomme, Crayons & Cahier",
+    "shopify_handle": "gobelet-remise-de-diplome-pomme-crayons-cahier",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-pomme-crayons-cahier.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 190,
+        "color": "#a02a22",
+        "multiline": true,
+        "id": "k2238xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 70,
+        "width": 700,
+        "height": 768,
+        "shape": "rectangle",
+        "placeholder": "Bravo\nCarole !",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 170,
+        "color": "#a02a22",
+        "multiline": true,
+        "id": "k2238xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 786,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2238xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 108,
+        "width": 600,
+        "height": 645,
+        "shape": "arch",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-pomme-crayons-cahier-50-60.webp",
+        "zones": {
+          "k2238xt0": {
+            "x": 1138,
+            "y": -170,
+            "width": 680,
+            "height": 1238,
+            "font_size": 217
+          },
+          "k2238xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1263,
+            "font_size": 170
+          },
+          "k2238xpd": {
+            "x": 216,
+            "y": 134,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
+    "id": "gobelet-anniversaire-personnalise-velo-de-course-et-col-my7t0bn45nin",
+    "name": "Gobelet Anniversaire Personnalisé – Vélo de Course & Col",
+    "shopify_handle": "gobelet-anniversaire-velo-de-course-et-col",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-velo-de-course-et-col.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 176,
+        "color": "#a81f1c",
+        "multiline": true,
+        "id": "k2246xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 70,
+        "width": 700,
+        "height": 712,
+        "shape": "rectangle",
+        "placeholder": "Jérémy\n40 ans",
+        "font_family": "Montserrat",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 170,
+        "color": "#a81f1c",
+        "multiline": true,
+        "id": "k2246xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 743,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Montserrat",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2246xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 87,
+        "width": 600,
+        "height": 645,
+        "shape": "arch",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-velo-de-course-et-col-50-60.webp",
+        "zones": {
+          "k2246xt0": {
+            "x": 1138,
+            "y": -170,
+            "width": 680,
+            "height": 1182,
+            "font_size": 171
+          },
+          "k2246xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1220,
+            "font_size": 170
+          },
+          "k2246xpd": {
+            "x": 216,
+            "y": 112,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
     "id": "gobelet-bapteme-personnalise-ourson-endormi-sur-la-lune-my7tv7maprec",
     "name": "Gobelet Baptême Personnalisé – Ourson Endormi sur la Lune",
     "shopify_handle": "gobelet-bapteme-ourson-endormi-sur-la-lune",
@@ -184121,6 +185801,189 @@
             "y": 387,
             "width": 555,
             "height": 597
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
+    "id": "gobelet-remise-de-diplome-personnalise-toques-etoiles-et-noeuds-rouges-my7tvnnxd1is",
+    "name": "Gobelet Remise de Diplôme Personnalisé – Toques, Étoiles & Nœuds Rouges",
+    "shopify_handle": "gobelet-remise-de-diplome-toques-etoiles-et-noeuds-rouges",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-toques-etoiles-et-noeuds-rouges.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 190,
+        "color": "#26365f",
+        "multiline": true,
+        "id": "k2237xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 331,
+        "width": 700,
+        "height": 754,
+        "shape": "rectangle",
+        "placeholder": "Bravo\nLilas !",
+        "font_family": "Montserrat",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 170,
+        "color": "#26365f",
+        "multiline": true,
+        "id": "k2237xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 328,
+        "width": 600,
+        "height": 772,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Montserrat",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2237xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 414,
+        "width": 600,
+        "height": 600,
+        "shape": "rounded",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-toques-etoiles-et-noeuds-rouges-50-60.webp",
+        "zones": {
+          "k2237xt0": {
+            "x": 1138,
+            "y": 96,
+            "width": 680,
+            "height": 940,
+            "font_size": 222
+          },
+          "k2237xt1": {
+            "x": 193,
+            "y": 93,
+            "width": 600,
+            "height": 953,
+            "font_size": 170
+          },
+          "k2237xpd": {
+            "x": 216,
+            "y": 292,
+            "width": 555,
+            "height": 555
           }
         },
         "rotation_y": 6.14
@@ -192250,6 +194113,770 @@
     }
   },
   {
+    "id": "gobelet-remise-de-diplome-personnalise-plume-encrier-et-parchemin-my7uyq2leq7w",
+    "name": "Gobelet Remise de Diplôme Personnalisé – Plume, Encrier & Parchemin",
+    "shopify_handle": "gobelet-remise-de-diplome-plume-encrier-et-parchemin",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-plume-encrier-et-parchemin.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 90,
+        "color": "#5d4630",
+        "multiline": true,
+        "id": "k2239xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1190,
+        "y": 304,
+        "width": 571,
+        "height": 362,
+        "shape": "rectangle",
+        "placeholder": "Félicitations\nCassiopée\nPromo 2027",
+        "font_family": "Lora",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 90,
+        "color": "#5d4630",
+        "multiline": true,
+        "id": "k2239xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Lora",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2239xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 248,
+        "width": 600,
+        "height": 645,
+        "shape": "arch",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-plume-encrier-et-parchemin-50-60.webp",
+        "zones": {
+          "k2239xt0": {
+            "x": 1172,
+            "y": 289,
+            "width": 617,
+            "height": 383,
+            "font_size": 96
+          },
+          "k2239xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 96
+          },
+          "k2239xpd": {
+            "x": 216,
+            "y": 272,
+            "width": 555,
+            "height": 597
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-remise-de-diplome-personnalise-couronne-de-laurier-et-ruban-my7uyqd00wnv",
+    "name": "Gobelet Remise de Diplôme Personnalisé – Couronne de Laurier & Ruban",
+    "shopify_handle": "gobelet-remise-de-diplome-couronne-de-laurier-et-ruban",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-couronne-de-laurier-et-ruban.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 90,
+        "color": "#5f6636",
+        "multiline": true,
+        "id": "k2240xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1266,
+        "y": 439,
+        "width": 430,
+        "height": 302,
+        "shape": "rectangle",
+        "placeholder": "Lauréate\nEugénia\n2027",
+        "font_family": "Cinzel",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 90,
+        "color": "#5f6636",
+        "multiline": true,
+        "id": "k2240xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Cinzel",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2240xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 270,
+        "width": 600,
+        "height": 600,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-couronne-de-laurier-et-ruban-50-60.webp",
+        "zones": {
+          "k2240xt0": {
+            "x": 1257,
+            "y": 416,
+            "width": 458,
+            "height": 323,
+            "font_size": 96
+          },
+          "k2240xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 96
+          },
+          "k2240xpd": {
+            "x": 216,
+            "y": 292,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-remise-de-diplome-personnalise-blason-et-branches-de-laurier-my7uyqqdzzjy",
+    "name": "Gobelet Remise de Diplôme Personnalisé – Blason & Branches de Laurier",
+    "shopify_handle": "gobelet-remise-de-diplome-blason-et-branches-de-laurier",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-blason-et-branches-de-laurier.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.35,
+        "font_size": 96,
+        "color": "#4f4a2c",
+        "multiline": true,
+        "id": "k2241xt0",
+        "label": "Texte du haut",
+        "order": 1,
+        "x": 1216,
+        "y": 306,
+        "width": 529,
+        "height": 267,
+        "shape": "rectangle",
+        "placeholder": "Promo\nMontaigne",
+        "font_family": "Playfair Display",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 135,
+        "color": "#4f4a2c",
+        "multiline": true,
+        "id": "k2241xt9",
+        "label": "Texte du bas",
+        "order": 2,
+        "x": 1324,
+        "y": 561,
+        "width": 310,
+        "height": 159,
+        "shape": "rectangle",
+        "placeholder": "2027",
+        "font_family": "Playfair Display",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 96,
+        "color": "#4f4a2c",
+        "multiline": true,
+        "id": "k2241xt1",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Playfair Display",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2241xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 270,
+        "width": 600,
+        "height": 600,
+        "shape": "rounded",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-blason-et-branches-de-laurier-50-60.webp",
+        "zones": {
+          "k2241xt0": {
+            "x": 1198,
+            "y": 288,
+            "width": 566,
+            "height": 286,
+            "font_size": 103
+          },
+          "k2241xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 103
+          },
+          "k2241xpd": {
+            "x": 216,
+            "y": 292,
+            "width": 555,
+            "height": 555
+          },
+          "k2241xt9": {
+            "x": 1313,
+            "y": 561,
+            "width": 332,
+            "height": 170,
+            "font_size": 144
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
+    "id": "gobelet-remise-de-diplome-personnalise-chouette-diplomee-my7uyqzg5twq",
+    "name": "Gobelet Remise de Diplôme Personnalisé – Chouette Diplômée",
+    "shopify_handle": "gobelet-remise-de-diplome-chouette-diplomee",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-chouette-diplomee.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 162,
+        "color": "#5f4a35",
+        "multiline": true,
+        "id": "k2242xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1187,
+        "y": 242,
+        "width": 595,
+        "height": 363,
+        "shape": "rectangle",
+        "placeholder": "Bravo\nCélianne !",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 150,
+        "color": "#5f4a35",
+        "multiline": true,
+        "id": "k2242xt1",
+        "label": "Texte au dos",
+        "order": 2,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Satisfy",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2242xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 270,
+        "width": 600,
+        "height": 600,
+        "shape": "oval",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-chouette-diplomee-50-60.webp",
+        "zones": {
+          "k2242xt0": {
+            "x": 1163,
+            "y": 225,
+            "width": 628,
+            "height": 383,
+            "font_size": 171
+          },
+          "k2242xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 150
+          },
+          "k2242xpd": {
+            "x": 216,
+            "y": 292,
+            "width": 555,
+            "height": 555
+          }
+        },
+        "rotation_y": 6.14,
+        "choix": true
+      }
+    }
+  },
+  {
     "id": "gobelet-bapteme-personnalise-oursons-nuages-et-ballons-bleus-my7vcrhr5ojn",
     "name": "Gobelet Baptême Personnalisé – Oursons, Nuages & Ballons Bleus",
     "shopify_handle": "gobelet-bapteme-oursons-nuages-et-ballons-bleus",
@@ -195671,6 +198298,352 @@
             "width": 740,
             "height": 175,
             "font_size": 140
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
+    "id": "gobelet-remise-de-diplome-personnalise-toque-en-l-air-et-etoiles-my7ve3i5kuxr",
+    "name": "Gobelet Remise de Diplôme Personnalisé – Toque en l'Air & Étoiles",
+    "shopify_handle": "gobelet-remise-de-diplome-toque-en-l-air-et-etoiles",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-toque-en-l-air-et-etoiles.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 92,
+        "color": "#2f2f33",
+        "multiline": false,
+        "id": "k2243xt0",
+        "label": "Texte au-dessus du dessin",
+        "order": 1,
+        "x": 1108,
+        "y": 110,
+        "width": 740,
+        "height": 116,
+        "shape": "rectangle",
+        "placeholder": "Bravo Ismérie !",
+        "font_family": "Montserrat",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 92,
+        "color": "#2f2f33",
+        "multiline": false,
+        "id": "k2243xt9",
+        "label": "Texte sous le dessin",
+        "order": 2,
+        "x": 1108,
+        "y": 914,
+        "width": 740,
+        "height": 116,
+        "shape": "rectangle",
+        "placeholder": "Promo 2027",
+        "font_family": "Montserrat",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      },
+      {
+        "lineHeight": 1.12,
+        "font_size": 92,
+        "color": "#2f2f33",
+        "multiline": true,
+        "id": "k2243xt1",
+        "label": "Texte au dos",
+        "order": 3,
+        "x": 192,
+        "y": 35,
+        "width": 600,
+        "height": 1070,
+        "shape": "rectangle",
+        "placeholder": "",
+        "font_family": "Montserrat",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [
+      {
+        "id": "k2243xpd",
+        "label": "Photo au dos",
+        "order": 1,
+        "x": 192,
+        "y": 248,
+        "width": 600,
+        "height": 645,
+        "shape": "arch",
+        "rotation": 0,
+        "locked": false,
+        "photo_dessus": false
+      }
+    ],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-toque-en-l-air-et-etoiles-50-60.webp",
+        "zones": {
+          "k2243xt0": {
+            "x": 1108,
+            "y": -23,
+            "width": 740,
+            "height": 122,
+            "font_size": 97
+          },
+          "k2243xt1": {
+            "x": 193,
+            "y": -202,
+            "width": 600,
+            "height": 1545,
+            "font_size": 97
+          },
+          "k2243xpd": {
+            "x": 216,
+            "y": 272,
+            "width": 555,
+            "height": 597
+          },
+          "k2243xt9": {
+            "x": 1108,
+            "y": 1041,
+            "width": 740,
+            "height": 122,
+            "font_size": 97
+          }
+        },
+        "rotation_y": 6.14
+      }
+    }
+  },
+  {
+    "id": "gobelet-remise-de-diplome-personnalise-livres-lunettes-et-champagne-my7ve3pgvpzf",
+    "name": "Gobelet Remise de Diplôme Personnalisé – Livres, Lunettes & Champagne",
+    "shopify_handle": "gobelet-remise-de-diplome-livres-lunettes-et-champagne",
+    "gobelet_color": "#f5f0eb",
+    "gobelet_opacity": 1,
+    "model_url": null,
+    "rotation_y": 6.14,
+    "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-livres-lunettes-et-champagne.webp",
+    "design": null,
+    "active": true,
+    "variant_colors": [
+      {
+        "name": "Translucide",
+        "hex": "#f5f0eb",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#f0ede6",
+        "opacity": 0,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Noir",
+        "hex": "#121212",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b62d57",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Bleu",
+        "hex": "#144dbb",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Turquoise",
+        "hex": "#0da0e0",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Vert",
+        "hex": "#078630",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#c21816",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Orange",
+        "hex": "#c6621b",
+        "opacity": 1,
+        "visible": false,
+        "force_text_color": true,
+        "text_color_override": "#ffffff"
+      },
+      {
+        "name": "Jaune",
+        "hex": "#d9b308",
+        "opacity": 1,
+        "visible": true,
+        "force_text_color": false,
+        "text_color_override": "#ffffff"
+      }
+    ],
+    "text_zones": [
+      {
+        "lineHeight": 1.12,
+        "font_size": 120,
+        "color": "#2f2f33",
+        "multiline": true,
+        "id": "k2244xt0",
+        "label": "Texte devant",
+        "order": 1,
+        "x": 1127,
+        "y": 328,
+        "width": 700,
+        "height": 484,
+        "shape": "rectangle",
+        "placeholder": "Diplômée !\nAnissa\n2027",
+        "font_family": "Montserrat",
+        "align": "center",
+        "rotation": 0,
+        "max_chars": 0,
+        "stroke_preview": 1.5,
+        "stroke_print": 2.5
+      }
+    ],
+    "photo_zones": [],
+    "arch_zones": [],
+    "tailles": {
+      "50-60": {
+        "plein": true,
+        "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-livres-lunettes-et-champagne-50-60.webp",
+        "zones": {
+          "k2244xt0": {
+            "x": 1127,
+            "y": 270,
+            "width": 700,
+            "height": 600,
+            "font_size": 122
           }
         },
         "rotation_y": 6.14

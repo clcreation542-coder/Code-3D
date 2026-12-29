@@ -1,0 +1,237 @@
+{
+  "id": "gobelet-remise-de-diplome-personnalise-serpentins-et-confettis-or-my7s01397hr9",
+  "name": "Gobelet Remise de Diplôme Personnalisé – Serpentins & Confettis Or",
+  "shopify_handle": "gobelet-remise-de-diplome-serpentins-et-confettis-or",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-serpentins-et-confettis-or.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.05,
+      "font_size": 92,
+      "color": "#2f2a22",
+      "multiline": false,
+      "id": "k2245xt0",
+      "label": "Texte au-dessus de la photo",
+      "order": 1,
+      "x": 1158,
+      "y": 63,
+      "width": 640,
+      "height": 150,
+      "shape": "rectangle",
+      "placeholder": "Diplômée !",
+      "font_family": "Jost",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.05,
+      "font_size": 79,
+      "color": "#2f2a22",
+      "multiline": false,
+      "id": "k2245xt1",
+      "label": "Texte sous la photo",
+      "order": 2,
+      "x": 1158,
+      "y": 927,
+      "width": 640,
+      "height": 150,
+      "shape": "rectangle",
+      "placeholder": "Adélaïde, 2027",
+      "font_family": "Jost",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.05,
+      "font_size": 120,
+      "color": "#2f2a22",
+      "multiline": true,
+      "id": "k2245xt2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 192,
+      "y": 35,
+      "width": 600,
+      "height": 1070,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Jost",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "k2245xp0",
+      "label": "Photo dans le cadre",
+      "order": 1,
+      "x": 1229.1,
+      "y": 244.1,
+      "width": 497.7,
+      "height": 632.7,
+      "shape": "rectangle",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false,
+      "photo": "/img/1798492504121-78fdbdb306ea4535dbfeecd1.webp",
+      "photo_fit": {
+        "scale": 1,
+        "offx": 0,
+        "offy": 0
+      }
+    },
+    {
+      "id": "k2245xpd",
+      "label": "Photo au dos",
+      "order": 2,
+      "x": 243,
+      "y": 254,
+      "width": 498,
+      "height": 633,
+      "shape": "rectangle",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-serpentins-et-confettis-or-50-60.webp",
+      "zones": {
+        "k2245xt0": {
+          "x": 1133,
+          "y": 6,
+          "width": 690,
+          "height": 192,
+          "font_size": 103
+        },
+        "k2245xt1": {
+          "x": 1133,
+          "y": 943,
+          "width": 690,
+          "height": 192,
+          "font_size": 89
+        },
+        "k2245xt2": {
+          "x": 193,
+          "y": -202,
+          "width": 600,
+          "height": 1545,
+          "font_size": 134
+        },
+        "k2245xp0": {
+          "x": 1211.7,
+          "y": 221.3,
+          "width": 532.6,
+          "height": 677
+        },
+        "k2245xpd": {
+          "x": 227,
+          "y": 232,
+          "width": 533,
+          "height": 677
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true
+    }
+  }
+}

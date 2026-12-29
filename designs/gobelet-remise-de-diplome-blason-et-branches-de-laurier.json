@@ -1,0 +1,212 @@
+{
+  "id": "gobelet-remise-de-diplome-personnalise-blason-et-branches-de-laurier-my7uyqqdzzjy",
+  "name": "Gobelet Remise de Diplôme Personnalisé – Blason & Branches de Laurier",
+  "shopify_handle": "gobelet-remise-de-diplome-blason-et-branches-de-laurier",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-blason-et-branches-de-laurier.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.35,
+      "font_size": 96,
+      "color": "#4f4a2c",
+      "multiline": true,
+      "id": "k2241xt0",
+      "label": "Texte du haut",
+      "order": 1,
+      "x": 1216,
+      "y": 306,
+      "width": 529,
+      "height": 267,
+      "shape": "rectangle",
+      "placeholder": "Promo\nMontaigne",
+      "font_family": "Playfair Display",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 135,
+      "color": "#4f4a2c",
+      "multiline": true,
+      "id": "k2241xt9",
+      "label": "Texte du bas",
+      "order": 2,
+      "x": 1324,
+      "y": 561,
+      "width": 310,
+      "height": 159,
+      "shape": "rectangle",
+      "placeholder": "2027",
+      "font_family": "Playfair Display",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.12,
+      "font_size": 96,
+      "color": "#4f4a2c",
+      "multiline": true,
+      "id": "k2241xt1",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 192,
+      "y": 35,
+      "width": 600,
+      "height": 1070,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Playfair Display",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "k2241xpd",
+      "label": "Photo au dos",
+      "order": 1,
+      "x": 192,
+      "y": 270,
+      "width": 600,
+      "height": 600,
+      "shape": "rounded",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-blason-et-branches-de-laurier-50-60.webp",
+      "zones": {
+        "k2241xt0": {
+          "x": 1198,
+          "y": 288,
+          "width": 566,
+          "height": 286,
+          "font_size": 103
+        },
+        "k2241xt1": {
+          "x": 193,
+          "y": -202,
+          "width": 600,
+          "height": 1545,
+          "font_size": 103
+        },
+        "k2241xpd": {
+          "x": 216,
+          "y": 292,
+          "width": 555,
+          "height": 555
+        },
+        "k2241xt9": {
+          "x": 1313,
+          "y": 561,
+          "width": 332,
+          "height": 170,
+          "font_size": 144
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true
+    }
+  }
+}
