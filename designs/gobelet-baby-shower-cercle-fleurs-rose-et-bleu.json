@@ -1,0 +1,237 @@
+{
+  "id": "gobelet-baby-shower-personnalise-cercle-fleurs-rose-et-bleu-my7rzznkfucp",
+  "name": "Gobelet Baby Shower Personnalisé – Cercle Fleurs Rose & Bleu",
+  "shopify_handle": "gobelet-baby-shower-cercle-fleurs-rose-et-bleu",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": null,
+  "rotation_y": 6.14,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-baby-shower-cercle-fleurs-rose-et-bleu.webp",
+  "design": null,
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rose",
+      "hex": "#b62d57",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Bleu",
+      "hex": "#144dbb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Turquoise",
+      "hex": "#0da0e0",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Vert",
+      "hex": "#078630",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Rouge",
+      "hex": "#c21816",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Orange",
+      "hex": "#c6621b",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": true,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Jaune",
+      "hex": "#d9b308",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.05,
+      "font_size": 107,
+      "color": "#8a6a96",
+      "multiline": false,
+      "id": "k2220xt0",
+      "label": "Texte au-dessus de la photo",
+      "order": 1,
+      "x": 1158,
+      "y": 63,
+      "width": 640,
+      "height": 150,
+      "shape": "rectangle",
+      "placeholder": "Fille ou garçon ?",
+      "font_family": "Allura",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.05,
+      "font_size": 107,
+      "color": "#8a6a96",
+      "multiline": false,
+      "id": "k2220xt1",
+      "label": "Texte sous la photo",
+      "order": 2,
+      "x": 1158,
+      "y": 927,
+      "width": 640,
+      "height": 150,
+      "shape": "rectangle",
+      "placeholder": "22 mai 2027",
+      "font_family": "Allura",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.05,
+      "font_size": 139,
+      "color": "#8a6a96",
+      "multiline": true,
+      "id": "k2220xt2",
+      "label": "Texte au dos",
+      "order": 3,
+      "x": 192,
+      "y": 35,
+      "width": 600,
+      "height": 1070,
+      "shape": "rectangle",
+      "placeholder": "",
+      "font_family": "Allura",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [
+    {
+      "id": "k2220xp0",
+      "label": "Photo dans le cadre",
+      "order": 1,
+      "x": 1167.8,
+      "y": 269.4,
+      "width": 620.3,
+      "height": 620.3,
+      "shape": "circle",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false,
+      "photo": "/img/1798492502182-6c9ac511510e4af1ffbffd10.webp",
+      "photo_fit": {
+        "scale": 1,
+        "offx": 0,
+        "offy": 0
+      }
+    },
+    {
+      "id": "k2220xpd",
+      "label": "Photo au dos",
+      "order": 2,
+      "x": 192,
+      "y": 270,
+      "width": 600,
+      "height": 600,
+      "shape": "circle",
+      "rotation": 0,
+      "locked": false,
+      "photo_dessus": false
+    }
+  ],
+  "arch_zones": [],
+  "tailles": {
+    "50-60": {
+      "plein": true,
+      "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-baby-shower-cercle-fleurs-rose-et-bleu-50-60.webp",
+      "zones": {
+        "k2220xt0": {
+          "x": 1133,
+          "y": 6,
+          "width": 690,
+          "height": 192,
+          "font_size": 112
+        },
+        "k2220xt1": {
+          "x": 1133,
+          "y": 943,
+          "width": 690,
+          "height": 192,
+          "font_size": 112
+        },
+        "k2220xt2": {
+          "x": 193,
+          "y": -202,
+          "width": 600,
+          "height": 1545,
+          "font_size": 146
+        },
+        "k2220xp0": {
+          "x": 1146.1,
+          "y": 248.39999999999998,
+          "width": 663.7,
+          "height": 663.7
+        },
+        "k2220xpd": {
+          "x": 193,
+          "y": 270,
+          "width": 600,
+          "height": 600
+        }
+      },
+      "rotation_y": 6.14,
+      "choix": true
+    }
+  }
+}
