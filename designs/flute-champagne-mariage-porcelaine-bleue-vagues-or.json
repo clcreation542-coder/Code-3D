@@ -1,0 +1,90 @@
+{
+  "id": "flute-champagne-mariage-porcelaine-bleue-vagues-or-myachplwtr1o",
+  "name": "Flûte à Champagne Personnalisée – Mariage Porcelaine Bleue & Vagues d’Or",
+  "shopify_handle": "flute-champagne-mariage-porcelaine-bleue-vagues-or",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": "https://clcreation542-coder.github.io/Code-3D/FluteChampagne.glb",
+  "rotation_y": 3.3000996000047733,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/flute-champagne-mariage-porcelaine-bleue-vagues-or.webp",
+  "design": {
+    "x": 0,
+    "y": 0,
+    "width": 2091,
+    "height": 472
+  },
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.15,
+      "font_size": 97,
+      "color": "#112d77",
+      "multiline": false,
+      "id": "vf007f0",
+      "label": "Texte côté 1",
+      "order": 1,
+      "x": 145,
+      "y": 200,
+      "width": 650,
+      "height": 97,
+      "shape": "rectangle",
+      "placeholder": "Marie & Pierre",
+      "font_family": "Parisienne",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.15,
+      "font_size": 97,
+      "color": "#112d77",
+      "multiline": false,
+      "id": "vf007f1",
+      "label": "Texte côté 2",
+      "order": 2,
+      "x": 1191,
+      "y": 200,
+      "width": 650,
+      "height": 97,
+      "shape": "rectangle",
+      "placeholder": "Marie & Pierre",
+      "font_family": "Parisienne",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [],
+  "arch_zones": [],
+  "kz_zone_h": 472
+}

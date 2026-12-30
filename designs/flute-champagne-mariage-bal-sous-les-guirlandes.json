@@ -1,0 +1,90 @@
+{
+  "id": "flute-champagne-mariage-bal-sous-les-guirlandes-myacg58ya38b",
+  "name": "Flûte à Champagne Personnalisée – Mariage Bal Sous les Guirlandes",
+  "shopify_handle": "flute-champagne-mariage-bal-sous-les-guirlandes",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": "https://clcreation542-coder.github.io/Code-3D/FluteChampagne.glb",
+  "rotation_y": -0.03530723450949802,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/flute-champagne-mariage-bal-sous-les-guirlandes.webp",
+  "design": {
+    "x": 0,
+    "y": 0,
+    "width": 2091,
+    "height": 472
+  },
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.15,
+      "font_size": 85,
+      "color": "#3b2f28",
+      "multiline": false,
+      "id": "vf004f0",
+      "label": "Texte côté 1",
+      "order": 1,
+      "x": 210,
+      "y": 32,
+      "width": 648,
+      "height": 86,
+      "shape": "rectangle",
+      "placeholder": "Sarah & Maxime",
+      "font_family": "Parisienne",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.15,
+      "font_size": 85,
+      "color": "#3b2f28",
+      "multiline": false,
+      "id": "vf004f1",
+      "label": "Texte côté 2",
+      "order": 2,
+      "x": 1256,
+      "y": 32,
+      "width": 648,
+      "height": 86,
+      "shape": "rectangle",
+      "placeholder": "Sarah & Maxime",
+      "font_family": "Parisienne",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [],
+  "arch_zones": [],
+  "kz_zone_h": 472
+}
