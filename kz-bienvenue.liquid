@@ -1,0 +1,95 @@
+{%- comment -%}
+  KZ_BIENVENUE v1 (30/12/2026, Allan) : le -5 % de la fenêtre se met tout seul dans le panier.
+   · après l'inscription, sections/kz-popup-guide.liquid appelle KZBienvenue.demander(adresse) ;
+   · le proxy fait fabriquer un code unique (1 utilisation, 7 jours), gardé dans le navigateur ;
+   · dès qu'il y a un article, le code est ajouté au panier, à côté de MENTION-KUZTOMFR (cumulable) ;
+   · un seul code client à la fois : si le client entre un autre code (partenaire, code du mail…), c'est le sien qui compte ;
+   · s'il retire la remise, ou si le code a servi ou expiré, on ne la remet pas.
+  POUR DÉSACTIVER : retirer {% raw %}{% render 'kz-bienvenue' %}{% endraw %} de layout/theme.liquid (la fenêtre annonce alors le code par e-mail).
+{%- endcomment -%}
+<script>
+(function(){
+  if (window.KZBienvenue || !window.fetch) return;
+  var API = 'https://kuztom-proxy.contact-kuztom.workers.dev/bienvenue/code';
+  var CLE = 'kz:bienvenue', MENTION = 'MENTION-KUZTOMFR';
+  var JH = { 'Content-Type':'application/json', 'Accept':'application/json' };
+  function lireCode(){ try { var x = JSON.parse(localStorage.getItem(CLE) || 'null'); if (x && x.code && x.fin > Date.now()) return x.code; if (x) localStorage.removeItem(CLE); } catch(e){} return null; }
+  function oublier(){ try { localStorage.removeItem(CLE); } catch(e){} }
+  function maj(s){ return String(s || '').trim().toUpperCase(); }
+  function autreCode(c, k){ var m = maj(c); return m && m !== MENTION && m !== k; }
+
+  var f0 = window.fetch, minuteur = null, essais = 0, enCours = false;
+
+  function evaluer(){
+    var k = lireCode(); if (!k || enCours || essais > 5) return;
+    enCours = true;
+    f0('/cart.js', { credentials:'same-origin', headers:{ 'Accept':'application/json' } }).then(function(r){ return r.json(); }).then(function(c){
+      var l = c.discount_codes || [], nous = l.filter(function(d){ return maj(d.code) === k; })[0];
+      var bons = l.filter(function(d){ return d.applicable && maj(d.code) !== k; }).map(function(d){ return d.code; });
+      if (!c.item_count) return;
+      if (bons.some(function(x){ return autreCode(x, k); })) return;      /* le client a mis son propre code */
+      if (nous && nous.applicable) return;                                 /* déjà posé */
+      if (nous) { oublier(); return envoyer(bons.join(',')); }             /* servi ou expiré */
+      essais++;
+      return envoyer(bons.concat(k).join(','));
+    }).catch(function(){}).then(function(){ enCours = false; });
+  }
+  function envoyer(liste){
+    return f0('/cart/update.js', { method:'POST', credentials:'same-origin', headers:JH, body: JSON.stringify({ discount: liste }) }).then(function(r){ return r.ok ? r.json() : null; }).then(function(c){
+      if (!c) return;
+      var k = lireCode(), x = (c.discount_codes || []).filter(function(d){ return maj(d.code) === k; })[0];
+      if (k && x && !x.applicable) oublier();
+      var h = document.querySelectorAll('input[name="discount"]');
+      for (var i = 0; i < h.length; i++) h[i].value = liste;
+      if (/\/cart\/?$/.test(location.pathname)) location.reload();
+      else document.dispatchEvent(new CustomEvent('cart:refresh', { bubbles:true }));
+    });
+  }
+  function bientot(ms){ clearTimeout(minuteur); minuteur = setTimeout(evaluer, ms || 900); }
+
+  /* le panier change (ajout, quantité, code…) : on revérifie, après kz-mention */
+  var RX = /\/cart\/(add|change|update|clear)(\.js|\.json)?($|\?)/i;
+  window.fetch = function(entree, init){
+    var u = String((entree && entree.url) ? entree.url : entree);
+    try {
+      /* un autre code client est ajouté : il prend la place du nôtre (Shopify n'en accepte qu'un) */
+      var k = lireCode();
+      if (k && /\/cart\/update/i.test(u) && init && typeof init.body === 'string' && init.body.indexOf('"discount"') !== -1) {
+        var b = JSON.parse(init.body), l = String(b.discount || '').split(',').filter(function(s){ return s.trim(); });
+        if (l.some(function(x){ return autreCode(x, k); }) && l.some(function(x){ return maj(x) === k; })) {
+          b.discount = l.filter(function(x){ return maj(x) !== k; }).join(',');
+          init = Object.assign({}, init, { body: JSON.stringify(b) });
+        }
+      }
+    } catch(e){}
+    var p = f0.call(window, entree, init);
+    try { if (RX.test(u)) p.then(function(){ bientot(); }, function(){}); } catch(e){}
+    return p;
+  };
+  try {
+    var o0 = XMLHttpRequest.prototype.open;
+    XMLHttpRequest.prototype.open = function(m, u){ try { if (RX.test(String(u))) this.addEventListener('loadend', function(){ bientot(); }); } catch(e){} return o0.apply(this, arguments); };
+  } catch(e){}
+  document.addEventListener('click', function(e){
+    var b = e.target && e.target.closest && e.target.closest('cart-discount-remove-button'), k = lireCode();
+    if (b && k && maj(b.getAttribute('discount-code')) === k) oublier();
+  }, true);
+
+  window.KZBienvenue = {
+    /* → promesse : true si le code est prêt (posé au panier, ou dès le premier article) */
+    demander: function(email){
+      if (lireCode()) { bientot(50); return Promise.resolve(true); }
+      var ctl = window.AbortController ? new AbortController() : null, t = setTimeout(function(){ if (ctl) ctl.abort(); }, 8000);
+      return f0(API, { method:'POST', headers:{ 'Content-Type':'application/json' }, body: JSON.stringify({ email: email }), signal: ctl ? ctl.signal : undefined })
+        .then(function(r){ return r.ok ? r.json() : null; })
+        .then(function(d){
+          clearTimeout(t); if (!d || !d.ok || !d.code) return false;
+          try { localStorage.setItem(CLE, JSON.stringify({ code: maj(d.code), fin: Number(d.fin) || Date.now() + 6048e5 })); } catch(e){ return false; }
+          bientot(50); return true;
+        }).catch(function(){ clearTimeout(t); return false; });
+    }
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function(){ bientot(700); }); else bientot(700);
+  window.addEventListener('pageshow', function(e){ if (e.persisted) bientot(); });
+})();
+</script>
