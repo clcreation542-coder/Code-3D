@@ -1,0 +1,372 @@
+{%- comment -%}
+  KUZTOM · Pop-up « Guide du cadeau invité » (remplace le pop-up Shopify Forms)
+  ----------------------------------------------------------------------------
+  Créé le 29/09/2026 dans le thème de TEST.
+  - Apparition : 15 s OU 40 % de défilement (le premier des deux).
+  - Fermé : revient 7 jours plus tard. Inscrit : ne revient jamais.
+  - Jamais sur le panier, ni sur la page du guide, ni pour un client connecté déjà abonné,
+    ni pour un visiteur arrivé depuis un de nos e-mails (?kz_src=email).
+  - L'e-mail est mémorisé dans CE navigateur (kz:email) pour ne pas être redemandé dans le guide.
+  - Après inscription (06/10/2026, choix de la dirigeante) : écran « Votre guide est prêt » qui annonce le code -5 %
+    envoyé par e-mail + bouton « Ouvrir mon guide » + petit lien « Continuer mes achats » (ferme le pop-up).
+    Le lien « Ouvrir le guide sans e-mail » a été retiré (le guide se mérite avec l'e-mail).
+  - Offre (06/10/2026) : -5 % pour chaque inscrit. Le code est créé par Shopify Flow « KZ Bienvenue pop-up »
+    (code unique, 1 utilisation, réservé au client, valable 7 jours) et affiché dans l'e-mail 1.
+  - Téléphone (30/09) : petite carte posée au-dessus du bouton Chat ; clic à côté = fermer.
+  - Préfixe des classes : kzguidepop. NE PAS utiliser « kzpop » : ce nom est déjà pris par la
+    section « Modèles populaires » (kz-bestsellers), qui se retrouvait figée plein écran.
+
+  ════════════════════════════════════════════════════════════════════════════
+  CONSENTEMENT — REFAIT LE 06/10/2026 AU SOIR
+  ----------------------------------------------------------------------------
+  CE QUI N'ALLAIT PAS dans la version du matin (case à cocher retirée) :
+
+  1. AUCUNE INFORMATION AU MOMENT DE LA COLLECTE. La CNIL exige qu'à l'endroit
+     même où l'adresse est saisie on indique à quoi elle sert et où trouver ses
+     droits. Il n'y avait aucun lien vers la politique de confidentialité.
+     Ce manquement existait DÉJÀ avant le retrait de la case.
+
+  2. CONSENTEMENT NON LIBRE. La phrase disait « vous recevez votre planning,
+     votre code -5 %, PUIS nos conseils et offres » : impossible d'avoir le
+     guide sans accepter la prospection. La CNIL interdit de conditionner un
+     service à l'acceptation de la prospection commerciale.
+     Et la balise « newsletter » partait en champ caché, systématiquement,
+     que le visiteur le veuille ou non.
+
+  CE QUI EST FAIT MAINTENANT :
+   · Le bouton envoie le guide et le code -5 % — c'est le service demandé,
+     il ne nécessite aucun consentement séparé.
+   · UNE case, NON cochée et FACULTATIVE, pour « conseils et offres ».
+     Cochée   → balises : newsletter, guide-gobelets, source-popup-theme
+     Décochée → balises : guide-gobelets, source-popup-theme, sans-newsletter
+     La balise source-popup-theme part dans les deux cas : le Flow qui
+     fabrique le code -5 % continue de fonctionner pour tout le monde.
+   · Lien vers la politique de confidentialité sous le formulaire.
+
+  ⚠ CE QUI RESTE À FAIRE CÔTÉ SHOPIFY, ET QUE CE FICHIER NE PEUT PAS FAIRE :
+     le formulaire « customer » de Shopify inscrit le contact comme abonné au
+     marketing au niveau de la plateforme, quelle que soit la balise posée ici.
+     Il faut donc EXCLURE la balise « sans-newsletter » des campagnes Shopify
+     Email (ou désabonner ces contacts via Flow), sinon ceux qui ont refusé
+     recevront quand même les campagnes — et la case ne servirait à rien.
+
+  Rappel : ce fichier applique une règle, il ne remplace pas l'avis d'un juriste.
+  ════════════════════════════════════════════════════════════════════════════
+
+  01/12/2026 : pop-up raccourci (titre, ligne -5 %, ligne cumul, champ, case, bouton « Recevoir mon calcul »).
+  Mécanisme inchangé (formulaire, balises, case facultative, lien confidentialité).
+
+  Pour revenir en arrière : masquer la section « KZ · Pop-up guide » dans Personnaliser
+  (groupe superposition) et réactiver l'intégration « Forms » dans Personnaliser > Intégrations d'applications.
+{%- endcomment -%}
+
+{%- assign kzguidepop_skip = false -%}
+{%- if request.page_type == 'cart' or request.page_type == 'password' or request.page_type == 'captcha' -%}{%- assign kzguidepop_skip = true -%}{%- endif -%}
+{%- if request.page_type == 'page' and page.handle == 'guide-cadeau-invite' -%}{%- assign kzguidepop_skip = true -%}{%- endif -%}
+{%- if customer and customer.accepts_marketing -%}{%- assign kzguidepop_skip = true -%}{%- endif -%}
+
+{%- comment -%} 29/12/2026 (Allan) : espace pro = fenêtre « -5 % sur vos gobelets », sans calcul ni gobelets de mariage. {%- endcomment -%}
+{%- assign kzguidepop_pro = false -%}
+{%- if template.name == 'product' and template.suffix == 'pro' -%}{%- assign kzguidepop_pro = true -%}{%- endif -%}
+{%- if template.name == 'page' -%}{%- if template.suffix == 'pro-metier' or page.handle == 'professionnels' -%}{%- assign kzguidepop_pro = true -%}{%- endif -%}{%- endif -%}
+
+{%- assign kzguidepop_guide = '/pages/guide-cadeau-invite?kz_src=popup' -%}
+{%- assign kzguidepop_privacy = shop.privacy_policy.url | default: '/policies/privacy-policy' -%}
+
+{%- unless kzguidepop_skip -%}
+{%- capture kzguidepop_form_html -%}
+  {%- form 'customer', id: 'kzguidepop-form', class: 'kzguidepop__form', novalidate: 'novalidate' -%}
+    {%- if form.posted_successfully? -%}
+      <span data-kzguidepop-ok></span>
+    {%- else -%}
+      {%- if form.errors -%}
+        <p class="kzguidepop__err" role="alert">Cette adresse n'a pas pu être enregistrée. Vérifiez-la et réessayez.</p>
+      {%- endif -%}
+      {%- comment -%}
+        La valeur par défaut ne contient PAS « newsletter ». Le JavaScript plus bas
+        l'ajoute uniquement si la case facultative est cochée. Si le JavaScript ne
+        tourne pas, le visiteur n'est pas inscrit au marketing : c'est le bon défaut.
+      {%- endcomment -%}
+      <input type="hidden" id="kzguidepop-tags" name="contact[tags]" value="guide-gobelets,source-popup-theme,sans-newsletter">
+      <label class="kzguidepop__sr" for="kzguidepop-email">Votre adresse e-mail</label>
+      <input class="kzguidepop__input" id="kzguidepop-email" type="email" name="contact[email]" required autocomplete="email" inputmode="email" placeholder="votre@email.fr">
+      <label class="kzguidepop__opt" for="kzguidepop-optin">
+        <input type="checkbox" id="kzguidepop-optin">
+        <span>Oui, je veux aussi <strong>les offres Kuztom</strong><small>Par e-mail (facultatif)</small></span>
+      </label>
+      <button class="kzguidepop__btn" type="submit">{% if kzguidepop_pro %}Recevoir mon code{% else %}Recevoir mon calcul et -5&nbsp;%{% endif %} <span aria-hidden="true">&rarr;</span></button>
+      <p class="kzguidepop__consent">Votre adresse sert à vous envoyer {% unless kzguidepop_pro %}votre calcul et {% endunless %}votre code -5&nbsp;%. Désinscription en un clic. <a href="{{ kzguidepop_privacy }}" target="_blank" rel="noopener">Politique de confidentialité</a></p>
+      <p class="kzguidepop__err kzguidepop__err--js" id="kzguidepop-msg" role="alert" hidden></p>
+    {%- endif -%}
+  {%- endform -%}
+{%- endcapture -%}
+{%- assign kzguidepop_posted = false -%}
+{%- if kzguidepop_form_html contains 'data-kzguidepop-ok' -%}{%- assign kzguidepop_posted = true -%}{%- endif -%}
+
+<div class="kzguidepop" id="kzguidepop" role="dialog" aria-modal="true" aria-labelledby="kzguidepop-title" hidden data-posted="{{ kzguidepop_posted }}">
+  <div class="kzguidepop__scrim" data-kzguidepop-close></div>
+  <div class="kzguidepop__box">
+    <button class="kzguidepop__close" type="button" aria-label="Fermer" data-kzguidepop-close><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 3l8 8M11 3l-8 8"/></svg></button>
+
+    {%- if kzguidepop_posted -%}
+      <div class="kzguidepop__img">
+        <picture><source media="(max-width:560px) and (max-height:700px)" srcset="{% if kzguidepop_pro %}{{ 'kz-popup-pro-bas.webp' | asset_url }}{% else %}{{ 'kz-popup-mariage-bas.webp' | asset_url }}{% endif %}">
+        <img src="{% if kzguidepop_pro %}{{ 'kz-popup-pro.webp' | asset_url }}{% else %}{{ 'kz-popup-mariage.webp' | asset_url }}{% endif %}" alt="" width="1324" height="560" loading="lazy"></picture>
+      </div>
+      <div class="kzguidepop__body kzguidepop__body--ok">
+        <div class="kzguidepop__check" aria-hidden="true">✓</div>
+        <span class="kzguidepop__eyebrow">C'est noté</span>
+        <p class="kzguidepop__title" id="kzguidepop-title">{% if kzguidepop_pro %}Votre code <em>est en route.</em>{% else %}Votre guide <em>est prêt.</em>{% endif %}</p>
+        <p class="kzguidepop__lead">Votre <strong>code -5&nbsp;%</strong> arrive par e-mail (pensez aux indésirables).<span class="kzguidepop__cumul">Cumulable avec -5&nbsp;% grâce à kuztom.fr sur vos gobelets.</span></p>
+        {%- if kzguidepop_pro -%}
+        <button class="kzguidepop__btn" type="button" data-kzguidepop-close>Continuer</button>
+        {%- else -%}
+        <a class="kzguidepop__btn" href="{{ kzguidepop_guide }}" data-kzguidepop-go>Ouvrir mon guide &rarr;</a>
+        <button class="kzguidepop__alt kzguidepop__alt--btn" type="button" data-kzguidepop-close>Continuer mes achats</button>
+        {%- endif -%}
+        <div hidden>{{ kzguidepop_form_html }}</div>
+      </div>
+    {%- else -%}
+      <div class="kzguidepop__img">
+        <picture><source media="(max-width:560px) and (max-height:700px)" srcset="{% if kzguidepop_pro %}{{ 'kz-popup-pro-bas.webp' | asset_url }}{% else %}{{ 'kz-popup-mariage-bas.webp' | asset_url }}{% endif %}">
+        <img src="{% if kzguidepop_pro %}{{ 'kz-popup-pro.webp' | asset_url }}{% else %}{{ 'kz-popup-mariage.webp' | asset_url }}{% endif %}" alt="" width="1324" height="560" loading="lazy"></picture>
+      </div>
+      <div class="kzguidepop__body">
+        <p class="kzguidepop__title" id="kzguidepop-title">{% if kzguidepop_pro %}-5&nbsp;% sur vos gobelets <em>pour les professionnels</em>{% else %}Combien de gobelets <em>pour votre fête&nbsp;?</em>{% endif %}</p>
+        {%- comment -%} 30/12/2026 (Allan) : les deux -5 % côte à côte. Jamais « -10 % » : ensemble elles font 9,75 %. {%- endcomment -%}
+        <div class="kzguidepop__duo">
+          <div class="kzguidepop__paire">
+            <p class="kzguidepop__un"><b>-5&nbsp;%</b>avec votre code<br>reçu par e-mail</p>
+            <span class="kzguidepop__et">ET</span>
+            <p class="kzguidepop__deux"><b>-5&nbsp;%</b>avec un petit<br>kuztom.fr discret</p>
+          </div>
+          <p class="kzguidepop__somme">Les 2 remises se cumulent</p>
+        </div>
+        {{ kzguidepop_form_html }}
+      </div>
+    {%- endif -%}
+  </div>
+</div>
+
+<style>
+  .kzguidepop{position:fixed;inset:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;padding:16px;font-family:'DM Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#1A1510}
+  .kzguidepop[hidden]{display:none}
+  .kzguidepop__scrim{position:absolute;inset:0;background:rgba(26,21,16,.45);opacity:0;transition:opacity .3s ease}
+  .kzguidepop.is-open .kzguidepop__scrim{opacity:1}
+  .kzguidepop__box{position:relative;width:min(420px,100%);max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);overflow:auto;background:#FDFBF7;border:1px solid #E0D9CC;border-radius:24px;box-shadow:0 28px 54px rgba(26,21,16,.22);transform:translateY(16px);opacity:0;transition:transform .4s cubic-bezier(.16,1,.3,1),opacity .3s ease}
+  .kzguidepop.is-open .kzguidepop__box{transform:none;opacity:1}
+  .kzguidepop__close{position:absolute;top:10px;right:10px;z-index:2;width:44px;height:44px;border-radius:50%;border:none;background:rgba(253,251,247,.92);font-size:24px;line-height:1;cursor:pointer;color:#1A1510}
+  .kzguidepop__close:focus-visible,.kzguidepop__btn:focus-visible,.kzguidepop__alt:focus-visible{outline:2px solid #C4A882;outline-offset:3px}
+  .kzguidepop__img{height:170px;background:#fff;overflow:hidden;display:flex;padding:0 56px;box-sizing:border-box}
+  .kzguidepop__img img{width:33.333%;height:100%;object-fit:cover;display:block}
+  .kzguidepop__body{padding:22px 24px 20px;text-align:center}
+  .kzguidepop__body--ok{padding-top:36px}
+  .kzguidepop__eyebrow{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:#7A6236;margin-bottom:10px}
+  .kzguidepop__title{font-size:28px;font-weight:900;line-height:1.05;letter-spacing:-.03em;margin:0}
+  .kzguidepop__title em{display:block;font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;font-size:1.12em;color:#6B5E4F;letter-spacing:0}
+  .kzguidepop__lead{font-size:16px;line-height:1.45;color:#1A1510;margin:12px auto 16px;max-width:36ch}
+  .kzguidepop__lead strong{color:#1A1510}
+  /* Offre permanente (30/11/2026) : -5 % e-mail cumulable avec -5 % kuztom.fr (gobelets) */
+  .kzguidepop__cumul{display:block;margin-top:6px;font-size:.84em;font-weight:400;color:#6B5E4F}
+  .kzguidepop__detail{display:block;margin-top:4px;font-size:.88em}
+  @media (max-width:560px){.kzguidepop__detail{display:none}}
+  .kzguidepop__pts{list-style:none;padding:0;margin:0 0 16px;display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+  .kzguidepop__pts li{font-size:12px;font-weight:600;border:1px solid #E0D9CC;border-radius:100px;padding:6px 11px;background:#fff;margin:0}
+  .kzguidepop__form{margin:0}
+  .kzguidepop__sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .kzguidepop__input{width:100%;font:inherit;font-size:16px;padding:14px 18px;border:1px solid #E0D9CC;border-radius:100px;background:#fff;color:#1A1510;box-sizing:border-box}
+  .kzguidepop__input:focus{outline:2px solid #C4A882;outline-offset:2px}
+  .kzguidepop__opt{display:flex;align-items:flex-start;gap:9px;text-align:left;margin:12px 2px 0;font-size:12.5px;line-height:1.4;color:#6B5E4F;cursor:pointer}
+  .kzguidepop__opt input{flex:0 0 auto;width:17px;height:17px;margin:1px 0 0;accent-color:#1A1510;cursor:pointer}
+  .kzguidepop__opt em{font-style:normal;color:#8A7C6A}
+  .kzguidepop__btn{display:flex;width:100%;box-sizing:border-box;align-items:center;justify-content:center;margin-top:10px;background:#1A1510;color:#fff!important;border:1px solid #1A1510;border-radius:100px;padding:16px 20px;font:inherit;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;box-shadow:0 6px 16px rgba(26,21,16,.34);cursor:pointer;text-decoration:none}
+  .kzguidepop__consent{display:block;text-align:center;font-size:12px;line-height:1.45;color:#6B5E4F;margin:10px 0 0}
+  .kzguidepop__consent a{color:#6B5E4F;text-decoration:underline;text-underline-offset:2px}
+  .kzguidepop__err{font-size:13px;line-height:1.4;color:#a8442a;margin:0 0 10px}
+  .kzguidepop__err--js{margin:10px 0 0}
+  .kzguidepop__alt{display:inline-flex;min-height:44px;align-items:center;margin-top:4px;font-size:14px;font-weight:600;color:#6B5E4F;text-decoration:underline;text-decoration-color:#C4A882;text-underline-offset:4px}
+  .kzguidepop__alt--btn{background:none;border:0;cursor:pointer;font-family:inherit;display:block;margin:6px auto 0}
+  .kzguidepop__foot{font-size:11px;color:#6B5E4F;margin:4px 0 0}
+  .kzguidepop__check{width:56px;height:56px;border-radius:50%;background:#F4EDE1;display:grid;place-items:center;margin:0 auto 14px;font-size:26px;color:#7A6236}
+  /* Téléphone : petite carte, posée juste AU-DESSUS du bouton Chat (--kzgp-bottom calculé en JS). */
+  @media (max-width:560px){
+    .kzguidepop{align-items:flex-end;padding:16px 20px var(--kzgp-bottom,150px)}
+    .kzguidepop__box{width:100%;max-width:330px;border-radius:20px;max-height:calc(100vh - var(--kzgp-bottom,150px) - 16px);max-height:calc(100dvh - var(--kzgp-bottom,150px) - 16px);transform:translateY(24px)}
+    .kzguidepop__img{height:100px;padding:0 44px}
+    .kzguidepop__img img{object-fit:contain}
+    .kzguidepop__close{top:6px;right:6px;width:36px;height:36px;font-size:20px}
+    .kzguidepop__body{padding:14px 18px 12px}
+    .kzguidepop__eyebrow{font-size:10px;margin-bottom:6px}
+    .kzguidepop__title{font-size:23px}
+    .kzguidepop__lead{font-size:14.5px;line-height:1.4;margin:8px auto 12px}
+    .kzguidepop__pts,.kzguidepop__foot{display:none}
+    .kzguidepop__input{padding:11px 16px}
+    .kzguidepop__opt{margin-top:10px;font-size:11.5px}
+    .kzguidepop__btn{margin-top:8px;padding:13px 16px;font-size:12px}
+    .kzguidepop__consent{font-size:11px;line-height:1.4;margin-top:8px}
+    .kzguidepop__alt{min-height:36px;margin-top:2px;font-size:13px}
+  }
+  /* ══ Nouveau visuel (30/12/2026, valide par Allan) : photo caramel, case encadree. Visuel seulement : rien ne change dans le fonctionnement. ══ */
+  .kzguidepop__box{width:min(400px,100%);border-color:#E3D3BB;border-radius:22px;box-shadow:0 18px 44px rgba(74,50,26,.28);color:#1C1613}
+  .kzguidepop__img{display:block;height:auto;aspect-ratio:1324/560;padding:0;background:#E2CDB1}
+  .kzguidepop__img picture{display:contents}
+  .kzguidepop__img img{width:100%;height:100%;object-fit:cover}
+  .kzguidepop__close{width:40px;height:40px;display:flex;align-items:center;justify-content:center;padding:0;background:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.9);color:#1C1613}
+  .kzguidepop__body{padding:18px 22px 16px}
+  .kzguidepop__body--ok{padding-top:20px}
+  .kzguidepop__title{font-size:26px;font-weight:700;line-height:1.15;letter-spacing:-.3px}
+  .kzguidepop__title em{font-size:1.17em;line-height:1.05;letter-spacing:-.5px;color:#8A6237}
+  .kzguidepop__lead{font-size:15.5px;margin:9px auto 13px}
+  .kzguidepop__cumul{font-size:.84em;margin-top:4px;color:#6E5C49}
+  .kzguidepop__input{height:46px;padding:0 17px;border-color:#D9C6AA}
+  .kzguidepop__opt{align-items:center;gap:11px;margin:8px 0 0;padding:8px 12px;border:0;border-radius:12px;background:linear-gradient(90deg,#F6E5CB,#FDFBF7 92%);font-size:13.5px;line-height:1.25;color:#1C1613}
+  .kzguidepop__opt input{appearance:none;-webkit-appearance:none;width:22px;height:22px;margin:0;border:1.8px solid #B98D4D;border-radius:7px;background:#fff;transition:background-color .2s}
+  .kzguidepop__opt input:checked{background:#B98D4D url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 10.5l3.4 3.4L15 6.8'/%3E%3C/svg%3E") center/16px no-repeat}
+  .kzguidepop__opt strong{font-weight:700}
+  .kzguidepop__opt small{display:block;margin-top:1px;font-size:11.5px;color:#6B5E4F}
+  .kzguidepop__opt:focus-within{outline:2px solid #1C1613;outline-offset:2px}
+  .kzguidepop__btn{gap:.6em;margin-top:12px;min-height:46px;padding:12px 18px;background:#1C1613;border-color:#1C1613;font-weight:600;font-size:12.5px;letter-spacing:.1em;box-shadow:0 6px 14px rgba(74,50,26,.28)}
+  .kzguidepop__consent,.kzguidepop__consent a{color:#6E5C49}
+  .kzguidepop__eyebrow{color:#8A6237}
+  .kzguidepop__check{width:44px;height:44px;margin:-42px auto 10px;position:relative;font-size:21px;background:#FDFBF7;border:1px solid #E3D3BB;color:#8A6237}
+  @media (max-width:560px){
+    .kzguidepop__box{max-width:331px;border-radius:22px}
+    .kzguidepop__img{height:auto;padding:0}
+    .kzguidepop__img img{object-fit:cover}
+    .kzguidepop__close{top:9px;right:9px;width:36px;height:36px}
+    .kzguidepop__body{padding:14px 18px 12px}
+    .kzguidepop__body--ok{padding-top:20px}
+    .kzguidepop__title{font-size:23px}
+    .kzguidepop__lead{font-size:14.5px;margin:7px auto 11px}
+    .kzguidepop__input{height:44px;padding:0 16px}
+    .kzguidepop__opt{font-size:13.5px;margin-top:8px}
+    .kzguidepop__btn{margin-top:11px;min-height:44px;padding:10px 16px;font-size:12.2px}
+    .kzguidepop__consent{font-size:11.2px;margin-top:9px}
+  }
+  @media (max-width:560px) and (max-height:700px){   /* petit ecran ou clavier ouvert : photo moins haute, tout reste visible */
+    .kzguidepop__img{aspect-ratio:1324/418}
+    .kzguidepop__title{font-size:21px}
+    .kzguidepop__body{padding:11px 16px 10px}
+  }
+  .kzguidepop__box:focus{outline:none}
+  @media (prefers-reduced-motion:reduce){.kzguidepop__box,.kzguidepop__scrim{transition:none}}
+  /* Les deux remises (30/12/2026, valide par Allan) : bloc dore + bloc creme, « ET » au milieu. */
+  .kzguidepop__duo{margin:11px 0 12px;border-radius:16px;overflow:hidden}
+  .kzguidepop__duo p{margin:0}
+  .kzguidepop__paire{position:relative;display:grid;grid-template-columns:1fr 1fr}
+  .kzguidepop__paire p{padding:13px 4px 11px;font-size:12.5px;line-height:1.3;font-weight:500;color:#4d4236;background:#F8EDDC}
+  .kzguidepop__paire b{display:block;margin-bottom:7px;font-size:38px;font-weight:900;line-height:1;letter-spacing:-.04em;white-space:nowrap;color:#A8752F}
+  .kzguidepop__paire .kzguidepop__un{background:linear-gradient(160deg,#C79A58,#A8752F);color:#fff;font-weight:600}
+  .kzguidepop__paire .kzguidepop__un b{color:#fff}
+  .kzguidepop__et{position:absolute;left:50%;top:10px;transform:translateX(-50%);width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:#fff;color:#8F6024;font-size:18px;font-weight:900;line-height:1;box-shadow:0 3px 10px rgba(74,50,26,.22)}
+  .kzguidepop__duo .kzguidepop__somme{padding:9px 6px;background:#F1DFC3;color:#6B4719;font-size:16px;font-weight:800;line-height:1.2}
+  @media (max-width:360px){.kzguidepop__paire b{font-size:32px}.kzguidepop__paire p{font-size:11.5px}.kzguidepop__et{width:36px;height:36px;top:11px;font-size:15px}}
+  @media (max-width:560px) and (max-height:700px){.kzguidepop__paire p{padding:9px 4px 8px}.kzguidepop__paire b{font-size:32px;margin-bottom:4px}.kzguidepop__et{width:36px;height:36px;top:7px;font-size:15px}.kzguidepop__duo .kzguidepop__somme{padding:6px;font-size:14.5px}.kzguidepop__duo{margin:7px 0 8px}}
+</style>
+
+<script>
+(function(){
+  var root=document.getElementById('kzguidepop'); if(!root) return;
+  var K={state:'kz:pop',until:'kz:pop-until',email:'kz:email'};
+  var WAIT_MS=15000, SCROLL=0.40, SNOOZE_DAYS=7;
+  function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
+  function set(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+  var posted=root.getAttribute('data-posted')==='true';
+
+  /* Arrivée depuis un de nos e-mails : le contact est déjà inscrit. */
+  if(/[?&]kz_src=email/.test(location.search)) set(K.state,'subscribed');
+
+  /* Téléphone : on mesure le haut du bouton Chat pour poser le pop-up juste au-dessus. */
+  function place(){
+    var b=150;
+    try{
+      var c=document.querySelector('shopify-chat'), sr=c&&c.shadowRoot;
+      var el=sr&&(sr.querySelector('.activator-nudge')||sr.querySelector('button'));
+      if(el){ var r=el.getBoundingClientRect(); if(r.height>0 && r.top>window.innerHeight/2) b=Math.round(window.innerHeight-r.top+12); }
+    }catch(e){}
+    root.style.setProperty('--kzgp-bottom',b+'px');
+  }
+
+  var lastFocus=null;
+  function open(){
+    if(!root.hidden) return;
+    lastFocus=document.activeElement;
+    place();
+    root.hidden=false;
+    requestAnimationFrame(function(){root.classList.add('is-open')});
+    var f=root.querySelector('.kzguidepop__input')||root.querySelector('.kzguidepop__btn');
+    var box=root.querySelector('.kzguidepop__box'); box.setAttribute('tabindex','-1');
+    setTimeout(function(){ if(f && window.matchMedia('(min-width:561px)').matches) f.focus(); else box.focus({preventScroll:true}); },60);
+    document.addEventListener('keydown',onKey);
+  }
+  function close(){
+    root.classList.remove('is-open');
+    document.removeEventListener('keydown',onKey);
+    setTimeout(function(){root.hidden=true},300);
+    if(get(K.state)!=='subscribed'){ set(K.until,String(Date.now()+SNOOZE_DAYS*864e5)); }
+    if(lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  function onKey(e){
+    if(e.key==='Escape'){ close(); return; }
+    if(e.key==='Tab'){
+      var els=root.querySelectorAll('button,a[href],input:not([type=hidden])');
+      var list=[].filter.call(els,function(x){return x.offsetParent!==null});
+      if(!list.length) return;
+      var first=list[0], last=list[list.length-1];
+      if(e.shiftKey && document.activeElement===first){e.preventDefault();last.focus()}
+      else if(!e.shiftKey && document.activeElement===last){e.preventDefault();first.focus()}
+    }
+  }
+  [].forEach.call(root.querySelectorAll('[data-kzguidepop-close]'),function(b){b.addEventListener('click',close)});
+
+  /* Clic vers le guide : on ne réaffiche pas le pop-up pendant 7 jours. */
+  [].forEach.call(root.querySelectorAll('[data-kzguidepop-go]'),function(a){a.addEventListener('click',function(){
+    if(get(K.state)!=='subscribed') set(K.until,String(Date.now()+SNOOZE_DAYS*864e5));
+  })});
+
+  /* Envoi : l'adresse est vérifiée, puis les balises sont composées selon la
+     case facultative. Décochée = « sans-newsletter », et c'est aussi ce qui
+     part si ce script ne tourne pas (valeur par défaut du champ caché). */
+  var form=document.getElementById('kzguidepop-form');
+  if(form && !posted){
+    form.addEventListener('submit',function(e){
+      var mail=document.getElementById('kzguidepop-email'), msg=document.getElementById('kzguidepop-msg');
+      var v=(mail.value||'').trim();
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)){ e.preventDefault(); msg.textContent="Vérifiez votre adresse e-mail."; msg.hidden=false; mail.focus(); return; }
+      var opt=document.getElementById('kzguidepop-optin');
+      var tags=document.getElementById('kzguidepop-tags');
+      if(tags){ tags.value = (opt && opt.checked)
+        ? 'newsletter,guide-gobelets,source-popup-theme'
+        : 'guide-gobelets,source-popup-theme,sans-newsletter'; }
+      set(K.email,v); set(K.state,'pending');
+    });
+  }
+
+  /* Retour après envoi réussi : on affiche l'écran de confirmation. */
+  if(posted){ set(K.state,'subscribed'); open(); return; }
+
+  /* Déjà inscrit, ou fermé il y a moins de 7 jours : rien. */
+  if(get(K.state)==='subscribed') return;
+  if(get(K.state)==='pending'){ /* envoi interrompu : on n'insiste pas, on reprend la règle des 7 jours */ set(K.state,''); }
+  var until=parseInt(get(K.until)||'0',10);
+  if(until && Date.now()<until) return;
+
+  var fired=false;
+  function trigger(){ if(fired) return; fired=true; window.removeEventListener('scroll',onScroll); clearTimeout(t); open(); }
+  function onScroll(){
+    var h=document.documentElement, max=(h.scrollHeight-h.clientHeight)||1;
+    if((window.scrollY||h.scrollTop)/max>=SCROLL) trigger();
+  }
+  var t=setTimeout(trigger,WAIT_MS);
+  window.addEventListener('scroll',onScroll,{passive:true});
+})();
+</script>
+{%- endunless -%}
+
+{% schema %}
+{
+  "name": "KZ · Pop-up guide",
+  "settings": []
+}
+{% endschema %}
+
