@@ -2,6 +2,19 @@
 {%- liquid
   assign o_t = p.type | downcase
   assign o_tags = p.tags | join: '|' | downcase
+  assign o_d = p.title | downcase | split: '–' | first
+  if o_d contains 'mariage' or o_d contains 'baptême' or o_d contains 'communion' or o_d contains 'anniversaire' or o_d contains 'noël' or o_d contains 'retraite' or o_d contains 'diplôme' or o_d contains 'crémaillère' or o_d contains 'evjf' or o_d contains 'shower'
+    assign o_v = false
+    if o_t contains 'verre' or o_t contains 'flûte'
+      assign o_v = true
+    endif
+    unless o_v
+      if o_t contains 'anniversaire de mariage' and o_d contains 'mariage'
+      else
+        assign o_t = o_d
+      endif
+    endunless
+  endif
   if o_t contains 'verre' or o_t contains 'flûte'
     assign o_t = p.title | downcase | append: '|' | append: o_tags
   endif
