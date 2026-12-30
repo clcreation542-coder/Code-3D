@@ -1,0 +1,89 @@
+{
+  "id": "verre-a-vin-bapteme-pampa-marguerites-myae4ineaz26",
+  "name": "Verre à Vin Personnalisé – Baptême Pampa & Marguerites",
+  "shopify_handle": "verre-a-vin-bapteme-pampa-marguerites",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": "https://clcreation542-coder.github.io/Code-3D/VerreAVin.glb",
+  "rotation_y": 3.3057479453989895,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/verre-a-vin-bapteme-pampa-marguerites.webp",
+  "design": {
+    "x": 0,
+    "y": 0,
+    "width": 2220,
+    "height": 472
+  },
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.15,
+      "font_size": 112,
+      "color": "#775821",
+      "multiline": false,
+      "id": "vf108v0",
+      "label": "Texte côté 1",
+      "order": 1,
+      "x": 149,
+      "y": 55,
+      "width": 696,
+      "height": 133,
+      "shape": "rectangle",
+      "placeholder": "Baptême de Louis",
+      "font_family": "Great Vibes",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.15,
+      "font_size": 112,
+      "color": "#775821",
+      "multiline": false,
+      "id": "vf108v1",
+      "label": "Texte côté 2",
+      "order": 2,
+      "x": 1259,
+      "y": 55,
+      "width": 696,
+      "height": 133,
+      "shape": "rectangle",
+      "placeholder": "Baptême de Louis",
+      "font_family": "Great Vibes",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [],
+  "arch_zones": []
+}

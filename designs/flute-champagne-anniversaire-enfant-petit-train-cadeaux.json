@@ -1,0 +1,90 @@
+{
+  "id": "flute-champagne-anniversaire-enfant-petit-train-cadeaux-myae1zukio9w",
+  "name": "Flûte à Champagne Personnalisée – Anniversaire Enfant Petit Train de Cadeaux",
+  "shopify_handle": "flute-champagne-anniversaire-enfant-petit-train-cadeaux",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": "https://clcreation542-coder.github.io/Code-3D/FluteChampagne.glb",
+  "rotation_y": 0.6678325846583753,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/flute-champagne-anniversaire-enfant-petit-train-cadeaux.webp",
+  "design": {
+    "x": 0,
+    "y": 0,
+    "width": 2091,
+    "height": 472
+  },
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.15,
+      "font_size": 103,
+      "color": "#934018",
+      "multiline": true,
+      "id": "vf091f0",
+      "label": "Texte côté 1",
+      "order": 1,
+      "x": 473,
+      "y": 20,
+      "width": 223,
+      "height": 213,
+      "shape": "rectangle",
+      "placeholder": "Alba\n4 ans",
+      "font_family": "Dancing Script",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.15,
+      "font_size": 103,
+      "color": "#934018",
+      "multiline": true,
+      "id": "vf091f1",
+      "label": "Texte côté 2",
+      "order": 2,
+      "x": 1297,
+      "y": 28,
+      "width": 223,
+      "height": 213,
+      "shape": "rectangle",
+      "placeholder": "Alba\n4 ans",
+      "font_family": "Dancing Script",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [],
+  "arch_zones": [],
+  "kz_zone_h": 472
+}
