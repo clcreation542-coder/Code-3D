@@ -80,7 +80,16 @@
     @media (prefers-reduced-motion: reduce) { #kzg-indice { transition: none; } }
   </style>
   <link rel="preload" as="image" href="essai/fond-caramel.jpg">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@600&display=swap">
+  <!-- KZ_VITE v1 (30/12/2026) : tout ce qui se telecharge part EN MEME TEMPS (avant : l'un apres l'autre) -->
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com"><link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="preconnect" href="https://clcreation542-coder.github.io" crossorigin><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@600&display=swap">
+  <script>(function () {
+    var d = new URLSearchParams(location.search).get('design') || '', B = 'https://clcreation542-coder.github.io/Code-3D/';
+    function avance(u, as) { var l = document.createElement('link'); l.rel = 'preload'; l.as = as; l.crossOrigin = 'anonymous'; l.href = u; document.head.appendChild(l); }
+    if (/^[A-Za-z0-9-]+$/.test(d)) { avance(new URL('designs/' + d + '.json', location.href).href, 'fetch'); avance(B + 'designs/' + d + '.webp', 'image'); }
+    if (!/contenance=/.test(location.search)) avance(B + 'Gobelet%2025%2033.glb', 'fetch');
+  })();</script>
 </head>
 <body>
 <div id="viewer">
@@ -1259,7 +1268,9 @@ function kzRectContain(img, W, H) {
   return { x: Math.round((W - w) / 2), y: Math.round((H - h) / 2), w: w, h: h, plein: false };
 }
 
+let kzgPret = false, kzgMontrer = false;   // KZ_VITE
 function drawTexture() {
+  if (!kzgPret) { if (KZG.ok) kzgMaj(); return; }   // KZ_VITE
   const K = kzCadre();   // KZ_CONTENANCE
   ctx2d.setTransform(1, 0, 0, 1, 0, 0);
   ctx2d.clearRect(0, 0, TEX_W, K.h);
@@ -1659,7 +1670,7 @@ function kzEstVerrerie() {
 //  Simple vue : ne touche ni au design, ni au fichier imprimeur, ni aux aperçus.
 //  Loupe ouverte : haut/bas au doigt (ou souris) et par les 2 flèches ; gauche-droite tourne toujours.
 //  Loupe fermée : le doigt fait défiler la page, comme avant.
-const KZ_LOUPE_CRANS = [1, 0.62, 0.40];
+const KZ_LOUPE_CRANS = [1, 0.62];
 let kzPinteDemi = 0;                       // demi-hauteur du gobelet à l'écran, en unités de la scène
 function kzPinte() { return kzContenance === '50-60' && !!kzContCourante() && !KZ_MINI; }
 function kzLoupeOuverte() { return kzPinte() && kzZoomNiveau > 0; }
@@ -2045,6 +2056,7 @@ function fallbackGeometry() {
 }
 
 function hideLoading() {
+  if (!kzgPret) { kzgMontrer = true; return; }   // KZ_VITE
   const el = document.getElementById('loading-indicator');
   if (el) { el.classList.add('hidden'); setTimeout(() => { if (el.parentNode) el.parentNode.removeChild(el); }, 500); }
   kzPost({ type: 'kuztom_ready', contain: true });   // KZ_CONTAIN v1 : le thème sait que fit:'contain' est compris
@@ -2932,10 +2944,10 @@ function kzgPose(racine) {
     // Ombre posée au sol, toujours du même côté que la lumière du fond.
     const bb = bas.geometry.boundingBox, pos = bas.geometry.attributes.position; let r = 0;
     for (let i = 0; i < pos.count; i++) if (pos.getY(i) < bb.min.y + .004) r = Math.max(r, Math.hypot(pos.getX(i), pos.getZ(i)));
-    const c = document.createElement('canvas'); c.width = c.height = 1024; const x = c.getContext('2d'), ot = new THREE.CanvasTexture(c), oi = new Image();
+    const c = document.createElement('canvas'); c.width = c.height = 512; const x = c.getContext('2d'), ot = new THREE.CanvasTexture(c), oi = new Image();
     oi.onload = () => {
-      x.imageSmoothingQuality = 'high'; x.drawImage(oi, 0, 0, 1024, 1024);
-      const si = x.getImageData(0, 0, 1024, 1024), S = si.data;
+      x.imageSmoothingQuality = 'high'; x.drawImage(oi, 0, 0, 512, 512);
+      const si = x.getImageData(0, 0, 512, 512), S = si.data;
       for (let i = 3; i < S.length; i += 4) if (S[i] > 0) { S[i] = Math.max(0, S[i] + (Math.random() - .5) * 5); S[i - 3] = 58; S[i - 2] = 44; S[i - 1] = 32; }
       x.putImageData(si, 0, 0); ot.needsUpdate = true; kzActivite();
     };
@@ -2998,9 +3010,12 @@ async function init() {
   if (params.get('contenance')) kzContenance = kzLitContenance(params.get('contenance'));
   if (params.get('decor') === 'epure' && kzDecorPossible()) kzDecor = 'epure';   // KZ_DECOR
   kzAjusteCanvas();
-  await Promise.all([loadFonts(), loadDesignImage()]);
-  drawTexture();
+  const decor = Promise.all([loadFonts(), loadDesignImage()]);
   initThree();
+  await decor;
+  kzgPret = true;          // KZ_VITE : polices et décor là, on peut dessiner (jamais avant : les mesures de texte seraient fausses)
+  drawTexture();
+  if (kzgMontrer) hideLoading();
 }
 
 if (document.readyState === 'loading') {
