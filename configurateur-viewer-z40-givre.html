@@ -69,10 +69,10 @@
   <link rel="preload" as="image" href="fond-caramel.jpg">
   <!-- KZ_VITE v1 (30/12/2026) : tout ce qui se telecharge part EN MEME TEMPS (avant : l'un apres l'autre) -->
   <link rel="preconnect" href="https://cdnjs.cloudflare.com"><link rel="preconnect" href="https://cdn.jsdelivr.net">
-  <link rel="preconnect" href="https://clcreation542-coder.github.io" crossorigin><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@600&display=swap">
   <script>(function () {
-    var d = new URLSearchParams(location.search).get('design') || '', B = 'https://clcreation542-coder.github.io/Code-3D/';
+    var d = new URLSearchParams(location.search).get('design') || '', B = /(^|\.)code-3d\.pages\.dev$/.test(location.hostname) ? location.origin + '/' : 'https://clcreation542-coder.github.io/Code-3D/';
     function avance(u, as) { var l = document.createElement('link'); l.rel = 'preload'; l.as = as; l.crossOrigin = 'anonymous'; l.href = u; document.head.appendChild(l); }
     if (/^[A-Za-z0-9-]+$/.test(d)) { avance(new URL('designs/' + d + '.json', location.href).href, 'fetch'); avance(B + 'designs/' + d + '.webp', 'image'); }
     ['draco_wasm_wrapper.js', 'draco_decoder.wasm'].forEach(function (f) { avance('https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/libs/draco/' + f, 'fetch'); });
@@ -116,7 +116,12 @@
 const params     = new URLSearchParams(window.location.search);
 const designName = params.get('design') || '';
 const KZ_MINI    = params.get('mini') === '1';   // vignette flottante mobile : pas de commandes
-const REPO_BASE  = 'https://clcreation542-coder.github.io/Code-3D';
+// KZ_CLOUDFLARE v1 (30/12/2026) : servi par Cloudflare, ce fichier prend TOUT chez Cloudflare (décors, modèles 3D).
+// Les designs gardent leur adresse GitHub comme simple nom : elle est traduite ici, au dernier moment.
+const KZ_GH = 'https://clcreation542-coder.github.io/Code-3D';
+const KZ_CF = /(^|\.)code-3d\.pages\.dev$/.test(location.hostname);
+function kzAdr(u) { return KZ_CF && typeof u === 'string' && u.indexOf(KZ_GH + '/') === 0 ? location.origin + u.slice(KZ_GH.length) : u; }
+const REPO_BASE  = KZ_GH;
 
 // ══════════════════════════════════════════════════════════════════
 //  KZ_VIEWER_UNIFIE v1 (23/09/2026)
@@ -1363,7 +1368,7 @@ function loadDesignImage() {
         const retry = new Image();
         retry.onload  = () => { state.designImage = retry; state.designFit = null; resolve(); };
         retry.onerror = () => resolve();
-        retry.src = CFG.design_url;
+        retry.src = kzAdr(CFG.design_url);
       } else { resolve(); }
     };
     if (isDataUrl) {
@@ -1371,7 +1376,7 @@ function loadDesignImage() {
     } else {
       let url = CFG.design_url;
       if (!url.startsWith('http') && !url.startsWith('//')) url = REPO_BASE + '/' + url.replace(/^\//, '');
-      img.src = url;
+      img.src = kzAdr(url);
     }
   });
 }
@@ -1773,7 +1778,7 @@ function loadGobelet() {
     draco.setDecoderPath('https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/libs/draco/');
     loader.setDRACOLoader(draco);
   }
-  loader.load(url, gltf => {
+  loader.load(kzAdr(url), gltf => {
     const meshImpr = modele3DCourant().mesh_impression;
     const fantomes = [];
     decorMats = []; corpsMats = []; echoObjs = []; kzDecorMeshes = [];
