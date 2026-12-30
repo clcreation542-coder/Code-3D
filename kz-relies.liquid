@@ -1,0 +1,208 @@
+{%- comment -%}
+  ══════════════════════════════════════════════════════════════════
+  KZ_RELIES — « Dans le même esprit » (03/09/2026, refait le 30/12/2026)
+  ------------------------------------------------------------------
+  QUATRE CARTES (choix d'Allan) :
+      fiche GOBELET      → 2 gobelets, 1 verre à vin, 1 flûte
+      fiche VERRE À VIN  → 2 verres à vin, 1 gobelet, 1 flûte
+      fiche FLÛTE        → 2 flûtes, 1 verre à vin, 1 gobelet
+
+  QUI REMPLIT CHAQUE CASE (choix d'Allan, 30/12/2026), dans cet ordre :
+      1. la même OCCASION   (+100)  baptême avec baptême…  → snippets/kz-occasion.liquid
+      2. le même THÈME      (+10 par tag commun : Dinosaures, Ourson, Pêche… ;
+                             +6 par sous-catégorie « sc-… » commune)
+      3. les mêmes COULEURS (+3 par teinte commune, métachamp custom.couleur)
+      puis un petit départage (0 à 2) tiré des numéros de produit, pour que
+      deux fiches voisines ne montrent pas toujours les mêmes modèles.
+
+  TOUT EST AUTOMATIQUE : rien à régler. Un nouveau verre, une nouvelle flûte
+  ou un nouveau gobelet est pris en compte dès qu'il est en vente, à
+  condition d'avoir son occasion (type ou titre), ses tags et ses couleurs.
+
+  LE VIVIER. Gobelets : les sous-collections de la fiche (« Anniversaire
+  Enfant Dinosaures »…) ; depuis un verre ou une flûte, les sous-collections
+  de l'occasion dont le nom contient un de ses thèmes, puis la collection
+  de l'occasion. Verres et flûtes : leur collection entière (paginate).
+
+  ⚠ PIÈGE LIQUID, vécu le 03/09 : {% for x in "a,b" | split: "," %} ne
+  fonctionne PAS (un for n'accepte pas de filtre).
+
+  APPEL : {% render 'kz-relies', product: product %}
+  ══════════════════════════════════════════════════════════════════
+{%- endcomment -%}
+{%- if product -%}
+{%- assign kzr_fam = "gobelet" -%}
+{%- if product.type contains "Verre à vin" -%}{%- assign kzr_fam = "verre" -%}
+{%- elsif product.type contains "Flûte" -%}{%- assign kzr_fam = "flute" -%}{%- endif -%}
+
+{%- capture kzr_occ -%}{%- render 'kz-occasion', p: product -%}{%- endcapture -%}
+{%- assign kzr_occ = kzr_occ | strip -%}
+
+{%- comment -%} Mes thèmes : mes tags, sans les techniques, les teintes et les mots trop généraux. {%- endcomment -%}
+{%- assign kzr_non = "|kuztom|50-60|12-18|25-33|configurateur-3d|adulte|enfant|aquarelle|illustration|aquarelle enfantine|chic|nature|minimaliste|couronne|frise|cadre|cercle|photo|personnage|personnages|festif|fête|naissance|animal|romantique|floral|fleurs|canva|création|sur-mesure|animaux|anniversaire|anniversaire enfant|mariage|baptême|communion|retraite|noël|evjf|diplôme|crémaillère|baby shower|anniversaire de mariage|blanc|noir|gris|vert|bleu|rouge|rose|jaune|orange|violet|marron|beige|or|doré|argent|argenté|multicolore|turquoise|vert sauge|bleu marine|bleu nuit|bleu royal|rose poudré|fuchsia|pastel|terracotta|" -%}
+{%- assign kzr_theme = "" -%}
+{%- for t in product.tags -%}
+  {%- assign t2 = t | downcase -%}
+  {%- assign t3 = "|" | append: t2 | append: "|" -%}
+  {%- unless kzr_non contains t3 or t2 contains "avis-" -%}{%- assign kzr_theme = kzr_theme | append: t2 | append: "|" -%}{%- endunless -%}
+{%- endfor -%}
+{%- assign kzr_themes = kzr_theme | split: "|" -%}
+
+{%- assign kzr_moi = product.metafields.custom.couleur.value -%}
+
+{%- comment -%} ── Les collections où chercher des gobelets ── {%- endcomment -%}
+{%- assign kzr_gen = ",all,enfant,tous-les-modeles,autres-occasions,verres-a-vin,flutes-a-champagne,tiktok-shop-gobelets-anniversaire,interne-tous-les-gobelets,gobelets-personnalises-50-60-cl," -%}
+{%- assign kzr_princ = "" -%}{%- assign kzr_sous = "" -%}
+{%- case kzr_occ -%}
+  {%- when "mariage" -%}{%- assign kzr_princ = "gobelets-personnalises-mariage" -%}{%- assign kzr_sous = "gobelets-personnalises-mariage-boheme-champetre,gobelets-personnalises-mariage-minimaliste-chic,mariage-avec-personnage,mariage-eucalyptus-vegetal,mariage-bleu-royal,mariage-mediterranee-citron,mariage-coeur-amour,mariage-fleurs-floral,mariage-hiver-noel,mariage-terracotta" -%}
+  {%- when "bapteme" -%}{%- assign kzr_princ = "gobelets-personnalises-bapteme-communion" -%}{%- assign kzr_sous = "bapteme-animaux-jungle,bapteme-boheme-eucalyptus,bapteme-croix-religieux,bapteme-fille,bapteme-garcon,bapteme-fleurs-champetre,bapteme-ourson" -%}
+  {%- when "communion" -%}{%- assign kzr_princ = "gobelets-personnalises-communion" -%}
+  {%- when "enfant" -%}{%- assign kzr_princ = "anniversaire-enfant" -%}{%- assign kzr_sous = "anniversaire-enfant-animaux-jungle,anniversaire-enfant-feerie-magie,anniversaire-enfant-vehicules,anniversaire-enfant-boheme-champetre,anniversaire-enfant-fille,anniversaire-enfant-garcon,anniversaire-enfant-dinosaures,anniversaire-enfant-pirates-ocean" -%}
+  {%- when "adulte" -%}{%- assign kzr_princ = "gobelets-personnalises-anniversaire" -%}{%- assign kzr_sous = "gobelets-personnalises-anniversaire-vehicules-engins,gobelets-personnalises-sport-passion,gobelets-personnalises-anniversaire-retro-vintage,gobelets-personnalises-anniversaire-boheme-champetre,gobelets-personnalises-minimaliste-chic,anniversaire-humour,anniversaire-musique,anniversaire-festif,anniversaire-cocktail-apero,anniversaire-floral,anniversaire-eucalyptus-nature,anniversaire-metiers-passions,anniversaire-divers" -%}
+  {%- when "noces" -%}{%- assign kzr_princ = "anniversaire-de-mariage" -%}
+  {%- when "noel" -%}{%- assign kzr_princ = "noel-en-famille" -%}
+  {%- when "nouvelan" -%}{%- assign kzr_princ = "nouvel-an" -%}
+  {%- when "retraite" -%}{%- assign kzr_princ = "anniversaire-retraite" -%}
+  {%- when "diplome" -%}{%- assign kzr_princ = "remise-de-diplome" -%}
+  {%- when "cremaillere" -%}{%- assign kzr_princ = "cremaillere" -%}
+  {%- when "evjf" -%}{%- assign kzr_princ = "evjf-evg" -%}
+  {%- when "babyshower" -%}{%- assign kzr_princ = "baby-shower-gender-reveal" -%}
+  {%- else -%}{%- assign kzr_princ = "tous-les-modeles" -%}
+{%- endcase -%}
+{%- assign kzr_pool = "," -%}
+{%- if kzr_fam == "gobelet" -%}
+  {%- for c in product.collections -%}
+    {%- assign k = "," | append: c.handle | append: "," -%}
+    {%- unless kzr_gen contains k or c.handle == kzr_princ -%}{%- assign kzr_pool = kzr_pool | append: c.handle | append: "," -%}{%- endunless -%}
+  {%- endfor -%}
+{%- else -%}
+  {%- assign kzr_sl = kzr_sous | split: "," -%}
+  {%- for s in kzr_sl -%}
+    {%- for t in product.tags -%}
+      {%- assign th = t | handleize -%}
+      {%- if th.size > 3 and th != "enfant" and th != "anniversaire" and th != "mariage" and th != "bapteme" and s contains th -%}
+        {%- assign k = "," | append: s | append: "," -%}
+        {%- unless kzr_pool contains k -%}{%- assign kzr_pool = kzr_pool | append: s | append: "," -%}{%- endunless -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endfor -%}
+{%- endif -%}
+{%- assign kzr_pool = kzr_pool | append: kzr_princ | append: ",verres-a-vin,flutes-a-champagne" -%}
+{%- assign kzr_pool = kzr_pool | split: "," -%}
+
+{%- comment -%} ── Les meilleurs de chaque famille (g1, g2 = gobelets ; v = verres ; f = flûtes) ── {%- endcomment -%}
+{%- assign g1 = nil -%}{%- assign g2 = nil -%}{%- assign v1 = nil -%}{%- assign v2 = nil -%}{%- assign f1 = nil -%}{%- assign f2 = nil -%}
+{%- assign gs1 = -1 -%}{%- assign gs2 = -1 -%}{%- assign vs1 = -1 -%}{%- assign vs2 = -1 -%}{%- assign fs1 = -1 -%}{%- assign fs2 = -1 -%}
+{%- assign kzr_deja = "," | append: product.id | append: "," -%}
+{%- for h in kzr_pool -%}
+  {%- if h == blank -%}{%- continue -%}{%- endif -%}
+  {%- paginate collections[h].products by 70 -%}
+  {%- for p in collections[h].products -%}
+    {%- assign k = "," | append: p.id | append: "," -%}
+    {%- if kzr_deja contains k or p.available == false or p.handle contains "creer-avec" -%}{%- continue -%}{%- endif -%}
+    {%- assign kzr_deja = kzr_deja | append: p.id | append: "," -%}
+    {%- assign kf = "gobelet" -%}
+    {%- if p.type contains "Verre à vin" -%}{%- assign kf = "verre" -%}{%- elsif p.type contains "Flûte" -%}{%- assign kf = "flute" -%}{%- endif -%}
+    {%- capture po -%}{%- render 'kz-occasion', p: p -%}{%- endcapture -%}
+    {%- assign po = po | strip -%}
+    {%- assign s = p.id | plus: product.id | modulo: 3 -%}
+    {%- if po == kzr_occ -%}{%- assign s = s | plus: 100 -%}
+    {%- elsif kzr_occ == "communion" and po == "bapteme" -%}{%- assign s = s | plus: 40 -%}
+    {%- elsif kzr_occ == "noel" and po == "nouvelan" -%}{%- assign s = s | plus: 40 -%}
+    {%- elsif kzr_occ == "nouvelan" and po == "noel" -%}{%- assign s = s | plus: 40 -%}
+    {%- elsif kzr_occ == "noces" and po == "mariage" -%}{%- assign s = s | plus: 40 -%}{%- endif -%}
+    {%- assign pt = p.tags | join: "|" | downcase | prepend: "|" | append: "|" -%}
+    {%- for t in kzr_themes -%}
+      {%- assign t3 = "|" | append: t | append: "|" -%}
+      {%- if pt contains t3 -%}{%- if t contains "sc-" -%}{%- assign s = s | plus: 6 -%}{%- else -%}{%- assign s = s | plus: 10 -%}{%- endif -%}{%- endif -%}
+    {%- endfor -%}
+    {%- assign pc = p.metafields.custom.couleur.value -%}
+    {%- if pc and kzr_moi -%}{%- for c in pc -%}{%- if kzr_moi contains c -%}{%- assign s = s | plus: 3 -%}{%- endif -%}{%- endfor -%}{%- endif -%}
+    {%- case kf -%}
+      {%- when "gobelet" -%}
+        {%- if s > gs1 -%}{%- assign g2 = g1 -%}{%- assign gs2 = gs1 -%}{%- assign g1 = p -%}{%- assign gs1 = s -%}{%- elsif s > gs2 -%}{%- assign g2 = p -%}{%- assign gs2 = s -%}{%- endif -%}
+      {%- when "verre" -%}
+        {%- if s > vs1 -%}{%- assign v2 = v1 -%}{%- assign vs2 = vs1 -%}{%- assign v1 = p -%}{%- assign vs1 = s -%}{%- elsif s > vs2 -%}{%- assign v2 = p -%}{%- assign vs2 = s -%}{%- endif -%}
+      {%- when "flute" -%}
+        {%- if s > fs1 -%}{%- assign f2 = f1 -%}{%- assign fs2 = fs1 -%}{%- assign f1 = p -%}{%- assign fs1 = s -%}{%- elsif s > fs2 -%}{%- assign f2 = p -%}{%- assign fs2 = s -%}{%- endif -%}
+    {%- endcase -%}
+  {%- endfor -%}
+  {%- endpaginate -%}
+{%- endfor -%}
+
+{%- assign kzr_ordre = "g1,g2,v1,f1" | split: "," -%}
+{%- if kzr_fam == "verre" -%}{%- assign kzr_ordre = "v1,v2,g1,f1" | split: "," -%}{%- endif -%}
+{%- if kzr_fam == "flute" -%}{%- assign kzr_ordre = "f1,f2,v1,g1" | split: "," -%}{%- endif -%}
+{%- assign kzr_n = 0 -%}
+{%- capture kzr_cartes -%}
+  {%- for q in kzr_ordre -%}
+    {%- case q -%}{%- when "g1" -%}{%- assign p = g1 -%}{%- when "g2" -%}{%- assign p = g2 -%}{%- when "v1" -%}{%- assign p = v1 -%}{%- when "v2" -%}{%- assign p = v2 -%}{%- when "f1" -%}{%- assign p = f1 -%}{%- when "f2" -%}{%- assign p = f2 -%}{%- endcase -%}
+    {%- if p -%}
+                {%- assign kzr_nom = p.title -%}
+                {%- if kzr_nom contains '–' -%}{%- assign kzr_nom = kzr_nom | split: '–' | last | strip -%}
+                {%- elsif kzr_nom contains '—' -%}{%- assign kzr_nom = kzr_nom | split: '—' | last | strip -%}
+                {%- elsif kzr_nom contains ' - ' -%}{%- assign kzr_nom = kzr_nom | split: ' - ' | last | strip -%}
+                {%- endif -%}
+                {%- if kzr_nom == blank -%}{%- assign kzr_nom = p.title -%}{%- endif -%}
+                <a href="{{ p.url }}" class="kzrel-card" title="{{ p.title | escape }}">
+                  <span class="kzrel-ph">
+                    {%- if p.featured_image -%}<img src="{{ p.featured_image | image_url: width: 500 }}" alt="{{ p.featured_image.alt | escape }}" loading="lazy" width="500" height="500">{%- endif -%}
+                  </span>
+                  <span class="kzrel-body">
+                    <span class="kzrel-name"><span class="kzrel-full">{{ p.title }}</span><span aria-hidden="true">{{ kzr_nom }}</span></span>
+                  </span>
+                </a>
+      {%- assign kzr_n = kzr_n | plus: 1 -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endcapture -%}
+
+{%- if kzr_n > 0 -%}
+<div class="kzrel">
+  <h2 class="kzrel-title">Dans le même esprit</h2>
+  <div class="kzrel-grid">{{ kzr_cartes }}</div>
+</div>
+
+<style>
+  .kzrel{ margin:0; padding:4px 0 8px; }
+  .kzrel-title{
+    font-size:clamp(19px,2.2vw,26px); font-weight:900; line-height:1.15;
+    letter-spacing:-.025em; margin:0 0 16px; color:#1A1510; text-align:left;
+  }
+  .kzrel-grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:16px; align-items:stretch; }
+  .kzrel-card{
+    display:flex; flex-direction:column; text-decoration:none; color:#1A1510;
+    background:#FDFBF7; border:1px solid #E0D9CC; border-radius:24px; overflow:hidden;
+    transition:transform .4s cubic-bezier(.16,1,.3,1), box-shadow .4s ease;
+  }
+  .kzrel-ph{ display:block; aspect-ratio:1/1; overflow:hidden; background:#FDFBF7; }
+  .kzrel-ph img{
+    width:100%; height:100%; object-fit:cover; display:block;
+    transition:transform .6s cubic-bezier(.16,1,.3,1);
+  }
+  .kzrel-body{ display:flex; flex:1 1 auto; padding:14px 16px 18px; background:#F4EDE1; border-top:1px solid #E0D9CC; }
+  .kzrel-name{
+    font-size:14px; font-weight:700; line-height:1.32; letter-spacing:-.01em;
+    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical;
+    overflow:hidden; overflow-wrap:anywhere; min-height:2.64em;
+  }
+  /* nom complet conservé pour les robots et les lecteurs d'écran */
+  .kzrel-full{
+    position:absolute; width:1px; height:1px; padding:0; margin:-1px;
+    overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0;
+  }
+  @media (hover:hover){
+    .kzrel-card:hover{ transform:translateY(-4px); box-shadow:0 20px 40px rgba(26,21,16,.10); }
+    .kzrel-card:hover .kzrel-ph img{ transform:scale(1.05); }
+  }
+  @media (max-width:600px){
+    .kzrel-grid{ gap:10px; }
+    .kzrel-body{ padding:12px 13px 15px; }
+    .kzrel-name{ font-size:13px; }
+  }
+  @media (prefers-reduced-motion:reduce){
+    .kzrel-card,.kzrel-ph img{ transition:none!important; transform:none!important; }
+  }
+</style>
+{%- endif -%}
+{%- endif -%}

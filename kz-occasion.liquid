@@ -1,0 +1,42 @@
+{%- comment -%} KZ_OCCASION (30/12/2026) : l'occasion d'un produit, en un mot. Utilisé par kz-relies. Lue dans le type (gobelets) ou le titre et les tags (verres, flûtes). {%- endcomment -%}
+{%- liquid
+  assign o_t = p.type | downcase
+  assign o_tags = p.tags | join: '|' | downcase
+  if o_t contains 'verre' or o_t contains 'flûte'
+    assign o_t = p.title | downcase | append: '|' | append: o_tags
+  endif
+  if o_t contains 'mariage' and o_t contains 'anniversaire de mariage'
+    echo 'noces'
+  elsif o_t contains 'mariage'
+    echo 'mariage'
+  elsif o_t contains 'communion'
+    echo 'communion'
+  elsif o_t contains 'baptême'
+    echo 'bapteme'
+  elsif o_t contains 'noël' or o_t contains 'nouvel an'
+    if o_t contains 'nouvel an' or o_tags contains 'nouvel an' or o_tags contains 'réveillon'
+      echo 'nouvelan'
+    else
+      echo 'noel'
+    endif
+  elsif o_t contains 'retraite'
+    echo 'retraite'
+  elsif o_t contains 'diplôme'
+    echo 'diplome'
+  elsif o_t contains 'crémaillère'
+    echo 'cremaillere'
+  elsif o_t contains 'evjf' or o_t contains 'evg'
+    echo 'evjf'
+  elsif o_t contains 'shower' or o_t contains 'gender'
+    echo 'babyshower'
+  elsif o_t contains 'anniversaire'
+    assign o_e = '|' | append: o_tags | append: '|'
+    if o_e contains '|enfant|' or o_e contains '|anniversaire enfant|' or o_e contains 'sc-enfant'
+      echo 'enfant'
+    else
+      echo 'adulte'
+    endif
+  else
+    echo 'autre'
+  endif
+-%}

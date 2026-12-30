@@ -1,0 +1,194 @@
+{%- comment -%}
+  ══════════════════════════════════════════════════════════════════
+  KZ_RELIES — « Dans le même esprit » (03/09/2026)
+  ------------------------------------------------------------------
+  QUATRE CARTES, TOUJOURS LA MÊME RÉPARTITION (choix d'Allan, 03/09) :
+
+      sur une fiche GOBELET      → 2 gobelets, 1 verre à vin, 1 flûte
+      sur une fiche VERRE À VIN  → 2 verres à vin, 1 gobelet, 1 flûte
+      sur une fiche FLÛTE        → 2 flûtes, 1 verre à vin, 1 gobelet
+
+  Deux de ma famille, une de chacune des deux autres. La famille fixe la
+  CASE ; c'est la COULEUR qui décide QUI la remplit.
+
+  « Gobelet », c'est toutes les occasions confondues : un gobelet mariage
+  peut donc apparaître sur une fiche anniversaire s'il est mieux assorti.
+  Le classement par occasion n'est qu'un repère, pas une barrière.
+
+  ORDRE DE CHOIX, appliqué case par case :
+    1. deux teintes communes ou plus  — la vraie parenté visuelle
+    2. une teinte commune
+    3. n'importe lequel de la bonne famille  — pour ne JAMAIS laisser un
+       trou. Mieux vaut une flûte moins bien assortie que trois cartes
+       au lieu de quatre.
+
+  POURQUOI DES CASES ET PAS UN SIMPLE CLASSEMENT PAR COULEUR : essayé le
+  03/09, et mesuré. Tous les verres à vin portent « Blanc » et « Or » :
+  ils gagnent donc toujours la comparaison entre eux, et une fiche verre à
+  vin proposait quatre verres à vin. Les cases garantissent le rebond
+  vers les deux autres familles.
+
+  La teinte est lue dans le métachamp custom.couleur, celui-là même qui
+  alimente les filtres des collections. Rien de nouveau à remplir.
+
+  LE VIVIER. Liquid ne sait pas interroger tout le catalogue : une boucle
+  sur une collection s'arrête à 50 produits. On parcourt donc plusieurs
+  collections. Pour ajouter une famille demain, ajouter son handle à
+  kzr_pool et sa case plus bas.
+
+  ⚠ PIÈGE LIQUID, vécu le 03/09 : {% for x in "a,b" | split: "," %} ne
+  fonctionne PAS. Un for n'accepte qu'une variable, jamais un filtre : la
+  boucle ne tourne pas une seule fois et le bloc sort vide, sans la
+  moindre erreur affichée. Les listes sont donc assignées AVANT.
+
+  APPEL : {% render 'kz-relies', product: product %}
+  ══════════════════════════════════════════════════════════════════
+{%- endcomment -%}
+{%- if product -%}
+
+{%- assign kzr_lim = 4 -%}
+{%- assign kzr_pool = "gobelets-personnalises-mariage,gobelets-personnalises-anniversaire,anniversaire-enfant,gobelets-personnalises-bapteme-communion,verres-a-vin,flutes-a-champagne,tous-les-modeles" | split: "," -%}
+{%- assign kzr_seuils = "2,1,0" | split: "," -%}
+
+{%- comment -%} Ma famille, et les trois cases à remplir. {%- endcomment -%}
+{%- assign kzr_fam = "gobelet" -%}
+{%- if product.type contains "Verre à vin" -%}{%- assign kzr_fam = "verre" -%}
+{%- elsif product.type contains "Flûte" -%}{%- assign kzr_fam = "flute" -%}{%- endif -%}
+
+{%- assign kzr_max_gobelet = 1 -%}
+{%- assign kzr_max_verre   = 1 -%}
+{%- assign kzr_max_flute   = 1 -%}
+{%- if kzr_fam == "gobelet" -%}{%- assign kzr_max_gobelet = 2 -%}{%- endif -%}
+{%- if kzr_fam == "verre" -%}{%- assign kzr_max_verre = 2 -%}{%- endif -%}
+{%- if kzr_fam == "flute" -%}{%- assign kzr_max_flute = 2 -%}{%- endif -%}
+
+{%- assign kzr_nb_gobelet = 0 -%}
+{%- assign kzr_nb_verre   = 0 -%}
+{%- assign kzr_nb_flute   = 0 -%}
+
+{%- comment -%} Mes teintes, encadrées de barres pour une comparaison exacte :
+   « |Or|Vert Sauge| » ne peut pas confondre « Vert » et « Vert Sauge ». {%- endcomment -%}
+{%- assign kzr_moi = "|" -%}
+{%- assign kzr_mes = product.metafields.custom.couleur.value -%}
+{%- if kzr_mes -%}
+  {%- for c in kzr_mes -%}{%- assign kzr_moi = kzr_moi | append: c | append: "|" -%}{%- endfor -%}
+{%- endif -%}
+
+{%- assign kzr_deja = "," -%}
+{%- assign kzr_n = 0 -%}
+
+{%- capture kzr_cartes -%}
+  {%- for kzr_seuil in kzr_seuils -%}
+    {%- for kzr_h in kzr_pool -%}
+      {%- for p in collections[kzr_h].products -%}
+        {%- if kzr_n < kzr_lim -%}
+        {%- assign kzr_cle = "," | append: p.id | append: "," -%}
+        {%- unless p.id == product.id or kzr_deja contains kzr_cle -%}
+          {%- if p.available -%}
+
+            {%- comment -%} Sa famille, donc sa case. {%- endcomment -%}
+            {%- assign kzr_f = "gobelet" -%}
+            {%- if p.type contains "Verre à vin" -%}{%- assign kzr_f = "verre" -%}
+            {%- elsif p.type contains "Flûte" -%}{%- assign kzr_f = "flute" -%}{%- endif -%}
+
+            {%- assign kzr_place = false -%}
+            {%- if kzr_f == "gobelet" and kzr_nb_gobelet < kzr_max_gobelet -%}{%- assign kzr_place = true -%}{%- endif -%}
+            {%- if kzr_f == "verre"   and kzr_nb_verre   < kzr_max_verre   -%}{%- assign kzr_place = true -%}{%- endif -%}
+            {%- if kzr_f == "flute"   and kzr_nb_flute   < kzr_max_flute   -%}{%- assign kzr_place = true -%}{%- endif -%}
+
+            {%- if kzr_place -%}
+              {%- assign kzr_score = 0 -%}
+              {%- assign kzr_pc = p.metafields.custom.couleur.value -%}
+              {%- if kzr_pc -%}
+                {%- for c in kzr_pc -%}
+                  {%- assign kzr_t = "|" | append: c | append: "|" -%}
+                  {%- if kzr_moi contains kzr_t -%}{%- assign kzr_score = kzr_score | plus: 1 -%}{%- endif -%}
+                {%- endfor -%}
+              {%- endif -%}
+
+              {%- assign kzr_ok = false -%}
+              {%- if kzr_seuil == "2" and kzr_score > 1 -%}{%- assign kzr_ok = true -%}{%- endif -%}
+              {%- if kzr_seuil == "1" and kzr_score == 1 -%}{%- assign kzr_ok = true -%}{%- endif -%}
+              {%- if kzr_seuil == "0" -%}{%- assign kzr_ok = true -%}{%- endif -%}
+
+              {%- if kzr_ok -%}
+                {%- if kzr_f == "gobelet" -%}{%- assign kzr_nb_gobelet = kzr_nb_gobelet | plus: 1 -%}{%- endif -%}
+                {%- if kzr_f == "verre" -%}{%- assign kzr_nb_verre = kzr_nb_verre | plus: 1 -%}{%- endif -%}
+                {%- if kzr_f == "flute" -%}{%- assign kzr_nb_flute = kzr_nb_flute | plus: 1 -%}{%- endif -%}
+
+                {%- assign kzr_nom = p.title -%}
+                {%- if kzr_nom contains '–' -%}{%- assign kzr_nom = kzr_nom | split: '–' | last | strip -%}
+                {%- elsif kzr_nom contains '—' -%}{%- assign kzr_nom = kzr_nom | split: '—' | last | strip -%}
+                {%- elsif kzr_nom contains ' - ' -%}{%- assign kzr_nom = kzr_nom | split: ' - ' | last | strip -%}
+                {%- endif -%}
+                {%- if kzr_nom == blank -%}{%- assign kzr_nom = p.title -%}{%- endif -%}
+                <a href="{{ p.url }}" class="kzrel-card" title="{{ p.title | escape }}">
+                  <span class="kzrel-ph">
+                    {%- if p.featured_image -%}<img src="{{ p.featured_image | image_url: width: 500 }}" alt="{{ p.featured_image.alt | escape }}" loading="lazy" width="500" height="500">{%- endif -%}
+                  </span>
+                  <span class="kzrel-body">
+                    <span class="kzrel-name"><span class="kzrel-full">{{ p.title }}</span><span aria-hidden="true">{{ kzr_nom }}</span></span>
+                  </span>
+                </a>
+                {%- assign kzr_deja = kzr_deja | append: p.id | append: "," -%}
+                {%- assign kzr_n = kzr_n | plus: 1 -%}
+              {%- endif -%}
+            {%- endif -%}
+
+          {%- endif -%}
+        {%- endunless -%}
+        {%- endif -%}
+      {%- endfor -%}
+    {%- endfor -%}
+  {%- endfor -%}
+{%- endcapture -%}
+
+{%- if kzr_n > 0 -%}
+<div class="kzrel">
+  <h2 class="kzrel-title">Dans le même esprit</h2>
+  <div class="kzrel-grid">{{ kzr_cartes }}</div>
+</div>
+
+<style>
+  .kzrel{ margin:0; padding:4px 0 8px; }
+  .kzrel-title{
+    font-size:clamp(19px,2.2vw,26px); font-weight:900; line-height:1.15;
+    letter-spacing:-.025em; margin:0 0 16px; color:#1A1510; text-align:left;
+  }
+  .kzrel-grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:16px; align-items:stretch; }
+  .kzrel-card{
+    display:flex; flex-direction:column; text-decoration:none; color:#1A1510;
+    background:#FDFBF7; border:1px solid #E0D9CC; border-radius:24px; overflow:hidden;
+    transition:transform .4s cubic-bezier(.16,1,.3,1), box-shadow .4s ease;
+  }
+  .kzrel-ph{ display:block; aspect-ratio:1/1; overflow:hidden; background:#FDFBF7; }
+  .kzrel-ph img{
+    width:100%; height:100%; object-fit:cover; display:block;
+    transition:transform .6s cubic-bezier(.16,1,.3,1);
+  }
+  .kzrel-body{ display:flex; flex:1 1 auto; padding:14px 16px 18px; background:#F4EDE1; border-top:1px solid #E0D9CC; }
+  .kzrel-name{
+    font-size:14px; font-weight:700; line-height:1.32; letter-spacing:-.01em;
+    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical;
+    overflow:hidden; overflow-wrap:anywhere; min-height:2.64em;
+  }
+  /* nom complet conservé pour les robots et les lecteurs d'écran */
+  .kzrel-full{
+    position:absolute; width:1px; height:1px; padding:0; margin:-1px;
+    overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0;
+  }
+  @media (hover:hover){
+    .kzrel-card:hover{ transform:translateY(-4px); box-shadow:0 20px 40px rgba(26,21,16,.10); }
+    .kzrel-card:hover .kzrel-ph img{ transform:scale(1.05); }
+  }
+  @media (max-width:600px){
+    .kzrel-grid{ gap:10px; }
+    .kzrel-body{ padding:12px 13px 15px; }
+    .kzrel-name{ font-size:13px; }
+  }
+  @media (prefers-reduced-motion:reduce){
+    .kzrel-card,.kzrel-ph img{ transition:none!important; transform:none!important; }
+  }
+</style>
+{%- endif -%}
+{%- endif -%}
