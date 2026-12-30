@@ -1,0 +1,2820 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Viewer Gobelet — Kuztom</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 100%; height: 100%; overflow: hidden; background: #a8a5a1; }
+    #viewer { width: 100%; height: 100%; position: relative; }
+    #canvas-container { width: 100%; height: 100%; position: relative; display: flex; align-items: flex-start; justify-content: center; overflow: hidden; background: #a8a5a1; }
+    #canvas-container canvas { display: block; position: absolute; top: 0; left: 0; }
+    #loading-indicator { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; background: #efefed; z-index: 5; transition: opacity 400ms ease; }
+    #loading-indicator.hidden { opacity: 0; pointer-events: none; }
+    .loading-ring { width: 32px; height: 32px; border: 1.5px solid #e0ddd8; border-top-color: #c9a96e; border-radius: 50%; animation: spin 900ms linear infinite; }
+    .loading-text { font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: #aaa; font-family: 'Inter', sans-serif; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    #error-msg { display: none; position: absolute; inset: 0; align-items: center; justify-content: center; flex-direction: column; gap: 12px; font-family: 'Inter', sans-serif; font-size: 13px; color: #888; text-align: center; padding: 24px; background: #efefed; z-index: 10; }
+    #error-msg.visible { display: flex; }
+
+    /* ══════════════════════════════════════════════════════════════
+       KZ_ZOOM v1 — loupe + / − (verrerie uniquement)
+       ══════════════════════════════════════════════════════════════ */
+    #kz-zoom {
+      position: absolute; right: 14px; bottom: 14px; z-index: 6;
+      display: none; flex-direction: column; gap: 8px;
+      pointer-events: none;
+    }
+    #kz-zoom button {
+      pointer-events: auto; touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+      width: 42px; height: 42px; padding: 0;
+      display: flex; align-items: center; justify-content: center;
+      background: rgba(253, 251, 247, 0.94);
+      border: 1px solid #e0d9cc; border-radius: 50%;
+      color: #1a1510; cursor: pointer;
+      box-shadow: 0 3px 10px rgba(26, 21, 16, 0.16);
+      transition: background-color 200ms ease, transform 200ms cubic-bezier(.16,1,.3,1), opacity 200ms ease;
+    }
+    #kz-zoom button:hover:not(:disabled) { background: #fff; transform: translateY(-1px); }
+    #kz-zoom button:active:not(:disabled) { transform: translateY(0); }
+    #kz-zoom button:disabled { opacity: 0.34; cursor: default; }
+    #kz-zoom button:focus-visible { outline: 2px solid #c4a882; outline-offset: 2px; }
+    #kz-zoom svg { display: block; }
+    @media (prefers-reduced-motion: reduce) {
+      #kz-zoom button { transition: none; }
+    }
+    /* KZ_GIVRE v1 : fond, capsules et flèches */
+    html.kzg, .kzg body, .kzg #canvas-container { background: #dcc6aa; }
+    .kzg #loading-indicator { background: #ead8c0; }
+    .kzg #loading-indicator .loading-ring { border-color: #d3bb9b; border-top-color: #6b4e2e; }
+    .kzg #loading-indicator .loading-text { color: #6b4e2e; }
+    #kzg-indice { position: absolute; top: 0; left: 0; z-index: 2; pointer-events: none; opacity: 0; transition: opacity 450ms ease; }
+    #kzg-indice.kzg-on { opacity: 1; }
+    #kzg-indice svg { display: block; width: 100%; height: 100%; }
+    .kzg #kz-zoom, .kzg #kz-zoom.kz-pinte { top: calc(16px + 2.6vw); right: 2.6vw; bottom: auto; gap: 7px; align-items: stretch; }
+    .kzg #kz-zoom button, .kzg #kz-zoom.kz-pinte button, .kzg #kz-zoom.kz-pinte #kz-decor button {
+      width: 84px; height: 38px; border-radius: 19px; gap: 6px; border: 1.5px solid rgba(255,255,255,.85);
+      background: rgba(255,255,255,.62); color: #2b2118; box-shadow: none; font: 600 14px/1 'DM Sans', system-ui, sans-serif; }
+    .kzg #kz-zoom button:hover:not(:disabled) { background: rgba(255,255,255,.85); }
+    .kzg #kz-zoom.kz-pinte #kz-decor { gap: 7px; margin-bottom: 7px; }
+    .kzg #kz-zoom.kz-pinte #kz-decor button[aria-checked="true"] { background: #fff; border-color: #6b4e2e; color: #2b2118; }
+    .kzg #kz-zoom svg { width: 17px; height: 17px; flex: none; }
+    .kzg #kz-zoom.kzg-loin #kz-zoom-moins, .kzg #kz-zoom.kzg-max #kz-zoom-plus { display: none; }
+    .kzg #kz-zoom.kz-pinte.kz-ouverte #kz-zoom-bas { margin-bottom: 0; }
+    @media (min-width: 560px) { .kzg #kz-zoom, .kzg #kz-zoom.kz-pinte { top: 18px; right: 18px; } .kzg #kz-zoom button, .kzg #kz-zoom.kz-pinte button, .kzg #kz-zoom.kz-pinte #kz-decor button { width: 98px; height: 42px; border-radius: 21px; font-size: 15px; } }
+    @media (prefers-reduced-motion: reduce) { #kzg-indice { transition: none; } }
+  </style>
+  <link rel="preload" as="image" href="fond-caramel.jpg">
+  <!-- KZ_VITE v1 (30/12/2026) : tout ce qui se telecharge part EN MEME TEMPS (avant : l'un apres l'autre) -->
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com"><link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="preconnect" href="https://clcreation542-coder.github.io" crossorigin><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@600&display=swap">
+  <script>(function () {
+    var d = new URLSearchParams(location.search).get('design') || '', B = 'https://clcreation542-coder.github.io/Code-3D/';
+    function avance(u, as) { var l = document.createElement('link'); l.rel = 'preload'; l.as = as; l.crossOrigin = 'anonymous'; l.href = u; document.head.appendChild(l); }
+    if (/^[A-Za-z0-9-]+$/.test(d)) { avance(new URL('designs/' + d + '.json', location.href).href, 'fetch'); avance(B + 'designs/' + d + '.webp', 'image'); }
+    ['draco_wasm_wrapper.js', 'draco_decoder.wasm'].forEach(function (f) { avance('https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/libs/draco/' + f, 'fetch'); });
+  })();</script>
+</head>
+<body>
+<div id="viewer">
+  <div id="canvas-container">
+    <div id="loading-indicator">
+      <div class="loading-ring"></div>
+      <span class="loading-text">Chargement</span>
+    </div>
+  </div>
+  <div id="error-msg">
+    <span style="font-size:24px">&#9888;</span>
+    <span id="error-text">Design introuvable.</span>
+  </div>
+  <!-- KZ_ZOOM v1 — masqué par défaut, activé seulement pour la verrerie -->
+  <div id="kz-zoom">
+    <button id="kz-zoom-plus" type="button" aria-label="Zoomer sur la personnalisation" title="Zoomer">
+      <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <circle cx="10.5" cy="10.5" r="6.6"></circle>
+        <line x1="15.6" y1="15.6" x2="20.6" y2="20.6"></line>
+        <line x1="10.5" y1="7.7" x2="10.5" y2="13.3"></line>
+        <line x1="7.7" y1="10.5" x2="13.3" y2="10.5"></line>
+      </svg>
+    </button>
+    <button id="kz-zoom-moins" type="button" aria-label="Dézoomer" title="Dézoomer">
+      <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <circle cx="10.5" cy="10.5" r="6.6"></circle>
+        <line x1="15.6" y1="15.6" x2="20.6" y2="20.6"></line>
+        <line x1="7.7" y1="10.5" x2="13.3" y2="10.5"></line>
+      </svg>
+    </button>
+  </div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/DRACOLoader.js"></script>
+<script>
+const params     = new URLSearchParams(window.location.search);
+const designName = params.get('design') || '';
+const KZ_MINI    = params.get('mini') === '1';   // vignette flottante mobile : pas de commandes
+const REPO_BASE  = 'https://clcreation542-coder.github.io/Code-3D';
+
+// ══════════════════════════════════════════════════════════════════
+//  KZ_VIEWER_UNIFIE v1 (23/09/2026)
+//  configurateur-viewer.html et configurateur-viewer-360.html sont
+//  désormais STRICTEMENT IDENTIQUES (le thème en ligne pointe encore
+//  sur le -360). Toute modification se fait dans l'un puis se recopie.
+//
+//  Proxy des commandes : par défaut le proxy de production, comme
+//  avant. Deux façons d'en viser un autre (ex. kuztom-proxy-test) :
+//    · paramètre d'URL  ?proxy=https://kuztom-proxy-test.contact-kuztom.workers.dev
+//    · message SET_ORDERS_TOKEN { proxyUrl, proxyKey } envoyé par le thème
+//  Priorité : paramètre d'URL > SET_ORDERS_TOKEN > défaut. Seuls les
+//  Workers kuztom-proxy*.contact-kuztom.workers.dev sont acceptés.
+// ══════════════════════════════════════════════════════════════════
+const KZ_PROXY_DEFAUT = 'https://kuztom-proxy.contact-kuztom.workers.dev';
+function kzProxyValide(u) {
+  return typeof u === 'string'
+      && /^https:\/\/kuztom-proxy[a-z0-9-]*\.contact-kuztom\.workers\.dev\/?$/.test(u);
+}
+const KZ_PROXY_PARAM = kzProxyValide(params.get('proxy')) ? params.get('proxy').replace(/\/+$/, '') : '';
+let PROXY_URL = KZ_PROXY_PARAM || KZ_PROXY_DEFAUT;
+let PROXY_KEY = '';
+
+// ══════════════════════════════════════════════════════════════════
+//  KZ_ORIGINES v1 — P2-08
+//  Les messages entrants ne sont traités que s'ils viennent d'une page
+//  autorisée : la boutique (kuztom.fr, *.myshopify.com, aperçus
+//  *.shopifypreview.com), le site du viewer lui-même, et l'admin de test.
+//  Les réponses partent vers l'origine du parent (document.referrer, puis
+//  l'origine du premier message valide reçu du parent) au lieu de '*'.
+//  Tant qu'aucune origine n'est connue (referrer absent), les annonces
+//  sans donnée sensible (kuztom_ready…) partent encore vers '*' : sinon la
+//  fiche ne saurait jamais que le viewer est prêt.
+// ══════════════════════════════════════════════════════════════════
+const KZ_ORIGINES = [
+  'https://kuztom.fr',
+  'https://www.kuztom.fr',
+  'https://code-3d.pages.dev',
+  'https://dev.code-3d.pages.dev',
+  'https://kuztom-admin-test.contact-kuztom.workers.dev',
+  'https://admin.kuztom.fr',
+  'https://kuztom-admin.contact-kuztom.workers.dev'
+];
+function kzOrigineAutorisee(o) {
+  if (!o || typeof o !== 'string' || o === 'null') return false;
+  if (KZ_ORIGINES.indexOf(o) !== -1) return true;
+  if (o === window.location.origin) return true;
+  return /^https:\/\/[a-z0-9-]+\.myshopify\.com$/.test(o)
+      || /^https:\/\/[a-z0-9-]+\.shopifypreview\.com$/.test(o);
+}
+let KZ_PARENT_ORIGIN = null;
+try {
+  if (document.referrer) {
+    const kzRef = new URL(document.referrer).origin;
+    if (kzOrigineAutorisee(kzRef)) KZ_PARENT_ORIGIN = kzRef;
+  }
+} catch (e) {}
+function kzPost(msg) {
+  try { window.parent.postMessage(msg, KZ_PARENT_ORIGIN || '*'); } catch (e) {}
+}
+// KZ_PRENOMS v1 — texte d'une zone à l'écran, et zone « prénom » telle
+// qu'elle sera dessinée (police, couleur et contour réellement utilisés).
+function kzpEstZonePrenom(zone) { return !!(state.kzPrenoms && zone && zone.id === state.kzPrenoms.zoneId); }
+function kzpTexteEcran(zone) {
+  if (kzpEstZonePrenom(zone)) {
+    const p = state.kzPrenoms, n = p.noms.length ? p.noms[Math.min(p.idx, p.noms.length - 1)] : '';
+    return n || 'Prénom';
+  }
+  return state.texts[zone.id] !== undefined ? state.texts[zone.id] : (zone.placeholder || '');
+}
+function kzpZoneEffective() {
+  const z = state.kzPrenoms && (CFG.text_zones || []).find(t => t.id === state.kzPrenoms.zoneId);
+  if (!z) return null;
+  const o = JSON.parse(JSON.stringify(z));
+  o.color = z._colorOverride || z.color || '#7a5c2e';
+  delete o._colorOverride; delete o.placeholder;
+  o.stroke_print = (z.stroke_print !== undefined ? z.stroke_print : 2.5);
+  o.tex_w = TEX_W; o.tex_h = TEX_H; o.layout_version = KZ_LAYOUT_VERSION;
+  return o;
+}
+// ══════════════════════════════════════════════════════════════════
+//  KZ_MODELES v1 — MODÈLES 3D DISPONIBLES
+//  ⚠️ Bloc MIROIR de celui de kuztomadmin (KZ_STUDIO). Toute modif ici
+//     doit être reportée à l'identique là-bas, et KZ_MODELES_VERSION
+//     incrémentée des deux côtés.
+//
+//  url             : adresse du .glb. Vide = gobelet par défaut.
+//  mesh_impression : nom du mesh qui porte le DÉCOR. Les autres meshes
+//                    (tige, pied…) reçoivent une matière unie à la teinte
+//                    du verre. null = tout le modèle est décoré
+//                    (comportement historique du gobelet).
+//  tex_w / tex_h   : format du canvas ET du PNG imprimeur, calé sur la
+//                    zone imprimable réelle du produit.
+// ══════════════════════════════════════════════════════════════════
+const KZ_MODELES_VERSION = 3;
+const ECHO_ARRIERE = 0.22;   // écho du décor vu par transparence de l'autre côté
+
+const MODELES_3D = [
+  { nom: 'Gobelet 25/33 cl (par défaut)', url: '',
+    mesh_impression: null,         tex_w: 1970, tex_h: 1140 },   // Wobz : zone 197 × 114 mm à 254 dpi
+  { nom: 'Verre à vin Events',
+    url: 'https://clcreation542-coder.github.io/Code-3D/VerreAVin.glb',
+    mesh_impression: 'Cylinder_1', tex_w: 2220, tex_h:  472 },   // Wobz : fichier officiel 2220 × 472 px (188 × 40 mm à 300 dpi) — z6
+  { nom: 'Flûte à champagne Events',
+    url: 'https://clcreation542-coder.github.io/Code-3D/FluteChampagne.glb',
+    mesh_impression: 'Cylinder_1', tex_w: 2091, tex_h:  472 },   // Wobz : zone 177 × 40 mm à 300 dpi — KZ_FLUTE_40
+];
+
+// ══ KZ_FLUTE_40 v1 (28/12/2026) — zone imprimée de la flûte : 177 × 40 mm (2091 × 472 px à 300 dpi) ══
+//  Confirmé par Wobz par mail le 28/12/2026 (avant : 35 mm, 413 px). Les designs restent enregistrés dans
+//  l'ancien repère de 413 px : on les convertit ici, au chargement. Le décor n'est JAMAIS étiré : il garde sa
+//  taille et se centre (29,5 px = 2,5 mm en haut et en bas). Une zone de texte qui prenait toute la hauteur
+//  prend la nouvelle hauteur ; les autres suivent le décor.
+//  ⚠️ BLOC MIROIR : identique dans configurateur-viewer-z40.html (Code-3D) et configurateur-verrerie.liquid (thème).
+function kzFlute40(d) {
+  if (!d || d.kz_zone_h === 472 || !/\/FluteChampagne\.glb$/.test(d.model_url || '')) return d;
+  var o = JSON.parse(JSON.stringify(d)), D = 29.5;
+  o.kz_zone_h = 472; o.kz_decor_y = D; o.kz_decor_h = 413;
+  (o.text_zones || []).forEach(function (z) {
+    if (z.y <= 25 && z.y + z.height >= 388) z.height += 2 * D; else z.y += D;
+  });
+  (o.photo_zones || []).forEach(function (z) { z.y += D; });
+  (o.arch_zones || []).forEach(function (z) { if (z.cy !== undefined) z.cy += D; });
+  return o;
+}
+
+// Un décor dessiné pour l'ancienne zone (2091 × 413) est posé au centre, jamais étiré ; un décor 2091 × 472 remplit toute la zone.
+function kzPoseFlute(img) {
+  const iw = (img && (img.naturalWidth || img.width)) || 0, ih = (img && (img.naturalHeight || img.height)) || 0;
+  if (TEX_W === 2091 && TEX_H === 472 && ih && iw / ih > 4.74) return { y: 29.5, h: 413 };
+  return { y: 0, h: TEX_H };
+}
+function modele3DCourant() {
+  const u = (typeof CFG !== 'undefined' && CFG && CFG.model_url) || '';
+  return MODELES_3D.find(m => m.url === u)
+      || { nom: 'Personnalisé', url: u, mesh_impression: null, tex_w: 1970, tex_h: 1140 };
+}
+
+// Format de la texture = format du PNG imprimeur. Il DÉPEND du produit.
+// Valeurs par défaut = gobelet 25/33 ; ajustées par appliquerFormatTexture().
+let TEX_W = 1970, TEX_H = 1140;
+
+// KZ_PRINT_2800 v1 — FICHIER IMPRIMEUR DU GOBELET EN 2800 × 1615 px.
+// Le repère de travail (zones des designs, écran, admin) reste 1970 × 1140 ;
+// seul le PNG imprimeur du gobelet 25/33 est fabriqué plus grand, par mise à
+// l'échelle de TOUT le dessin (même zone imprimée : 197 × 114 mm chez Wobz).
+// Verres à vin / flûtes (autres formats) : PNG inchangé, au format du repère.
+const PRINT_W = 2800, PRINT_H = 1615;
+function kzTaillePrint(w, h) {
+  return (w === 1970 && h === 1140) ? { w: PRINT_W, h: PRINT_H } : { w: w, h: h };
+}
+
+function getSize() {
+  var w = window.innerWidth || 375;
+  if (!KZG.off && window.innerHeight > w && window.innerHeight < w * 1.35) return { w: window.innerHeight, h: window.innerHeight };   // KZ_GIVRE : cadre un peu plus haut que large, la scène le remplit (débord centré)
+  return { w: w, h: w };
+}
+
+let CFG = {
+  id: '', name: '',
+  gobelet_color: '#f5f0eb', gobelet_opacity: 0.88,
+  rotation_y: 0, model_url: null,
+  design_url: null,
+  design: { x: 0, y: 0, width: TEX_W, height: TEX_H },
+  variant_colors: [], text_zones: [], photo_zones: [], arch_zones: []
+};
+
+const state = {
+  texts: {}, photos: {}, photoCrop: {},
+  photoSrc: {}, photoSrcEnvoyee: {},   // P6-10 : photo d'origine par zone + dernier dépôt
+  activeCropZone: null,
+  gobeletColor: '#f5f0eb',
+  designImage: null,
+  designFit: null,   // KZ_CONTAIN v1 : 'contain' = image du client (IA, Canva), jamais déformée
+  fontsReady: false,
+  kzMention: false,
+  kzPrenoms: null,   // KZ_PRENOMS v1 : { zoneId, noms:[], idx }
+};
+
+const textureCanvas  = document.createElement('canvas');
+textureCanvas.width  = TEX_W;
+textureCanvas.height = TEX_H;
+const ctx2d = textureCanvas.getContext('2d');
+
+// Applique le format de texture du modèle 3D du design courant.
+// Doit être appelée dès que CFG.model_url est connu, AVANT le premier
+// drawTexture() et AVANT la création de la CanvasTexture dans initThree().
+// Renvoie true si le format a changé.
+function appliquerFormatTexture() {
+  const m = modele3DCourant();
+  const w = m.tex_w || 1970, h = m.tex_h || 1140;
+  if (w === TEX_W && h === TEX_H) return false;
+  TEX_W = w; TEX_H = h;
+  textureCanvas.width  = TEX_W;
+  textureCanvas.height = TEX_H;
+  if (window._gobeletTexture) window._gobeletTexture.needsUpdate = true;
+  return true;
+}
+
+function parseHexColor(c) { return (c && c.startsWith('#')) ? c : '#ffffff'; }
+
+// ═══════════════════════════════════════════════════════════════════
+//  KZ_LAYOUT v6 – MISE EN PAGE DU TEXTE – SOURCE DE VÉRITÉ UNIQUE
+//  ⚠️ BLOC MIROIR, IDENTIQUE À L'OCTET PRÈS dans :
+//       kuztom-admin : workers/admin/public/kz35-principal.js (admin des designs)
+//                      workers/admin/public/commandes.html   (atelier des commandes)
+//       Code-3D      : configurateur-viewer.html · configurateur-viewer-360.html
+//       thème        : configurateur-3d.liquid (s'il contient ce bloc)
+//     Toute modification doit être reportée partout, et KZ_LAYOUT_VERSION
+//     incrémentée. C'est ce qui garantit que l'admin, l'atelier, l'écran du
+//     client et le PNG imprimeur dessinent exactement la même chose.
+//
+//  v1 : la mesure suit la géométrie exacte du dessin (n × fs × lh).
+//  v3 : COURBURE (zone.curve, −100 → +100, 0 = droit).
+//  v4 : mesure sur l'ENCRE + dichotomie.
+//  v5 : zone ovale/ronde = vraie ellipse (KZ_fits).
+//  v6 : (02/11/2026, commande #2257) le SITE et le PNG imprimeur dessinent
+//       enfin la courbure, avec la fonction de l'admin (avant : texte droit
+//       chez le client et à l'impression, courbé seulement dans l'admin et
+//       l'atelier). Ajouts :
+//       · KZ_fontSize renvoie la taille du texte COURBÉ (celle du dessin) ;
+//       · zone.letter_spacing facultatif (défaut 0) : espacement des
+//         lettres en % de la taille de police (−10 → +50).
+//       · un émoji composé reste entier dans une zone courbée ou espacée.
+//  curve 0 (ou absent) ET letter_spacing 0 (ou absent) : rendu STRICTEMENT
+//  identique à la v5, au pixel près.
+// ═══════════════════════════════════════════════════════════════════
+const KZ_LAYOUT_VERSION = 6;
+const KZ_FS_MIN  = 8;     // plancher commun
+const KZ_FS_STEP = 2;
+var   KZ_INK_CENTER = true;
+var   KZ_INK_SW     = 3;  // marge réservée au contour
+const KZ_CURVE_MIN   = 0.75;     // flèche en px sous laquelle le texte est rendu droit
+const KZ_CURVE_SWEEP = Math.PI;  // ouverture maximale d'une ligne : 180°
+const KZ_LS_MIN = -10, KZ_LS_MAX = 50;   // espacement des lettres, en % de la police
+
+// Espacement des lettres en pixels pour une taille de police donnée.
+function KZ_lsPx(zone, fs) {
+  var v = Number(zone && zone.letter_spacing) || 0;
+  if (!v) return 0;
+  if (v < KZ_LS_MIN) v = KZ_LS_MIN;
+  if (v > KZ_LS_MAX) v = KZ_LS_MAX;
+  return v / 100 * fs;
+}
+
+// Lettres d'une ligne. Un émoji composé (👨‍👩‍👧, 👍🏽, drapeaux) reste UN seul
+// caractère (avant : Array.from le coupait en morceaux qui sortaient de la zone).
+var KZ_segmenter = null;
+try { if (typeof Intl !== 'undefined' && Intl.Segmenter) KZ_segmenter = new Intl.Segmenter('fr', { granularity: 'grapheme' }); } catch (e) {}
+function KZ_graphemes(s) {
+  s = String(s == null ? '' : s);
+  if (!KZ_segmenter) return Array.from(s);
+  var out = []; for (var it of KZ_segmenter.segment(s)) out.push(it.segment);
+  return out;
+}
+
+function KZ_ink(ctx, zone, text, fs) {
+  var lines = String(text == null ? '' : text).split('\n');
+  var lh    = zone.lineHeight || 1.3;
+  var lineH = fs * lh;
+  ctx.font = fs + "px '" + (zone.font_family || 'Jost') + "'";
+  ctx.textBaseline = 'middle';
+  ctx.textAlign    = 'left';
+  var mF = ctx.measureText(lines[0] || ' ');
+  var mL = ctx.measureText(lines[lines.length - 1] || ' ');
+  var asc  = (mF.actualBoundingBoxAscent  !== undefined) ? mF.actualBoundingBoxAscent  : fs * 0.35;
+  var desc = (mL.actualBoundingBoxDescent !== undefined) ? mL.actualBoundingBoxDescent : fs * 0.35;
+  var ls = KZ_lsPx(zone, fs);
+  var w = 0;
+  for (var i = 0; i < lines.length; i++) {
+    var m  = ctx.measureText(lines[i] || ' ');
+    var lw = (m.actualBoundingBoxLeft !== undefined && m.actualBoundingBoxRight !== undefined)
+           ? (Math.abs(m.actualBoundingBoxLeft) + Math.abs(m.actualBoundingBoxRight)) : m.width;
+    if (ls) lw += Math.max(0, KZ_graphemes(lines[i]).length - 1) * ls;
+    if (lw > w) w = lw;
+  }
+  return { w: w, h: asc + (lines.length - 1) * lineH + desc, asc: asc, desc: desc };
+}
+
+// Décalage vertical à appliquer au dessin pour centrer sur l'encre.
+function KZ_inkShift(ctx, zone, text, fs) {
+  if (!KZ_INK_CENTER) return 0;
+  var prevF = ctx.font, prevB = ctx.textBaseline, prevA = ctx.textAlign;
+  var k = KZ_ink(ctx, zone, text, fs);
+  ctx.font = prevF; ctx.textBaseline = prevB; ctx.textAlign = prevA;
+  return (k.asc - k.desc) / 2;
+}
+
+// Un bloc centré w × h tient dans une ellipse W × H si (w/W)² + (h/H)² ≤ 1.
+function KZ_fits(shape, W, H, w, h) {
+  if (W <= 0 || H <= 0) return false;
+  if (shape !== 'oval' && shape !== 'circle') return (w <= W && h <= H);
+  var u = w / W, v = h / H;
+  return (u * u + v * v) <= 1;
+}
+
+// Taille de police d'un texte DROIT (dichotomie sur l'encre). C'est la v5.
+function KZ_fontSizeDroit(ctx, zone, text, boxW, boxH) {
+  var shape = zone.shape || 'rectangle';
+  var cap   = Math.max(KZ_FS_MIN, zone.font_size || 48);
+  var lines = String(text == null ? '' : text).split('\n');
+  if (!lines.some(function (l) { return l.trim(); })) return cap;
+  var prevBaseline = ctx.textBaseline, prevAlign = ctx.textAlign, prevFont = ctx.font;
+  var lo = KZ_FS_MIN, hi = cap, best = KZ_FS_MIN;
+  while (lo <= hi) {
+    var mid = (lo + hi) >> 1;
+    var k   = KZ_ink(ctx, zone, text, mid);
+    if (KZ_fits(shape, boxW, boxH, k.w + KZ_INK_SW, k.h + KZ_INK_SW)) { best = mid; lo = mid + 1; }
+    else hi = mid - 1;
+  }
+  ctx.textBaseline = prevBaseline; ctx.textAlign = prevAlign; ctx.font = prevFont;
+  return best;
+}
+
+// Zone courbée ? (même seuil que le dessin)
+function KZ_isCurved(zone) { return KZ_curveSagitta(zone) >= KZ_CURVE_MIN; }
+
+// Taille de police RÉELLEMENT dessinée. Zone courbée : celle du texte courbé.
+function KZ_fontSize(ctx, zone, text, boxW, boxH) {
+  if (KZ_isCurved(zone)) {
+    var zb = (boxW === zone.width && boxH === zone.height) ? zone
+           : Object.assign({}, zone, { width: boxW, height: boxH });
+    var lines = String(text == null ? '' : text).split('\n');
+    if (!lines.some(function (l) { return l.trim(); })) return Math.max(KZ_FS_MIN, zone.font_size || 48);
+    return KZ_textLayout(ctx, zb, text).fs;
+  }
+  return KZ_fontSizeDroit(ctx, zone, text, boxW, boxH);
+}
+
+// Plus grande taille possible, plafond ignoré (indication « la zone se remplit à … px »).
+function KZ_fontSizeMax(ctx, zone, text) {
+  var lines = String(text == null ? '' : text).split('\n');
+  if (!lines.some(function (l) { return l.trim(); })) return zone.font_size || 48;
+  return KZ_fontSize(ctx, Object.assign({}, zone, { font_size: 4000 }), text, zone.width, zone.height);
+}
+
+// ── COURBURE ────────────────────────────────────────────────────────
+//  La zone reste un RECTANGLE (x, y, width, height, rotation). zone.curve
+//  courbe le texte À L'INTÉRIEUR : > 0 arc bombé (arc-en-ciel), < 0 arc
+//  creusé (sourire). La flèche de l'arc vaut |curve|/100 × hauteur/2.
+function KZ_curveSagitta(zone) {
+  var curve = Number(zone && zone.curve) || 0;
+  if (!curve) return 0;
+  if (curve >  100) curve =  100;
+  if (curve < -100) curve = -100;
+  return Math.abs(curve) / 100 * (Math.max(1, zone.height || 1) / 2);
+}
+
+// Rayon dont l'arc, parcouru sur une longueur L, a exactement la flèche s.
+function KZ_solveRadius(L, s) {
+  var lo = L / KZ_CURVE_SWEEP;
+  if (!(s < lo)) return lo;
+  var f  = function (R) { return R * (1 - Math.cos(L / (2 * R))) - s; };
+  var hi = Math.max(lo * 2, L * 20);
+  var guard = 0;
+  while (f(hi) > 0 && guard++ < 60) hi *= 2;
+  for (var i = 0; i < 60; i++) {
+    var mid = (lo + hi) / 2;
+    if (f(mid) > 0) lo = mid; else hi = mid;
+  }
+  return (lo + hi) / 2;
+}
+
+// Géométrie de l'arc pour une longueur de texte donnée. null = rendu droit.
+function KZ_curveGeom(zone, arcLen, totalH) {
+  var sWanted = KZ_curveSagitta(zone);
+  if (sWanted < KZ_CURVE_MIN) return null;
+  var L = Math.max(1, arcLen || 0);
+  var Rmin = L / KZ_CURVE_SWEEP + Math.max(0, totalH || 0) / 2;
+  var sMax = Rmin * (1 - Math.cos(L / (2 * Rmin)));
+  var s = Math.min(sWanted, sMax);
+  if (s < KZ_CURVE_MIN) return null;
+  var R = Math.max(Rmin, KZ_solveRadius(L, s));
+  return { sign: (Number(zone.curve) || 0) > 0 ? 1 : -1, s: s, R: R };
+}
+
+// Position et rotation de chaque lettre le long de l'arc, RELATIVES au centre
+// de la zone, recentrées verticalement. Renvoie [{ ch, x, y, rot }].
+// (contexte : police posée, textBaseline 'middle', textAlign 'center')
+function KZ_curvedGlyphs(c, zone, L) {
+  var g  = L.g;
+  var Ox = 0;
+  var Oy = g.sign > 0 ? (-g.s / 2 + g.R) : (g.s / 2 - g.R);
+  var align = zone.align || 'center';
+  var ls = L.ls || 0;
+  var out = [], yMin = Infinity, yMax = -Infinity;
+  out.tight = false;   // vrai si une ligne s'enroule sur plus d'un demi-cercle
+
+  for (var li = 0; li < L.lines.length; li++) {
+    var off = -L.totalH / 2 + L.lineH / 2 + li * L.lineH;   // positif = plus bas
+    var Ri = g.sign > 0 ? (g.R - off) : (g.R + off);
+    if (Ri < 1) { out.tight = true; continue; }
+
+    var chars = KZ_graphemes(L.lines[li]);
+    if (!chars.length) continue;
+    var widths = [], adv = 0;
+    for (var k = 0; k < chars.length; k++) {
+      var w = c.measureText(chars[k]).width;
+      widths.push(w); adv += w;
+    }
+    adv += (chars.length - 1) * ls;
+    if (adv / Ri > KZ_CURVE_SWEEP + 1e-6) out.tight = true;
+    var span = L.arcLen / Ri;      // éventail commun à toutes les lignes
+    var a;
+    if      (align === 'left')  a = -span / 2;
+    else if (align === 'right') a =  span / 2 - adv / Ri;
+    else                        a = -(adv / Ri) / 2;
+
+    for (var j = 0; j < chars.length; j++) {
+      var halfA = widths[j] / (2 * Ri);
+      a += halfA;
+      var px = Ox + Ri * Math.sin(a);
+      var py = g.sign > 0 ? (Oy - Ri * Math.cos(a)) : (Oy + Ri * Math.cos(a));
+      if (py < yMin) yMin = py;
+      if (py > yMax) yMax = py;
+      out.push({ ch: chars[j], x: px, y: py, rot: g.sign > 0 ? a : -a });
+      a += halfA + ls / Ri;
+    }
+  }
+  if (out.length) {
+    var dy = -(yMin + yMax) / 2;
+    for (var q = 0; q < out.length; q++) out[q].y += dy;
+    out.dy = dy;
+    out.originY = Oy + dy;
+  }
+  return out;
+}
+
+// L'encre des lettres tient-elle dans les bornes verticales de la zone ?
+// (baseline 'middle' déjà posée par l'appelant)
+function KZ_glyphsFitVert(c, glyphs, yTop, yBottom) {
+  for (var i = 0; i < glyphs.length; i++) {
+    var m = c.measureText(glyphs[i].ch);
+    var a = (m.actualBoundingBoxAscent  !== undefined) ? m.actualBoundingBoxAscent  : 0;
+    var d = (m.actualBoundingBoxDescent !== undefined) ? m.actualBoundingBoxDescent : 0;
+    if (glyphs[i].y - a < yTop - 0.5)    return false;
+    if (glyphs[i].y + d > yBottom + 0.5) return false;
+  }
+  return true;
+}
+
+// ── CACHE DE MISE EN PAGE ──────────────────────────────────────────
+// La mise en page ne dépend que du texte et de la boîte (pas de la position,
+// de la rotation, de la couleur ni du contour) : on la mémorise.
+var KZ_layoutCache = new Map();
+var KZ_LAYOUT_CACHE_MAX = 400;
+var KZ_fontGen = 0;   // incrémenté quand une police finit de charger
+if (typeof document !== 'undefined' && document.fonts && document.fonts.addEventListener) {
+  document.fonts.addEventListener('loadingdone', function () { KZ_fontGen++; KZ_layoutCache.clear(); });
+}
+function KZ_layoutKey(zone, text) {
+  return [KZ_fontGen, text,
+          zone.font_family || 'Jost', zone.font_size || 48,
+          zone.lineHeight  || 1.3,    zone.align || 'center',
+          zone.shape || 'rectangle',  zone.width, zone.height,
+          Number(zone.curve) || 0,    Number(zone.letter_spacing) || 0,
+          KZ_INK_CENTER ? 1 : 0, KZ_INK_SW
+         ].join('\u0001');
+}
+function KZ_cacheLayout(key, val) {
+  if (KZ_layoutCache.size >= KZ_LAYOUT_CACHE_MAX) {
+    var drop = Math.ceil(KZ_LAYOUT_CACHE_MAX / 2), i = 0;
+    for (var k of KZ_layoutCache.keys()) { KZ_layoutCache.delete(k); if (++i >= drop) break; }
+  }
+  KZ_layoutCache.set(key, val);
+  return val;
+}
+
+// Mise en page complète d'une zone texte : police, lignes et, si la zone est
+// courbée, position finale de chaque lettre. ⚠️ Résultat partagé (cache) :
+// le lire, ne jamais le modifier.
+function KZ_textLayout(c, zone, text) {
+  var str   = (text == null) ? '' : String(text);
+  var key   = KZ_layoutKey(zone, str);
+  var hit   = KZ_layoutCache.get(key);
+  if (hit) return hit;
+  var lines = str.split('\n');
+  var lh    = zone.lineHeight || 1.3;
+  var fam   = zone.font_family || 'Jost';
+  var H     = Math.max(1, zone.height || 1);
+  var sWanted = KZ_curveSagitta(zone);
+  // La flèche mange de la hauteur : la police part de ce qu'il reste.
+  var fs0 = KZ_fontSizeDroit(c, zone, str, zone.width, Math.max(1, H - sWanted));
+
+  var base = { lines: lines, fs: fs0, lineH: fs0 * lh, totalH: lines.length * fs0 * lh,
+               arcLen: 0, ls: KZ_lsPx(zone, fs0), g: null, glyphs: null,
+               inkShift: KZ_inkShift(c, zone, str, fs0) };
+  if (sWanted < KZ_CURVE_MIN) return KZ_cacheLayout(key, base);   // zone droite
+
+  var prevFont = c.font, prevBase = c.textBaseline, prevAlign = c.textAlign;
+  c.textBaseline = 'middle';
+  c.textAlign    = 'center';
+  var res = base, fs = fs0;
+  // Une ligne courbée n'a pas la même flèche selon son rayon : on redescend
+  // la police tant que l'encre dépasse la boîte (algorithme de l'admin).
+  for (var guard = 0; guard < 40; guard++) {
+    c.font = fs + "px '" + fam + "'";
+    var ls = KZ_lsPx(zone, fs), arcLen = 0;
+    for (var i = 0; i < lines.length; i++) {
+      var w = c.measureText(lines[i] || ' ').width;
+      if (ls) w += Math.max(0, KZ_graphemes(lines[i]).length - 1) * ls;
+      if (w > arcLen) arcLen = w;
+    }
+    var cand = { lines: lines, fs: fs, lineH: fs * lh, totalH: lines.length * fs * lh,
+                 arcLen: arcLen, ls: ls, g: null, glyphs: null, inkShift: 0 };
+    cand.g = KZ_curveGeom(zone, arcLen, cand.totalH);
+    if (!cand.g) { res = cand; break; }
+    cand.glyphs = KZ_curvedGlyphs(c, zone, cand);
+    res = cand;
+    if (!cand.glyphs.tight && KZ_glyphsFitVert(c, cand.glyphs, -H / 2, H / 2)) break;
+    if (fs - KZ_FS_STEP < KZ_FS_MIN) break;
+    fs -= KZ_FS_STEP;
+  }
+
+  c.font = prevFont; c.textBaseline = prevBase; c.textAlign = prevAlign;
+  return KZ_cacheLayout(key, res);
+}
+
+// Dessin unique d'une zone texte (droite OU courbée), contour + remplissage.
+// opts = { text, color, strokeWidth, strokeColor }
+function KZ_drawTextZone(c, zone, opts) {
+  var text = (opts && opts.text != null) ? String(opts.text) : '';
+  if (!text.trim()) return;
+  var L   = KZ_textLayout(c, zone, text);
+  var cx  = zone.x + zone.width  / 2;
+  var cy  = zone.y + zone.height / 2;
+  var rot = (zone.rotation || 0) * Math.PI / 180;
+  var strokeW = (opts && opts.strokeWidth != null) ? opts.strokeWidth : 2.5;
+  var color   = (opts && opts.color) || '#7a5c2e';
+
+  c.save();
+  if (rot) { c.translate(cx, cy); c.rotate(rot); c.translate(-cx, -cy); }
+  c.font         = L.fs + "px '" + (zone.font_family || 'Jost') + "'";
+  c.textBaseline = 'middle';
+  c.fillStyle    = color;
+  c.strokeStyle  = (opts && opts.strokeColor) || color;
+  c.lineWidth    = strokeW;
+  c.lineJoin     = 'round';
+
+  if (!L.g) {
+    var tx = zone.align === 'left'  ? zone.x
+           : zone.align === 'right' ? zone.x + zone.width
+           : cx;
+    var startY = cy - L.totalH / 2 + L.lineH / 2 + (L.inkShift || 0);
+    if (!L.ls) {
+      // ── TEXTE DROIT – chemin d'origine, inchangé au pixel près ──
+      c.textAlign = zone.align || 'center';
+      for (var i = 0; i < L.lines.length; i++) {
+        var y = startY + i * L.lineH;
+        if (strokeW) c.strokeText(L.lines[i], tx, y);
+        c.fillText(L.lines[i], tx, y);
+      }
+    } else {
+      // ── TEXTE DROIT ESPACÉ – lettre par lettre ──
+      c.textAlign = 'left';
+      for (var i2 = 0; i2 < L.lines.length; i2++) {
+        var ch = KZ_graphemes(L.lines[i2]);
+        var ws = [], tot = 0;
+        for (var k = 0; k < ch.length; k++) { ws.push(c.measureText(ch[k]).width); tot += ws[k]; }
+        tot += Math.max(0, ch.length - 1) * L.ls;
+        var x = zone.align === 'left' ? tx : zone.align === 'right' ? tx - tot : tx - tot / 2;
+        var y2 = startY + i2 * L.lineH;
+        for (var k2 = 0; k2 < ch.length; k2++) {
+          if (strokeW) c.strokeText(ch[k2], x, y2);
+          c.fillText(ch[k2], x, y2);
+          x += ws[k2] + L.ls;
+        }
+      }
+    }
+    c.restore();
+    return;
+  }
+
+  // ── TEXTE COURBÉ ── (lettres en repère relatif au centre de la zone)
+  c.textAlign = 'center';
+  var glyphs = L.glyphs || KZ_curvedGlyphs(c, zone, L);
+  c.translate(cx, cy);
+  for (var n = 0; n < glyphs.length; n++) {
+    var G = glyphs[n];
+    c.save();
+    c.translate(G.x, G.y);
+    c.rotate(G.rot);
+    if (strokeW) c.strokeText(G.ch, 0, 0);
+    c.fillText(G.ch, 0, 0);
+    c.restore();
+  }
+  c.restore();
+}
+
+// Faut-il passer par KZ_drawTextZone plutôt que par l'ancien dessin droit ?
+// (zone courbée ou lettres espacées). Sinon : chemin historique inchangé.
+function KZ_needsLayout(zone) { return KZ_isCurved(zone) || !!(Number(zone && zone.letter_spacing) || 0); }
+// ══════════════════════ FIN DU BLOC KZ_LAYOUT v6 ══════════════════════
+const _kzMeasureCtx = document.createElement('canvas').getContext('2d');
+
+// 8 formes de zone. AVANT : le viewer clippait TOUJOURS un rectangle, donc un
+// cœur ou une arche créé dans l'admin sortait carré chez le client ET à l'impression.
+function KZ_zonePath(c, zone) {
+  const shape = zone.shape || 'rectangle';
+  const x = zone.x, y = zone.y, w = zone.width, h = zone.height;
+  c.beginPath();
+  switch (shape) {
+    case 'circle':
+    case 'oval':
+      c.ellipse(x + w/2, y + h/2, w/2, h/2, 0, 0, Math.PI*2);
+      break;
+    case 'rounded': {
+      const r = Math.min(w,h) * 0.18;
+      c.moveTo(x+r,y); c.lineTo(x+w-r,y); c.arcTo(x+w,y,x+w,y+r,r);
+      c.lineTo(x+w,y+h-r); c.arcTo(x+w,y+h,x+w-r,y+h,r);
+      c.lineTo(x+r,y+h); c.arcTo(x,y+h,x,y+h-r,r);
+      c.lineTo(x,y+r); c.arcTo(x,y,x+r,y,r);
+      break;
+    }
+    case 'arch': {
+      const r = Math.min(w/2, h);
+      c.moveTo(x, y+h);
+      c.lineTo(x, y+r);
+      c.arc(x+w/2, y+r, w/2, Math.PI, 0);
+      c.lineTo(x+w, y+h);
+      break;
+    }
+    case 'hexagon': {
+      const cx2=x+w/2, cy2=y+h/2, rx=w/2, ry=h/2;
+      for (let i=0;i<6;i++) {
+        const ang=(Math.PI/3)*i-Math.PI/6;
+        const px=cx2+rx*Math.cos(ang), py=cy2+ry*Math.sin(ang);
+        if(i===0) c.moveTo(px,py); else c.lineTo(px,py);
+      }
+      break;
+    }
+    case 'diamond': {
+      const cx2=x+w/2, cy2=y+h/2;
+      c.moveTo(cx2,y); c.lineTo(x+w,cy2); c.lineTo(cx2,y+h); c.lineTo(x,cy2);
+      break;
+    }
+    case 'heart': {
+      /* 05/11 : vrai cœur qui remplit toute la zone (même tracé que l'admin et le fichier imprimeur) */
+      const cx2=x+w/2;
+      c.moveTo(cx2, y+h*0.2);
+      c.bezierCurveTo(cx2, y-h*0.02, x, y-h*0.02, x, y+h*0.3);
+      c.bezierCurveTo(x, y+h*0.6, x+w*0.32, y+h*0.78, cx2, y+h);
+      c.bezierCurveTo(x+w*0.68, y+h*0.78, x+w, y+h*0.6, x+w, y+h*0.3);
+      c.bezierCurveTo(x+w, y-h*0.02, cx2, y-h*0.02, cx2, y+h*0.2);
+      break;
+    }
+    default:
+      c.rect(x,y,w,h);
+  }
+  c.closePath();
+}
+
+function KZ_zoneBegin(c, zone) {
+  c.save();
+  const rot = zone.rotation || 0;
+  if (rot) {
+    const cx = zone.x + zone.width/2, cy = zone.y + zone.height/2;
+    c.translate(cx, cy); c.rotate(rot * Math.PI / 180); c.translate(-cx, -cy);
+  }
+}
+function KZ_zoneEnd(c) { c.restore(); }
+
+// Compat : l'ancien nom reste appelé par drawTextZone et par le PNG imprimeur.
+function getFontSize(zone, text) {
+  return KZ_fontSize(_kzMeasureCtx, zone, text, zone.width, zone.height);
+}
+
+function drawTextZone(zone, text) {
+  if (!text || !text.trim()) return;
+  // KZ_LAYOUT v6 : zone COURBÉE (ou lettres espacées) → le dessin commun à
+  // l'admin, l'atelier et au PNG imprimeur. Avant, le site ignorait zone.curve
+  // et le client voyait son texte DROIT (commande #2257).
+  // Zone droite sans espacement : chemin historique ci-dessous, inchangé.
+  if (KZ_needsLayout(zone)) {
+    KZ_drawTextZone(ctx2d, zone, {
+      text: text,
+      color: zone._colorOverride || zone.color || '#2c2521',
+      strokeWidth: (zone.stroke_preview !== undefined ? zone.stroke_preview : 2.5)
+    });
+    return;
+  }
+  const lh     = zone.lineHeight || 1.3;
+  const size   = getFontSize(zone, text);
+  const lines  = text.split('\n');
+  const lineH  = size * lh;
+  const totalH = lines.length * lineH;
+  const cx     = zone.x + zone.width / 2;
+  const cy     = zone.y + zone.height / 2;
+  const angle  = (zone.rotation || 0) * Math.PI / 180;
+  ctx2d.save();
+  if (angle) { ctx2d.translate(cx, cy); ctx2d.rotate(angle); ctx2d.translate(-cx, -cy); }
+  ctx2d.font         = `${size}px "${zone.font_family}"`;
+  ctx2d.fillStyle    = zone._colorOverride || zone.color || '#2c2521';
+  ctx2d.textAlign    = zone.align || 'center';
+  ctx2d.textBaseline = 'middle';
+  const startY = cy - totalH / 2 + lineH / 2 + KZ_inkShift(ctx2d, zone, text, size);
+  const startX = zone.align === 'center' ? cx
+               : zone.align === 'right'  ? zone.x + zone.width
+               : zone.x;
+  // Contour (comme l'admin) : épaisseur par zone, défaut 2.5
+  const strokeW = (zone.stroke_preview !== undefined ? zone.stroke_preview : 2.5);
+  if (strokeW > 0) {
+    ctx2d.strokeStyle = zone._colorOverride || zone.color || '#2c2521';
+    ctx2d.lineWidth = strokeW;
+    ctx2d.lineJoin = 'round';
+    lines.forEach((line, i) => ctx2d.strokeText(line, startX, startY + i * lineH));
+  }
+  lines.forEach((line, i) => ctx2d.fillText(line, startX, startY + i * lineH));
+  ctx2d.restore();
+}
+
+function drawArchZone(zone, text) {
+  if (!text || !text.trim()) return;
+  const isUp = (zone.direction || 'up') === 'up';
+  const startDeg = zone.start_angle !== undefined ? zone.start_angle : -90;
+  const r = zone.radius || 280;
+  const spacing = zone.letter_spacing || 1.0;
+  const fs = zone.font_size || 60;
+  ctx2d.save();
+  ctx2d.font = `${fs}px "${zone.font_family || 'Dancing Script'}"`;
+  ctx2d.fillStyle = zone._colorOverride || zone.color || '#7a5c2e';
+  ctx2d.textAlign = 'center';
+  ctx2d.textBaseline = 'alphabetic';
+  const chars = text.split('');
+  const charWidths = chars.map(ch => ctx2d.measureText(ch).width * spacing);
+  const total = charWidths.reduce((a, b) => a + b, 0);
+  const totalRad = total / r;
+  const startRad = startDeg * Math.PI / 180;
+  if (isUp) {
+    let angle = startRad - totalRad / 2;
+    chars.forEach((ch, i) => {
+      const half = charWidths[i] / (2 * r);
+      angle += half;
+      ctx2d.save();
+      ctx2d.translate(zone.cx + r * Math.cos(angle), zone.cy + r * Math.sin(angle));
+      ctx2d.rotate(angle + Math.PI / 2);
+      ctx2d.fillText(ch, 0, 0);
+      ctx2d.restore();
+      angle += half;
+    });
+  } else {
+    let angle = startRad + totalRad / 2;
+    chars.forEach((ch, i) => {
+      const half = charWidths[i] / (2 * r);
+      angle -= half;
+      ctx2d.save();
+      ctx2d.translate(zone.cx + r * Math.cos(angle), zone.cy + r * Math.sin(angle));
+      ctx2d.rotate(angle - Math.PI / 2);
+      ctx2d.fillText(ch, 0, 0);
+      ctx2d.restore();
+      angle -= half;
+    });
+  }
+  ctx2d.restore();
+}
+
+function drawPhotoPlaceholder(zone) {
+  const zx = zone.x, zy = zone.y, zw = zone.width, zh = zone.height;
+  KZ_zoneBegin(ctx2d, zone);
+  ctx2d.fillStyle = 'rgba(255,255,255,0.55)';
+  KZ_zonePath(ctx2d, zone); ctx2d.fill();
+  ctx2d.strokeStyle = 'rgba(180,180,180,0.8)';
+  ctx2d.lineWidth = 3; ctx2d.setLineDash([12, 8]); ctx2d.stroke(); ctx2d.setLineDash([]);
+  const cx = zx + zw/2, cy = zy + zh/2;
+  const iconSize = Math.min(zw, zh) * 0.35;
+  ctx2d.fillStyle = 'rgba(160,160,160,0.7)';
+  ctx2d.font = `${iconSize}px Arial`;
+  ctx2d.textAlign = 'center'; ctx2d.textBaseline = 'middle';
+  ctx2d.fillText('📷', cx, cy - iconSize * 0.15);
+  const fontSize = Math.min(zw, zh) * 0.1;
+  ctx2d.font = `${fontSize}px Jost, sans-serif`;
+  ctx2d.fillStyle = 'rgba(120,120,120,0.9)';
+  ctx2d.fillText('Votre photo', cx, cy + iconSize * 0.6);
+  ctx2d.restore();
+}
+
+function drawPhotoZone(zone, img) {
+  const zx = zone.x, zy = zone.y, zw = zone.width, zh = zone.height;
+  const iw = img.naturalWidth  || img.width  || 1;
+  const ih = img.naturalHeight || img.height || 1;
+  const crop = state.photoCrop[zone.id] || {zoom: 1, offsetX: 0, offsetY: 0};
+  const baseScale = Math.max(zw / iw, zh / ih);
+  const scale = baseScale * crop.zoom;
+  const sw = iw * scale, sh = ih * scale;
+  const ox = zx + (zw - sw) / 2 + crop.offsetX;
+  const oy = zy + (zh - sh) / 2 + crop.offsetY;
+  KZ_zoneBegin(ctx2d, zone);
+  KZ_zonePath(ctx2d, zone); ctx2d.clip();
+  ctx2d.drawImage(img, ox, oy, sw, sh);
+  KZ_zoneEnd(ctx2d);
+}
+
+// ══════════════════════════════════════════════════════════════════
+//  KZ_MENTION v1 (16/11/2026) — option « -5 % avec kuztom.fr »
+//  Le client coche une case dans le configurateur du thème ; le thème
+//  envoie SET_KZ_MENTION { value:true }. Tant qu'il ne l'envoie pas,
+//  RIEN ne change : l'aperçu et le PNG imprimeur restent identiques.
+//  Règles d'Allan :
+//    · texte « kuztom.fr », VERTICAL, lu de bas en haut ;
+//    · 40 px de corps (PNG 10 px/mm → 4 mm), police fine mais pas
+//      ultra-fine (Jost 500, validé par Allan le 16/11) ;
+//    · gris moyen lisible sur gobelet clair/translucide, blanc sur foncé ;
+//    · placé automatiquement dans la moitié arrière du PNG, à l'endroit
+//      le PLUS ÉLOIGNÉ de tout pixel du décor et de toute zone texte /
+//      photo ; position forcée possible par design : CFG.kz_mention
+//      = { x, y } (centre, en px du PNG).
+//    · jamais sur un verre à vin ou une flûte (coque dédiée).
+//  Même fonction pour l'écran et pour le PNG imprimeur.
+// ══════════════════════════════════════════════════════════════════
+const KZM_TEXTE = 'kuztom.fr';
+const KZM_FS = 40;
+const KZM_FONT = "500 " + KZM_FS + "px 'Jost'";
+let kzmCache = { cle: null, pos: null };
+(function () {
+  try {
+    if (!document.querySelector('link[data-kzm-font]')) {
+      const l = document.createElement('link');
+      l.rel = 'stylesheet'; l.setAttribute('data-kzm-font', '1');
+      l.href = 'https://fonts.googleapis.com/css2?family=Jost:wght@500&display=swap';
+      document.head.appendChild(l);
+    }
+  } catch (e) {}
+})();
+
+function kzmActive() {
+  if (!state.kzMention) return false;
+  try { if (modele3DCourant().mesh_impression) return false; } catch (e) {}
+  return true;
+}
+
+function kzmCouleur() {
+  const c = parseHexColor(state.gobeletColor || '#f5f0eb');
+  const n = parseInt(c.slice(1, 7), 16);
+  if (isNaN(n)) return '#6b6b6b';
+  const r = (n >> 16) & 255, g = (n >> 8) & 255, b = n & 255;
+  const lum = (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255;
+  return lum < 0.5 ? '#ffffff' : '#6b6b6b';
+}
+
+// Placement : grille de 1 mm (10 px), transformée de distance, puis on
+// cherche dans la moitié gauche (dos) la position du cadre vertical dont
+// la case la plus proche d'un obstacle est la plus éloignée possible.
+function kzmPlace(W, H, longueurTexte) {
+  if (CFG.kz_mention && typeof CFG.kz_mention.x === 'number' && typeof CFG.kz_mention.y === 'number') {
+    return { x: CFG.kz_mention.x, y: CFG.kz_mention.y };
+  }
+  const C = 10;
+  const GW = Math.ceil(W / C), GH = Math.ceil(H / C);
+  const occ = new Uint8Array(GW * GH);
+  function marque(x0, y0, x1, y1) {
+    const a = Math.max(0, Math.floor(x0 / C)), b = Math.min(GW - 1, Math.floor(x1 / C));
+    const c = Math.max(0, Math.floor(y0 / C)), d = Math.min(GH - 1, Math.floor(y1 / C));
+    for (let y = c; y <= d; y++) for (let x = a; x <= b; x++) occ[y * GW + x] = 1;
+  }
+  // 1. Pixels du décor (alpha)
+  if (state.designImage) {
+    try {
+      const k = document.createElement('canvas');
+      k.width = GW * 2; k.height = GH * 2;
+      const kc = k.getContext('2d', { willReadFrequently: true });
+      const d = CFG.design || { x: 0, y: 0 };
+      if (kzDecorContain()) {   // KZ_CONTAIN v1 : même place que le dessin
+        const r = kzRectContain(state.designImage, W, H);
+        kc.drawImage(state.designImage, r.x * k.width / W, r.y * k.height / H, r.w * k.width / W, r.h * k.height / H);
+      } else kc.drawImage(state.designImage, (d.x || 0) * k.width / W, (d.y || 0) * k.height / H, k.width, k.height);
+      const px = kc.getImageData(0, 0, k.width, k.height).data;
+      for (let y = 0; y < k.height; y++) for (let x = 0; x < k.width; x++) {
+        if (px[(y * k.width + x) * 4 + 3] > 6) occ[(y >> 1) * GW + (x >> 1)] = 1;
+      }
+    } catch (e) { /* image non lisible : on se contente des zones */ }
+  }
+  // 2. Zones texte / photo (cadre englobant, rotation comprise)
+  (CFG.text_zones || []).concat(CFG.photo_zones || []).forEach(function (z) {
+    const w = z.width || 0, h = z.height || 0;
+    const a = (z.rotation || 0) * Math.PI / 180;
+    const cw = Math.abs(w * Math.cos(a)) + Math.abs(h * Math.sin(a));
+    const ch = Math.abs(w * Math.sin(a)) + Math.abs(h * Math.cos(a));
+    const cx = (z.x || 0) + w / 2, cy = (z.y || 0) + h / 2;
+    marque(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2);
+  });
+  (CFG.arch_zones || []).forEach(function (z) {
+    const r = (z.radius || 280) + (z.font_size || 60);
+    marque((z.cx || 0) - r, (z.cy || 0) - r, (z.cx || 0) + r, (z.cy || 0) + r);
+  });
+  // 3. Distance (chanfrein 3-4) ; le bord de la zone d'impression compte
+  //    comme un obstacle : la mention reste à distance des bords et des
+  //    soudures.
+  const INF = 1e9;
+  function chanfrein(bord) {
+    const dist = new Float64Array(GW * GH);
+    for (let i = 0; i < GW * GH; i++) dist[i] = occ[i] ? 0 : INF;
+    for (let y = 0; y < GH; y++) for (let x = 0; x < GW; x++) {
+      const i = y * GW + x; let v = Math.min(dist[i], bord(x, y));
+      if (x > 0) v = Math.min(v, dist[i - 1] + 3);
+      if (y > 0) {
+        v = Math.min(v, dist[i - GW] + 3);
+        if (x > 0) v = Math.min(v, dist[i - GW - 1] + 4);
+        if (x < GW - 1) v = Math.min(v, dist[i - GW + 1] + 4);
+      }
+      dist[i] = v;
+    }
+    for (let y = GH - 1; y >= 0; y--) for (let x = GW - 1; x >= 0; x--) {
+      const i = y * GW + x; let v = dist[i];
+      if (x < GW - 1) v = Math.min(v, dist[i + 1] + 3);
+      if (y < GH - 1) {
+        v = Math.min(v, dist[i + GW] + 3);
+        if (x < GW - 1) v = Math.min(v, dist[i + GW + 1] + 4);
+        if (x > 0) v = Math.min(v, dist[i + GW - 1] + 4);
+      }
+      dist[i] = v;
+    }
+    return dist;
+  }
+  // Tous les bords comptent (recherche générale) ; pour la recherche « en
+  // bas », seuls les bords gauche/droit (soudure) comptent.
+  const dist   = chanfrein(function (x, y) { return Math.min(x + 1, y + 1, GW - x, GH - y) * 3; });
+  const distLR = chanfrein(function (x, y) { return Math.min(x + 1, GW - x) * 3; });
+  // 4. Cadre vertical : largeur = hauteur des lettres, hauteur = longueur.
+  const bw = Math.max(1, Math.ceil(KZM_FS * 1.1 / C)), bh = Math.max(1, Math.ceil(longueurTexte / C));
+  const xMax = Math.floor(GW / 2) - bw;           // moitié arrière du PNG
+  // 4a. Règles d'Allan (16/11) : 1) EN BAS, bas du texte à 6 mm du bord
+  //     bas de l'impression ; 2) sinon EN HAUT, haut du texte à 6 mm du
+  //     bord haut ; 3) sinon AU MILIEU de la hauteur. Sur chaque hauteur on
+  //     prend la colonne la plus éloignée du décor, et on n'accepte que si
+  //     la mention reste à au moins 2 mm de tout décor ou zone.
+  {
+    const MARGE = 6;                                 // mm (1 case = 1 mm)
+    const lignes = [GH - MARGE - bh, MARGE, Math.round((GH - bh) / 2)];
+    let basY = null;
+    for (let k = 0; k < lignes.length; k++) {
+      const y = lignes[k];
+      if (y < 0 || y + bh > GH) continue;
+      let bestB = -1, bxB = 0;
+      for (let x = 0; x <= xMax; x++) {
+        let m = INF;
+        for (let yy = y; yy < y + bh && m > bestB; yy++) for (let xx = x; xx < x + bw; xx++) {
+          const v = distLR[yy * GW + xx]; if (v < m) m = v;
+        }
+        if (m > bestB) { bestB = m; bxB = x; }
+      }
+      if (bestB >= 3 * 2) return { x: (bxB + bw / 2) * C, y: (y + bh / 2) * C };
+      if (k === 0) basY = y;
+    }
+    // Aucun espace libre (design qui couvre tout le gobelet, souvent les
+    // designs IA / Canva du client) : on reste EN BAS, à 6 mm du bord.
+    // Décision d'Allan (16/11) : l'étiquette va en bas À GAUCHE du PNG,
+    // près de la jonction du gobelet : bord de l'étiquette à 3 mm de la
+    // jonction (bord gauche du PNG) et à 6 mm du bas de l'impression.
+    if (basY !== null) return {
+      x: 3 * C + KZM_FS * 1.3 / 2,
+      y: H - 6 * C - (longueurTexte + 24) / 2,
+      surDecor: true
+    };
+  }
+  let best = -1, bx = 0, by = 0;
+  for (let y = 0; y + bh <= GH; y++) for (let x = 0; x <= xMax; x++) {
+    let m = INF;
+    for (let yy = y; yy < y + bh && m > best; yy++) for (let xx = x; xx < x + bw; xx++) {
+      const v = dist[yy * GW + xx]; if (v < m) { m = v; if (m <= best) break; }
+    }
+    if (m > best) { best = m; bx = x; by = y; }
+  }
+  return { x: (bx + bw / 2) * C, y: (by + bh / 2) * C };
+}
+
+function KZ_drawMention(c, W, H) {
+  if (!kzmActive()) return;
+  c.save();
+  c.font = KZM_FONT;
+  const L = c.measureText(KZM_TEXTE).width;
+  // La clé suit aussi l'image du décor : un design IA / Canva envoyé par
+  // le client (SET_DESIGN_IMAGE) change l'image sans changer le design.
+  const src = state.designImage ? String(state.designImage.src || '') : '';
+  const cle = (CFG.id || CFG.shopify_handle || '') + '|' + W + 'x' + H + '|' + Object.keys(state.photos || {}).length + '|' + src.length + ':' + src.slice(-48) + '|' + (state.designFit || '');
+  if (kzmCache.cle !== cle || !kzmCache.pos) kzmCache = { cle: cle, pos: kzmPlace(W, H, L) };
+  const p = kzmCache.pos;
+  c.translate(p.x, p.y);
+  c.rotate(-Math.PI / 2);                          // lu de bas en haut
+  c.textAlign = 'center'; c.textBaseline = 'middle';
+  if (p.surDecor) {
+    // Option B d'Allan (16/11) : design qui couvre tout le gobelet →
+    // petite étiquette blanche arrondie, texte noir, toujours lisible.
+    const pad = 12, h = KZM_FS * 1.3, w = L + pad * 2, r = h / 2;
+    c.fillStyle = '#ffffff';
+    c.beginPath();
+    if (c.roundRect) c.roundRect(-w / 2, -h / 2, w, h, r);
+    else { c.moveTo(-w/2 + r, -h/2); c.arcTo(w/2, -h/2, w/2, h/2, r); c.arcTo(w/2, h/2, -w/2, h/2, r); c.arcTo(-w/2, h/2, -w/2, -h/2, r); c.arcTo(-w/2, -h/2, w/2, -h/2, r); c.closePath(); }
+    c.fill();
+    c.fillStyle = '#1a1a1a';
+  } else {
+    c.fillStyle = kzmCouleur();
+  }
+  c.fillText(KZM_TEXTE, 0, 0);
+  c.restore();
+}
+
+// ══════════════════════════════════════════════════════════════════
+//  KZ_CONTAIN v1 (11/12/2026) — IMAGE DU CLIENT JAMAIS DÉFORMÉE
+//  Parcours IA et Canva : le thème envoie SET_DESIGN_IMAGE avec
+//  fit:'contain'. L'image garde ses proportions, est agrandie au maximum
+//  pour tenir dans la zone imprimable, et centrée : le centre de l'image
+//  reste au centre de la zone (même face du gobelet qu'avant). Les côtés
+//  (ou le haut et le bas) restent TRANSPARENTS (rien d'imprimé).
+//  Image déjà à la bonne forme (à 3,5 % près : 2800×1615, 1970×1140, 16:9, Gemini…) :
+//  elle remplit tout, exactement comme avant.
+//  Le calcul est fait dans le repère où l'on dessine : 1970×1140 pour le
+//  gobelet 3D, 2800×1615 (pixels réels) pour le PNG imprimeur.
+//  Sans fit:'contain' (décors du catalogue, parcours pro / texte,
+//  exemple de la fiche) : comportement historique, inchangé.
+// ══════════════════════════════════════════════════════════════════
+const KZ_CONTAIN_TOL = 0.035;   // 11/12/2026 (Allan) : jusqu’à 3,5 % d’écart (16:9, Gemini 1376×768), l’image remplit tout le gobelet (étirement invisible)
+const KZ_CONTAIN_ROT = Math.PI / 2;   // quart de tour : centre de la zone face au client
+function kzDecorContain() {
+  return state.designFit === 'contain' && !!state.designImage && state.designImage !== state.kzDecorCatalogue;
+}
+// Rectangle {x,y,w,h} où poser l'image dans un cadre W × H.
+function kzRectContain(img, W, H) {
+  const iw = img.naturalWidth || img.width || 1, ih = img.naturalHeight || img.height || 1;
+  if (Math.abs((iw / ih) / (W / H) - 1) <= KZ_CONTAIN_TOL) return { x: 0, y: 0, w: W, h: H, plein: true };
+  const k = Math.min(W / iw, H / ih);
+  const w = Math.round(iw * k), h = Math.round(ih * k);
+  return { x: Math.round((W - w) / 2), y: Math.round((H - h) / 2), w: w, h: h, plein: false };
+}
+
+let kzgPret = false, kzgMontrer = false;   // KZ_VITE
+function drawTexture() {
+  if (!kzgPret) { if (KZG.ok) kzgMaj(); return; }   // KZ_VITE
+  ctx2d.clearRect(0, 0, TEX_W, TEX_H);
+  const op = CFG.gobelet_opacity !== undefined ? CFG.gobelet_opacity : 0.88;
+  const isSolid = (op === 0);
+  // Coque dédiée : le corps du verre porte déjà sa propre matière, l'encre
+  // de la coque est opaque. Gobelet : comportement historique.
+  // Si le mesh d'impression n'a pas été trouvé dans le GLB (decorMats rempli
+  // mais corpsMats vide), on retombe volontairement sur le rendu gobelet,
+  // sinon le verre entier deviendrait une surface d'encre opaque.
+  const coqueDediee = !!modele3DCourant().mesh_impression
+                      && (!decorMats.length || corpsMats.length > 0);
+  if (KZG.ok) {
+    // KZ_GIVRE : le plastique a sa propre matière, la texture ne porte que l'encre
+  } else if (isSolid) {
+    // Mode opaque : on peint la teinte choisie (variante Blanc = #ffffff, donc
+    // rendu inchangé). Auparavant forcé à '#ffffff' → couleur ignorée.
+    // Même garde-fou que dans la branche transparente : sur une coque dédiée
+    // (verre à vin, flûte) la texture ne couvre que le bandeau imprimé, et
+    // l'aplat y dessinerait un rectangle opaque visible sur le verre.
+    if (!coqueDediee) {
+      ctx2d.globalAlpha = 1;
+      ctx2d.fillStyle   = parseHexColor(state.gobeletColor);
+      ctx2d.fillRect(0, 0, TEX_W, TEX_H);
+    }
+    /* CORRECTIF (aligné sur l'admin) : sur une coque dédiée — verre à vin,
+       flûte — la texture n'est PAS la paroi entière, c'est un bandeau au
+       PNG transparent. La passer en transparent:false fait ignorer le canal
+       alpha : le décor du client devient un rectangle plein posé sur le
+       verre. Seul le gobelet, dont la texture couvre toute la paroi, peut
+       basculer en opaque. depthWrite suit : false sur une coque dédiée,
+       sinon la bande occulterait le verre derrière elle. */
+    matsDecor().forEach(function (m) {
+      m.transparent = coqueDediee;
+      m.opacity     = 1;
+      m.depthWrite  = !coqueDediee;
+      m.needsUpdate = true;
+    });
+  } else {
+    // Si le modèle a une coque d'impression dédiée, on NE peint PAS le fond :
+    // sinon la zone d'impression devient une bande opaque et la transparence
+    // du PNG est perdue.
+    if (!coqueDediee) {
+      ctx2d.globalAlpha = op;
+      ctx2d.fillStyle   = parseHexColor(state.gobeletColor);
+      ctx2d.fillRect(0, 0, TEX_W, TEX_H);
+    }
+    matsDecor().forEach(function (m) {
+      m.transparent = true;
+      m.opacity     = coqueDediee ? 1 : 0.82;
+      m.depthWrite  = false;
+      m.alphaTest   = 0;
+      m.needsUpdate = true;
+    });
+  }
+  // ── Écho arrière : à masquer dès que le verre devient opaque ────────────
+  // Le clone d'écho est transparent avec depthTest:false. En mode opaque, la
+  // coque part dans la passe « opaque » de three.js, rendue AVANT la passe
+  // transparente : l'écho serait alors peint PAR-DESSUS toute la face avant,
+  // d'où un décor délavé et une image fantôme en miroir.
+  echoObjs.forEach(function (o) { o.visible = !isSolid; });
+  // Corps non imprimé (tige, pied…) : il suit la teinte et l'opacité du verre.
+  // depthWrite reste vrai pour que la tige occulte le pied placé derrière elle.
+  if (corpsMats.length) {
+    const c = parseHexColor(state.gobeletColor);
+    corpsMats.forEach(function (m) {
+      m.color.set(c);
+      if (op >= 0.999 || isSolid) { m.transparent = false; m.opacity = 1; }
+      else                        { m.transparent = true;  m.opacity = op; }
+      m.depthWrite  = true;
+      m.needsUpdate = true;
+    });
+  }
+  ctx2d.globalAlpha = 1.0;
+  ctx2d.globalCompositeOperation = 'source-over';
+  (CFG.photo_zones || []).forEach(zone => {
+    const img = state.photos[zone.id];
+    if (img) drawPhotoZone(zone, img);
+    // Zone au dos (moitié gauche du PNG imprimeur) : rien sur le gobelet
+    // tant que le client n'a pas ajouté sa photo. Face : cadre + appareil photo.
+    else if (zone.x + zone.width / 2 >= TEX_W / 2) drawPhotoPlaceholder(zone);
+  });
+  if (state.designImage) {
+    const d = CFG.design || { x: 0, y: 0, width: TEX_W, height: TEX_H };
+    if (kzDecorContain()) {   // KZ_CONTAIN v1
+      const r = kzRectContain(state.designImage, TEX_W, TEX_H);
+      ctx2d.save(); ctx2d.imageSmoothingEnabled = true; ctx2d.imageSmoothingQuality = 'high';
+      ctx2d.drawImage(state.designImage, r.x, r.y, r.w, r.h);
+      ctx2d.restore();
+    } else ctx2d.drawImage(state.designImage, d.x||0, (d.y||0) + kzPoseFlute(state.designImage).y, TEX_W, kzPoseFlute(state.designImage).h);
+  }
+  (CFG.text_zones || []).forEach(zone => {
+    const txt = kzpTexteEcran(zone);
+    drawTextZone(zone, txt);
+  });
+  (CFG.arch_zones || []).forEach(zone => {
+    const txt = state.texts[zone.id] !== undefined ? state.texts[zone.id] : (zone.placeholder || '');
+    if (txt && txt.trim()) drawArchZone(zone, txt);
+  });
+  KZ_drawMention(ctx2d, TEX_W, TEX_H);
+  if (window._gobeletTexture) window._gobeletTexture.needsUpdate = true;
+  kzgMaj();   // KZ_GIVRE
+  var zoneInfos = (CFG.text_zones || []).map(function(zone) {
+    var txt = state.texts[zone.id] !== undefined ? state.texts[zone.id] : (zone.placeholder || '');
+    return {
+      id: zone.id, label: zone.label || zone.id,
+      fontSize: getFontSize(zone, txt || 'A'),
+      lineCount: txt ? txt.split('\n').length : 0
+    };
+  });
+  if (window.parent && zoneInfos.length) {
+    kzPost({ type: 'kuztom_zone_info', zones: zoneInfos });
+  }
+}
+
+// ══════════════════════════════════════════════════════════════════
+//  KZ_CHARGEMENT v2 — P6-01 / P6-03
+//  1. designs/<id-ou-handle>.json sur la MÊME origine que le viewer
+//     (un seul design, quelques Ko au lieu de ~600 Ko) ;
+//  2. repli : designs.json sur la même origine ;
+//  3. repli final : raw.githubusercontent (comportement d'avant).
+//  Une réponse qui n'est pas du JSON (page 404 ou index.html renvoyés
+//  en 200 par l'hébergeur) est traitée comme une absence.
+// ══════════════════════════════════════════════════════════════════
+const KZ_DESIGNS_RAW = 'https://raw.githubusercontent.com/clcreation542-coder/Code-3D/main/designs.json';
+
+async function kzLitJSON(url) {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  return await res.json();
+}
+
+function kzTrouveDesign(designs) {
+  return Array.isArray(designs)
+    ? (designs.find(d => d && d.id === designName) || designs.find(d => d && d.shopify_handle === designName))
+    : null;
+}
+
+async function kzChargeDesign() {
+  let reseauKO = 0, essais = 0;
+  // 1. Fichier individuel (nom de fichier sûr uniquement)
+  if (/^[A-Za-z0-9._-]+$/.test(designName) && designName.indexOf('..') === -1) {
+    essais++;
+    try {
+      const d = await kzLitJSON(new URL('designs/' + designName + '.json', window.location.href).href);
+      if (d && !Array.isArray(d) && typeof d === 'object'
+          && (d.id === designName || d.shopify_handle === designName)) return d;
+    } catch (e) { if (e instanceof TypeError) reseauKO++; }
+  }
+  // 2. Liste complète, même origine
+  essais++;
+  try {
+    const d = kzTrouveDesign(await kzLitJSON(new URL('designs.json', window.location.href).href));
+    if (d) return d;
+  } catch (e) { if (e instanceof TypeError) reseauKO++; }
+  // 3. Repli historique
+  essais++;
+  try {
+    const d = kzTrouveDesign(await kzLitJSON(KZ_DESIGNS_RAW));
+    if (d) return d;
+  } catch (e) { if (e instanceof TypeError) reseauKO++; }
+  const err = new Error('design non trouvé');
+  err.kzReseau = (reseauKO === essais);   // tout a échoué côté réseau
+  throw err;
+}
+
+async function loadDesignConfig() {
+  if (!designName) return;
+  try {
+    const data = await kzChargeDesign();
+    CFG = kzFlute40(data);
+    appliquerFormatTexture();   // le format du canvas suit le modèle 3D du design
+    if (!CFG.design) CFG.design = { x: 0, y: 0, width: TEX_W, height: TEX_H };
+    state.gobeletColor = CFG.gobelet_color || '#f5f0eb';
+    (CFG.text_zones || []).forEach(z => { state.texts[z.id] = z.placeholder || ''; });
+    (CFG.arch_zones || []).forEach(z => { state.texts[z.id] = ''; });
+  } catch (e) {
+    // P6-03 : message sobre pour le client, détail technique en console.
+    try { console.warn('[kuztom] design "' + designName + '" introuvable :', e && e.message); } catch (_) {}
+    showError((e && e.kzReseau)
+      ? 'Impossible de charger ce modèle pour le moment. Vérifiez votre connexion puis rechargez la page.'
+      : 'Ce modèle n’est pas disponible pour le moment.');
+  }
+}
+
+async function loadFonts() {
+  const families = [...new Set([
+    ...(CFG.text_zones || []).map(z => z.font_family),
+    ...(CFG.arch_zones || []).map(z => z.font_family)
+  ].filter(Boolean))];
+  if (!families.length) { state.fontsReady = true; return; }
+  await new Promise(resolve => {
+    const link = document.createElement('link');
+    link.rel   = 'stylesheet';
+    link.href  = 'https://fonts.googleapis.com/css2?display=swap&family=' +
+      families.map(f => f.replace(/ /g, '+')).join('&family=') + '&display=swap';
+    link.onload  = resolve;
+    link.onerror = resolve;
+    document.head.appendChild(link);
+  });
+  try {
+    await Promise.all(families.map(f => {
+      const zone = (CFG.text_zones || []).find(z => z.font_family === f);
+      return document.fonts.load(`${(zone && zone.font_size) || 48}px "${f}"`);
+    }));
+  } catch (_) {}
+  state.fontsReady = true;
+}
+
+function loadDesignImage() {
+  if (!CFG.design_url) return Promise.resolve();
+  return new Promise(resolve => {
+    const img = new Image();
+    const isDataUrl = CFG.design_url.startsWith('data:');
+    if (!isDataUrl) img.crossOrigin = 'anonymous';
+    img.onload  = () => { state.designImage = img; state.kzDecorCatalogue = img; state.designFit = null; resolve(); };
+    img.onerror = () => {
+      if (!isDataUrl && img.crossOrigin) {
+        const retry = new Image();
+        retry.onload  = () => { state.designImage = retry; state.designFit = null; resolve(); };
+        retry.onerror = () => resolve();
+        retry.src = CFG.design_url;
+      } else { resolve(); }
+    };
+    if (isDataUrl) {
+      img.src = CFG.design_url;
+    } else {
+      let url = CFG.design_url;
+      if (!url.startsWith('http') && !url.startsWith('//')) url = REPO_BASE + '/' + url.replace(/^\//, '');
+      img.src = url;
+    }
+  });
+}
+
+// ══════════════════════════════════════════════════════════════════
+//  KZ_DECOR_HD v1 (10/12/2026) — DÉCOR HAUTE DÉFINITION POUR L'IMPRIMEUR
+//  Le gobelet 3D garde le décor léger (designs/<nom>.webp, 1970 × 1140).
+//  Le décor HD (designs-hd/<nom>.webp, 2800 × 1615) n'est chargé qu'au
+//  moment de fabriquer le fichier imprimeur, pour le gobelet 25/33 seul.
+//
+//  Sécurité « vieux HD » : designs-hd/index.json donne, pour chaque nom,
+//  l'empreinte SHA-256 du décor léger dont le HD est tiré (leger) et celle
+//  du HD (hd). Si le décor léger a changé depuis, les empreintes diffèrent :
+//  le HD est ignoré. Index refait par designs-hd/faire-index.py.
+//
+//  Au moindre souci (absent, réseau, trop lent, mauvaise taille…) : null,
+//  et le fichier imprimeur est fabriqué avec le décor léger, comme avant.
+// ══════════════════════════════════════════════════════════════════
+const KZ_HD_DELAI = 5000;   // ms, tout compris
+
+async function kzEmpreinte(octets) {
+  const h = await crypto.subtle.digest('SHA-256', octets);
+  return Array.from(new Uint8Array(h), function (o) { return o.toString(16).padStart(2, '0'); }).join('');
+}
+
+// Nom du décor (sans extension) si un HD est envisageable, sinon ''.
+function kzDecorHDPossible() {
+  if (kzTaillePrint(TEX_W, TEX_H).w !== PRINT_W || modele3DCourant().url) return '';   // gobelet 25/33 seulement
+  // Image du client (IA, Canva : SET_DESIGN_IMAGE) ou décor illisible : pas de HD.
+  if (!state.designImage || state.designImage !== state.kzDecorCatalogue) return '';
+  if (!(window.crypto && crypto.subtle)) return '';
+  const m = /\/designs\/([A-Za-z0-9._-]+)\.(?:webp|png|jpe?g)$/i.exec(CFG.design_url || '');
+  return m ? m[1] : '';
+}
+
+async function kzChargeDecorHD(signal) {
+  const nom = kzDecorHDPossible();
+  if (!nom) return null;
+  const base = new URL('designs-hd/', window.location.href);
+  const ri = await fetch(new URL('index.json', base).href, { cache: 'no-cache', signal: signal });
+  if (!ri.ok) return null;
+  const idx = await ri.json();
+  const e = Object.prototype.hasOwnProperty.call(idx, nom) ? idx[nom] : null;
+  if (!e || !e.leger || !e.hd) return null;
+  // Le décor léger affiché (relu dans le cache du navigateur) est-il bien celui du HD ?
+  const rs = await Promise.all([
+    fetch(state.kzDecorCatalogue.src, { cache: 'force-cache', signal: signal }),
+    fetch(new URL(nom + '.webp', base).href + '?v=' + e.hd.slice(0, 12), { signal: signal })
+  ]);
+  if (!rs[0].ok || !rs[1].ok) return null;
+  const octets = await Promise.all([rs[0].arrayBuffer(), rs[1].arrayBuffer()]);
+  if (await kzEmpreinte(octets[0]) !== e.leger) return null;
+  if (await kzEmpreinte(octets[1]) !== e.hd) return null;
+  // Image lue depuis un blob local : le canvas ne peut pas être « taché ».
+  const u = URL.createObjectURL(new Blob([octets[1]], { type: 'image/webp' }));
+  try {
+    const img = new Image();
+    img.src = u;
+    await img.decode();
+    return (img.naturalWidth === PRINT_W && img.naturalHeight === PRINT_H) ? img : null;
+  } finally { URL.revokeObjectURL(u); }
+}
+
+// Ne rejette jamais et répond toujours en KZ_HD_DELAI au plus.
+function kzDecorHD() {
+  const coupe = window.AbortController ? new AbortController() : null;
+  let t;
+  const delai = new Promise(function (res) {
+    t = setTimeout(function () { if (coupe) coupe.abort(); res(null); }, KZ_HD_DELAI);
+  });
+  const charge = kzChargeDecorHD(coupe ? coupe.signal : undefined).catch(function (e) {
+    try { console.warn('[kuztom] décor HD ignoré :', e && e.message); } catch (_) {}
+    return null;
+  });
+  return Promise.race([charge, delai]).then(function (r) { clearTimeout(t); return r; });
+}
+
+let renderer, scene, camera, gobeletGroup, bodyMaterial;
+// decorMats : matériaux qui portent le décor (coque d'impression).
+// corpsMats : matériaux du corps non imprimé (tige, pied…) — vide pour le gobelet.
+let decorMats = [], corpsMats = [], echoObjs = [];
+function matsDecor() { return decorMats.length ? decorMats : (bodyMaterial ? [bodyMaterial] : []); }
+let storedCameraZ = 5;
+let isDragging = false, lastPointerX = 0;
+let rotY = Math.PI;
+
+// ══════════════════════════════════════════════════════════════════
+//  KZ_ZOOM v1 — ZOOM RECADRÉ SUR LE BUVANT
+//  ⚠️ Bloc MIROIR de celui de kuztomadmin (KZ_STUDIO). Toute modif ici
+//     doit être reportée à l'identique là-bas, et KZ_ZOOM_VERSION
+//     incrémentée des deux côtés.
+//
+//  Principe : la caméra se rapproche ET monte à la hauteur du bandeau
+//  imprimé, en regardant droit devant (pas de bascule). Le décor reste
+//  donc parfaitement droit, et la rotation au doigt continue de
+//  fonctionner à toutes les distances puisque c'est l'OBJET qui tourne,
+//  jamais la caméra.
+//
+//  Réservé à la verrerie : sur un gobelet le décor occupe déjà toute la
+//  paroi. Le discriminant est mesh_impression (null = gobelet).
+// ══════════════════════════════════════════════════════════════════
+const KZ_ZOOM_VERSION     = 1;
+const KZ_ZOOM_NIVEAUX     = 4;      // niveau 0 = vue d'ensemble, 3 clics pour aller au plus près
+const KZ_ZOOM_REMPLISSAGE = 0.55;   // part de la HAUTEUR du cadre occupée par le bandeau
+                                    // imprimé au zoom max. On ne borne PAS par la largeur :
+                                    // le décor fait le tour du verre, donc refuser que les
+                                    // bords débordent revient à interdire au texte de
+                                    // grossir. Au plus près, on ne voit que le buvant.
+const KZ_ZOOM_PLANCHER    = 0.15;   // jamais plus près que 22 % de la distance d'origine
+const KZ_ZOOM_DUREE       = 420;    // ms — transition calée sur le TEMPS, pas sur les images
+                                    // par seconde : sur un téléphone lent la durée
+                                    // ressentie reste la même.
+
+// Profils par modèle — table d'exceptions.
+// Le réglage général (4 crans, bandeau à 55 % de la hauteur) vaut pour le
+// verre à vin et pour tout futur modèle.
+// La FLÛTE est la seule exception : son bandeau est très haut sur un verre
+// étroit, donc au zoom le bord sortait du cadre et on ne voyait plus qu'une
+// paroi blanche. Un seul cran, moins rapproché, et la visée monte jusqu'au
+// centre du bandeau pour que le BORD du verre reste visible.
+// Pour traiter un autre modèle à part, ajouter une ligne :
+//   'MonVerre.glb': { niveaux: 3, remplissage: 0.45 },
+// Verre à vin : MÊME cadrage de référence qu'avant (remplissage 0.55,
+// caméra à 1,12) mais atteint en UN SEUL clic au lieu de quatre. Le défaut
+// n'était pas la distance finale, c'était la progression : quatre petits
+// pas donnaient l'impression que ça ne zoomait pas.
+// cransSup : crans supplémentaires au-delà du cadrage de référence, s'il
+// en faut un jour de plus rapprochés.
+const KZ_ZOOM_PROFILS = {
+  'FluteChampagne.glb': { niveaux: 2, remplissage: 0.37 },
+  'VerreAVin.glb':      { niveaux: 2, remplissage: 0.47 },
+};
+function kzProfilZoom() {
+  var u = '';
+  try { u = (modele3DCourant().url || '').split('/').pop(); } catch (e) {}
+  var p = KZ_ZOOM_PROFILS[u] || {};
+  return {
+    niveaux:     p.niveaux     || KZ_ZOOM_NIVEAUX,
+    remplissage: p.remplissage || KZ_ZOOM_REMPLISSAGE,
+    cransSup:    p.cransSup    || 0
+  };
+}
+
+let kzDecorMeshes = [];
+let kzDecorOK = false, kzDecorY = 0, kzDecorH = 0, kzDecorD = 0;
+let kzZoomZ = [], kzZoomY = [], kzZoomNiveau = 0, kzZoomNiveauMax = 0;
+let kzCurZ = null, kzCurY = 0, kzCibZ = null, kzCibY = 0;
+let kzAnimT0 = 0, kzAnimZ0 = 0, kzAnimY0 = 0;
+
+function kzMaintenant() {
+  return (typeof performance !== 'undefined' && performance.now) ? performance.now() : Date.now();
+}
+function kzSansAnimation() {
+  try { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; }
+}
+
+function kzEstVerrerie() {
+  try { return !!modele3DCourant().mesh_impression; } catch (e) { return false; }
+}
+
+// Boîte englobante des SEULS meshes qui portent le décor, en coordonnées
+// monde, une fois le groupe cadré. Donne la hauteur du bandeau et son
+// centre : c'est la cible du zoom.
+function kzMesureDecor() {
+  kzDecorOK = false;
+  if (!kzEstVerrerie() || !kzDecorMeshes.length) return;
+  const boite = new THREE.Box3();
+  let vide = true;
+  kzDecorMeshes.forEach(m => {
+    if (!m || !m.isMesh) return;
+    m.updateMatrixWorld(true);
+    const b = new THREE.Box3().setFromObject(m);
+    if (b.isEmpty()) return;
+    if (vide) { boite.copy(b); vide = false; } else { boite.union(b); }
+  });
+  if (vide) return;
+  const taille = boite.getSize(new THREE.Vector3());
+  const centre = boite.getCenter(new THREE.Vector3());
+  kzDecorY = centre.y;
+  kzDecorH = taille.y;
+  kzDecorD = Math.max(taille.x, taille.z);
+  kzDecorOK = kzDecorH > 0.0001 && isFinite(kzDecorY);
+}
+
+// Pré-calcule la distance caméra et la hauteur de visée de chaque niveau.
+function kzZoomInit() {
+  const prof = kzProfilZoom();
+  kzZoomZ = [storedCameraZ];
+  kzZoomY = [0];
+  kzZoomNiveau = 0; kzZoomNiveauMax = 0;
+  kzCurZ = storedCameraZ; kzCurY = 0; kzCibZ = storedCameraZ; kzCibY = 0; kzAnimT0 = 0;
+  if (!kzDecorOK || !camera) { kzMajBoutons(); return; }
+  const fov = camera.fov * Math.PI / 180;
+  const asp = camera.aspect || 1;
+  // hauteur de champ nécessaire pour que le bandeau remplisse le cadre
+  const besoin = (kzDecorH / prof.remplissage);
+  let zMin = (besoin / 2) / Math.tan(fov / 2);
+  zMin = Math.max(zMin, storedCameraZ * KZ_ZOOM_PLANCHER);
+  // décor déjà quasi plein cadre : inutile de proposer un zoom
+  if (!isFinite(zMin) || zMin >= storedCameraZ * 0.97) { kzMajBoutons(); return; }
+  const pas = prof.niveaux - 1;                    // crans pour atteindre le cadrage de référence
+  const total = pas + prof.cransSup;               // + les crans supplémentaires éventuels
+  for (let i = 1; i <= total; i++) {
+    const t = i / pas;                             // > 1 sur les crans supplémentaires
+    kzZoomZ[i] = storedCameraZ * Math.pow(zMin / storedCameraZ, t);
+    kzZoomY[i] = kzDecorY * Math.min(1, t);        // la visée ne dépasse pas le centre du bandeau
+  }
+  kzZoomNiveauMax = total;
+  kzMajBoutons();
+}
+
+// Seul endroit qui écrit la position de la caméra. onResize() passe par
+// ici : c'est ce qui empêche un redimensionnement d'annuler le zoom.
+function kzAppliquerCamera() {
+  if (!camera) return;
+  const z = (kzCurZ === null) ? storedCameraZ : kzCurZ;
+  camera.position.set(0, kzCurY, z);
+  camera.lookAt(0, kzCurY, 0);
+  camera.updateProjectionMatrix();
+}
+
+function kzAllerNiveau(n) {
+  if (!kzZoomZ.length) return;
+  n = Math.max(0, Math.min(kzZoomNiveauMax, n));
+  kzZoomNiveau = n;
+  if (kzCurZ === null) { kzCurZ = storedCameraZ; kzCurY = 0; }
+  kzCibZ = kzZoomZ[n]; kzCibY = kzZoomY[n];
+  if (kzSansAnimation()) {
+    kzAnimT0 = 0; kzCurZ = kzCibZ; kzCurY = kzCibY; kzAppliquerCamera();
+  } else {
+    kzAnimZ0 = kzCurZ; kzAnimY0 = kzCurY; kzAnimT0 = kzMaintenant();
+  }
+  lastInteraction = Date.now();
+  kzMajBoutons();
+}
+
+// Interpolation appelée à chaque frame depuis animate().
+function kzAnimerZoom() {
+  if (!kzAnimT0 || kzCibZ === null) return;
+  kzActivite(); // KZ_MOBILE v7 : zoom en cours = rendu plein régime
+  let t = (kzMaintenant() - kzAnimT0) / KZ_ZOOM_DUREE;
+  if (t >= 1) { t = 1; kzAnimT0 = 0; }
+  const e = 1 - Math.pow(1 - t, 3);        // ease-out cubique
+  kzCurZ = kzAnimZ0 + (kzCibZ - kzAnimZ0) * e;
+  kzCurY = kzAnimY0 + (kzCibY - kzAnimY0) * e;
+  kzAppliquerCamera();
+}
+
+function kzMajBoutons() {
+  const ui = document.getElementById('kz-zoom');
+  if (!ui) return;
+  ui.style.display = (!KZ_MINI && kzEstVerrerie() && kzZoomNiveauMax > 0) ? 'flex' : 'none';
+  const bp = document.getElementById('kz-zoom-plus');
+  const bm = document.getElementById('kz-zoom-moins');
+  if (bp) bp.disabled = kzZoomNiveau >= kzZoomNiveauMax;
+  if (bm) bm.disabled = kzZoomNiveau <= 0;
+}
+
+function kzInitBoutons() {
+  const bp = document.getElementById('kz-zoom-plus');
+  const bm = document.getElementById('kz-zoom-moins');
+  if (bp) bp.addEventListener('click', e => { e.preventDefault(); kzAllerNiveau(kzZoomNiveau + 1); });
+  if (bm) bm.addEventListener('click', e => { e.preventDefault(); kzAllerNiveau(kzZoomNiveau - 1); });
+  kzMajBoutons();
+}
+
+// Toute capture (aperçu commande, partage) doit se faire à la vue
+// d'ensemble, sinon un client qui a zoomé enverrait un gros plan.
+function kzCaptureNeutre(fn) {
+  const sZ = kzCurZ, sY = kzCurY;
+  const neutre = kzZoomZ.length ? kzZoomZ[0] : storedCameraZ;
+  kzCurZ = neutre; kzCurY = 0; kzAppliquerCamera();
+  try { return fn(); }
+  finally { kzCurZ = sZ; kzCurY = sY; kzAppliquerCamera(); }
+}
+
+// KZ_MOBILE v7 (03/11/2026) — résolution plafonnée (2x, 1,5x en mode mini) : moins de chauffe sur mobile.
+function kzRatio() {
+  var dpr = window.devicePixelRatio || 1;
+  var mini = (typeof KZ_MINI !== 'undefined') ? KZ_MINI : /[?&]mini=1/.test(location.search);
+  return Math.min(dpr, mini ? 1.5 : 2);
+}
+// KZ_MOBILE v7 — rendu à la demande : plein régime pendant une activité (doigt, souris, message
+// du thème, zoom, rotation auto), puis 4 images/seconde au repos (les mises à jour de texture
+// restent visibles, la batterie respire).
+var kzDerniereActivite = Date.now(), kzDernierRendu = 0;
+function kzActivite() { kzDerniereActivite = Date.now(); }
+
+function initThree() {
+  const container = document.getElementById('canvas-container');
+  var size = getSize();
+  var w = size.w, h = size.h;
+  renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false, preserveDrawingBuffer: true });
+  renderer.setClearColor(0xF0F0F0, 1);
+  renderer.setPixelRatio(kzRatio());
+  renderer.setSize(w, h);
+  renderer.outputEncoding = THREE.sRGBEncoding;
+  renderer.shadowMap.enabled = true;
+  renderer.domElement.style.display = 'block';
+  container.appendChild(renderer.domElement);
+  scene = new THREE.Scene();
+  const bgCanvas = document.createElement('canvas');
+  bgCanvas.width = bgCanvas.height = 512;
+  const bgCtx    = bgCanvas.getContext('2d');
+  const gradient = bgCtx.createRadialGradient(256, 256, 0, 256, 256, 380);
+  gradient.addColorStop(0, '#dddbd8');
+  gradient.addColorStop(1, '#a8a5a1');
+  bgCtx.fillStyle = gradient;
+  bgCtx.fillRect(0, 0, 512, 512);
+  const shadowGrad = bgCtx.createRadialGradient(256, 450, 0, 256, 450, 115);
+  shadowGrad.addColorStop(0,    'rgba(20, 16, 12, 0.88)');
+  shadowGrad.addColorStop(0.35, 'rgba(20, 16, 12, 0.60)');
+  shadowGrad.addColorStop(0.65, 'rgba(20, 16, 12, 0.25)');
+  shadowGrad.addColorStop(1,    'rgba(20, 16, 12, 0)');
+  bgCtx.save();
+  bgCtx.translate(256, 450); bgCtx.scale(1, 0.32); bgCtx.translate(-256, -450);
+  bgCtx.fillStyle = shadowGrad;
+  bgCtx.beginPath(); bgCtx.arc(256, 450, 115, 0, Math.PI * 2); bgCtx.fill();
+  bgCtx.restore();
+  scene.background = new THREE.CanvasTexture(bgCanvas);
+  camera = new THREE.PerspectiveCamera(45, w / h, 0.1, 100);
+  camera.position.set(0, 0, 5);
+  scene.add(new THREE.AmbientLight(0xffffff, 0.7));
+  const dirLight = new THREE.DirectionalLight(0xffffff, 0.9);
+  dirLight.position.set(3, 5, 3); dirLight.castShadow = true; scene.add(dirLight);
+  const backLight = new THREE.DirectionalLight(0xffffff, 0.8);
+  backLight.position.set(-3, 2, -3); scene.add(backLight);
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(10, 10), new THREE.ShadowMaterial({ opacity: 0.15 }));
+  floor.rotation.x = -Math.PI / 2; floor.position.y = -1.5; floor.receiveShadow = true; scene.add(floor);
+  const gobeletTexture    = new THREE.CanvasTexture(textureCanvas);
+  gobeletTexture.wrapS    = THREE.RepeatWrapping;
+  gobeletTexture.wrapT    = THREE.RepeatWrapping;
+  gobeletTexture.repeat.set(1, 1);
+  gobeletTexture.offset.set(0, 0);
+  gobeletTexture.flipY    = false;
+  gobeletTexture.encoding = THREE.sRGBEncoding;
+  // KZ_ZOOM v1 — sans anisotropie, le décor devient flou dès qu'on regarde
+  // le cylindre de biais. C'est LA correction qui rend le zoom lisible.
+  try {
+    const maxAniso = renderer.capabilities.getMaxAnisotropy();
+    if (maxAniso > 1) gobeletTexture.anisotropy = maxAniso;
+  } catch (e) { /* capacité absente : on garde le comportement par défaut */ }
+  window._gobeletTexture  = gobeletTexture;
+  bodyMaterial = new THREE.MeshStandardMaterial({
+    map: gobeletTexture, color: new THREE.Color('#ffffff'),
+    roughness: 0.3, metalness: 0.1,
+    transparent: true, opacity: 0.82, depthWrite: false, alphaTest: 0, side: THREE.FrontSide,
+  });
+  bodyMaterial.needsUpdate = true;
+  rotY = CFG.rotation_y !== undefined ? (Math.PI + CFG.rotation_y) : Math.PI;
+  gobeletGroup = new THREE.Group();
+  gobeletGroup.rotation.x = 0.035;
+  gobeletGroup.rotation.y = rotY;
+  const _targetY = rotY, _startY = rotY + Math.PI, _entryStart = Date.now();
+  gobeletGroup.rotation.y = _startY;
+  (function _animEntry() {
+    const t = Math.min((Date.now() - _entryStart) / 1100, 1);
+    const ease = 1 - Math.pow(1 - t, 3);
+    gobeletGroup.rotation.y = _startY + (_targetY - _startY) * ease;
+    kzActivite();
+    if (t < 1) requestAnimationFrame(_animEntry);
+  })();
+  scene.add(gobeletGroup);
+  kzgInit();   // KZ_GIVRE
+  loadGobelet();
+  initInteraction();
+  kzInitBoutons();
+  window.addEventListener('resize', onResize);
+  onResize();
+  animate();
+}
+
+// ══════════════════════════════════════════════════════════════════
+//  KZ_ZONE_Z6 v1 (27/12/2026) — VERSION TEST : ZONE IMPRIMÉE RECALÉE
+//  Mesurée sur la 3D officielle Wobz (rectangle noir pleine zone).
+//  Les designs (designs.json) gardent leur model_url d'origine ; SEUL le
+//  fichier 3D chargé est remplacé par sa version -z6, dont la bande
+//  imprimée (Cylinder_1) a été reconstruite :
+//    · Flûte Events    : haut de la zone à 6,0 mm sous le buvant, hauteur 40 mm (Wobz, 28/12/2026 — GLB -z40)
+//    · Verre à vin Events : haut de la zone à 6,0 mm sous le buvant, hauteur 40 mm
+//  (en cas de doute, zone un peu plus BAS plutôt que plus haut — consigne Allan)
+//  En attente de confirmation par Wobz : pour changer ces valeurs, régénérer
+//  les GLB -z6 (script bande_z6.py : ÉCART_MM, HAUTEUR_MM) sans toucher ici.
+// ══════════════════════════════════════════════════════════════════
+const KZ_GLB_Z6 = {
+  'https://clcreation542-coder.github.io/Code-3D/FluteChampagne.glb':
+    'https://clcreation542-coder.github.io/Code-3D/FluteChampagne-z40.glb',
+  'https://clcreation542-coder.github.io/Code-3D/VerreAVin.glb':
+    'https://clcreation542-coder.github.io/Code-3D/VerreAVin-z6.glb',
+};
+function kzUrlZ6(u) { return (u && KZ_GLB_Z6[u]) || u; }
+
+function loadGobelet() {
+  const url = kzUrlZ6(CFG.model_url) || `${REPO_BASE}/Gobelet 25 33.glb`;
+  if (typeof THREE.GLTFLoader === 'undefined') { fallbackGeometry(); return; }
+  const loader = new THREE.GLTFLoader();
+  if (typeof THREE.DRACOLoader !== 'undefined') {
+    const draco = new THREE.DRACOLoader();
+    draco.setDecoderPath('https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/libs/draco/');
+    loader.setDRACOLoader(draco);
+  }
+  loader.load(url, gltf => {
+    const meshImpr = modele3DCourant().mesh_impression;
+    const fantomes = [];
+    decorMats = []; corpsMats = []; echoObjs = []; kzDecorMeshes = [];
+    gltf.scene.traverse(child => {
+      if (!child.isMesh) return;
+      child.castShadow = false;
+      // ── Corps du verre (tige, pied…) : teinte unie, AUCUN décor.
+      // Sinon le visuel coule sur la tige et le pied. depthWrite:true pour que
+      // la tige occulte le pied derrière elle — sans ça, un matériau
+      // transparent ne s'écrit pas dans le tampon de profondeur et TOUT se voit.
+      if (meshImpr && child.name !== meshImpr) {
+        const mc = new THREE.MeshStandardMaterial({
+          color: new THREE.Color(parseHexColor(state.gobeletColor)),
+          roughness: 0.45, metalness: 0.02,
+          transparent: true, opacity: 0.9, depthWrite: true, side: THREE.FrontSide,
+        });
+        mc.needsUpdate = true;
+        child.material = mc;
+        child.renderOrder = 0;              // le corps est dessiné EN PREMIER
+        corpsMats.push(mc);
+        return;
+      }
+      // ── Coque d'impression (ou tout le gobelet si mesh_impression = null)
+      const mat = new THREE.MeshStandardMaterial({
+        map: window._gobeletTexture, color: new THREE.Color('#ffffff'),
+        roughness: 0.3, metalness: 0.1,
+        transparent: true, opacity: meshImpr ? 1 : 0.82,
+        depthWrite: false, alphaTest: 0, side: THREE.FrontSide,
+      });
+      mat.needsUpdate = true;
+      child.material = mat;
+      // La coque passe APRÈS le corps : three.js trie les objets transparents
+      // par distance, et ici les deux ont le même centre → ordre imprévisible.
+      child.renderOrder = 10;
+      decorMats.push(mat);
+      kzDecorMeshes.push(child);
+      // ── FACE ARRIÈRE FANTÔME ────────────────────────────────────────────
+      // Sur un verre givré on devine le décor de l'autre côté. On clone la
+      // coque en n'affichant QUE ses faces arrière. Sans test de profondeur,
+      // son intensité ne dépend plus de l'opacité du verre.
+      if (meshImpr && ECHO_ARRIERE > 0) {
+        const fant = child.clone();
+        const mf   = mat.clone();
+        mf.side = THREE.BackSide;
+        mf.opacity = ECHO_ARRIERE;
+        mf.depthWrite = false;
+        mf.depthTest  = false;
+        mf.needsUpdate = true;
+        fant.material = mf; fant.renderOrder = 5; fant.castShadow = false;
+        fantomes.push({ parent: child.parent, obj: fant });
+      }
+    });
+    // Ajout hors traverse, pour ne pas la perturber
+    fantomes.forEach(f => { if (f.parent) { f.parent.add(f.obj); echoObjs.push(f.obj); } });
+    // Sécurité : si le nom du mesh d'impression ne correspond à rien, on
+    // retexture tout le modèle plutôt que de livrer un verre vierge.
+    if (meshImpr && !decorMats.length) {
+      console.warn('[kuztom] mesh_impression "' + meshImpr + '" introuvable — décor appliqué à tout le modèle');
+      corpsMats = [];
+      gltf.scene.traverse(child => {
+        if (!child.isMesh) return;
+        const mat = new THREE.MeshStandardMaterial({
+          map: window._gobeletTexture, color: new THREE.Color('#ffffff'),
+          roughness: 0.3, metalness: 0.1,
+          transparent: true, opacity: 0.82, depthWrite: false, alphaTest: 0, side: THREE.FrontSide,
+        });
+        child.material = mat;
+        decorMats.push(mat);
+        kzDecorMeshes.push(child);
+      });
+    }
+    bodyMaterial = decorMats[decorMats.length - 1] || bodyMaterial;
+    kzgPose(gltf.scene);   // KZ_GIVRE
+    gobeletGroup.add(gltf.scene);
+    const box    = new THREE.Box3().setFromObject(gobeletGroup);
+    const size   = box.getSize(new THREE.Vector3());
+    const center = box.getCenter(new THREE.Vector3());
+    gobeletGroup.position.sub(center);
+    const scaleFactor = 1.746 / size.y;
+    gobeletGroup.scale.setScalar(scaleFactor);
+    gobeletGroup.rotation.x = 0.21;
+    gobeletGroup.rotation.z = 0;
+    gobeletGroup.scale.setScalar(gobeletGroup.scale.x * 0.805);
+    gobeletGroup.position.y -= 0.02;
+    gobeletGroup.rotation.y = rotY;
+    gobeletGroup.updateMatrixWorld(true);
+    var finalBox  = new THREE.Box3().setFromObject(gobeletGroup);
+    var finalSize = finalBox.getSize(new THREE.Vector3());
+    var finalMax  = Math.max(finalSize.x, finalSize.y, finalSize.z);
+    storedCameraZ = (finalMax / 2) / Math.tan((45 * Math.PI / 180) / 2) * 1.32;
+    camera.lookAt(0, 0, 0);
+    camera.updateProjectionMatrix();
+    // KZ_ZOOM v1 — mesure du bandeau imprimé et préparation des niveaux.
+    // Doit venir APRÈS storedCameraZ et updateMatrixWorld, AVANT onResize().
+    kzMesureDecor();
+    kzZoomInit();
+    onResize();
+    drawTexture();
+    requestAnimationFrame(() => { if (window._gobeletTexture) window._gobeletTexture.needsUpdate = true; });
+    hideLoading();
+  }, null, () => fallbackGeometry());
+}
+
+function fallbackGeometry() {
+  gobeletGroup.add(new THREE.Mesh(new THREE.CylinderGeometry(1.12, 0.88, 2.9, 64, 1, true), bodyMaterial));
+  const bottom = new THREE.Mesh(new THREE.CircleGeometry(0.88, 64), new THREE.MeshStandardMaterial({
+    color: new THREE.Color(parseHexColor(state.gobeletColor)), roughness: 0.35, metalness: 0.04
+  }));
+  bottom.rotation.x = -Math.PI / 2; bottom.position.y = -1.45;
+  gobeletGroup.add(bottom);
+  drawTexture(); hideLoading();
+}
+
+function hideLoading() {
+  if (!kzgPret) { kzgMontrer = true; return; }   // KZ_VITE
+  const el = document.getElementById('loading-indicator');
+  if (el) { el.classList.add('hidden'); setTimeout(() => { if (el.parentNode) el.parentNode.removeChild(el); }, 500); }
+  kzPost({ type: 'kuztom_ready', contain: true });   // KZ_CONTAIN v1 : le thème sait que fit:'contain' est compris
+}
+
+let autoRotate = false, autoRotateSpeed = 0.003, photoEditMode = false, lastInteraction = 0;
+
+function animate() {
+  requestAnimationFrame(animate);
+  var maintenant = Date.now();
+  var tourne = autoRotate && gobeletGroup && !isDragging && !photoEditMode;
+  if (tourne) {
+    if (maintenant - lastInteraction > 2000) { rotY += autoRotateSpeed; gobeletGroup.rotation.y = rotY; }
+  }
+  kzAnimerZoom();
+  var actif = tourne || isDragging || (maintenant - kzDerniereActivite < 1500);
+  if (actif || maintenant - kzDernierRendu > 250) {
+    renderer.render(scene, camera);
+    kzDernierRendu = maintenant;
+  }
+}
+
+function initInteraction() {
+  const el = renderer.domElement;
+  el.addEventListener('mousedown', e => { isDragging = true; lastPointerX = e.clientX; lastInteraction = Date.now(); kzActivite(); });
+  window.addEventListener('mousemove', e => {
+    if (!isDragging) return;
+    rotY += (e.clientX - lastPointerX) * 0.01; lastPointerX = e.clientX;
+    gobeletGroup.rotation.y = rotY; kzActivite();
+  });
+  window.addEventListener('mouseup', () => { isDragging = false; });
+  // KZ_MOBILE v7 — le doigt fait tourner le gobelet seulement si le geste est HORIZONTAL.
+  // Un geste vertical laisse défiler la page (avant : le client restait bloqué avant le bouton panier).
+  el.style.touchAction = 'pan-y';
+  var kzDepartX = 0, kzDepartY = 0, kzSens = null; // null = pas encore décidé, 'h' ou 'v'
+  el.addEventListener('touchstart', e => {
+    if (e.touches.length !== 1) { isDragging = false; return; }
+    kzDepartX = lastPointerX = e.touches[0].clientX; kzDepartY = e.touches[0].clientY;
+    kzSens = null; isDragging = false; lastInteraction = Date.now(); kzActivite();
+  }, { passive: true });
+  el.addEventListener('touchmove', e => {
+    if (e.touches.length !== 1) return;
+    var x = e.touches[0].clientX, y = e.touches[0].clientY;
+    if (kzSens === null) {
+      var dx = Math.abs(x - kzDepartX), dy = Math.abs(y - kzDepartY);
+      if (dx < 6 && dy < 6) return;               // trop petit pour décider
+      kzSens = dx > dy ? 'h' : 'v';
+      isDragging = (kzSens === 'h');
+    }
+    if (kzSens !== 'h') return;                    // vertical : on laisse la page défiler
+    rotY += (x - lastPointerX) * 0.01; lastPointerX = x;
+    gobeletGroup.rotation.y = rotY; lastInteraction = Date.now(); kzActivite();
+    if (e.cancelable) e.preventDefault();
+  }, { passive: false });
+  el.addEventListener('touchend', () => { isDragging = false; kzSens = null; kzActivite(); });
+  el.addEventListener('touchcancel', () => { isDragging = false; kzSens = null; });
+}
+
+function onResize() {
+  if (!renderer) return;
+  var size = getSize();
+  var w = size.w, h = size.h;
+  if (w === 0 || h === 0) return;
+  renderer.setPixelRatio(kzRatio());
+  renderer.setSize(w, h);
+  camera.aspect = w / h;
+  // KZ_ZOOM v1 — on ne réécrit plus la position en dur : kzAppliquerCamera()
+  // respecte le niveau de zoom en cours. Sans ça, tourner le téléphone
+  // annulait le zoom.
+  kzAppliquerCamera();
+}
+
+window.addEventListener('message', function(e) {
+  kzActivite(); // KZ_MOBILE v7 : tout message du thème relance le rendu plein régime
+  // KZ_ORIGINES v1 — P2-08 : tout message d'une origine non autorisée est ignoré.
+  if (!kzOrigineAutorisee(e.origin)) return;
+  const data = e.data;
+  if (!data || typeof data !== 'object') return;
+  if (e.source === window.parent || !KZ_PARENT_ORIGIN) KZ_PARENT_ORIGIN = e.origin;
+
+  // Mémorise le proxy des commandes (et sa clé) transmis par le thème.
+  if (data.type === 'SET_ORDERS_TOKEN') {
+    if (!KZ_PROXY_PARAM && kzProxyValide(data.proxyUrl)) PROXY_URL = data.proxyUrl.replace(/\/+$/, '');
+    if (typeof data.proxyKey === 'string') PROXY_KEY = data.proxyKey;
+    return;
+  }
+
+  // P6-09 : aperçu « maquette » demandé par kz-express-guard. Même capture
+  // que REQUEST_PREVIEW_SCREENSHOT ; réponse { type:'MOCKUP_PNG_READY', dataUrl }.
+  if (data.type === 'REQUEST_MOCKUP_PNG') {
+    try {
+      kzPost({ type: 'MOCKUP_PNG_READY', dataUrl: kzCaptureApercu() });
+    } catch (err) { kzPost({ type: 'MOCKUP_PNG_ERROR' }); }
+    return;
+  }
+
+  // P6-10 : photo(s) ORIGINALE(S) du client, déposées sur le proxy à la
+  // demande du thème. Réponse { type:'PHOTO_SOURCES_READY', urls:{zoneId:url} }.
+  if (data.type === 'REQUEST_PHOTO_SOURCES') {
+    kzEnvoiePhotosSources(data);
+    return;
+  }
+
+  if (data.type === 'UPDATE_TEXT' && data.zoneId !== undefined && data.value !== undefined) {
+    const zone = (CFG.text_zones || []).find(z => z.id === data.zoneId)
+              || (CFG.arch_zones  || []).find(z => z.id === data.zoneId);
+    if (zone) { state.texts[zone.id] = data.value; drawTexture(); if (bodyMaterial && bodyMaterial.map) bodyMaterial.map.needsUpdate = true; }
+  }
+
+  if (data.type === 'UPDATE_ZONE_COLOR' && data.zoneId && data.color) {
+    const zone = (CFG.text_zones || []).find(z => z.id === data.zoneId);
+    if (zone) { zone._colorOverride = data.color; drawTexture(); } return;
+  }
+
+  if (data.type === 'UPDATE_ZONE_FONT' && data.zoneId && data.font) {
+    const zone = (CFG.text_zones || []).find(z => z.id === data.zoneId);
+    if (zone) { zone.font_family = data.font; document.fonts.load(`48px "${data.font}"`).then(() => drawTexture()); } return;
+  }
+
+  if (data.type === 'SET_AUTO_ROTATE') { autoRotate = !!data.value; autoRotateSpeed = data.speed || 0.003; return; }
+
+  if (data.type === 'REQUEST_SHARE_IMAGE') {
+    try {
+      // KZ_ZOOM v1 — capture toujours à la vue d'ensemble
+      const dataUrl = kzCaptureNeutre(function() {
+        renderer.render(scene, camera);
+        return renderer.domElement.toDataURL('image/png');
+      });
+      kzPost({ type: 'SHARE_IMAGE_READY', dataUrl });
+    } catch(e) { kzPost({ type: 'SHARE_IMAGE_ERROR' }); }
+    return;
+  }
+
+  // ================================================================
+  //  KZ_VUES_360 v1 (18/09/2026)
+  //  ----------------------------------------------------------------
+  //  (23/09/2026 : les deux viewers sont fusionnés — voir
+  //  KZ_VIEWER_UNIFIE en tête de fichier. Ce bloc est désormais
+  //  présent dans configurateur-viewer.html comme dans le -360.)
+  //
+  //  REQUEST_PREVIEW_SCREENSHOT, juste en dessous, remet toujours
+  //  l'angle a 0 : il ne sait rendre qu'une seule vue. Ici on accepte
+  //  une liste d'angles et on renvoie une capture par angle.
+  //
+  //  Angle 0 = la vue d'ouverture, celle que le client voit en
+  //  arrivant : rotY vaut (Math.PI + CFG.rotation_y) a l'init.
+  //
+  //  RIEN N'EST VISIBLE A L'ECRAN. Tout se fait dans un seul bloc
+  //  synchrone : le navigateur ne peint aucune image entre la
+  //  premiere rotation et la remise en place, et la boucle
+  //  d'animation rend de nouveau juste apres. Meme technique que la
+  //  capture d'origine, simplement repetee.
+  //
+  //  Reponse : { type: 'VUES_360_PRETES', views: [{ angle, dataUrl }] }
+  // ================================================================
+  if (data.type === 'REQUEST_VUES_360') {
+    try {
+      var kzAngles = (data.angles && data.angles.length) ? data.angles : [0, 120, 240];
+      var kzQual   = (typeof data.quality === 'number') ? data.quality : 0.88;
+      var kzSrcW   = renderer.domElement.width;
+      var kzSrcH   = renderer.domElement.height;
+      var kzMax    = Math.max(kzSrcW, kzSrcH) || 512;
+      var kzSize   = Math.min((typeof data.size === 'number' ? data.size : 560), kzMax);
+      var kzBase   = (CFG.rotation_y !== undefined) ? (Math.PI + CFG.rotation_y) : Math.PI;
+      var kzSaved  = gobeletGroup.rotation.y;
+      var kzViews  = kzCaptureNeutre(function () {
+        var tmp  = document.createElement('canvas');
+        tmp.width = kzSize; tmp.height = kzSize;
+        var tctx = tmp.getContext('2d');
+        var scale = kzSize / kzMax;
+        var dw = kzSrcW * scale, dh = kzSrcH * scale;
+        var dx = (kzSize - dw) / 2, dy = (kzSize - dh) / 2;
+        var res = [];
+        for (var k = 0; k < kzAngles.length; k++) {
+          gobeletGroup.rotation.y = kzBase + (kzAngles[k] * Math.PI / 180);
+          renderer.render(scene, camera);
+          tctx.clearRect(0, 0, kzSize, kzSize);
+          tctx.drawImage(renderer.domElement, dx, dy, dw, dh);
+          res.push({ angle: kzAngles[k], dataUrl: tmp.toDataURL('image/jpeg', kzQual) });
+        }
+        return res;
+      });
+      gobeletGroup.rotation.y = kzSaved;
+      renderer.render(scene, camera);
+      kzPost({ type: 'VUES_360_PRETES', views: kzViews });
+    } catch (e) {
+      kzPost({ type: 'VUES_360_ERREUR', message: String((e && e.message) || e) });
+    }
+    return;
+  }
+
+  if (data.type === 'REQUEST_PREVIEW_SCREENSHOT') {
+    try {
+      const dataUrl = kzCaptureApercu();
+      kzPost({ type: 'PREVIEW_SCREENSHOT', dataUrl });
+    } catch(e) { kzPost({ type: 'PREVIEW_SCREENSHOT_ERROR' }); }
+    return;
+  }
+
+  if (data.type === 'SET_DESIGN_IMAGE' && data.dataUrl) {
+    const img = new Image();
+    const kzFit = data.fit === 'contain' ? 'contain' : null;   // KZ_CONTAIN v1
+    img.onload = () => {
+      state.designImage = img;
+      state.designFit = kzFit;
+      drawTexture();
+      // KZ_CONTAIN v1 : le thème n'affiche son message « centrée, sans être
+      // déformée » qu'après cette réponse (un ancien viewer ne répond pas).
+      if (kzFit) {
+        const r = kzRectContain(img, TEX_W, TEX_H);
+        kzPost({ type: 'DESIGN_FIT', fit: kzFit, plein: r.plein, w: img.naturalWidth, h: img.naturalHeight });
+        // À l'ouverture, le gobelet montre le 3/4 droit de la zone (la « face »
+        // des gabarits 2 faces) : le centre de la zone est sur le côté. Une
+        // image centrée qui ne remplit pas tout y serait vue de profil, à moitié
+        // dans le vide : on tourne le gobelet pour la montrer de face.
+        // L'impression n'est pas concernée (le PNG est le même).
+        if (!r.plein && typeof gobeletGroup !== 'undefined' && gobeletGroup) {
+          rotY = ((CFG.rotation_y !== undefined) ? (Math.PI + CFG.rotation_y) : Math.PI) + KZ_CONTAIN_ROT;
+          gobeletGroup.rotation.y = rotY;
+          try { lastInteraction = Date.now(); } catch (e) {}
+          kzActivite();
+        }
+      }
+      if (bodyMaterial && bodyMaterial.map) bodyMaterial.map.needsUpdate = true;
+    };
+    img.src = data.dataUrl;
+    return;
+  }
+
+  // KZ_PRENOMS v1 (16/11/2026) — personnalisation unitaire : le thème
+  // envoie la liste des prénoms et l'index affiché. Le prénom remplace le
+  // texte de la zone du dos À L'ÉCRAN ; le PNG imprimeur laisse cette zone
+  // VIDE (l'admin y pose chaque prénom, une page par gobelet).
+  // { type:'SET_KZ_PRENOMS', zoneId, noms:[...], idx } — zoneId vide = arrêt.
+  if (data.type === 'SET_KZ_PRENOMS') {
+    const z = data.zoneId && (CFG.text_zones || []).find(t => t.id === data.zoneId);
+    const kzpAvant = state.kzPrenoms && state.kzPrenoms.zoneId;
+    if (window.__kzPrinting && kzpAvant !== (z ? z.id : null)) window.__kzPrintPerime = true;
+    state.kzPrenoms = z ? { zoneId: z.id, noms: Array.isArray(data.noms) ? data.noms.map(String) : [], idx: Math.max(0, data.idx | 0) } : null;
+    drawTexture();
+    // dos:true → on tourne le gobelet pour montrer le dos (le prénom).
+    if (z && data.dos && typeof gobeletGroup !== 'undefined' && gobeletGroup) {
+      rotY = ((CFG.rotation_y !== undefined) ? (Math.PI + CFG.rotation_y) : Math.PI) + Math.PI;
+      gobeletGroup.rotation.y = rotY;
+      try { lastInteraction = Date.now(); } catch (e) {}
+      kzActivite();
+    }
+    return;
+  }
+  if (data.type === 'REQUEST_PRENOM_ZONE') {
+    kzPost({ type: 'PRENOM_ZONE', zone: kzpZoneEffective() });
+    return;
+  }
+
+  if (data.type === 'SET_KZ_MENTION') {
+    const v = !!data.value;
+    if (v !== state.kzMention) {
+      state.kzMention = v;
+      if (v) { document.fonts.load(KZM_FONT).then(function () { drawTexture(); }).catch(function () {}); }
+      drawTexture();
+    }
+    return;
+  }
+
+  if (data.type === 'REQUEST_PRINT_PNG') {
+    if (typeof data.kzMention === 'boolean') state.kzMention = data.kzMention;
+    const kzImprimer = async function(data) {
+      // P6-06 : pre=1 → PNG pré-généré par kz-express-guard (durée de vie
+      // courte côté proxy tant qu'il n'est pas confirmé). Si une vraie
+      // demande (sans pre) arrive pendant une génération pré-générée, le
+      // PNG produit sera confirmé avant d'être renvoyé.
+      const kzPre = !!data.pre;
+      if (window.__kzPrinting) { if (!kzPre) window.__kzPrintConfirmer = true; return; }
+      try {
+        window.__kzPrinting = true;
+        window.__kzPrintConfirmer = false;
+        window.__kzPrintPerime = false;   // KZ_PRENOMS : l'option change pendant la fabrication
+        const W = TEX_W, H = TEX_H;            // repère de dessin (zones des designs)
+        const PT = kzTaillePrint(W, H);         // KZ_PRINT_2800 : taille réelle du PNG
+        const printCanvas = document.createElement('canvas');
+        printCanvas.width = PT.w; printCanvas.height = PT.h;
+        const pctx = printCanvas.getContext('2d', {alpha: true});
+        pctx.clearRect(0, 0, PT.w, PT.h);
+        // Tout ce qui suit est dessiné dans le repère W × H, agrandi ici une
+        // fois pour toutes (photos lues depuis leur image d'origine, textes
+        // et contours vectoriels : rien n'est pixelisé).
+        pctx.setTransform(PT.w / W, 0, 0, PT.h / H, 0, 0);
+        pctx.imageSmoothingEnabled = true; pctx.imageSmoothingQuality = 'high';
+        // KZ_DECOR_HD : chargé pendant la préparation des polices (0,6 s déjà attendues)
+        const kzDecorLeger = state.designImage;
+        const kzHD = kzPre ? null : kzDecorHD();   // pré-génération (avant le clic) : pas de HD
+        (CFG.photo_zones || []).forEach(zone => {
+          const img = state.photos[zone.id];
+          if (!img) return;
+          const zx=zone.x, zy=zone.y, zw=zone.width, zh=zone.height;
+          const iw=img.naturalWidth||img.width||1, ih=img.naturalHeight||img.height||1;
+          const crop = state.photoCrop[zone.id] || {zoom:1,offsetX:0,offsetY:0};
+          const baseScale = Math.max(zw/iw, zh/ih);
+          const scale = baseScale * crop.zoom;
+          const sw=iw*scale, sh=ih*scale;
+          const ox=zx+(zw-sw)/2+crop.offsetX, oy=zy+(zh-sh)/2+crop.offsetY;
+          KZ_zoneBegin(pctx, zone);
+          KZ_zonePath(pctx, zone); pctx.clip();
+          pctx.drawImage(img, ox, oy, sw, sh);
+          KZ_zoneEnd(pctx);
+        });
+        const families = [...new Set([
+          ...(CFG.text_zones||[]).map(z=>z.font_family),
+          ...(CFG.arch_zones||[]).map(z=>z.font_family)
+        ].filter(Boolean))];
+        const fontForcer = document.createElement('div');
+        fontForcer.style.cssText = 'position:fixed;top:-9999px;left:-9999px;opacity:0;pointer-events:none;';
+        families.forEach(font => {
+          const span = document.createElement('span');
+          span.style.fontFamily = `'${font}'`;
+          span.textContent = 'AaBbCc';
+          fontForcer.appendChild(span);
+          if (!document.querySelector(`link[href*="${font.replace(/\s+/g,'+')}"]`)) {
+            const link = document.createElement('link');
+            link.rel = 'stylesheet';
+            link.href = `https://fonts.googleapis.com/css2?family=${font.replace(/\s+/g,'+')}:wght@400;700&display=swap`;
+            document.head.appendChild(link);
+          }
+        });
+        document.body.appendChild(fontForcer);
+        await document.fonts.ready;
+        for (const font of families) {
+          try { await document.fonts.load(`48px '${font}'`); } catch(e) {}
+        }
+        await new Promise(r => setTimeout(r, 600));
+        document.body.removeChild(fontForcer);
+        // Décor posé sur les photos et sous les textes : le HD s'il est là, sinon le léger.
+        const kzDecor = (await kzHD) || kzDecorLeger;
+        if (kzDecor) {
+          const d = CFG.design || {x:0,y:0,width:W,height:H};
+          if (kzDecor === kzDecorLeger && kzDecorContain()) {
+            // KZ_CONTAIN v1 : calcul en pixels RÉELS du fichier (2800 × 1615),
+            // sans l'agrandissement 1970→2800 qui n'est pas tout à fait le
+            // même en largeur et en hauteur (0,3 %) : aucune déformation.
+            const r = kzRectContain(kzDecor, PT.w, PT.h);
+            pctx.save();
+            pctx.setTransform(1, 0, 0, 1, 0, 0);
+            pctx.imageSmoothingEnabled = true; pctx.imageSmoothingQuality = 'high';
+            pctx.drawImage(kzDecor, r.x, r.y, r.w, r.h);
+            pctx.restore();
+          } else pctx.drawImage(kzDecor, d.x||0, (d.y||0) + kzPoseFlute(kzDecor).y, W, kzPoseFlute(kzDecor).h);
+        }
+        const STROKE_WIDTH = 2.5;
+        (CFG.text_zones||[]).forEach(zone => {
+          if (kzpEstZonePrenom(zone)) return;   // KZ_PRENOMS : chaque prénom est posé par l'admin
+          const brut = (state.texts[zone.id] !== undefined ? state.texts[zone.id] : (zone.placeholder||''));
+          const txt = brut.trim();
+          if (!txt) return;
+          // KZ_LAYOUT v6 : zone COURBÉE (ou lettres espacées) → exactement le
+          // dessin de l'écran (même fonction, même texte, même taille). Avant,
+          // le PNG imprimeur sortait DROIT (commande #2257). Seul le contour
+          // suit sa règle habituelle : stroke_print ici, stroke_preview à l'écran.
+          if (KZ_needsLayout(zone)) {
+            KZ_drawTextZone(pctx, zone, {
+              text: brut,
+              color: zone._colorOverride || zone.color || '#7a5c2e',
+              strokeWidth: (zone.stroke_print !== undefined ? zone.stroke_print : STROKE_WIDTH)
+            });
+            return;
+          }
+          const lh = zone.lineHeight||1.3;
+          const lines = txt.split('\n');
+          // KZ_LAYOUT v1 : même fonction que l'écran et que l'admin.
+          // (avant : plancher à 6 ici contre 8 à l'écran → l'imprimeur pouvait
+          //  descendre plus bas que ce que le client avait vu)
+          const fs = KZ_fontSize(pctx, zone, txt, zone.width, zone.height);
+          const cx=zone.x+zone.width/2, cy=zone.y+zone.height/2;
+          const angle=(zone.rotation||0)*Math.PI/180;
+          pctx.save();
+          if(angle){pctx.translate(cx,cy);pctx.rotate(angle);pctx.translate(-cx,-cy);}
+          pctx.font=`${fs}px '${zone.font_family||'Jost'}'`;
+          pctx.textAlign=zone.align||'center';
+          pctx.textBaseline='middle';
+          // KZ_LAYOUT v1 : même ancrage horizontal qu'à l'écran (drawTextZone).
+          // Avant, l'imprimeur laissait 8px de marge que l'écran ne laissait pas :
+          // le PNG livré n'était pas exactement ce que le client avait validé.
+          const tx = zone.align === 'center' ? zone.x + zone.width/2
+                   : zone.align === 'right'  ? zone.x + zone.width
+                   : zone.x;
+          const lineH=fs*lh, totalH=lines.length*lineH;
+          const startY=cy-totalH/2+lineH/2+KZ_inkShift(pctx,zone,txt,fs);
+          const color=zone._colorOverride||zone.color||'#7a5c2e';
+          const strokeW=(zone.stroke_print!==undefined?zone.stroke_print:STROKE_WIDTH);
+          if(strokeW>0){ pctx.strokeStyle=color; pctx.lineWidth=strokeW; pctx.lineJoin='round';
+            lines.forEach((line,i)=>pctx.strokeText(line,tx,startY+i*lineH)); }
+          pctx.fillStyle=color;
+          lines.forEach((line,i)=>pctx.fillText(line,tx,startY+i*lineH));
+          pctx.restore();
+        });
+        (CFG.arch_zones||[]).forEach(zone => {
+          const txt = (state.texts[zone.id]||'').trim();
+          if (!txt) return;
+          const isUp=(zone.direction||'up')==='up';
+          const startDeg=zone.start_angle!==undefined?zone.start_angle:-90;
+          const r=zone.radius||280, spacing=zone.letter_spacing||1.0, fs=zone.font_size||60;
+          pctx.save();
+          pctx.font=`${fs}px '${zone.font_family||'Dancing Script'}'`;
+          const color=zone._colorOverride||zone.color||'#7a5c2e';
+          pctx.strokeStyle=color; pctx.fillStyle=color;
+          pctx.lineWidth=STROKE_WIDTH; pctx.lineJoin='round';
+          pctx.textAlign='center'; pctx.textBaseline='alphabetic';
+          const chars=txt.split('');
+          const charWidths=chars.map(ch=>pctx.measureText(ch).width*spacing);
+          const total=charWidths.reduce((a,b)=>a+b,0);
+          const totalRad=total/r, startRad=startDeg*Math.PI/180;
+          if(isUp){
+            let angle=startRad-totalRad/2;
+            chars.forEach((ch,i)=>{
+              const half=charWidths[i]/(2*r); angle+=half;
+              pctx.save();
+              pctx.translate(zone.cx+r*Math.cos(angle),zone.cy+r*Math.sin(angle));
+              pctx.rotate(angle+Math.PI/2);
+              pctx.strokeText(ch,0,0); pctx.fillText(ch,0,0);
+              pctx.restore(); angle+=half;
+            });
+          } else {
+            let angle=startRad+totalRad/2;
+            chars.forEach((ch,i)=>{
+              const half=charWidths[i]/(2*r); angle-=half;
+              pctx.save();
+              pctx.translate(zone.cx+r*Math.cos(angle),zone.cy+r*Math.sin(angle));
+              pctx.rotate(angle-Math.PI/2);
+              pctx.strokeText(ch,0,0); pctx.fillText(ch,0,0);
+              pctx.restore(); angle-=half;
+            });
+          }
+          pctx.restore();
+        });
+        // KZ_MENTION v1 : « kuztom.fr » si le client a coché l'option.
+        if (kzmActive()) { try { await document.fonts.load(KZM_FONT); } catch (e) {} KZ_drawMention(pctx, W, H); }
+        // Le client a cliqué pendant une pré-génération : on refait le fichier avec le HD.
+        if (kzPre && window.__kzPrintConfirmer && kzDecorHDPossible()) {
+          window.__kzPrinting = false; window.__kzPrintConfirmer = false;
+          return kzImprimer(Object.assign({}, data, { pre: 0 }));
+        }
+        // ── PNG en binaire (même qualité, plus léger que le base64) ──
+        const blob = await new Promise(function (res) { printCanvas.toBlob(res, 'image/png'); });
+        if (!blob) throw new Error('Génération du PNG impossible');
+        const FAR_FUTURE = 9999999999;
+        const nowSeconds = Math.floor(Date.now() / 1000);
+        const inverted = String(FAR_FUTURE - nowSeconds).padStart(10, '0');
+        const designSlug = (CFG.shopify_handle || CFG.id || 'design').slice(0, 40);
+        const nameTag = data.origin || designSlug;
+        const rand = Math.random().toString(36).slice(2, 6);
+        const filename = `orders/${inverted}-${rand}-${nameTag}.png`;
+        // Envoi binaire via XHR → permet de connaître la VRAIE progression.
+        function kzUpload() {
+          return new Promise(function (resolve, reject) {
+            const xhr = new XMLHttpRequest();
+            xhr.open('POST', PROXY_URL + '/file?path=' + encodeURIComponent(filename) + (kzPre ? '&pre=1' : ''), true);
+            xhr.setRequestHeader('Content-Type', 'image/png');
+            xhr.setRequestHeader('X-Auth-Key', PROXY_KEY);
+            xhr.timeout = 45000;
+            xhr.upload.onprogress = function (ev) {
+              if (ev.lengthComputable) {
+                const pct = Math.round((ev.loaded / ev.total) * 100);
+                kzPost({ type: 'PRINT_PNG_PROGRESS', percent: pct });
+              }
+            };
+            xhr.onload = function () {
+              if (xhr.status >= 200 && xhr.status < 300) {
+                try { resolve(JSON.parse(xhr.responseText)); }
+                catch (e) { reject(new Error('Réponse invalide')); }
+              } else { reject(new Error('Upload échoué: ' + xhr.status)); }
+            };
+            xhr.onerror = function () { reject(new Error('Erreur réseau')); };
+            xhr.ontimeout = function () { reject(new Error('Timeout')); };
+            xhr.send(blob);
+          });
+        }
+        let uploadData = null, lastErr = null;
+        for (let attempt = 1; attempt <= 3; attempt++) {
+          try { uploadData = await kzUpload(); lastErr = null; break; }
+          catch (err) { lastErr = err; if (attempt < 3) await new Promise(r => setTimeout(r, 1500 * attempt)); }
+        }
+        if (lastErr || !uploadData || !uploadData.url) throw (lastErr || new Error('Upload échoué après 3 tentatives'));
+        // Toujours l'URL du Worker (fini le lien github périmé qui tombait en 404).
+        const pngUrl = uploadData.url;
+        let kzResteePre = kzPre;
+        // KZ_PRENOMS : PNG pré-généré devenu faux (option prénoms cochée ou
+        // décochée pendant sa fabrication) alors qu'une commande l'attend :
+        // on en refabrique un, à jour, au lieu de le confirmer.
+        if (kzPre && window.__kzPrintConfirmer && window.__kzPrintPerime) {
+          window.__kzPrinting = false; window.__kzPrintConfirmer = false; window.__kzPrintPerime = false;
+          return kzImprimer(Object.assign({}, data, { pre: 0 }));
+        }
+        if (kzPre && window.__kzPrintConfirmer) {
+          // Une commande attend ce PNG : on le rend permanent tout de suite.
+          if (await kzConfirmeFichier(filename)) kzResteePre = false;
+        }
+        window.__kzPrinting = false;
+        window.__kzPrintConfirmer = false;
+        const kzpZ = kzpZoneEffective();   // KZ_PRENOMS : zone à remplir par l'admin
+        const kzMsg = kzResteePre ? { type: 'PRINT_PNG_READY', url: pngUrl, pre: true }
+                                  : { type: 'PRINT_PNG_READY', url: pngUrl };
+        if (kzpZ) kzMsg.prenomZone = kzpZ;
+        kzPost(kzMsg);
+      } catch(e) {
+        window.__kzPrinting = false;
+        window.__kzPrintConfirmer = false;
+        console.error('generatePrintPNG error:', e);
+        kzPost({ type: 'PRINT_PNG_ERROR', error: e.message });
+      }
+    };
+    kzImprimer(data);
+    return;
+  }
+
+  if (data.type === 'UPDATE_COLOR' && data.value) {
+    state.gobeletColor = data.value;
+    if (data.opacity !== undefined) CFG.gobelet_opacity = data.opacity;
+    if (data.textColorOverride) { (CFG.text_zones || []).forEach(z => { z._colorOverride = data.textColorOverride; }); }
+    else { (CFG.text_zones || []).forEach(z => { delete z._colorOverride; }); }
+    drawTexture();
+    if (bodyMaterial && bodyMaterial.map) bodyMaterial.map.needsUpdate = true;
+  }
+
+  if (data.type === 'UPDATE_PHOTO' && data.zoneId && data.value) {
+    const img = new Image();
+    // P6-10 : on garde la photo telle que reçue (fichier d'origine du client)
+    // pour pouvoir la déposer sur le proxy si le thème la demande.
+    const kzSource = (typeof data.value === 'string') ? data.value : null;
+    img.onload = function() {
+      state.photos[data.zoneId] = img;
+      state.photoSrc[data.zoneId] = kzSource;
+      state.photoCrop[data.zoneId] = {zoom: 1, offsetX: 0, offsetY: 0};
+      state.activeCropZone = data.zoneId;
+      photoEditMode = true;
+      drawTexture(); if (bodyMaterial && bodyMaterial.map) bodyMaterial.map.needsUpdate = true;
+      kzPost({type: 'PHOTO_READY', zoneId: data.zoneId});
+    };
+    img.src = data.value;
+  }
+
+  if (data.type === 'PHOTO_CROP' && data.zoneId) {
+    if (!state.photoCrop[data.zoneId]) state.photoCrop[data.zoneId] = {zoom:1, offsetX:0, offsetY:0};
+    if (data.zoom !== undefined) state.photoCrop[data.zoneId].zoom = Math.max(0.5, Math.min(5, data.zoom));
+    if (data.offsetX !== undefined) state.photoCrop[data.zoneId].offsetX = data.offsetX;
+    if (data.offsetY !== undefined) state.photoCrop[data.zoneId].offsetY = data.offsetY;
+    drawTexture(); if (bodyMaterial && bodyMaterial.map) bodyMaterial.map.needsUpdate = true;
+  }
+
+  if (data.type === 'PHOTO_CROP_RESET' && data.zoneId) {
+    state.photoCrop[data.zoneId] = {zoom:1, offsetX:0, offsetY:0};
+    drawTexture(); if (bodyMaterial && bodyMaterial.map) bodyMaterial.map.needsUpdate = true;
+  }
+});
+
+// ══════════════════════════════════════════════════════════════════
+//  Capture « aperçu » (REQUEST_PREVIEW_SCREENSHOT et REQUEST_MOCKUP_PNG).
+//  Code d'origine de REQUEST_PREVIEW_SCREENSHOT, inchangé, mis en commun.
+// ══════════════════════════════════════════════════════════════════
+function kzCaptureApercu() {
+  const savedRotY = rotY;
+  gobeletGroup.rotation.y = 0;
+  // KZ_ZOOM v1 — l'aperçu joint à la commande ne doit jamais être un gros plan
+  const dataUrl = kzCaptureNeutre(function() {
+    renderer.render(scene, camera);
+    return renderer.domElement.toDataURL('image/jpeg', 0.88);
+  });
+  gobeletGroup.rotation.y = savedRotY;
+  renderer.render(scene, camera);
+  return dataUrl;
+}
+
+// P6-06 : rend permanent un fichier déposé avec pre=1 (POST /confirmer?key=…).
+// Au pire (proxy ancien, réseau), renvoie false : rien n'est bloqué.
+function kzConfirmeFichier(cle) {
+  return new Promise(function (resolve) {
+    let fini = false;
+    const t = setTimeout(function () { if (!fini) { fini = true; resolve(false); } }, 8000);
+    try {
+      fetch(PROXY_URL + '/confirmer?key=' + encodeURIComponent(cle), { method: 'POST', keepalive: true })
+        .then(function (r) { if (!fini) { fini = true; clearTimeout(t); resolve(!!(r && r.ok)); } })
+        .catch(function () { if (!fini) { fini = true; clearTimeout(t); resolve(false); } });
+    } catch (e) { if (!fini) { fini = true; clearTimeout(t); resolve(false); } }
+  });
+}
+
+// ══════════════════════════════════════════════════════════════════
+//  KZ_PHOTO_SOURCE v1 — P6-10
+//  Dépose sur le proxy la photo ORIGINALE envoyée par le client (celle
+//  reçue par UPDATE_PHOTO, avant tout recadrage), pour que l'atelier
+//  puisse la retravailler. Ne touche pas au PNG imprimeur : l'envoi
+//  attend même la fin d'une génération de PNG en cours pour ne pas lui
+//  prendre de bande passante.
+//  Fichier : orders/<inversé>-<rand>-photo-source-<zone>.<jpg|png|webp>
+//  (l'extension suit le vrai format ; un format que le proxy n'accepte
+//  pas — HEIC, GIF… — est réencodé en JPEG). Plafond 8 Mo (sous la limite
+//  du proxy, 20 Mo depuis KZ_PRINT_2800) : au-delà, réencodage JPEG, puis
+//  réduction si nécessaire.
+// ══════════════════════════════════════════════════════════════════
+const KZ_PHOTO_MAX = 8 * 1024 * 1024;
+
+function kzBlobDepuisDataUrl(dataUrl) {
+  return fetch(dataUrl).then(function (r) { return r.blob(); });
+}
+
+function kzReencodeJpeg(img, echelle) {
+  return new Promise(function (resolve) {
+    try {
+      const w = Math.max(1, Math.round((img.naturalWidth || img.width) * echelle));
+      const h = Math.max(1, Math.round((img.naturalHeight || img.height) * echelle));
+      const c = document.createElement('canvas');
+      c.width = w; c.height = h;
+      const x = c.getContext('2d');
+      x.fillStyle = '#ffffff'; x.fillRect(0, 0, w, h);   // JPEG : pas de transparence
+      x.drawImage(img, 0, 0, w, h);
+      c.toBlob(function (b) { resolve(b); }, 'image/jpeg', 0.92);
+    } catch (e) { resolve(null); }
+  });
+}
+
+async function kzPreparePhoto(zoneId) {
+  const src = state.photoSrc[zoneId];
+  const img = state.photos[zoneId];
+  if (!src || !img) return null;
+  let blob = await kzBlobDepuisDataUrl(src);
+  const EXT = { 'image/jpeg': 'jpg', 'image/png': 'png', 'image/webp': 'webp' };
+  let ext = EXT[blob.type];
+  if (!ext || blob.size > KZ_PHOTO_MAX) {
+    let echelle = 1;
+    blob = await kzReencodeJpeg(img, echelle);
+    while (blob && blob.size > KZ_PHOTO_MAX && echelle > 0.2) {
+      echelle *= Math.sqrt(KZ_PHOTO_MAX / blob.size) * 0.95;
+      blob = await kzReencodeJpeg(img, echelle);
+    }
+    if (!blob || blob.size > KZ_PHOTO_MAX) return null;
+    ext = 'jpg';
+  }
+  return { blob: blob, ext: ext };
+}
+
+function kzDeposeBinaire(chemin, blob) {
+  return new Promise(function (resolve, reject) {
+    const xhr = new XMLHttpRequest();
+    xhr.open('POST', PROXY_URL + '/file?path=' + encodeURIComponent(chemin), true);
+    xhr.setRequestHeader('Content-Type', blob.type || 'application/octet-stream');
+    xhr.setRequestHeader('X-Auth-Key', PROXY_KEY);
+    xhr.timeout = 60000;
+    xhr.onload = function () {
+      if (xhr.status >= 200 && xhr.status < 300) {
+        try { const j = JSON.parse(xhr.responseText); if (j && j.url) { resolve(j.url); return; } } catch (e) {}
+        reject(new Error('Réponse invalide'));
+      } else { reject(new Error('Envoi échoué : ' + xhr.status)); }
+    };
+    xhr.onerror = function () { reject(new Error('Erreur réseau')); };
+    xhr.ontimeout = function () { reject(new Error('Délai dépassé')); };
+    xhr.send(blob);
+  });
+}
+
+async function kzEnvoiePhotosSources(data) {
+  const urls = {};
+  try {
+    // Laisse d'abord finir le PNG imprimeur (au plus 90 s d'attente).
+    const t0 = Date.now();
+    while (window.__kzPrinting && Date.now() - t0 < 90000) {
+      await new Promise(function (r) { setTimeout(r, 250); });
+    }
+    const zones = (Array.isArray(data.zoneIds) && data.zoneIds.length)
+      ? data.zoneIds : Object.keys(state.photoSrc);
+    for (const zoneId of zones) {
+      const src = state.photoSrc[zoneId];
+      if (!src) continue;
+      // Même photo déjà déposée (nouvel essai du thème) : on réutilise l'adresse.
+      const deja = state.photoSrcEnvoyee[zoneId];
+      if (deja && deja.src === src) { urls[zoneId] = deja.url; continue; }
+      try {
+        const p = await kzPreparePhoto(zoneId);
+        if (!p) continue;
+        const inverted = String(9999999999 - Math.floor(Date.now() / 1000)).padStart(10, '0');
+        const rand = Math.random().toString(36).slice(2, 6);
+        const zoneSlug = String(zoneId).replace(/[^A-Za-z0-9_-]+/g, '-').slice(0, 40) || 'zone';
+        const chemin = `orders/${inverted}-${rand}-photo-source-${zoneSlug}.${p.ext}`;
+        let url = null;
+        for (let essai = 1; essai <= 2 && !url; essai++) {
+          try { url = await kzDeposeBinaire(chemin, p.blob); }
+          catch (err) { if (essai < 2) await new Promise(function (r) { setTimeout(r, 1500); }); }
+        }
+        if (url) {
+          urls[zoneId] = url;
+          state.photoSrcEnvoyee[zoneId] = { src: src, url: url };
+        }
+      } catch (err) { console.warn('[kuztom] photo source ' + zoneId + ' :', err && err.message); }
+    }
+  } catch (err) { console.warn('[kuztom] photos sources :', err && err.message); }
+  kzPost({ type: 'PHOTO_SOURCES_READY', urls: urls });
+}
+
+function showError(msg) {
+  const el  = document.getElementById('error-msg');
+  const txt = document.getElementById('error-text');
+  if (txt) txt.textContent = msg;
+  if (el)  el.classList.add('visible');
+  hideLoading();
+}
+
+
+// ══════════════════════════════════════════════════════════════════
+//  KZ_GIVRE v1 (30/12/2026, Allan) — ESSAI, thème « Kuztom modif Canva » seulement
+//  Rendu À L'ÉCRAN : plastique givré, fond caramel, ombre au sol, encre un peu
+//  plus présente, flèches « Faites glisser », boutons en capsules.
+//  Ne touche NI au fichier imprimeur (REQUEST_PRINT_PNG dessine sur son propre
+//  canvas), NI aux designs, NI aux messages échangés avec le thème.
+//  Une erreur ici = retour automatique à l'ancien rendu.
+//  Copie du viewer en ligne : celui-ci n'est pas modifié. ?rendu=ancien = ancien rendu.
+// ══════════════════════════════════════════════════════════════════
+const KZG_BASE = { teinte: '#fbfaf8', rug: .34, amb: .74, fen: 4, dos: .5, bord: .42, reflet: .30, plat: 1.2, a: .44, pied: .42, grad: 0, y0: -9, y1: -8, ren: 1.5, som: 1 };
+const KZG_VERRE = { plat: 1, bord: .45, reflet: .28, a: .40, pied: .66, dos: .3, y0: -.026, y1: -.008 };
+const KZG_FLUTE = { y0: -.030, y1: -.006 };
+const KZG_GIVRE_GOB = { teinte: '#f3f1ee', reflet: .24, fen: 3.2, a: .52 };
+const KZG_GIVRE_VERRE = { a: .46, grad: .26, pied: .80, dos: .36, teinte: '#f0edea' };
+const KZG_BLANC = { a: 1, bord: 0, pied: 1, dos: 0, teinte: '#f4f2ee', plat: 1 };
+const KZG_COULEUR = { a: .72, bord: .2, dos: .12, plat: 1.1, som: 0 };
+// couleur enregistrée dans les designs → couleur du plastique à l'écran
+const KZG_TEINTES = { '#121212': '#070707', '#144dbb': '#0757c7', '#0da0e0': '#07c1ff', '#078630': '#07a736', '#c21816': '#e30707', '#c6621b': '#f26f07', '#d9b308': '#f8d807', '#b62d57': '#e30777' };
+const KZG_OMBRES = {"g": "data:image/webp;base64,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", "v": "data:image/webp;base64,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"};
+const KZG = { ok: false, off: params.get('rendu') === 'ancien', env: {}, mats: [], u: null, dos: null, dosTex: null, piv: null, bg: null };
+
+function kzgRVB(h) { h = parseHexColor(h).slice(1); if (h.length === 3) h = h.replace(/./g, '$&$&'); return [0, 2, 4].map(i => parseInt(h.substr(i, 2), 16) || 0); }
+function kzgProfil() {
+  const url = modele3DCourant().url || '', verre = kzEstVerrerie(), c = kzgRVB(state.gobeletColor), mx = Math.max.apply(0, c), mn = Math.min.apply(0, c);
+  const P = Object.assign({}, KZG_BASE, verre ? KZG_VERRE : {}, /Flute/.test(url) ? KZG_FLUTE : {});
+  if (mn > 200 && mx - mn < 40) return Object.assign(P, CFG.gobelet_opacity === 0 ? KZG_BLANC : verre ? KZG_GIVRE_VERRE : KZG_GIVRE_GOB);
+  Object.assign(P, KZG_COULEUR); P.teinte = state.gobeletColor;
+  let best = 50;
+  Object.keys(KZG_TEINTES).forEach(h => { const k = kzgRVB(h), d = Math.hypot(k[0] - c[0], k[1] - c[1], k[2] - c[2]); if (d < best) { best = d; P.teinte = KZG_TEINTES[h]; P.som = h === '#d9b308' ? 1 : 0; } });
+  if (CFG.gobelet_opacity === 0) { P.a = 1; P.dos = 0; }
+  return P;
+}
+// Lumière de studio : grande fenêtre douce à gauche, petite à droite.
+function kzgEnv(P) {
+  const cle = P.amb + '|' + P.fen;
+  if (KZG.env[cle]) return KZG.env[cle];
+  const es = new THREE.Scene();
+  const box = (i, x, y, z, w, h) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ color: new THREE.Color('#ffffff').multiplyScalar(i), side: THREE.DoubleSide })); m.position.set(x, y, z); m.lookAt(0, 0, 0); es.add(m); };
+  es.add(new THREE.Mesh(new THREE.SphereGeometry(20, 32, 16), new THREE.MeshBasicMaterial({ color: new THREE.Color(P.amb, P.amb, P.amb * 1.01), side: THREE.BackSide })));
+  box(P.fen, -8, 2.5, 2.6, 2.6, 10); box(P.fen * .45, 9, 2, 1, 2.5, 10); box(P.fen * .5, 0, 11, 2, 9, 6);
+  const pm = new THREE.PMREMGenerator(renderer), t = pm.fromScene(es, .03).texture;
+  pm.dispose();
+  return (KZG.env[cle] = t);
+}
+// Une fois, au démarrage : fond, lumières, ombre qui ne tourne pas avec le gobelet.
+function kzgInit() {
+  if (KZG.off) return;
+  try {
+    scene.traverse(o => { if (o.isAmbientLight) o.intensity = 0; if (o.isDirectionalLight) { if (o.position.z > 0) { o.intensity = .35; o.position.set(-4, 4, 4); } else o.intensity = 0; } });
+    const c = document.createElement('canvas'); c.width = c.height = 1024;
+    const g = c.getContext('2d'), q = g.createRadialGradient(512, 560, 40, 512, 512, 760);
+    q.addColorStop(0, '#efe0cb'); q.addColorStop(1, '#cbb090'); g.fillStyle = q; g.fillRect(0, 0, 1024, 1024);
+    const bg = new THREE.CanvasTexture(c); bg.encoding = THREE.sRGBEncoding; scene.background = KZG.bg = bg;
+    const im = new Image();
+    im.onload = () => { g.drawImage(im, 0, 0, 1024, 1024); bg.needsUpdate = true; kzActivite(); };
+    im.src = 'fond-caramel.jpg';
+    const rendre = renderer.render.bind(renderer);
+    renderer.render = function (s, cam) {
+      if (s === scene) {
+        if (KZG.piv) KZG.piv.rotation.y = -gobeletGroup.rotation.y;
+        const a = camera.aspect || 1;            // fond jamais étiré : il couvre le cadre
+        if (a >= 1) { bg.repeat.set(1, 1 / a); bg.offset.set(0, (1 - 1 / a) / 2); } else { bg.repeat.set(a, 1); bg.offset.set((1 - a) / 2, 0); }
+        kzgIndice();
+      }
+      rendre(s, cam);
+    };
+  } catch (e) { KZG.off = true; try { console.warn('[kuztom] rendu givré ignoré :', e && e.message); } catch (_) {} }
+}
+function kzgPlastique(passe, verre, YB, YT) {
+  const U = KZG.u, m = new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: KZG_BASE.rug, metalness: 0, envMapIntensity: 1, transparent: true, depthWrite: verre && passe === 2, side: THREE.FrontSide });
+  m.onBeforeCompile = function (sh) {
+    Object.assign(sh.uniforms, { kA: U.a, kG: U.grad, kF: U.plat, kR: U.reflet, kE: U.bord, kB: U.pied, y0: U.y0, y1: U.y1, tD: { value: KZG.dosTex }, kD: (passe === 1 && !verre) ? U.dos : { value: 0 }, yb: { value: YB }, yt: { value: YT } });
+    sh.vertexShader = 'varying float vOut,vKy,vNy;varying vec2 kUv;\n' + sh.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\nvOut=dot(normal.xz,normalize(position.xz+1e-6));vKy=position.y;vNy=normal.y;kUv=uv;');
+    sh.fragmentShader = 'varying float vOut,vKy,vNy;varying vec2 kUv;uniform float kG,kF,kR,yb,yt,kA,kE,kB,y0,y1,kD;uniform sampler2D tD;\n' + sh.fragmentShader
+      .replace('#include <clipping_planes_fragment>', '#include <clipping_planes_fragment>\n' + (passe === 1 ? (verre ? 'if(vOut>-.02)discard;' : 'if(vOut>.3)discard;') : (verre ? 'if(vOut<=-.02)discard;' : 'if(vOut<=.3)discard;')))
+      .replace('#include <map_fragment>', 'if(kD>0.&&vOut<-.5){vec4 d=texture2D(tD,kUv);diffuseColor.rgb=mix(diffuseColor.rgb,d.a>0.?pow(d.rgb,vec3(2.2)):vec3(1.),d.a*kD);}')
+      .replace(/gl_FragColor = vec4\( outgoingLight, diffuseColor.a \);/, `
+        vec3 sp=reflectedLight.directSpecular+reflectedLight.indirectSpecular; vec3 df=outgoingLight-sp;
+        float fr=pow(1.-abs(dot(normalize(vNormal),normalize(vViewPosition))),2.2);
+        float a=clamp(kA+kG*(1.-smoothstep(yb,yb+(yt-yb)*.85,vKy))+fr*kE,0.,1.); a=mix(kB,a,smoothstep(y0,y1,vKy));
+        ${passe === 1 && !verre ? 'a=min(1.,a+texture2D(tD,kUv).a*kD*step(vOut,-.5)*.6);' : ''}
+        vec3 nv=normalize(vNormal); if(dot(nv,normalize(vViewPosition))<0.)nv=-nv;
+        float mur=1.-smoothstep(.55,.85,abs(vNy));
+        a*=mix(kF,1.,mur);
+        ${passe === 1 ? 'float ef=mix(1.,1.-smoothstep(.0,.55,fr),mur); a*=ef; sp*=ef;' + (verre ? '' : 'float bz=mix(.22,1.,smoothstep(yb,yb+(yt-yb)*.42,vKy)); a*=mix(1.,bz,mur); sp*=mix(1.,bz,mur);') + ' df*=mix(1.22,1.,mur);' : 'sp*=1.-.65*fr*mur;'}
+        df*=1.-.10*fr-.04*smoothstep(0.,1.,nv.x)*mur;
+        ${passe === 2 ? 'float hx=(nv.x+.50)/.13, h2=(nv.x-.90)/.075; sp+=vec3(kR*(exp(-hx*hx)+1.05*exp(-h2*h2)))*mur*smoothstep(yb,yb+(yt-yb)*.25,vKy)*(1.-.35*smoothstep(yb+(yt-yb)*.6,yt,vKy));' : ''}
+        ${passe === 1 && verre ? 'float rb=smoothstep(yt-.0022,yt-.0006,vKy); a=max(a,rb*.8); df=mix(df,vec3(.93),rb*.7);' : ''}
+        float s=clamp(max(sp.r,max(sp.g,sp.b)),0.,1.); float a2=a+s*(1.-a);
+        gl_FragColor=vec4((df*a+sp)/max(a2,.001),a2);`);
+    if (sh.fragmentShader.indexOf('float a2=') < 0) console.error('KZ_GIVRE : matière non appliquée');
+  };
+  m.customProgramCacheKey = () => 'kzg' + passe + verre;
+  KZG.mats.push(m);
+  return m;
+}
+// Encre un peu plus présente (« dosage léger ») : à l'écran seulement. Blancs, gris et noirs inchangés.
+function kzgEncre() {
+  const U = KZG.u, m = new THREE.MeshBasicMaterial({ map: window._gobeletTexture, transparent: true, opacity: .97, depthWrite: false, side: THREE.FrontSide });
+  m.onBeforeCompile = function (sh) {
+    sh.uniforms.kRen = U.ren; sh.uniforms.kSom = U.som;
+    sh.fragmentShader = 'uniform float kRen,kSom;\n' + sh.fragmentShader.replace('#include <map_fragment>', `#include <map_fragment>
+      { vec3 k0=diffuseColor.rgb; float mx=max(k0.r,max(k0.g,k0.b)), mn=min(k0.r,min(k0.g,k0.b)), L0=dot(k0,vec3(.2126,.7152,.0722));
+        float w=smoothstep(.10,.32,(mx-mn)/max(mx,.001))*smoothstep(.04,.40,L0);
+        float plein=texture2D(map,vUv,4.).a; w*=mix(1.,.22,smoothstep(.45,.85,plein));
+        w*=kSom; float ja=clamp((min(k0.r,k0.g)-k0.b)/max(mx,.001),0.,1.)*step(k0.g,k0.r);
+        vec3 k1=mix(vec3(L0),k0,1.+.16*kRen*w)*(1.-.17*kRen*w);
+        k1.g*=1.-.05*kRen*w*ja; diffuseColor.rgb=clamp(k1,0.,1.); diffuseColor.a=diffuseColor.a<.999?1.-pow(1.-min(diffuseColor.a,1.),1.+.45*kRen):diffuseColor.a; }`);
+  };
+  m.customProgramCacheKey = () => 'kzgEncre';
+  return m;
+}
+// Après chaque chargement de modèle : remplace les matières du gobelet, du verre ou de la flûte.
+function kzgPose(racine) {
+  KZG.ok = false; KZG.piv = null; KZG.attente = null;
+  if (KZG.off) return;
+  try {
+    const verre = kzEstVerrerie(), nomImpr = modele3DCourant().mesh_impression, L = [];
+    racine.traverse(o => { if (o.isMesh && echoObjs.indexOf(o) < 0) L.push(o); });
+    const coque = m => verre ? m.name === nomImpr : /Mesh_0|Cylinder_1/.test(m.name);
+    const corps = L.filter(m => !coque(m)), coques = L.filter(coque);
+    if (!corps.length || !coques.length) return;       // modèle inconnu : ancien rendu
+    let YB = 0, YT = 0;
+    L.forEach(o => { o.geometry.computeBoundingBox(); YB = Math.min(YB, o.geometry.boundingBox.min.y); YT = Math.max(YT, o.geometry.boundingBox.max.y); });
+    const P = kzgProfil(); if (verre) YB = P.y0;
+    KZG.u = {}; ['a', 'grad', 'plat', 'reflet', 'bord', 'pied', 'y0', 'y1', 'dos', 'ren', 'som'].forEach(k => { KZG.u[k] = { value: P[k] }; });
+    if (!KZG.dos) {
+      KZG.dos = document.createElement('canvas');
+      KZG.dosTex = new THREE.CanvasTexture(KZG.dos); KZG.dosTex.flipY = false; KZG.dosTex.encoding = THREE.sRGBEncoding;
+      KZG.dosTex.generateMipmaps = false; KZG.dosTex.minFilter = KZG.dosTex.magFilter = THREE.LinearFilter;
+      KZG.dosTex.wrapS = KZG.dosTex.wrapT = THREE.RepeatWrapping;
+    }
+    KZG.mats = [];
+    let bas = null;
+    echoObjs.forEach(o => { if (o.parent) o.parent.remove(o); }); echoObjs = [];
+    coques.forEach(m => {
+      m.material = kzgEncre(); m.renderOrder = 20;
+      if (verre) { const b = m.clone(); b.material = KZG.matDos = new THREE.MeshBasicMaterial({ map: KZG.dosTex, transparent: true, opacity: P.dos, side: THREE.BackSide, depthWrite: false, depthTest: false }); b.renderOrder = 5; m.parent.add(b); }
+    });
+    corps.forEach(m => {
+      const f = m.clone(); f.material = kzgPlastique(1, verre, YB, YT); f.renderOrder = 1; m.parent.add(f);
+      m.material = kzgPlastique(2, verre, YB, YT); m.renderOrder = 10; bas = m;
+    });
+    // Ombre posée au sol, toujours du même côté que la lumière du fond.
+    const bb = bas.geometry.boundingBox, pos = bas.geometry.attributes.position; let r = 0;
+    for (let i = 0; i < pos.count; i++) if (pos.getY(i) < bb.min.y + .004) r = Math.max(r, Math.hypot(pos.getX(i), pos.getZ(i)));
+    const c = document.createElement('canvas'); c.width = c.height = 512; const x = c.getContext('2d'), ot = new THREE.CanvasTexture(c), oi = new Image();
+    oi.onload = () => {
+      x.imageSmoothingQuality = 'high'; x.drawImage(oi, 0, 0, 512, 512);
+      const si = x.getImageData(0, 0, 512, 512), S = si.data;
+      for (let i = 3; i < S.length; i += 4) if (S[i] > 0) { S[i] = Math.max(0, S[i] + (Math.random() - .5) * 5); S[i - 3] = 58; S[i - 2] = 44; S[i - 1] = 32; }
+      x.putImageData(si, 0, 0); ot.needsUpdate = true; kzActivite();
+    };
+    oi.src = verre ? KZG_OMBRES.v : KZG_OMBRES.g;
+    const pl = new THREE.Mesh(new THREE.PlaneGeometry(8 * r, 8 * r), new THREE.MeshBasicMaterial({ map: ot, transparent: true, depthWrite: false, side: THREE.DoubleSide }));
+    pl.rotation.x = -Math.PI / 2; pl.renderOrder = -5;
+    const piv = new THREE.Group(); piv.position.y = bb.min.y - .0004; piv.add(pl);
+    KZG.attente = { piv: piv, parent: bas.parent };   // posée après la mesure du modèle (kzgMaj), sinon elle fausserait le cadrage
+    KZG.ok = true;
+  } catch (e) {
+    KZG.off = true; KZG.ok = false; try { console.warn('[kuztom] rendu givré ignoré :', e && e.message); } catch (_) {}
+    setTimeout(loadGobelet, 0);
+  }
+}
+// À chaque dessin : la teinte choisie, et l'encre du dos (floue) vue à travers le plastique.
+function kzgMaj() {
+  if (!KZG.ok) return;
+  if (KZG.attente) { const a = KZG.attente; KZG.attente = null; a.parent.add(a.piv); KZG.piv = a.piv; }
+  const P = kzgProfil(), t = new THREE.Color(P.teinte).convertSRGBToLinear(), env = kzgEnv(P);
+  Object.keys(KZG.u).forEach(k => { KZG.u[k].value = P[k]; });
+  KZG.mats.forEach(m => { m.color.copy(t); if (m.envMap !== env) { m.envMap = env; m.needsUpdate = true; } });
+  if (KZG.matDos) KZG.matDos.opacity = P.dos;
+  if (P.dos > 0) {      // flou par réduction : marche partout, iPhone compris
+    const W = textureCanvas.width, H = textureCanvas.height, w = Math.round(W / 11), h = Math.round(H / 11);
+    if (!KZG.tmp) KZG.tmp = document.createElement('canvas');
+    KZG.tmp.width = Math.round(W / 4); KZG.tmp.height = Math.round(H / 4);
+    const a = KZG.tmp.getContext('2d'); a.imageSmoothingQuality = 'high'; a.drawImage(textureCanvas, 0, 0, KZG.tmp.width, KZG.tmp.height);
+    if (KZG.dos.width !== w || KZG.dos.height !== h) { KZG.dos.width = w; KZG.dos.height = h; KZG.dosTex.dispose(); }
+    const b = KZG.dos.getContext('2d'); b.imageSmoothingQuality = 'high'; b.clearRect(0, 0, w, h);
+    b.drawImage(KZG.tmp, 0, 0, w, h);
+    KZG.dosTex.needsUpdate = true;
+  }
+}
+
+// ── Flèches « Faites glisser » : disparaissent dès que le client tourne le gobelet ──
+const KZG_FLECHES = {"t": "<svg class=arc viewBox=\"0 0 700 700\"  style=\"filter:drop-shadow(0 1px 3px rgba(255,255,255,.55))\"><defs><linearGradient id=kzlt x1=0 x2=1><stop offset=0 stop-color=#3d2c1c /><stop offset=1 stop-color=#3d2c1c stop-opacity=.35 /><\/linearGradient><linearGradient id=kzrt x1=1 x2=0><stop offset=0 stop-color=#3d2c1c /><stop offset=1 stop-color=#3d2c1c stop-opacity=.35 /><\/linearGradient><\/defs>\n<g fill=none stroke-width=3.6 stroke-linecap=round stroke-linejoin=round><path d=\"M161.6 571.5 L160.1 573.2 L158.7 575.0 L157.5 576.7 L156.5 578.5 L155.6 580.3 L155.0 582.1 L154.5 583.9 L154.1 585.7 L154.0 587.5 L154.0 589.3 L154.3 591.1 L154.7 592.9 L155.2 594.7 L156.0 596.5 L156.9 598.3 L158.0 600.0 L159.2 601.8 L160.7 603.5 L162.3 605.3 L164.1 607.0 L166.0 608.7 L168.1 610.4 L170.4 612.0 L172.9 613.7 L175.5 615.3 L178.2 616.9 L181.1 618.5 L184.2 620.0 L187.4 621.5 L190.8 623.0 L194.3 624.4 L198.0 625.9 L201.7 627.2 L205.7 628.6 L209.7 629.9 L213.9 631.2 L218.2 632.4 L222.6 633.6 L227.2 634.8 L231.8 635.9\" stroke=url(#kzlt) /><path d=\"M538.4 571.5 L539.9 573.2 L541.3 575.0 L542.5 576.7 L543.5 578.5 L544.4 580.3 L545.0 582.1 L545.5 583.9 L545.9 585.7 L546.0 587.5 L546.0 589.3 L545.7 591.1 L545.3 592.9 L544.8 594.7 L544.0 596.5 L543.1 598.3 L542.0 600.0 L540.8 601.8 L539.3 603.5 L537.7 605.3 L535.9 607.0 L534.0 608.7 L531.9 610.4 L529.6 612.0 L527.1 613.7 L524.5 615.3 L521.8 616.9 L518.9 618.5 L515.8 620.0 L512.6 621.5 L509.2 623.0 L505.7 624.4 L502.0 625.9 L498.3 627.2 L494.3 628.6 L490.3 629.9 L486.1 631.2 L481.8 632.4 L477.4 633.6 L472.8 634.8 L468.2 635.9\" stroke=url(#kzrt) /><path d=\"M160.4 586.4 L161.6 571.5 L147.7 577.2\" stroke=#3d2c1c /><path d=\"M552.3 577.2 L538.4 571.5 L539.6 586.4\" stroke=#3d2c1c /><\/g>\n<text x=350 y=657 text-anchor=middle font-family=\"DM Sans\",system-ui,sans-serif font-size=26 font-weight=600 letter-spacing=.3 fill=#3d2c1c>Faites glisser<\/text><\/svg>", "c": "<svg class=arc viewBox=\"0 0 700 700\"  style=\"filter:drop-shadow(0 1px 3px rgba(255,255,255,.55))\"><defs><linearGradient id=kzlc x1=0 x2=1><stop offset=0 stop-color=#3d2c1c /><stop offset=1 stop-color=#3d2c1c stop-opacity=.35 /><\/linearGradient><linearGradient id=kzrc x1=1 x2=0><stop offset=0 stop-color=#3d2c1c /><stop offset=1 stop-color=#3d2c1c stop-opacity=.35 /><\/linearGradient><\/defs>\n<g fill=none stroke-width=3.6 stroke-linecap=round stroke-linejoin=round><path d=\"M161.6 571.5 L160.1 573.2 L158.7 575.0 L157.5 576.7 L156.5 578.5 L155.6 580.3 L155.0 582.1 L154.5 583.9 L154.1 585.7 L154.0 587.5 L154.0 589.3 L154.3 591.1 L154.7 592.9 L155.2 594.7 L156.0 596.5 L156.9 598.3 L158.0 600.0 L159.2 601.8 L160.7 603.5 L162.3 605.3 L164.1 607.0 L166.0 608.7 L168.1 610.4 L170.4 612.0 L172.9 613.7 L175.5 615.3 L178.2 616.9 L181.1 618.5 L184.2 620.0 L187.4 621.5 L190.8 623.0 L194.3 624.4 L198.0 625.9 L201.7 627.2 L205.7 628.6 L209.7 629.9 L213.9 631.2 L218.2 632.4 L222.6 633.6 L227.2 634.8 L231.8 635.9\" stroke=url(#kzlc) /><path d=\"M538.4 571.5 L539.9 573.2 L541.3 575.0 L542.5 576.7 L543.5 578.5 L544.4 580.3 L545.0 582.1 L545.5 583.9 L545.9 585.7 L546.0 587.5 L546.0 589.3 L545.7 591.1 L545.3 592.9 L544.8 594.7 L544.0 596.5 L543.1 598.3 L542.0 600.0 L540.8 601.8 L539.3 603.5 L537.7 605.3 L535.9 607.0 L534.0 608.7 L531.9 610.4 L529.6 612.0 L527.1 613.7 L524.5 615.3 L521.8 616.9 L518.9 618.5 L515.8 620.0 L512.6 621.5 L509.2 623.0 L505.7 624.4 L502.0 625.9 L498.3 627.2 L494.3 628.6 L490.3 629.9 L486.1 631.2 L481.8 632.4 L477.4 633.6 L472.8 634.8 L468.2 635.9\" stroke=url(#kzrc) /><path d=\"M160.4 586.4 L161.6 571.5 L147.7 577.2\" stroke=#3d2c1c /><path d=\"M552.3 577.2 L538.4 571.5 L539.6 586.4\" stroke=#3d2c1c /><\/g>\n<text x=350 y=657 text-anchor=middle font-family=\"DM Sans\",system-ui,sans-serif font-size=26 font-weight=600 letter-spacing=.3 fill=#3d2c1c>Faites glisser<\/text><\/svg>", "p": "<svg class=arc viewBox=\"0 0 700 700\"  style=\"filter:drop-shadow(0 1px 3px rgba(255,255,255,.55))\"><defs><linearGradient id=kzlp x1=0 x2=1><stop offset=0 stop-color=#3d2c1c /><stop offset=1 stop-color=#3d2c1c stop-opacity=.35 /><\/linearGradient><linearGradient id=kzrp x1=1 x2=0><stop offset=0 stop-color=#3d2c1c /><stop offset=1 stop-color=#3d2c1c stop-opacity=.35 /><\/linearGradient><\/defs>\n<g fill=none stroke-width=3.6 stroke-linecap=round stroke-linejoin=round><path d=\"M180.8 566.9 L179.5 568.6 L178.4 570.3 L177.4 571.9 L176.5 573.6 L175.7 575.3 L175.1 577.1 L174.6 578.8 L174.3 580.5 L174.1 582.2 L174.0 583.9 L174.1 585.7 L174.3 587.4 L174.6 589.1 L175.1 590.8 L175.7 592.6 L176.4 594.3 L177.3 596.0 L178.3 597.6 L179.5 599.3 L180.7 601.0 L182.1 602.6 L183.7 604.3 L185.4 605.9 L187.1 607.5 L189.1 609.1 L191.1 610.7 L193.3 612.2 L195.6 613.7 L198.0 615.2 L200.5 616.7 L203.2 618.2 L205.9 619.6 L208.8 621.0 L211.8 622.4 L214.8 623.7 L218.0 625.0 L221.3 626.3 L224.7 627.5 L228.2 628.8 L231.8 629.9\" stroke=url(#kzlp) /><path d=\"M519.2 566.9 L520.5 568.6 L521.6 570.3 L522.6 571.9 L523.5 573.6 L524.3 575.3 L524.9 577.1 L525.4 578.8 L525.7 580.5 L525.9 582.2 L526.0 583.9 L525.9 585.7 L525.7 587.4 L525.4 589.1 L524.9 590.8 L524.3 592.6 L523.6 594.3 L522.7 596.0 L521.7 597.6 L520.5 599.3 L519.3 601.0 L517.9 602.6 L516.3 604.3 L514.6 605.9 L512.9 607.5 L510.9 609.1 L508.9 610.7 L506.7 612.2 L504.4 613.7 L502.0 615.2 L499.5 616.7 L496.8 618.2 L494.1 619.6 L491.2 621.0 L488.2 622.4 L485.2 623.7 L482.0 625.0 L478.7 626.3 L475.3 627.5 L471.8 628.8 L468.2 629.9\" stroke=url(#kzrp) /><path d=\"M180.6 581.9 L180.8 566.9 L167.4 573.6\" stroke=#3d2c1c /><path d=\"M532.6 573.6 L519.2 566.9 L519.4 581.9\" stroke=#3d2c1c /><\/g>\n<text x=350 y=655 text-anchor=middle font-family=\"DM Sans\",system-ui,sans-serif font-size=26 font-weight=600 letter-spacing=.3 fill=#3d2c1c>Faites glisser<\/text><\/svg>", "v": "<svg class=arc viewBox=\"0 0 700 700\"  style=\"filter:drop-shadow(0 1px 3px rgba(255,255,255,.55))\"><defs><linearGradient id=kzlv x1=0 x2=1><stop offset=0 stop-color=#3d2c1c /><stop offset=1 stop-color=#3d2c1c stop-opacity=.35 /><\/linearGradient><linearGradient id=kzrv x1=1 x2=0><stop offset=0 stop-color=#3d2c1c /><stop offset=1 stop-color=#3d2c1c stop-opacity=.35 /><\/linearGradient><\/defs>\n<g fill=none stroke-width=3.6 stroke-linecap=round stroke-linejoin=round><path d=\"M152.9 580.2 L151.3 582.3 L149.8 584.5 L148.6 586.6 L147.5 588.8 L146.6 591.0 L145.9 593.2 L145.4 595.5 L145.1 597.7 L145.0 599.9 L145.1 602.1 L145.4 604.4 L145.9 606.6 L146.5 608.8 L147.4 611.0 L148.5 613.2 L149.7 615.4 L151.2 617.5 L152.8 619.7 L154.6 621.8 L156.6 623.9 L158.8 626.0 L161.2 628.1 L163.8 630.1 L166.5 632.1 L169.4 634.1 L172.5 636.0 L175.7 637.9 L179.2 639.8 L182.7 641.6 L186.5 643.4 L190.4 645.2 L194.4 646.9 L198.6 648.6 L203.0 650.2 L207.4 651.7 L212.1 653.3 L216.8 654.7 L221.7 656.2 L226.7 657.5 L231.8 658.8\" stroke=url(#kzlv) /><path d=\"M547.1 580.2 L548.7 582.3 L550.2 584.5 L551.4 586.6 L552.5 588.8 L553.4 591.0 L554.1 593.2 L554.6 595.5 L554.9 597.7 L555.0 599.9 L554.9 602.1 L554.6 604.4 L554.1 606.6 L553.5 608.8 L552.6 611.0 L551.5 613.2 L550.3 615.4 L548.8 617.5 L547.2 619.7 L545.4 621.8 L543.4 623.9 L541.2 626.0 L538.8 628.1 L536.2 630.1 L533.5 632.1 L530.6 634.1 L527.5 636.0 L524.3 637.9 L520.8 639.8 L517.3 641.6 L513.5 643.4 L509.6 645.2 L505.6 646.9 L501.4 648.6 L497.0 650.2 L492.6 651.7 L487.9 653.3 L483.2 654.7 L478.3 656.2 L473.3 657.5 L468.2 658.8\" stroke=url(#kzrv) /><path d=\"M152.7 595.2 L152.9 580.2 L139.5 586.8\" stroke=#3d2c1c /><path d=\"M560.5 586.8 L547.1 580.2 L547.3 595.2\" stroke=#3d2c1c /><\/g>\n<text x=350 y=681 text-anchor=middle font-family=\"DM Sans\",system-ui,sans-serif font-size=26 font-weight=600 letter-spacing=.3 fill=#3d2c1c>Faites glisser<\/text><\/svg>", "f": "<svg class=arc viewBox=\"0 0 700 700\"  style=\"filter:drop-shadow(0 1px 3px rgba(255,255,255,.55))\"><defs><linearGradient id=kzlf x1=0 x2=1><stop offset=0 stop-color=#3d2c1c /><stop offset=1 stop-color=#3d2c1c stop-opacity=.35 /><\/linearGradient><linearGradient id=kzrf x1=1 x2=0><stop offset=0 stop-color=#3d2c1c /><stop offset=1 stop-color=#3d2c1c stop-opacity=.35 /><\/linearGradient><\/defs>\n<g fill=none stroke-width=3.6 stroke-linecap=round stroke-linejoin=round><path d=\"M177.0 579.8 L175.6 581.6 L174.4 583.4 L173.4 585.3 L172.5 587.1 L171.7 589.0 L171.1 590.8 L170.6 592.7 L170.2 594.5 L170.1 596.4 L170.0 598.3 L170.1 600.1 L170.3 602.0 L170.7 603.9 L171.2 605.7 L171.9 607.6 L172.7 609.4 L173.7 611.3 L174.8 613.1 L176.0 614.9 L177.4 616.7 L178.9 618.5 L180.6 620.3 L182.4 622.0 L184.3 623.8 L186.3 625.5 L188.5 627.2 L190.8 628.8 L193.3 630.5 L195.9 632.1 L198.6 633.7 L201.4 635.2 L204.3 636.8 L207.4 638.3 L210.5 639.7 L213.8 641.2 L217.2 642.6 L220.7 643.9 L224.3 645.2 L228.0 646.5 L231.8 647.8\" stroke=url(#kzlf) /><path d=\"M523.0 579.8 L524.4 581.6 L525.6 583.4 L526.6 585.3 L527.5 587.1 L528.3 589.0 L528.9 590.8 L529.4 592.7 L529.8 594.5 L529.9 596.4 L530.0 598.3 L529.9 600.1 L529.7 602.0 L529.3 603.9 L528.8 605.7 L528.1 607.6 L527.3 609.4 L526.3 611.3 L525.2 613.1 L524.0 614.9 L522.6 616.7 L521.1 618.5 L519.4 620.3 L517.6 622.0 L515.7 623.8 L513.7 625.5 L511.5 627.2 L509.2 628.8 L506.7 630.5 L504.1 632.1 L501.4 633.7 L498.6 635.2 L495.7 636.8 L492.6 638.3 L489.5 639.7 L486.2 641.2 L482.8 642.6 L479.3 643.9 L475.7 645.2 L472.0 646.5 L468.2 647.8\" stroke=url(#kzrf) /><path d=\"M177.1 594.8 L177.0 579.8 L163.6 586.7\" stroke=#3d2c1c /><path d=\"M536.4 586.7 L523.0 579.8 L522.9 594.8\" stroke=#3d2c1c /><\/g>\n<text x=350 y=673 text-anchor=middle font-family=\"DM Sans\",system-ui,sans-serif font-size=26 font-weight=600 letter-spacing=.3 fill=#3d2c1c>Faites glisser<\/text><\/svg>"};
+let kzgFini = false, kzgRot0 = null;
+function kzgIndice() {
+  const e = document.getElementById('kzg-indice'); if (!e) return;
+  const s = getSize(), gx = Math.round((window.innerWidth - s.w) / 2) + 'px', cv = renderer.domElement; if (cv.style.left !== gx) cv.style.left = gx;
+  if (!KZG.ok || KZ_MINI) { e.classList.remove('kzg-on'); return; }
+  if (isDragging) { if (kzgRot0 === null) kzgRot0 = rotY; else if (Math.abs(rotY - kzgRot0) > .06) kzgFini = true; } else kzgRot0 = null;
+  const u = modele3DCourant().url || '', c = typeof kzContenance !== 'undefined' ? kzContenance : '';
+  const cle = /Flute/.test(u) ? 'f' : /Verre/.test(u) ? 'v' : c === '50-60' ? 'p' : c === '12-18' ? 't' : 'c';
+  if (e.dataset.k !== cle) { e.dataset.k = cle; e.innerHTML = KZG_FLECHES[cle]; }
+  const t = Math.min(s.w, s.h) + 'px'; if (e.style.width !== t) { e.style.width = e.style.height = t; }
+  const ex = Math.round((window.innerWidth - Math.min(s.w, s.h)) / 2) + 'px'; if (e.style.left !== ex) e.style.left = ex;
+  e.classList.toggle('kzg-on', !kzgFini && kzZoomNiveau === 0 && !photoEditMode);
+  const z = document.getElementById('kz-zoom'); if (z) { z.classList.toggle('kzg-loin', kzZoomNiveau <= 0); z.classList.toggle('kzg-max', kzZoomNiveau >= kzZoomNiveauMax); }
+}
+(function () {
+  if (KZG.off) return;
+  document.documentElement.classList.add('kzg');
+  const e = document.createElement('div'); e.id = 'kzg-indice'; e.setAttribute('aria-hidden', 'true'); document.getElementById('canvas-container').appendChild(e);
+  [['kz-zoom-plus', 'Zoom'], ['kz-zoom-moins', 'Zoom']].forEach(b => { const x = document.getElementById(b[0]); if (x) { const s = document.createElement('span'); s.textContent = b[1]; x.appendChild(s); } });
+})();
+
+async function init() {
+  await loadDesignConfig();
+  const decor = Promise.all([loadFonts(), loadDesignImage()]);
+  initThree();
+  await decor;
+  kzgPret = true;          // KZ_VITE : polices et décor là, on peut dessiner (jamais avant : les mesures de texte seraient fausses)
+  drawTexture();
+  if (kzgMontrer) hideLoading();
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', init);
+} else {
+  init();
+}
+</script>
+</body>
+</html>
