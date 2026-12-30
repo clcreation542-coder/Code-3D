@@ -14,7 +14,8 @@
   elsif o_t contains 'baptême'
     echo 'bapteme'
   elsif o_t contains 'noël' or o_t contains 'nouvel an'
-    if o_t contains 'nouvel an' or o_tags contains 'nouvel an' or o_tags contains 'réveillon'
+    assign o_ti = p.title | downcase
+    if o_ti contains 'nouvel an' or o_t contains 'nouvel an' or o_tags contains 'nouvel an' or o_tags contains 'réveillon'
       echo 'nouvelan'
     else
       echo 'noel'
@@ -31,7 +32,9 @@
     echo 'babyshower'
   elsif o_t contains 'anniversaire'
     assign o_e = '|' | append: o_tags | append: '|'
-    if o_e contains '|enfant|' or o_e contains '|anniversaire enfant|' or o_e contains 'sc-enfant'
+    if o_e contains 'sc-adulte' or o_e contains '|adulte|'
+      echo 'adulte'
+    elsif o_e contains '|enfant|' or o_e contains '|anniversaire enfant|' or o_e contains 'sc-enfant'
       echo 'enfant'
     else
       echo 'adulte'
