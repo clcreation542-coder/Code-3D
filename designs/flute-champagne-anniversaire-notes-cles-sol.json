@@ -1,0 +1,90 @@
+{
+  "id": "flute-champagne-anniversaire-notes-cles-sol-myadihyk384l",
+  "name": "Flûte à Champagne Personnalisée – Anniversaire Notes & Clés de Sol",
+  "shopify_handle": "flute-champagne-anniversaire-notes-cles-sol",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": "https://clcreation542-coder.github.io/Code-3D/FluteChampagne.glb",
+  "rotation_y": 3.0627147892600637,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/flute-champagne-anniversaire-notes-cles-sol.webp",
+  "design": {
+    "x": 0,
+    "y": 0,
+    "width": 2091,
+    "height": 472
+  },
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.15,
+      "font_size": 98,
+      "color": "#9c371a",
+      "multiline": false,
+      "id": "vf058f0",
+      "label": "Texte côté 1",
+      "order": 1,
+      "x": 226,
+      "y": 296,
+      "width": 646,
+      "height": 94,
+      "shape": "rectangle",
+      "placeholder": "Patricia 50 ans",
+      "font_family": "Satisfy",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.15,
+      "font_size": 98,
+      "color": "#9c371a",
+      "multiline": false,
+      "id": "vf058f1",
+      "label": "Texte côté 2",
+      "order": 2,
+      "x": 1272,
+      "y": 296,
+      "width": 646,
+      "height": 94,
+      "shape": "rectangle",
+      "placeholder": "Patricia 50 ans",
+      "font_family": "Satisfy",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [],
+  "arch_zones": [],
+  "kz_zone_h": 472
+}

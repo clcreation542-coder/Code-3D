@@ -1,0 +1,90 @@
+{
+  "id": "flute-champagne-anniversaire-ruban-bordeaux-rameaux-or-myadkhimd36d",
+  "name": "Flûte à Champagne Personnalisée – Anniversaire Ruban Bordeaux & Rameaux d’Or",
+  "shopify_handle": "flute-champagne-anniversaire-ruban-bordeaux-rameaux-or",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": "https://clcreation542-coder.github.io/Code-3D/FluteChampagne.glb",
+  "rotation_y": 3.1738950170772062,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/flute-champagne-anniversaire-ruban-bordeaux-rameaux-or.webp",
+  "design": {
+    "x": 0,
+    "y": 0,
+    "width": 2091,
+    "height": 472
+  },
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.15,
+      "font_size": 94,
+      "color": "#ffffff",
+      "multiline": false,
+      "id": "vf062f0",
+      "label": "Texte côté 1",
+      "order": 1,
+      "x": 188,
+      "y": 196,
+      "width": 648,
+      "height": 81,
+      "shape": "rectangle",
+      "placeholder": "Sandrine 35 ans",
+      "font_family": "Dancing Script",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.15,
+      "font_size": 94,
+      "color": "#ffffff",
+      "multiline": false,
+      "id": "vf062f1",
+      "label": "Texte côté 2",
+      "order": 2,
+      "x": 1234,
+      "y": 196,
+      "width": 648,
+      "height": 81,
+      "shape": "rectangle",
+      "placeholder": "Sandrine 35 ans",
+      "font_family": "Dancing Script",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [],
+  "arch_zones": [],
+  "kz_zone_h": 472
+}

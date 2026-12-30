@@ -1,0 +1,89 @@
+{
+  "id": "verre-a-vin-anniversaire-enfant-dinosaures-volcan-myadpwwzpz2h",
+  "name": "Verre à Vin Personnalisé – Anniversaire Enfant Dinosaures & Volcan",
+  "shopify_handle": "verre-a-vin-anniversaire-enfant-dinosaures-volcan",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": "https://clcreation542-coder.github.io/Code-3D/VerreAVin.glb",
+  "rotation_y": 0.5858645759397181,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/verre-a-vin-anniversaire-enfant-dinosaures-volcan.webp",
+  "design": {
+    "x": 0,
+    "y": 0,
+    "width": 2220,
+    "height": 472
+  },
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.15,
+      "font_size": 114,
+      "color": "#606b0f",
+      "multiline": true,
+      "id": "vf082v0",
+      "label": "Texte côté 1",
+      "order": 1,
+      "x": 262,
+      "y": 11,
+      "width": 301,
+      "height": 246,
+      "shape": "rectangle",
+      "placeholder": "Noah\n3 ans",
+      "font_family": "Satisfy",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.15,
+      "font_size": 114,
+      "color": "#606b0f",
+      "multiline": true,
+      "id": "vf082v1",
+      "label": "Texte côté 2",
+      "order": 2,
+      "x": 1374,
+      "y": 3,
+      "width": 301,
+      "height": 246,
+      "shape": "rectangle",
+      "placeholder": "Noah\n3 ans",
+      "font_family": "Satisfy",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [],
+  "arch_zones": []
+}
