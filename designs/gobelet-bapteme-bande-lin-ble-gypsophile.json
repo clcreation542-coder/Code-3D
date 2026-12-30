@@ -93,40 +93,19 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 94,
+      "lineHeight": 1,
+      "font_size": 117,
       "color": "#7a5a26",
       "multiline": true,
       "id": "k2470xt0",
       "label": "Texte principal",
       "order": 1,
-      "x": 1112,
-      "y": 464,
-      "width": 733,
-      "height": 105,
+      "x": 1227,
+      "y": 466,
+      "width": 502,
+      "height": 211,
       "shape": "rectangle",
-      "placeholder": "Baptême de Bérénice",
-      "font_family": "Allura",
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5
-    },
-    {
-      "lineHeight": 1.12,
-      "font_size": 84,
-      "color": "#7a5a26",
-      "multiline": true,
-      "id": "k2470xt1",
-      "label": "Texte secondaire",
-      "order": 2,
-      "x": 1241,
-      "y": 577,
-      "width": 473,
-      "height": 94,
-      "shape": "rectangle",
-      "placeholder": "27 juin 2027",
+      "placeholder": "Baptême de\nBérénice",
       "font_family": "Allura",
       "align": "center",
       "rotation": 0,
@@ -164,18 +143,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-bande-lin-ble-gypsophile-50-60-deco.webp",
       "zones": {
         "k2470xt0": {
-          "x": 1112,
+          "x": 1228,
           "y": 465,
-          "width": 733,
-          "height": 105,
-          "font_size": 94
-        },
-        "k2470xt1": {
-          "x": 1241,
-          "y": 578,
-          "width": 473,
-          "height": 94,
-          "font_size": 84
+          "width": 500,
+          "height": 211,
+          "font_size": 117
         },
         "k2470xt2": {
           "x": 193,
@@ -192,18 +164,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-bande-lin-ble-gypsophile-50-60.webp",
         "zones": {
           "k2470xt0": {
-            "x": 1112,
+            "x": 1228,
             "y": 465,
-            "width": 733,
-            "height": 105,
-            "font_size": 94
-          },
-          "k2470xt1": {
-            "x": 1241,
-            "y": 578,
-            "width": 473,
-            "height": 94,
-            "font_size": 84
+            "width": 500,
+            "height": 211,
+            "font_size": 117
           },
           "k2470xt2": {
             "x": 193,

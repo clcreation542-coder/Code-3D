@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 186,
+      "lineHeight": 1.2,
+      "font_size": 326,
       "color": "#1f8ba3",
       "multiline": true,
       "id": "tzmy6nc8ugmkk0",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 729,
+      "x": 1262,
+      "y": 210,
+      "width": 429,
+      "height": 213,
       "shape": "rectangle",
-      "placeholder": "Yannick\n44 ans",
+      "placeholder": "44",
+      "font_family": "Pacifico",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 145,
+      "color": "#1f8ba3",
+      "multiline": true,
+      "id": "tzmy6nc8ugmkk0d",
+      "label": "Texte devant (2)",
+      "order": 3,
+      "x": 1197,
+      "y": 452,
+      "width": 560,
+      "height": 306,
+      "shape": "rectangle",
+      "placeholder": "ans\nYannick",
       "font_family": "Pacifico",
       "align": "center",
       "rotation": 0,
@@ -156,11 +177,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ribambelle-de-cocktails-50-60.webp",
       "zones": {
         "tzmy6nc8ugmkk0": {
-          "x": 1108,
-          "y": -180,
-          "width": 740,
-          "height": 1199,
-          "font_size": 232
+          "x": 1242,
+          "y": 142,
+          "width": 473,
+          "height": 235,
+          "font_size": 362
         },
         "pz804dos": {
           "x": 216,
@@ -174,6 +195,13 @@
           "width": 600,
           "height": 1177,
           "font_size": 170
+        },
+        "tzmy6nc8ugmkk0d": {
+          "x": 1169,
+          "y": 411,
+          "width": 618,
+          "height": 338,
+          "font_size": 161
         }
       }
     }

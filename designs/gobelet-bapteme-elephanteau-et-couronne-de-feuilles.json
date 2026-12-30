@@ -93,41 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 110,
+      "lineHeight": 1,
+      "font_size": 78,
       "color": "#6d7450",
       "multiline": true,
       "id": "k2037xt0",
       "label": "Texte du haut",
       "order": 1,
-      "x": 1304,
-      "y": 364,
-      "width": 353,
-      "height": 131,
+      "x": 1404,
+      "y": 415,
+      "width": 268,
+      "height": 248,
       "shape": "rectangle",
-      "placeholder": "Rayan",
-      "font_family": "Lora",
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5
-    },
-    {
-      "lineHeight": 1.3,
-      "font_size": 56,
-      "color": "#6d7450",
-      "multiline": true,
-      "id": "k2037xt9",
-      "label": "Texte du bas",
-      "order": 2,
-      "x": 1413,
-      "y": 529,
-      "width": 272,
-      "height": 154,
-      "shape": "rectangle",
-      "placeholder": "Baptême\n4.07.27",
-      "font_family": "Lora",
+      "placeholder": "Baptême\nde\nRayan",
+      "font_family": "Allura",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -178,11 +157,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-elephanteau-et-couronne-de-feuilles-50-60.webp",
       "zones": {
         "k2037xt0": {
-          "x": 1292,
-          "y": 350,
-          "width": 378,
-          "height": 140,
-          "font_size": 118
+          "x": 1387,
+          "y": 396,
+          "width": 289,
+          "height": 269,
+          "font_size": 85
         },
         "k2037xt1": {
           "x": 193,
@@ -196,13 +175,6 @@
           "y": 292,
           "width": 555,
           "height": 555
-        },
-        "k2037xt9": {
-          "x": 1409,
-          "y": 526,
-          "width": 292,
-          "height": 164,
-          "font_size": 60
         }
       },
       "rotation_y": 6.14,

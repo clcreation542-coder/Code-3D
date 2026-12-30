@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 190,
+      "lineHeight": 1.2,
+      "font_size": 254,
       "color": "#61438f",
       "multiline": true,
       "id": "tzmy6o46qzr8sb",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 328,
-      "width": 700,
-      "height": 490,
+      "x": 1318,
+      "y": 354,
+      "width": 318,
+      "height": 223,
       "shape": "rectangle",
-      "placeholder": "Danielle\n63 ans",
+      "placeholder": "63",
+      "font_family": "Dancing Script",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 113,
+      "color": "#61438f",
+      "multiline": true,
+      "id": "tzmy6o46qzr8sbd",
+      "label": "Texte devant (2)",
+      "order": 9,
+      "x": 1285,
+      "y": 596,
+      "width": 385,
+      "height": 206,
+      "shape": "rectangle",
+      "placeholder": "ans\nDanielle",
       "font_family": "Dancing Script",
       "align": "center",
       "rotation": 0,
@@ -156,11 +177,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-champ-de-lavande-et-ruche-50-60-deco.webp",
       "zones": {
         "tzmy6o46qzr8sb": {
-          "x": 1088,
-          "y": 251,
-          "width": 780,
-          "height": 703,
-          "font_size": 246,
+          "x": 1298,
+          "y": 353,
+          "width": 361,
+          "height": 253,
+          "font_size": 291,
           "lineHeight": 1.43
         },
         "pz819dos": {
@@ -175,6 +196,13 @@
           "width": 600,
           "height": 701,
           "font_size": 170
+        },
+        "tzmy6o46qzr8sbd": {
+          "x": 1260,
+          "y": 630,
+          "width": 437,
+          "height": 234,
+          "font_size": 129
         }
       },
       "rotation_y": 6.14,
@@ -184,11 +212,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-champ-de-lavande-et-ruche-50-60.webp",
         "zones": {
           "tzmy6o46qzr8sb": {
-            "x": 1088,
-            "y": 172,
-            "width": 780,
-            "height": 889,
-            "font_size": 246,
+            "x": 1298,
+            "y": 367,
+            "width": 361,
+            "height": 253,
+            "font_size": 291,
             "lineHeight": 1.43
           },
           "pz819dos": {
@@ -203,6 +231,13 @@
             "width": 600,
             "height": 763,
             "font_size": 170
+          },
+          "tzmy6o46qzr8sbd": {
+            "x": 1260,
+            "y": 644,
+            "width": 437,
+            "height": 234,
+            "font_size": 129
           }
         },
         "rotation_y": 6.14

@@ -93,20 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 190,
+      "lineHeight": 1.36,
+      "font_size": 166,
       "color": "#58663a",
       "multiline": true,
       "id": "tzmy6nc88m81fx",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 748,
+      "x": 1182,
+      "y": 177,
+      "width": 591,
+      "height": 601,
       "shape": "rectangle",
-      "placeholder": "Baptême de\nAmbroise\n6 juin 2027",
-      "font_family": "Tangerine",
+      "placeholder": "Baptême\nde\nFlorian",
+      "font_family": "Dancing Script",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -115,7 +115,7 @@
     },
     {
       "lineHeight": 1.12,
-      "font_size": 170,
+      "font_size": 135,
       "color": "#58663a",
       "multiline": true,
       "id": "tzmy6nc88mxg46",
@@ -127,7 +127,7 @@
       "height": 791,
       "shape": "rectangle",
       "placeholder": "Merci à tous",
-      "font_family": "Tangerine",
+      "font_family": "Dancing Script",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -156,11 +156,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-oliviers-en-fleurs-50-60.webp",
       "zones": {
         "tzmy6nc88m81fx": {
-          "x": 1088,
-          "y": -2,
-          "width": 780,
-          "height": 1090,
-          "font_size": 217
+          "x": 1159,
+          "y": 207,
+          "width": 638,
+          "height": 651,
+          "font_size": 180
         },
         "pz289dos": {
           "x": 216,
@@ -173,7 +173,7 @@
           "y": 8,
           "width": 600,
           "height": 1026,
-          "font_size": 170
+          "font_size": 135
         }
       },
       "rotation_y": 6.14,
@@ -181,11 +181,11 @@
         "plein": true,
         "zones": {
           "tzmy6nc88m81fx": {
-            "x": 1088,
-            "y": -2,
-            "width": 780,
-            "height": 1090,
-            "font_size": 217
+            "x": 1159,
+            "y": 141,
+            "width": 638,
+            "height": 651,
+            "font_size": 180
           },
           "pz289dos": {
             "x": 216,
@@ -198,7 +198,7 @@
             "y": 8,
             "width": 600,
             "height": 1026,
-            "font_size": 170
+            "font_size": 135
           }
         },
         "rotation_y": 6.14,

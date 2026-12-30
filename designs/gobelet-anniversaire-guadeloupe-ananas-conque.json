@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 190,
+      "lineHeight": 1.2,
+      "font_size": 346,
       "color": "#b0241f",
       "multiline": true,
       "id": "k2376xt0",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 70,
-      "width": 700,
-      "height": 642,
+      "x": 1267,
+      "y": 127,
+      "width": 419,
+      "height": 222,
       "shape": "rectangle",
-      "placeholder": "Joël\n50 ans",
+      "placeholder": "50",
+      "font_family": "Pacifico",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 154,
+      "color": "#b0241f",
+      "multiline": true,
+      "id": "k2376xt0d",
+      "label": "Texte devant (2)",
+      "order": 3,
+      "x": 1301,
+      "y": 381,
+      "width": 352,
+      "height": 290,
+      "shape": "rectangle",
+      "placeholder": "ans\nJoël",
       "font_family": "Pacifico",
       "align": "center",
       "rotation": 0,
@@ -157,11 +178,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-guadeloupe-ananas-conque-50-60-deco.webp",
       "zones": {
         "k2376xt0": {
-          "x": 1138,
-          "y": 22,
-          "width": 680,
-          "height": 920,
-          "font_size": 235
+          "x": 1240,
+          "y": 181,
+          "width": 476,
+          "height": 252,
+          "font_size": 396
         },
         "k2376xt1": {
           "x": 193,
@@ -175,6 +196,13 @@
           "y": 83,
           "width": 555,
           "height": 597
+        },
+        "k2376xt0d": {
+          "x": 1278,
+          "y": 472,
+          "width": 400,
+          "height": 330,
+          "font_size": 176
         }
       },
       "rotation_y": 6.14,
@@ -184,11 +212,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-guadeloupe-ananas-conque-50-60.webp",
         "zones": {
           "k2376xt0": {
-            "x": 1138,
-            "y": -170,
-            "width": 680,
-            "height": 1112,
-            "font_size": 235
+            "x": 1240,
+            "y": 85,
+            "width": 476,
+            "height": 252,
+            "font_size": 396
           },
           "k2376xt1": {
             "x": 193,
@@ -202,6 +230,13 @@
             "y": 83,
             "width": 555,
             "height": 597
+          },
+          "k2376xt0d": {
+            "x": 1278,
+            "y": 376,
+            "width": 400,
+            "height": 330,
+            "font_size": 176
           }
         },
         "rotation_y": 6.14

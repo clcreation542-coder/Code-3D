@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 199,
+      "lineHeight": 1.2,
+      "font_size": 268,
       "color": "#6e4526",
       "multiline": true,
       "id": "my6f3klnxmxm",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 280,
-      "width": 700,
-      "height": 580,
+      "x": 1285,
+      "y": 350,
+      "width": 385,
+      "height": 223,
       "shape": "rectangle",
-      "placeholder": "Maïa\n35 ans",
+      "placeholder": "35",
+      "font_family": "Sacramento",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 119,
+      "color": "#6e4526",
+      "multiline": true,
+      "id": "my6f3klnxmxmd",
+      "label": "Texte devant (2)",
+      "order": 3,
+      "x": 1317,
+      "y": 594,
+      "width": 320,
+      "height": 198,
+      "shape": "rectangle",
+      "placeholder": "ans\nMaïa",
       "font_family": "Sacramento",
       "align": "center",
       "rotation": 0,
@@ -156,11 +177,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-plumes-feuillage-50-60.webp",
       "zones": {
         "my6f3klnxmxm": {
-          "x": 1088,
-          "y": 63,
-          "width": 780,
-          "height": 1014,
-          "font_size": 227
+          "x": 1260,
+          "y": 319,
+          "width": 437,
+          "height": 253,
+          "font_size": 307
         },
         "pz762dos": {
           "x": 216,
@@ -174,6 +195,13 @@
           "width": 600,
           "height": 999,
           "font_size": 170
+        },
+        "my6f3klnxmxmd": {
+          "x": 1297,
+          "y": 599,
+          "width": 362,
+          "height": 225,
+          "font_size": 137
         }
       },
       "rotation_y": 6.14,
@@ -181,11 +209,11 @@
         "plein": true,
         "zones": {
           "my6f3klnxmxm": {
-            "x": 1088,
-            "y": 63,
-            "width": 780,
-            "height": 1014,
-            "font_size": 227
+            "x": 1260,
+            "y": 319,
+            "width": 437,
+            "height": 253,
+            "font_size": 307
           },
           "pz762dos": {
             "x": 216,
@@ -199,6 +227,13 @@
             "width": 600,
             "height": 999,
             "font_size": 170
+          },
+          "my6f3klnxmxmd": {
+            "x": 1297,
+            "y": 599,
+            "width": 362,
+            "height": 225,
+            "font_size": 137
           }
         },
         "rotation_y": 6.14,

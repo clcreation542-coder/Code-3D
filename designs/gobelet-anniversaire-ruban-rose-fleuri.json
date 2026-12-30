@@ -98,8 +98,8 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1,
-      "multiline": false,
+      "lineHeight": 0.94,
+      "multiline": true,
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -109,35 +109,14 @@
       "id": "mw3icjzlv6si",
       "label": "Zone de texte 1",
       "order": 1,
-      "x": 1098,
-      "y": 412,
-      "width": 760,
-      "height": 190,
-      "font_size": 180,
+      "x": 1305,
+      "y": 404,
+      "width": 346,
+      "height": 294,
+      "font_size": 157,
       "color": "#b03a6a",
       "font_family": "Great Vibes",
-      "placeholder": "Mia"
-    },
-    {
-      "lineHeight": 1,
-      "multiline": false,
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5,
-      "shape": "rectangle",
-      "id": "mw3icjzldahv",
-      "label": "Zone de texte 2",
-      "order": 2,
-      "x": 1278,
-      "y": 612,
-      "width": 400,
-      "height": 85,
-      "font_size": 68,
-      "color": "#b03a6a",
-      "font_family": "Quicksand",
-      "placeholder": "6 ans"
+      "placeholder": "Mia\n6 ans"
     },
     {
       "lineHeight": 1,
@@ -170,16 +149,11 @@
       "choix": true,
       "zones": {
         "mw3icjzlv6si": {
-          "x": 1098,
-          "y": 412,
-          "width": 760,
-          "height": 190
-        },
-        "mw3icjzldahv": {
-          "x": 1278,
-          "y": 612,
-          "width": 400,
-          "height": 85
+          "x": 1306,
+          "y": 404,
+          "width": 345,
+          "height": 294,
+          "font_size": 157
         },
         "mw3icjzl8urx": {
           "x": 212,

@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 175,
+      "lineHeight": 1.2,
+      "font_size": 298,
       "color": "#8c2f22",
       "multiline": true,
       "id": "tzmy6o46306vbo",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 264,
-      "width": 700,
-      "height": 554,
+      "x": 1315,
+      "y": 295,
+      "width": 325,
+      "height": 221,
       "shape": "rectangle",
-      "placeholder": "Tristana\n32 ans",
+      "placeholder": "32",
+      "font_family": "Playfair Display",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 133,
+      "color": "#8c2f22",
+      "multiline": true,
+      "id": "tzmy6o46306vbod",
+      "label": "Texte devant (2)",
+      "order": 9,
+      "x": 1197,
+      "y": 541,
+      "width": 560,
+      "height": 248,
+      "shape": "rectangle",
+      "placeholder": "ans\nTristana",
       "font_family": "Playfair Display",
       "align": "center",
       "rotation": 0,
@@ -156,11 +177,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-comptoir-du-barman-50-60-deco.webp",
       "zones": {
         "tzmy6o46306vbo": {
-          "x": 1088,
-          "y": 140,
-          "width": 780,
-          "height": 872,
-          "font_size": 192,
+          "x": 1299,
+          "y": 304,
+          "width": 357,
+          "height": 244,
+          "font_size": 331,
           "lineHeight": 1.43
         },
         "pz800dos": {
@@ -175,6 +196,13 @@
           "width": 600,
           "height": 872,
           "font_size": 170
+        },
+        "tzmy6o46306vbod": {
+          "x": 1169,
+          "y": 577,
+          "width": 618,
+          "height": 273,
+          "font_size": 147
         }
       },
       "rotation_y": 6.14,
@@ -184,11 +212,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-comptoir-du-barman-50-60.webp",
         "zones": {
           "tzmy6o46306vbo": {
-            "x": 1088,
-            "y": 55,
-            "width": 780,
-            "height": 1110,
-            "font_size": 192,
+            "x": 1299,
+            "y": 338,
+            "width": 357,
+            "height": 244,
+            "font_size": 331,
             "lineHeight": 1.43
           },
           "pz800dos": {
@@ -203,6 +231,13 @@
             "width": 600,
             "height": 996,
             "font_size": 170
+          },
+          "tzmy6o46306vbod": {
+            "x": 1169,
+            "y": 611,
+            "width": 618,
+            "height": 273,
+            "font_size": 147
           }
         },
         "rotation_y": 6.14

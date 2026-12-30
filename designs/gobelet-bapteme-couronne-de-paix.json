@@ -42,19 +42,19 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.5,
-      "font_size": 100,
+      "lineHeight": 1,
+      "font_size": 95,
       "color": "#030303",
-      "multiline": false,
+      "multiline": true,
       "id": "texte_mpbapgk1g4o2",
       "label": "Zone de texte 1",
       "order": 1,
-      "x": 1404,
-      "y": 314,
-      "width": 458,
-      "height": 310,
+      "x": 1434,
+      "y": 429,
+      "width": 412,
+      "height": 176,
       "shape": "circle",
-      "placeholder": "Baptême\nMaëlle\nLe 20 avril 2027",
+      "placeholder": "Baptême de\nMaëlle",
       "font_family": "Allura",
       "align": "center",
       "rotation": 0,
@@ -105,11 +105,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-couronne-de-paix-50-60.webp",
       "zones": {
         "texte_mpbapgk1g4o2": {
-          "x": 1248,
-          "y": 310,
-          "width": 504,
-          "height": 341,
-          "font_size": 116
+          "x": 1274,
+          "y": 435,
+          "width": 451,
+          "height": 192,
+          "font_size": 105
         },
         "texte_mppguavyfv0j": {
           "x": 215,

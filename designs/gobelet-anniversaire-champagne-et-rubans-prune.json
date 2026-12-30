@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 190,
+      "lineHeight": 1.2,
+      "font_size": 345,
       "color": "#6d2447",
       "multiline": true,
       "id": "tzmy6nr8z1g4ku",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 685,
+      "x": 1311,
+      "y": 181,
+      "width": 332,
+      "height": 223,
       "shape": "rectangle",
-      "placeholder": "Yvette\n70 ans",
+      "placeholder": "70",
+      "font_family": "Great Vibes",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 153,
+      "color": "#6d2447",
+      "multiline": true,
+      "id": "tzmy6nr8z1g4kud",
+      "label": "Texte devant (2)",
+      "order": 3,
+      "x": 1276,
+      "y": 436,
+      "width": 402,
+      "height": 322,
+      "shape": "rectangle",
+      "placeholder": "ans\nYvette",
       "font_family": "Great Vibes",
       "align": "center",
       "rotation": 0,
@@ -156,11 +177,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-champagne-et-rubans-prune-50-60.webp",
       "zones": {
         "tzmy6nr8z1g4ku": {
-          "x": 1138,
-          "y": 42,
-          "width": 680,
-          "height": 970,
-          "font_size": 238
+          "x": 1290,
+          "y": 233,
+          "width": 376,
+          "height": 253,
+          "font_size": 395
         },
         "pz984dos": {
           "x": 216,
@@ -174,17 +195,24 @@
           "width": 600,
           "height": 1025,
           "font_size": 170
+        },
+        "tzmy6nr8z1g4kud": {
+          "x": 1250,
+          "y": 525,
+          "width": 457,
+          "height": 367,
+          "font_size": 176
         }
       },
       "epure": {
         "plein": true,
         "zones": {
           "tzmy6nr8z1g4ku": {
-            "x": 1138,
-            "y": 42,
-            "width": 680,
-            "height": 970,
-            "font_size": 238
+            "x": 1290,
+            "y": 233,
+            "width": 376,
+            "height": 253,
+            "font_size": 395
           },
           "pz984dos": {
             "x": 216,
@@ -198,6 +226,13 @@
             "width": 600,
             "height": 1025,
             "font_size": 170
+          },
+          "tzmy6nr8z1g4kud": {
+            "x": 1250,
+            "y": 525,
+            "width": 457,
+            "height": 367,
+            "font_size": 176
           }
         },
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-champagne-et-rubans-prune-50-60-epure.webp"

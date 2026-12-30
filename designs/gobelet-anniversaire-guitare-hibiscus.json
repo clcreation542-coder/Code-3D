@@ -98,7 +98,7 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.05,
+      "lineHeight": 1.25,
       "multiline": true,
       "align": "center",
       "rotation": 0,
@@ -108,36 +108,15 @@
       "shape": "rectangle",
       "color": "#a3301c",
       "font_family": "Satisfy",
-      "font_size": 104,
+      "font_size": 113,
       "id": "my70dfwohtqf",
       "label": "Prénom",
       "order": 1,
-      "x": 1354,
-      "y": 376,
-      "width": 327,
-      "height": 124,
-      "placeholder": "Thierry"
-    },
-    {
-      "lineHeight": 1.05,
-      "multiline": true,
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5,
-      "shape": "rectangle",
-      "color": "#a3301c",
-      "font_family": "Satisfy",
-      "font_size": 64.48,
-      "id": "my73xh1nwovb",
-      "label": "Âge ou date",
-      "order": 2,
-      "x": 1436,
-      "y": 502,
-      "width": 162,
-      "height": 70,
-      "placeholder": "55 ans"
+      "x": 1400,
+      "y": 356,
+      "width": 350,
+      "height": 243,
+      "placeholder": "Thierry\n55 ans"
     },
     {
       "lineHeight": 1.05,
@@ -183,18 +162,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-guitare-hibiscus-50-60.webp",
       "zones": {
         "my70dfwohtqf": {
-          "x": 1335,
-          "y": 388,
-          "width": 373,
-          "height": 143,
-          "font_size": 114
-        },
-        "my73xh1nwovb": {
-          "x": 1413,
-          "y": 530,
-          "width": 216,
-          "height": 81,
-          "font_size": 71
+          "x": 1393,
+          "y": 359,
+          "width": 385,
+          "height": 269,
+          "font_size": 126
         },
         "my70dfwow4rg": {
           "x": 259,

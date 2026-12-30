@@ -93,40 +93,19 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 245,
+      "lineHeight": 1.36,
+      "font_size": 180,
       "color": "#2c5a86",
       "multiline": true,
       "id": "k2435xt0",
       "label": "Texte principal",
       "order": 1,
-      "x": 1168,
-      "y": 85,
-      "width": 619,
-      "height": 274,
+      "x": 1254,
+      "y": 247,
+      "width": 447,
+      "height": 435,
       "shape": "rectangle",
-      "placeholder": "Milo",
-      "font_family": "Pacifico",
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5
-    },
-    {
-      "lineHeight": 0.69,
-      "font_size": 318,
-      "color": "#2c5a86",
-      "multiline": true,
-      "id": "k2435xt1",
-      "label": "Texte secondaire",
-      "order": 2,
-      "x": 1235,
-      "y": 344,
-      "width": 485,
-      "height": 439,
-      "shape": "rectangle",
-      "placeholder": "5\nans",
+      "placeholder": "Milo\n5 ans",
       "font_family": "Pacifico",
       "align": "center",
       "rotation": 0,
@@ -178,18 +157,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-petit-train-des-chiffres-50-60-deco.webp",
       "zones": {
         "k2435xt0": {
-          "x": 1121,
-          "y": 38,
-          "width": 714,
-          "height": 317,
-          "font_size": 283
-        },
-        "k2435xt1": {
-          "x": 1198,
-          "y": 335,
-          "width": 560,
-          "height": 508,
-          "font_size": 368
+          "x": 1221,
+          "y": 300,
+          "width": 515,
+          "height": 500,
+          "font_size": 208
         },
         "k2435xt2": {
           "x": 193,
@@ -212,18 +184,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-petit-train-des-chiffres-50-60.webp",
         "zones": {
           "k2435xt0": {
-            "x": 1121,
-            "y": 38,
-            "width": 714,
-            "height": 317,
-            "font_size": 283
-          },
-          "k2435xt1": {
-            "x": 1198,
-            "y": 335,
-            "width": 560,
-            "height": 508,
-            "font_size": 368
+            "x": 1221,
+            "y": 216,
+            "width": 515,
+            "height": 500,
+            "font_size": 208
           },
           "k2435xt2": {
             "x": 193,

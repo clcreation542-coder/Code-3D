@@ -93,41 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 93,
+      "lineHeight": 0.94,
+      "font_size": 85,
       "color": "#2b2b2e",
       "multiline": true,
       "id": "k2431xt0",
       "label": "Texte principal",
       "order": 1,
-      "x": 1112,
-      "y": 466,
-      "width": 732,
-      "height": 104,
+      "x": 1182,
+      "y": 473,
+      "width": 591,
+      "height": 179,
       "shape": "rectangle",
-      "placeholder": "Coach Mélissa",
-      "font_family": "Montserrat",
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5
-    },
-    {
-      "lineHeight": 1.12,
-      "font_size": 106,
-      "color": "#2b2b2e",
-      "multiline": true,
-      "id": "k2431xt1",
-      "label": "Texte secondaire",
-      "order": 2,
-      "x": 1290,
-      "y": 557,
-      "width": 375,
-      "height": 119,
-      "shape": "rectangle",
-      "placeholder": "35 ans",
-      "font_family": "Montserrat",
+      "placeholder": "Coach Mélissa\n35 ans",
+      "font_family": "Playfair Display",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -164,18 +143,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ligne-de-battement-de-c-ur-50-60-deco.webp",
       "zones": {
         "k2431xt0": {
-          "x": 1112,
-          "y": 467,
-          "width": 732,
-          "height": 104,
-          "font_size": 93
-        },
-        "k2431xt1": {
-          "x": 1290,
-          "y": 558,
-          "width": 375,
-          "height": 119,
-          "font_size": 106
+          "x": 1159,
+          "y": 469,
+          "width": 638,
+          "height": 192,
+          "font_size": 92
         },
         "k2431xt2": {
           "x": 193,
@@ -192,18 +164,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ligne-de-battement-de-c-ur-50-60.webp",
         "zones": {
           "k2431xt0": {
-            "x": 1112,
-            "y": 467,
-            "width": 732,
-            "height": 104,
-            "font_size": 93
-          },
-          "k2431xt1": {
-            "x": 1290,
-            "y": 558,
-            "width": 375,
-            "height": 119,
-            "font_size": 106
+            "x": 1159,
+            "y": 469,
+            "width": 638,
+            "height": 192,
+            "font_size": 92
           },
           "k2431xt2": {
             "x": 193,

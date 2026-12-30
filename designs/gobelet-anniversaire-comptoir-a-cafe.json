@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 190,
+      "lineHeight": 1.2,
+      "font_size": 302,
       "color": "#5a2f17",
       "multiline": true,
       "id": "tzmy6nr3elz92y",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 713,
+      "x": 1323,
+      "y": 198,
+      "width": 308,
+      "height": 235,
       "shape": "rectangle",
-      "placeholder": "Justine\n35 ans",
+      "placeholder": "35",
+      "font_family": "Playfair Display",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 134,
+      "color": "#5a2f17",
+      "multiline": true,
+      "id": "tzmy6nr3elz92yd",
+      "label": "Texte devant (2)",
+      "order": 3,
+      "x": 1240,
+      "y": 458,
+      "width": 475,
+      "height": 274,
+      "shape": "rectangle",
+      "placeholder": "ans\nJustine",
       "font_family": "Playfair Display",
       "align": "center",
       "rotation": 0,
@@ -156,11 +177,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-comptoir-a-cafe-50-60-deco.webp",
       "zones": {
         "tzmy6nr3elz92y": {
-          "x": 1138,
-          "y": 17,
-          "width": 680,
-          "height": 1031,
-          "font_size": 238
+          "x": 1304,
+          "y": 242,
+          "width": 349,
+          "height": 267,
+          "font_size": 347
         },
         "pz723dos": {
           "x": 216,
@@ -174,6 +195,13 @@
           "width": 600,
           "height": 1014,
           "font_size": 170
+        },
+        "tzmy6nr3elz92yd": {
+          "x": 1208,
+          "y": 541,
+          "width": 540,
+          "height": 311,
+          "font_size": 154
         }
       },
       "choix": true,
@@ -182,11 +210,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-comptoir-a-cafe-50-60.webp",
         "zones": {
           "tzmy6nr3elz92y": {
-            "x": 1138,
-            "y": -180,
-            "width": 680,
-            "height": 1228,
-            "font_size": 238
+            "x": 1304,
+            "y": 143,
+            "width": 349,
+            "height": 267,
+            "font_size": 347
           },
           "pz723dos": {
             "x": 216,
@@ -200,6 +228,13 @@
             "width": 600,
             "height": 1233,
             "font_size": 170
+          },
+          "tzmy6nr3elz92yd": {
+            "x": 1208,
+            "y": 442,
+            "width": 540,
+            "height": 311,
+            "font_size": 154
           }
         }
       }

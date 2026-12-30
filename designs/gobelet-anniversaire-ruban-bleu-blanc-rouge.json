@@ -93,41 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 173,
+      "lineHeight": 1.42,
+      "font_size": 162,
       "color": "#1f3f7a",
       "multiline": true,
       "id": "k2396xt0",
       "label": "Texte principal",
       "order": 1,
-      "x": 1121,
-      "y": 333,
-      "width": 714,
-      "height": 194,
+      "x": 1183,
+      "y": 372,
+      "width": 591,
+      "height": 397,
       "shape": "rectangle",
-      "placeholder": "Fabrice",
-      "font_family": "Montserrat",
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5
-    },
-    {
-      "lineHeight": 0.74,
-      "font_size": 226,
-      "color": "#1f3f7a",
-      "multiline": true,
-      "id": "k2396xt1",
-      "label": "Texte secondaire",
-      "order": 2,
-      "x": 1255,
-      "y": 541,
-      "width": 446,
-      "height": 334,
-      "shape": "rectangle",
-      "placeholder": "50\nans",
-      "font_family": "Montserrat",
+      "placeholder": "Fabrice\n50 ans",
+      "font_family": "Playfair Display",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -178,18 +157,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ruban-bleu-blanc-rouge-50-60-deco.webp",
       "zones": {
         "k2396xt0": {
-          "x": 1121,
-          "y": 326,
-          "width": 714,
-          "height": 194,
-          "font_size": 173
-        },
-        "k2396xt1": {
-          "x": 1256,
-          "y": 533,
-          "width": 445,
-          "height": 333,
-          "font_size": 225
+          "x": 1159,
+          "y": 342,
+          "width": 638,
+          "height": 430,
+          "font_size": 176
         },
         "k2396xt2": {
           "x": 193,
@@ -212,18 +184,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ruban-bleu-blanc-rouge-50-60.webp",
         "zones": {
           "k2396xt0": {
-            "x": 1121,
-            "y": 326,
-            "width": 714,
-            "height": 194,
-            "font_size": 173
-          },
-          "k2396xt1": {
-            "x": 1256,
-            "y": 533,
-            "width": 445,
-            "height": 333,
-            "font_size": 225
+            "x": 1159,
+            "y": 356,
+            "width": 638,
+            "height": 430,
+            "font_size": 176
           },
           "k2396xt2": {
             "x": 193,

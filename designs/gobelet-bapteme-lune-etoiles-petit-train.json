@@ -93,41 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.355,
-      "font_size": 191,
+      "lineHeight": 1.28,
+      "font_size": 166,
       "color": "#28486a",
       "multiline": true,
       "id": "k2467xt0",
       "label": "Texte principal",
       "order": 1,
-      "x": 1122,
-      "y": 211,
-      "width": 712,
-      "height": 518,
+      "x": 1203,
+      "y": 277,
+      "width": 549,
+      "height": 590,
       "shape": "rectangle",
-      "placeholder": "Baptême\nde Côme",
-      "font_family": "Satisfy",
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5
-    },
-    {
-      "lineHeight": 1.12,
-      "font_size": 122,
-      "color": "#28486a",
-      "multiline": true,
-      "id": "k2467xt1",
-      "label": "Texte secondaire",
-      "order": 2,
-      "x": 1152,
-      "y": 715,
-      "width": 652,
-      "height": 137,
-      "shape": "rectangle",
-      "placeholder": "30 mai 2027",
-      "font_family": "Satisfy",
+      "placeholder": "Baptême\nde\nCôme",
+      "font_family": "Great Vibes",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -178,18 +157,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-lune-etoiles-petit-train-50-60-deco.webp",
       "zones": {
         "k2467xt0": {
-          "x": 1122,
-          "y": 211,
-          "width": 712,
-          "height": 518,
-          "font_size": 191
-        },
-        "k2467xt1": {
-          "x": 1149,
-          "y": 717,
-          "width": 658,
-          "height": 138,
-          "font_size": 123
+          "x": 1161,
+          "y": 203,
+          "width": 633,
+          "height": 679,
+          "font_size": 192
         },
         "k2467xt2": {
           "x": 193,
@@ -212,18 +184,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-lune-etoiles-petit-train-50-60.webp",
         "zones": {
           "k2467xt0": {
-            "x": 1122,
-            "y": 211,
-            "width": 712,
-            "height": 518,
-            "font_size": 191
-          },
-          "k2467xt1": {
-            "x": 1149,
-            "y": 717,
-            "width": 658,
-            "height": 138,
-            "font_size": 123
+            "x": 1161,
+            "y": 233,
+            "width": 633,
+            "height": 679,
+            "font_size": 192
           },
           "k2467xt2": {
             "x": 193,

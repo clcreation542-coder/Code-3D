@@ -98,7 +98,7 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.05,
+      "lineHeight": 0.94,
       "multiline": true,
       "align": "center",
       "rotation": 0,
@@ -107,37 +107,16 @@
       "stroke_print": 2.5,
       "shape": "rectangle",
       "color": "#7a3a1c",
-      "font_family": "Montserrat",
-      "font_size": 86,
+      "font_family": "Playfair Display",
+      "font_size": 96,
       "id": "my70dg0xulb7",
       "label": "Prénom",
       "order": 1,
-      "x": 1327,
-      "y": 403,
-      "width": 376,
-      "height": 92,
-      "placeholder": "Anthony"
-    },
-    {
-      "lineHeight": 1.05,
-      "multiline": true,
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5,
-      "shape": "rectangle",
-      "color": "#7a3a1c",
-      "font_family": "Montserrat",
-      "font_size": 53.32,
-      "id": "my73xh7mvlem",
-      "label": "Âge ou date",
-      "order": 2,
-      "x": 1423,
-      "y": 497,
-      "width": 184,
-      "height": 58,
-      "placeholder": "40 ans"
+      "x": 1320,
+      "y": 344,
+      "width": 408,
+      "height": 195,
+      "placeholder": "Anthony\n40 ans"
     },
     {
       "lineHeight": 1.05,
@@ -183,18 +162,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-casque-audio-vintage-50-60.webp",
       "zones": {
         "my70dg0xulb7": {
-          "x": 1297,
-          "y": 426,
-          "width": 416,
-          "height": 106,
-          "font_size": 95
-        },
-        "my73xh7mvlem": {
-          "x": 1389,
-          "y": 532,
-          "width": 232,
-          "height": 67,
-          "font_size": 59
+          "x": 1307,
+          "y": 351,
+          "width": 447,
+          "height": 214,
+          "font_size": 106
         },
         "my70dg0xyzlh": {
           "x": 242,

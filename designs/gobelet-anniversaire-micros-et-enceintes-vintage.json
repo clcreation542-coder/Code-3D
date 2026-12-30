@@ -93,20 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 190,
+      "lineHeight": 1.42,
+      "font_size": 183,
       "color": "#8a4216",
       "multiline": true,
       "id": "tzmy6nr8cxtkda",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 720,
+      "x": 1182,
+      "y": 240,
+      "width": 591,
+      "height": 417,
       "shape": "rectangle",
       "placeholder": "Damien\n40 ans",
-      "font_family": "Jost",
+      "font_family": "Satisfy",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -115,7 +115,7 @@
     },
     {
       "lineHeight": 1.12,
-      "font_size": 170,
+      "font_size": 174,
       "color": "#8a4216",
       "multiline": true,
       "id": "tzmy6nr8cx66yh",
@@ -127,7 +127,7 @@
       "height": 788,
       "shape": "rectangle",
       "placeholder": "Un, deux,\nun, deux",
-      "font_family": "Jost",
+      "font_family": "Satisfy",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -156,11 +156,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-micros-et-enceintes-vintage-50-60-deco.webp",
       "zones": {
         "tzmy6nr8cxtkda": {
-          "x": 1138,
-          "y": 29,
-          "width": 680,
-          "height": 1032,
-          "font_size": 238
+          "x": 1159,
+          "y": 326,
+          "width": 638,
+          "height": 450,
+          "font_size": 198
         },
         "pz966dos": {
           "x": 216,
@@ -173,7 +173,7 @@
           "y": 29,
           "width": 600,
           "height": 1033,
-          "font_size": 170
+          "font_size": 174
         }
       },
       "choix": true,
@@ -182,11 +182,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-micros-et-enceintes-vintage-50-60.webp",
         "zones": {
           "tzmy6nr8cxtkda": {
-            "x": 1138,
-            "y": -180,
-            "width": 680,
-            "height": 1241,
-            "font_size": 238
+            "x": 1159,
+            "y": 226,
+            "width": 638,
+            "height": 450,
+            "font_size": 198
           },
           "pz966dos": {
             "x": 216,
@@ -199,7 +199,7 @@
             "y": -202,
             "width": 600,
             "height": 1264,
-            "font_size": 170
+            "font_size": 174
           }
         }
       }

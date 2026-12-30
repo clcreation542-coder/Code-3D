@@ -93,20 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 107,
+      "lineHeight": 1.08,
+      "font_size": 159,
       "color": "#2c5a7d",
       "multiline": true,
       "id": "tzmy6nqxlzsxrc",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 753,
+      "x": 1182,
+      "y": 148,
+      "width": 591,
+      "height": 659,
       "shape": "rectangle",
-      "placeholder": "Baptême\nd’Aymeric\n27 juin 2027",
-      "font_family": "Montserrat",
+      "placeholder": "Baptême\nd’Aymeric\n27 juin\n2027",
+      "font_family": "Dancing Script",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -115,7 +115,7 @@
     },
     {
       "lineHeight": 1.12,
-      "font_size": 170,
+      "font_size": 128,
       "color": "#2c5a7d",
       "multiline": true,
       "id": "tzmy6nqxlz6o1r",
@@ -127,7 +127,7 @@
       "height": 796,
       "shape": "rectangle",
       "placeholder": "Merci d’avoir\nfait la route",
-      "font_family": "Montserrat",
+      "font_family": "Dancing Script",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -156,11 +156,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-montagnes-bleues-et-sapins-50-60-deco.webp",
       "zones": {
         "tzmy6nqxlzsxrc": {
-          "x": 1108,
-          "y": 12,
-          "width": 740,
-          "height": 1108,
-          "font_size": 134
+          "x": 1159,
+          "y": 218,
+          "width": 638,
+          "height": 712,
+          "font_size": 172
         },
         "pz207dos": {
           "x": 216,
@@ -173,7 +173,7 @@
           "y": 12,
           "width": 600,
           "height": 1058,
-          "font_size": 170
+          "font_size": 128
         }
       },
       "choix": true,
@@ -182,11 +182,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-montagnes-bleues-et-sapins-50-60.webp",
         "zones": {
           "tzmy6nqxlzsxrc": {
-            "x": 1108,
-            "y": -180,
-            "width": 740,
-            "height": 1300,
-            "font_size": 134
+            "x": 1159,
+            "y": 125,
+            "width": 638,
+            "height": 712,
+            "font_size": 172
           },
           "pz207dos": {
             "x": 216,
@@ -199,7 +199,7 @@
             "y": -202,
             "width": 600,
             "height": 1272,
-            "font_size": 170
+            "font_size": 128
           }
         }
       }

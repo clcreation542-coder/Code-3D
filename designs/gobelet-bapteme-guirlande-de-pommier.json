@@ -93,20 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 124,
+      "lineHeight": 1.28,
+      "font_size": 165,
       "color": "#a24a63",
       "multiline": true,
       "id": "my6f3idwi7tj",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 305,
-      "width": 700,
-      "height": 530,
+      "x": 1201,
+      "y": 282,
+      "width": 553,
+      "height": 572,
       "shape": "rectangle",
-      "placeholder": "Lison\n11.04.27",
-      "font_family": "Sacramento",
+      "placeholder": "Baptême\nde\nLison",
+      "font_family": "Dancing Script",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -115,7 +115,7 @@
     },
     {
       "lineHeight": 1.12,
-      "font_size": 170,
+      "font_size": 143,
       "color": "#a24a63",
       "multiline": true,
       "id": "my6f3idwiamf",
@@ -127,7 +127,7 @@
       "height": 604,
       "shape": "rectangle",
       "placeholder": "Merci d’être\nvenus",
-      "font_family": "Sacramento",
+      "font_family": "Dancing Script",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -156,11 +156,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-guirlande-de-pommier-50-60.webp",
       "zones": {
         "my6f3idwi7tj": {
-          "x": 1088,
-          "y": 136,
-          "width": 780,
-          "height": 868,
-          "font_size": 141
+          "x": 1159,
+          "y": 260,
+          "width": 638,
+          "height": 662,
+          "font_size": 192
         },
         "pz269dos": {
           "x": 216,
@@ -173,18 +173,18 @@
           "y": 142,
           "width": 600,
           "height": 857,
-          "font_size": 170
+          "font_size": 143
         }
       },
       "epure": {
         "plein": true,
         "zones": {
           "my6f3idwi7tj": {
-            "x": 1088,
-            "y": 136,
-            "width": 780,
-            "height": 868,
-            "font_size": 141
+            "x": 1159,
+            "y": 239,
+            "width": 638,
+            "height": 662,
+            "font_size": 192
           },
           "pz269dos": {
             "x": 216,
@@ -197,7 +197,7 @@
             "y": 142,
             "width": 600,
             "height": 857,
-            "font_size": 170
+            "font_size": 143
           }
         },
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-guirlande-de-pommier-50-60-epure.webp"

@@ -93,20 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 169,
+      "lineHeight": 1.42,
+      "font_size": 171,
       "color": "#b5761a",
       "multiline": true,
       "id": "tzmy6nc9vd9fk9",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 720,
+      "x": 1182,
+      "y": 272,
+      "width": 591,
+      "height": 413,
       "shape": "rectangle",
       "placeholder": "Titouan\n3 ans",
-      "font_family": "Montserrat",
+      "font_family": "Pacifico",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -115,7 +115,7 @@
     },
     {
       "lineHeight": 1.12,
-      "font_size": 170,
+      "font_size": 142,
       "color": "#b5761a",
       "multiline": true,
       "id": "tzmy6nc9vdmmdc",
@@ -127,7 +127,7 @@
       "height": 764,
       "shape": "rectangle",
       "placeholder": "Attention,\nchantier !",
-      "font_family": "Montserrat",
+      "font_family": "Pacifico",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -156,11 +156,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-pelleteuse-camion-benne-50-60-deco.webp",
       "zones": {
         "tzmy6nc9vd9fk9": {
-          "x": 1108,
-          "y": 24,
-          "width": 740,
-          "height": 1059,
-          "font_size": 211
+          "x": 1159,
+          "y": 356,
+          "width": 638,
+          "height": 445,
+          "font_size": 185
         },
         "pz1058dos": {
           "x": 216,
@@ -173,7 +173,7 @@
           "y": 24,
           "width": 600,
           "height": 1014,
-          "font_size": 170
+          "font_size": 142
         }
       },
       "choix": true,
@@ -182,11 +182,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-pelleteuse-camion-benne-50-60.webp",
         "zones": {
           "tzmy6nc9vd9fk9": {
-            "x": 1108,
-            "y": -180,
-            "width": 740,
-            "height": 1263,
-            "font_size": 211
+            "x": 1159,
+            "y": 258,
+            "width": 638,
+            "height": 445,
+            "font_size": 185
           },
           "pz1058dos": {
             "x": 216,
@@ -199,7 +199,7 @@
             "y": -202,
             "width": 600,
             "height": 1240,
-            "font_size": 170
+            "font_size": 142
           }
         }
       }

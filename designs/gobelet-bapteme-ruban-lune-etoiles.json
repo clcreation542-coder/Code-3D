@@ -93,20 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1,
-      "font_size": 99,
+      "lineHeight": 1.08,
+      "font_size": 131,
       "color": "#14316b",
       "multiline": true,
       "id": "my6b6mhp6oe6",
       "label": "Texte devant",
       "order": 1,
-      "x": 1147,
-      "y": 428,
-      "width": 660,
-      "height": 282,
+      "x": 1182,
+      "y": 433,
+      "width": 591,
+      "height": 263,
       "shape": "rectangle",
-      "placeholder": "Basile\n6 juin 2027",
-      "font_family": "Montserrat",
+      "placeholder": "Baptême de\nBasile",
+      "font_family": "Dancing Script",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -115,7 +115,7 @@
     },
     {
       "lineHeight": 1,
-      "font_size": 155,
+      "font_size": 174,
       "color": "#14316b",
       "multiline": true,
       "id": "my6b6mhpmnxz",
@@ -127,7 +127,7 @@
       "height": 282,
       "shape": "rectangle",
       "placeholder": "Merci",
-      "font_family": "Montserrat",
+      "font_family": "Dancing Script",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -144,10 +144,11 @@
       "choix": true,
       "zones": {
         "my6b6mhp6oe6": {
-          "x": 1147,
-          "y": 428,
-          "width": 660,
-          "height": 282
+          "x": 1158,
+          "y": 425,
+          "width": 638,
+          "height": 284,
+          "font_size": 142
         },
         "my6b6mhpmnxz": {
           "x": 162,

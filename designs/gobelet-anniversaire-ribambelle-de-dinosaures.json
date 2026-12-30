@@ -93,20 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 190,
+      "lineHeight": 1.36,
+      "font_size": 180,
       "color": "#35618f",
       "multiline": true,
       "id": "tzmy6nc9kb3u7j",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 741,
+      "x": 1262,
+      "y": 234,
+      "width": 430,
+      "height": 435,
       "shape": "rectangle",
       "placeholder": "Elio\n6 ans",
-      "font_family": "Montserrat",
+      "font_family": "Pacifico",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -115,7 +115,7 @@
     },
     {
       "lineHeight": 1.12,
-      "font_size": 170,
+      "font_size": 147,
       "color": "#35618f",
       "multiline": true,
       "id": "tzmy6nc9kbeq7r",
@@ -127,7 +127,7 @@
       "height": 807,
       "shape": "rectangle",
       "placeholder": "Merci les\ncopains !",
-      "font_family": "Montserrat",
+      "font_family": "Pacifico",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -156,11 +156,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ribambelle-de-dinosaures-50-60-deco.webp",
       "zones": {
         "tzmy6nc9kb3u7j": {
-          "x": 1108,
-          "y": 5,
-          "width": 740,
-          "height": 1032,
-          "font_size": 238
+          "x": 1231,
+          "y": 279,
+          "width": 495,
+          "height": 500,
+          "font_size": 208
         },
         "pz1026dos": {
           "x": 216,
@@ -173,7 +173,7 @@
           "y": 5,
           "width": 600,
           "height": 1062,
-          "font_size": 170
+          "font_size": 147
         }
       },
       "choix": true,
@@ -182,11 +182,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ribambelle-de-dinosaures-50-60.webp",
         "zones": {
           "tzmy6nc9kb3u7j": {
-            "x": 1108,
-            "y": -180,
-            "width": 740,
-            "height": 1217,
-            "font_size": 238
+            "x": 1231,
+            "y": 190,
+            "width": 495,
+            "height": 500,
+            "font_size": 208
           },
           "pz1026dos": {
             "x": 216,
@@ -199,7 +199,7 @@
             "y": -202,
             "width": 600,
             "height": 1269,
-            "font_size": 170
+            "font_size": 147
           }
         }
       }

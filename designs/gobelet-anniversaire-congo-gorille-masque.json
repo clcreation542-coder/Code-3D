@@ -93,20 +93,41 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 168,
+      "lineHeight": 1.2,
+      "font_size": 270,
       "color": "#1f6b30",
       "multiline": true,
       "id": "k2120xt0",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 70,
-      "width": 700,
-      "height": 774,
+      "x": 1338,
+      "y": 229,
+      "width": 278,
+      "height": 211,
       "shape": "rectangle",
-      "placeholder": "Merveille\n35 ans",
-      "font_family": "Jost",
+      "placeholder": "35",
+      "font_family": "Playfair Display",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 120,
+      "color": "#1f6b30",
+      "multiline": true,
+      "id": "k2120xt0d",
+      "label": "Texte devant (2)",
+      "order": 3,
+      "x": 1197,
+      "y": 461,
+      "width": 560,
+      "height": 226,
+      "shape": "rectangle",
+      "placeholder": "ans\nMerveille",
+      "font_family": "Playfair Display",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -157,11 +178,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-congo-gorille-masque-50-60-deco.webp",
       "zones": {
         "k2120xt0": {
-          "x": 1138,
-          "y": 23,
-          "width": 680,
-          "height": 1051,
-          "font_size": 163
+          "x": 1325,
+          "y": 296,
+          "width": 305,
+          "height": 233,
+          "font_size": 299
         },
         "k2120xt1": {
           "x": 193,
@@ -175,6 +196,13 @@
           "y": 142,
           "width": 555,
           "height": 597
+        },
+        "k2120xt0d": {
+          "x": 1169,
+          "y": 554,
+          "width": 618,
+          "height": 248,
+          "font_size": 133
         }
       },
       "rotation_y": 6.14,
@@ -184,11 +212,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-congo-gorille-masque-50-60.webp",
         "zones": {
           "k2120xt0": {
-            "x": 1138,
-            "y": -170,
-            "width": 680,
-            "height": 1244,
-            "font_size": 163
+            "x": 1325,
+            "y": 200,
+            "width": 305,
+            "height": 233,
+            "font_size": 299
           },
           "k2120xt1": {
             "x": 193,
@@ -202,6 +230,13 @@
             "y": 142,
             "width": 555,
             "height": 597
+          },
+          "k2120xt0d": {
+            "x": 1169,
+            "y": 458,
+            "width": 618,
+            "height": 248,
+            "font_size": 133
           }
         },
         "rotation_y": 6.14

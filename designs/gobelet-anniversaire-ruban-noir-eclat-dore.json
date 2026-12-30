@@ -93,17 +93,17 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1,
-      "font_size": 142,
+      "lineHeight": 0.94,
+      "font_size": 159,
       "color": "#f0cf7f",
       "multiline": true,
       "id": "my6b6omwsitq",
       "label": "Texte devant",
       "order": 1,
-      "x": 1147,
-      "y": 422,
-      "width": 660,
-      "height": 298,
+      "x": 1231,
+      "y": 418,
+      "width": 491,
+      "height": 302,
       "shape": "rectangle",
       "placeholder": "Victoria\n30 ans",
       "font_family": "Great Vibes",
@@ -144,10 +144,11 @@
       "choix": true,
       "zones": {
         "my6b6omwsitq": {
-          "x": 1147,
-          "y": 422,
-          "width": 660,
-          "height": 298
+          "x": 1232,
+          "y": 421,
+          "width": 491,
+          "height": 302,
+          "font_size": 159
         },
         "my6b6omwqs1e": {
           "x": 162,

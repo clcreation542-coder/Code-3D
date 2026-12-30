@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 138,
+      "lineHeight": 1.2,
+      "font_size": 215,
       "color": "#a82a2a",
       "multiline": true,
       "id": "k2255xt0",
       "label": "Texte devant",
       "order": 1,
-      "x": 1219,
-      "y": 385,
-      "width": 524,
-      "height": 369,
+      "x": 1323,
+      "y": 373,
+      "width": 311,
+      "height": 172,
       "shape": "rectangle",
-      "placeholder": "Franky\n50 ans",
+      "placeholder": "50",
+      "font_family": "Montserrat",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 96,
+      "color": "#a82a2a",
+      "multiline": true,
+      "id": "k2255xt0d",
+      "label": "Texte devant (2)",
+      "order": 3,
+      "x": 1292,
+      "y": 558,
+      "width": 373,
+      "height": 202,
+      "shape": "rectangle",
+      "placeholder": "ans\nFranky",
       "font_family": "Montserrat",
       "align": "center",
       "rotation": 0,
@@ -157,11 +178,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-roue-de-velo-50-60-deco.webp",
       "zones": {
         "k2255xt0": {
-          "x": 1177,
-          "y": 359,
-          "width": 597,
-          "height": 421,
-          "font_size": 156
+          "x": 1301,
+          "y": 336,
+          "width": 357,
+          "height": 197,
+          "font_size": 251
         },
         "k2255xt1": {
           "x": 193,
@@ -175,6 +196,13 @@
           "y": 272,
           "width": 555,
           "height": 597
+        },
+        "k2255xt0d": {
+          "x": 1265,
+          "y": 551,
+          "width": 429,
+          "height": 232,
+          "font_size": 112
         }
       },
       "rotation_y": 6.14,
@@ -184,11 +212,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-roue-de-velo-50-60.webp",
         "zones": {
           "k2255xt0": {
-            "x": 1177,
-            "y": 359,
-            "width": 597,
-            "height": 421,
-            "font_size": 156
+            "x": 1301,
+            "y": 336,
+            "width": 357,
+            "height": 197,
+            "font_size": 251
           },
           "k2255xt1": {
             "x": 193,
@@ -202,6 +230,13 @@
             "y": 272,
             "width": 555,
             "height": 597
+          },
+          "k2255xt0d": {
+            "x": 1265,
+            "y": 551,
+            "width": 429,
+            "height": 232,
+            "font_size": 112
           }
         },
         "rotation_y": 6.14

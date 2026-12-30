@@ -93,20 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 167,
+      "lineHeight": 1.42,
+      "font_size": 184,
       "color": "#b06a00",
       "multiline": true,
       "id": "tzmy6nr1ev7rzb",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 687,
+      "x": 1182,
+      "y": 232,
+      "width": 591,
+      "height": 418,
       "shape": "rectangle",
       "placeholder": "Mickaël\n39 ans",
-      "font_family": "Montserrat",
+      "font_family": "Satisfy",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -115,7 +115,7 @@
     },
     {
       "lineHeight": 1.12,
-      "font_size": 170,
+      "font_size": 110,
       "color": "#b06a00",
       "multiline": true,
       "id": "tzmy6nr1evpdzd",
@@ -127,7 +127,7 @@
       "height": 734,
       "shape": "rectangle",
       "placeholder": "Ça va\nêtre électrique",
-      "font_family": "Montserrat",
+      "font_family": "Satisfy",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -156,11 +156,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-coffret-electricien-50-60-deco.webp",
       "zones": {
         "tzmy6nr1ev7rzb": {
-          "x": 1138,
-          "y": 22,
-          "width": 680,
-          "height": 1019,
-          "font_size": 209
+          "x": 1159,
+          "y": 315,
+          "width": 638,
+          "height": 453,
+          "font_size": 200
         },
         "pz711dos": {
           "x": 216,
@@ -173,7 +173,7 @@
           "y": 22,
           "width": 600,
           "height": 986,
-          "font_size": 170
+          "font_size": 110
         }
       },
       "choix": true,
@@ -182,11 +182,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-coffret-electricien-50-60.webp",
         "zones": {
           "tzmy6nr1ev7rzb": {
-            "x": 1138,
-            "y": -180,
-            "width": 680,
-            "height": 1221,
-            "font_size": 209
+            "x": 1159,
+            "y": 216,
+            "width": 638,
+            "height": 453,
+            "font_size": 200
           },
           "pz711dos": {
             "x": 216,
@@ -199,7 +199,7 @@
             "y": -202,
             "width": 600,
             "height": 1210,
-            "font_size": 170
+            "font_size": 110
           }
         }
       }

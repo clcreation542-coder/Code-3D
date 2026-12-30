@@ -93,20 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 190,
+      "lineHeight": 1.36,
+      "font_size": 192,
       "color": "#a04a1f",
       "multiline": true,
       "id": "tzmy6nr39y8pjw",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 747,
+      "x": 1182,
+      "y": 248,
+      "width": 591,
+      "height": 426,
       "shape": "rectangle",
       "placeholder": "Patrice\n46 ans",
-      "font_family": "Jost",
+      "font_family": "Satisfy",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -115,7 +115,7 @@
     },
     {
       "lineHeight": 1.12,
-      "font_size": 170,
+      "font_size": 148,
       "color": "#a04a1f",
       "multiline": true,
       "id": "tzmy6nr39ywuf7",
@@ -127,7 +127,7 @@
       "height": 791,
       "shape": "rectangle",
       "placeholder": "Du solide !",
-      "font_family": "Jost",
+      "font_family": "Satisfy",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -156,11 +156,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-chantier-du-macon-50-60-deco.webp",
       "zones": {
         "tzmy6nr39y8pjw": {
-          "x": 1138,
-          "y": 23,
-          "width": 680,
-          "height": 1062,
-          "font_size": 238
+          "x": 1159,
+          "y": 325,
+          "width": 638,
+          "height": 460,
+          "font_size": 208
         },
         "pz722dos": {
           "x": 216,
@@ -173,7 +173,7 @@
           "y": 23,
           "width": 600,
           "height": 1042,
-          "font_size": 170
+          "font_size": 148
         }
       },
       "choix": true,
@@ -182,11 +182,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-chantier-du-macon-50-60.webp",
         "zones": {
           "tzmy6nr39y8pjw": {
-            "x": 1138,
-            "y": -180,
-            "width": 680,
-            "height": 1265,
-            "font_size": 238
+            "x": 1159,
+            "y": 234,
+            "width": 638,
+            "height": 460,
+            "font_size": 208
           },
           "pz722dos": {
             "x": 216,
@@ -199,7 +199,7 @@
             "y": -202,
             "width": 600,
             "height": 1267,
-            "font_size": 170
+            "font_size": 148
           }
         }
       }

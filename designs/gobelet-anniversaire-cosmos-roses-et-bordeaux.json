@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 190,
+      "lineHeight": 1.2,
+      "font_size": 355,
       "color": "#8f2744",
       "multiline": true,
       "id": "tzmy6nc96u1fwz",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 717,
+      "x": 1246,
+      "y": 195,
+      "width": 461,
+      "height": 222,
       "shape": "rectangle",
-      "placeholder": "Corinne\n52 ans",
+      "placeholder": "52",
+      "font_family": "Allura",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 158,
+      "color": "#8f2744",
+      "multiline": true,
+      "id": "tzmy6nc96u1fwzd",
+      "label": "Texte devant (2)",
+      "order": 3,
+      "x": 1243,
+      "y": 450,
+      "width": 469,
+      "height": 272,
+      "shape": "rectangle",
+      "placeholder": "ans\nCorinne",
       "font_family": "Allura",
       "align": "center",
       "rotation": 0,
@@ -156,11 +177,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-cosmos-roses-et-bordeaux-50-60.webp",
       "zones": {
         "tzmy6nc96u1fwz": {
-          "x": 1088,
-          "y": 11,
-          "width": 780,
-          "height": 980,
-          "font_size": 217
+          "x": 1216,
+          "y": 205,
+          "width": 524,
+          "height": 251,
+          "font_size": 407
         },
         "pz825dos": {
           "x": 216,
@@ -174,6 +195,13 @@
           "width": 600,
           "height": 955,
           "font_size": 170
+        },
+        "tzmy6nc96u1fwzd": {
+          "x": 1211,
+          "y": 497,
+          "width": 533,
+          "height": 309,
+          "font_size": 181
         }
       },
       "rotation_y": 6.14,
@@ -181,11 +209,11 @@
         "plein": true,
         "zones": {
           "tzmy6nc96u1fwz": {
-            "x": 1088,
-            "y": 11,
-            "width": 780,
-            "height": 980,
-            "font_size": 217
+            "x": 1216,
+            "y": 205,
+            "width": 524,
+            "height": 251,
+            "font_size": 407
           },
           "pz825dos": {
             "x": 216,
@@ -199,6 +227,13 @@
             "width": 600,
             "height": 955,
             "font_size": 170
+          },
+          "tzmy6nc96u1fwzd": {
+            "x": 1211,
+            "y": 497,
+            "width": 533,
+            "height": 309,
+            "font_size": 181
           }
         },
         "rotation_y": 6.14,

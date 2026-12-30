@@ -93,41 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 157,
+      "lineHeight": 1.42,
+      "font_size": 184,
       "color": "#7a3a1c",
       "multiline": true,
       "id": "k2432xt0",
       "label": "Texte principal",
       "order": 1,
-      "x": 1122,
-      "y": 324,
-      "width": 713,
-      "height": 176,
+      "x": 1183,
+      "y": 361,
+      "width": 591,
+      "height": 420,
       "shape": "rectangle",
-      "placeholder": "Romain",
-      "font_family": "Montserrat",
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5
-    },
-    {
-      "lineHeight": 0.74,
-      "font_size": 204,
-      "color": "#7a3a1c",
-      "multiline": true,
-      "id": "k2432xt1",
-      "label": "Texte secondaire",
-      "order": 2,
-      "x": 1271,
-      "y": 513,
-      "width": 415,
-      "height": 303,
-      "shape": "rectangle",
-      "placeholder": "20\nans",
-      "font_family": "Montserrat",
+      "placeholder": "Romain\n20 ans",
+      "font_family": "Satisfy",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -178,18 +157,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-guirlande-de-ballons-filets-50-60-deco.webp",
       "zones": {
         "k2432xt0": {
-          "x": 1122,
-          "y": 318,
-          "width": 713,
-          "height": 181,
-          "font_size": 162
-        },
-        "k2432xt1": {
-          "x": 1271,
-          "y": 512,
-          "width": 415,
-          "height": 311,
-          "font_size": 210
+          "x": 1160,
+          "y": 366,
+          "width": 638,
+          "height": 453,
+          "font_size": 199
         },
         "k2432xt2": {
           "x": 193,
@@ -212,18 +184,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-guirlande-de-ballons-filets-50-60.webp",
         "zones": {
           "k2432xt0": {
-            "x": 1122,
-            "y": 318,
-            "width": 713,
-            "height": 181,
-            "font_size": 162
-          },
-          "k2432xt1": {
-            "x": 1271,
-            "y": 512,
-            "width": 415,
-            "height": 311,
-            "font_size": 210
+            "x": 1160,
+            "y": 344,
+            "width": 638,
+            "height": 453,
+            "font_size": 199
           },
           "k2432xt2": {
             "x": 193,

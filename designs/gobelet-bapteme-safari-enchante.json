@@ -50,19 +50,19 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.9,
-      "font_size": 80,
+      "lineHeight": 1.08,
+      "font_size": 81,
       "color": "#704b3d",
-      "multiline": false,
+      "multiline": true,
       "id": "texte_mpbapgk1g4o2",
       "label": "Zone de texte 1",
       "order": 1,
-      "x": 1397,
-      "y": 462,
-      "width": 392,
-      "height": 394,
+      "x": 1432,
+      "y": 525,
+      "width": 321,
+      "height": 266,
       "shape": "circle",
-      "placeholder": "Baptême de \nMalou\n12/07/2027",
+      "placeholder": "Baptême\nde\nMalou",
       "font_family": "Parisienne",
       "align": "center",
       "rotation": 0,
@@ -113,11 +113,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-safari-enchante-50-60.webp",
       "zones": {
         "texte_mpbapgk1g4o2": {
-          "x": 1275,
-          "y": 467,
-          "width": 416,
-          "height": 418,
-          "font_size": 85
+          "x": 1313,
+          "y": 565,
+          "width": 339,
+          "height": 281,
+          "font_size": 86
         },
         "texte_mppguavyfv0j": {
           "x": 198,

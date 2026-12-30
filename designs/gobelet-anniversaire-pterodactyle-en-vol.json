@@ -93,20 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.08,
-      "font_size": 190,
+      "lineHeight": 1.14,
+      "font_size": 217,
       "color": "#17596b",
       "multiline": true,
       "id": "my6fbkvgzhhi",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 363,
-      "width": 700,
-      "height": 414,
+      "x": 1238,
+      "y": 354,
+      "width": 478,
+      "height": 431,
       "shape": "rectangle",
       "placeholder": "Nino\n6 ans",
-      "font_family": "Montserrat",
+      "font_family": "Satisfy",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -115,7 +115,7 @@
     },
     {
       "lineHeight": 1.08,
-      "font_size": 170,
+      "font_size": 190,
       "color": "#17596b",
       "multiline": true,
       "id": "my6fbkvgefds",
@@ -127,7 +127,7 @@
       "height": 422,
       "shape": "rectangle",
       "placeholder": "Grrrr…\nmerci !",
-      "font_family": "Montserrat",
+      "font_family": "Satisfy",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -156,11 +156,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-pterodactyle-en-vol-50-60-deco.webp",
       "zones": {
         "my6fbkvgzhhi": {
-          "x": 1088,
-          "y": 172,
-          "width": 780,
-          "height": 796,
-          "font_size": 217
+          "x": 1203,
+          "y": 396,
+          "width": 550,
+          "height": 498,
+          "font_size": 252
         },
         "pz1024dos": {
           "x": 216,
@@ -173,7 +173,7 @@
           "y": 188,
           "width": 600,
           "height": 765,
-          "font_size": 170
+          "font_size": 190
         }
       },
       "rotation_y": 6.14,
@@ -183,11 +183,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-pterodactyle-en-vol-50-60.webp",
         "zones": {
           "my6fbkvgzhhi": {
-            "x": 1088,
-            "y": 172,
-            "width": 780,
-            "height": 796,
-            "font_size": 217
+            "x": 1203,
+            "y": 322,
+            "width": 550,
+            "height": 498,
+            "font_size": 252
           },
           "pz1024dos": {
             "x": 216,
@@ -200,7 +200,7 @@
             "y": 188,
             "width": 600,
             "height": 765,
-            "font_size": 170
+            "font_size": 190
           }
         },
         "rotation_y": 6.14

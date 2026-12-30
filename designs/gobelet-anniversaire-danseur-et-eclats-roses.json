@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 150,
+      "lineHeight": 1.2,
+      "font_size": 236,
       "color": "#c24a72",
       "multiline": true,
       "id": "k2284xt0",
       "label": "Texte devant",
       "order": 1,
-      "x": 1328,
-      "y": 286,
-      "width": 440,
-      "height": 400,
+      "x": 1442,
+      "y": 322,
+      "width": 270,
+      "height": 198,
       "shape": "rectangle",
-      "placeholder": "Bruna\n30 ans",
+      "placeholder": "30",
+      "font_family": "Satisfy",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 105,
+      "color": "#c24a72",
+      "multiline": true,
+      "id": "k2284xt0d",
+      "label": "Texte devant (2)",
+      "order": 3,
+      "x": 1424,
+      "y": 537,
+      "width": 306,
+      "height": 209,
+      "shape": "rectangle",
+      "placeholder": "ans\nBruna",
       "font_family": "Satisfy",
       "align": "center",
       "rotation": 0,
@@ -157,11 +178,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-danseur-et-eclats-roses-50-60.webp",
       "zones": {
         "k2284xt0": {
-          "x": 1318,
-          "y": 266,
-          "width": 471,
-          "height": 428,
-          "font_size": 160
+          "x": 1446,
+          "y": 300,
+          "width": 287,
+          "height": 212,
+          "font_size": 253
         },
         "k2284xt1": {
           "x": 193,
@@ -175,6 +196,13 @@
           "y": 292,
           "width": 555,
           "height": 555
+        },
+        "k2284xt0d": {
+          "x": 1427,
+          "y": 530,
+          "width": 326,
+          "height": 223,
+          "font_size": 113
         }
       },
       "rotation_y": 6.14,

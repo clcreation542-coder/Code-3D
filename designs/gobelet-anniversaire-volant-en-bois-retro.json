@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 162,
+      "lineHeight": 1.2,
+      "font_size": 220,
       "color": "#74451f",
       "multiline": true,
       "id": "k2297xt0",
       "label": "Texte devant",
       "order": 1,
-      "x": 1230,
-      "y": 314,
-      "width": 495,
-      "height": 387,
+      "x": 1334,
+      "y": 310,
+      "width": 291,
+      "height": 180,
       "shape": "rectangle",
-      "placeholder": "Enzio\n60 ans",
+      "placeholder": "60",
+      "font_family": "Playfair Display",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 98,
+      "color": "#74451f",
+      "multiline": true,
+      "id": "k2297xt0d",
+      "label": "Texte devant (2)",
+      "order": 3,
+      "x": 1333,
+      "y": 504,
+      "width": 292,
+      "height": 187,
+      "shape": "rectangle",
+      "placeholder": "ans\nEnzio",
       "font_family": "Playfair Display",
       "align": "center",
       "rotation": 0,
@@ -157,11 +178,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-volant-en-bois-retro-50-60-deco.webp",
       "zones": {
         "k2297xt0": {
-          "x": 1187,
-          "y": 276,
-          "width": 577,
-          "height": 441,
-          "font_size": 186
+          "x": 1312,
+          "y": 266,
+          "width": 335,
+          "height": 208,
+          "font_size": 257
         },
         "k2297xt1": {
           "x": 193,
@@ -175,6 +196,13 @@
           "y": 292,
           "width": 555,
           "height": 555
+        },
+        "k2297xt0d": {
+          "x": 1311,
+          "y": 493,
+          "width": 337,
+          "height": 216,
+          "font_size": 114
         }
       },
       "rotation_y": 6.14,
@@ -184,11 +212,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-volant-en-bois-retro-50-60.webp",
         "zones": {
           "k2297xt0": {
-            "x": 1187,
-            "y": 276,
-            "width": 577,
-            "height": 441,
-            "font_size": 186
+            "x": 1312,
+            "y": 266,
+            "width": 335,
+            "height": 208,
+            "font_size": 257
           },
           "k2297xt1": {
             "x": 193,
@@ -202,6 +230,13 @@
             "y": 292,
             "width": 555,
             "height": 555
+          },
+          "k2297xt0d": {
+            "x": 1311,
+            "y": 493,
+            "width": 337,
+            "height": 216,
+            "font_size": 114
           }
         },
         "rotation_y": 6.14

@@ -93,20 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 145,
+      "lineHeight": 1.28,
+      "font_size": 182,
       "color": "#5a8a35",
       "multiline": true,
       "id": "tzmy6nqzihocye",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 752,
+      "x": 1182,
+      "y": 161,
+      "width": 591,
+      "height": 602,
       "shape": "rectangle",
-      "placeholder": "Baptême de\nViolaine\n2 mai 2027",
-      "font_family": "Satisfy",
+      "placeholder": "Baptême\nde\nViolaine",
+      "font_family": "Allura",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -115,7 +115,7 @@
     },
     {
       "lineHeight": 1.12,
-      "font_size": 170,
+      "font_size": 175,
       "color": "#5a8a35",
       "multiline": true,
       "id": "tzmy6nqzihxk3b",
@@ -127,7 +127,7 @@
       "height": 796,
       "shape": "rectangle",
       "placeholder": "Un grand\nmerci",
-      "font_family": "Satisfy",
+      "font_family": "Allura",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -156,11 +156,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-marguerites-et-feuillage-50-60.webp",
       "zones": {
         "tzmy6nqzihocye": {
-          "x": 1088,
-          "y": 14,
-          "width": 780,
-          "height": 1028,
-          "font_size": 165
+          "x": 1159,
+          "y": 199,
+          "width": 638,
+          "height": 650,
+          "font_size": 197
         },
         "pz307dos": {
           "x": 216,
@@ -173,7 +173,7 @@
           "y": 30,
           "width": 600,
           "height": 996,
-          "font_size": 170
+          "font_size": 175
         }
       },
       "rotation_y": 6.14,
@@ -181,11 +181,11 @@
         "plein": true,
         "zones": {
           "tzmy6nqzihocye": {
-            "x": 1088,
-            "y": 14,
-            "width": 780,
-            "height": 1028,
-            "font_size": 165
+            "x": 1159,
+            "y": 119,
+            "width": 638,
+            "height": 650,
+            "font_size": 197
           },
           "pz307dos": {
             "x": 216,
@@ -198,7 +198,7 @@
             "y": 30,
             "width": 600,
             "height": 996,
-            "font_size": 170
+            "font_size": 175
           }
         },
         "rotation_y": 6.14,

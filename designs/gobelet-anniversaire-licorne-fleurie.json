@@ -98,7 +98,7 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.05,
+      "lineHeight": 1,
       "multiline": true,
       "align": "center",
       "rotation": 0,
@@ -108,36 +108,15 @@
       "shape": "rectangle",
       "color": "#7d2f55",
       "font_family": "Satisfy",
-      "font_size": 98,
+      "font_size": 91,
       "id": "my70dhfz0jxh",
       "label": "Prénom",
       "order": 1,
-      "x": 1465,
-      "y": 432,
-      "width": 175,
-      "height": 105,
-      "placeholder": "Inès"
-    },
-    {
-      "lineHeight": 1.05,
-      "multiline": true,
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5,
-      "shape": "rectangle",
-      "color": "#7d2f55",
-      "font_family": "Satisfy",
-      "font_size": 73.5,
-      "id": "my73yty576ta",
-      "label": "Âge ou date",
-      "order": 2,
-      "x": 1475,
-      "y": 539,
-      "width": 154,
-      "height": 79,
-      "placeholder": "6 ans"
+      "x": 1445,
+      "y": 446,
+      "width": 215,
+      "height": 177,
+      "placeholder": "Inès\n6 ans"
     },
     {
       "lineHeight": 1.05,
@@ -183,18 +162,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-licorne-fleurie-50-60.webp",
       "zones": {
         "my70dhfz0jxh": {
-          "x": 1446,
-          "y": 444,
-          "width": 259,
-          "height": 126,
-          "font_size": 113
-        },
-        "my73yty576ta": {
-          "x": 1467,
-          "y": 571,
-          "width": 216,
-          "height": 95,
-          "font_size": 85
+          "x": 1447,
+          "y": 460,
+          "width": 229,
+          "height": 189,
+          "font_size": 98
         },
         "my70dhfzkt0p": {
           "x": 313,

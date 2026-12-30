@@ -93,20 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 89,
+      "lineHeight": 1.42,
+      "font_size": 138,
       "color": "#365e72",
       "multiline": true,
       "id": "tzmy6nqzdo2l5s",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 745,
+      "x": 1182,
+      "y": 195,
+      "width": 591,
+      "height": 541,
       "shape": "rectangle",
-      "placeholder": "Communion de\nCyprien\n23 mai 2027",
-      "font_family": "Lora",
+      "placeholder": "Communion\nde\nCyprien",
+      "font_family": "Allura",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -115,7 +115,7 @@
     },
     {
       "lineHeight": 1.12,
-      "font_size": 170,
+      "font_size": 125,
       "color": "#365e72",
       "multiline": true,
       "id": "tzmy6nqzdovftl",
@@ -127,7 +127,7 @@
       "height": 812,
       "shape": "rectangle",
       "placeholder": "Merci d’être\nmontés à bord",
-      "font_family": "Lora",
+      "font_family": "Allura",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -156,11 +156,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-communion-barque-et-roseaux-50-60-deco.webp",
       "zones": {
         "tzmy6nqzdo2l5s": {
-          "x": 1138,
-          "y": -9,
-          "width": 680,
-          "height": 1105,
-          "font_size": 111
+          "x": 1159,
+          "y": 257,
+          "width": 638,
+          "height": 583,
+          "font_size": 149
         },
         "pz297dos": {
           "x": 216,
@@ -173,7 +173,7 @@
           "y": -9,
           "width": 600,
           "height": 1095,
-          "font_size": 170
+          "font_size": 125
         }
       },
       "choix": true,
@@ -182,11 +182,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-communion-barque-et-roseaux-50-60.webp",
         "zones": {
           "tzmy6nqzdo2l5s": {
-            "x": 1138,
-            "y": -180,
-            "width": 680,
-            "height": 1276,
-            "font_size": 111
+            "x": 1159,
+            "y": 177,
+            "width": 638,
+            "height": 583,
+            "font_size": 149
           },
           "pz297dos": {
             "x": 216,
@@ -199,7 +199,7 @@
             "y": -202,
             "width": 600,
             "height": 1288,
-            "font_size": 170
+            "font_size": 125
           }
         }
       }

@@ -43,19 +43,19 @@
   "text_zones": [
     {
       "lineHeight": 1.3,
-      "font_size": 81,
+      "font_size": 80,
       "color": "#619465",
-      "multiline": false,
+      "multiline": true,
       "id": "texte_mpbapgk1g4o2",
       "label": "Zone de texte 1",
       "order": 1,
-      "x": 1438,
-      "y": 224,
-      "width": 532,
-      "height": 149,
+      "x": 1439,
+      "y": 207,
+      "width": 530,
+      "height": 184,
       "shape": "rectangle",
-      "placeholder": "BAPTÊME ET \nANNIVERSAIRE DE",
-      "font_family": "Raleway",
+      "placeholder": "Baptême et\nAnniversaire de",
+      "font_family": "Parisienne",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -147,11 +147,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-petit-lion-savane-50-60.webp",
       "zones": {
         "texte_mpbapgk1g4o2": {
-          "x": 1158,
-          "y": 1,
-          "width": 640,
-          "height": 190,
-          "font_size": 90
+          "x": 1175,
+          "y": -7,
+          "width": 606,
+          "height": 206,
+          "font_size": 91
         },
         "texte_mpynyx8bki3v": {
           "x": 1178,

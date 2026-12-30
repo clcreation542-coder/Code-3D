@@ -93,41 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 117,
+      "lineHeight": 0.94,
+      "font_size": 118,
       "color": "#ffffff",
       "multiline": true,
       "id": "k2461xt0",
       "label": "Texte principal",
       "order": 1,
-      "x": 1254,
-      "y": 438,
-      "width": 449,
-      "height": 131,
+      "x": 1292,
+      "y": 452,
+      "width": 373,
+      "height": 230,
       "shape": "rectangle",
-      "placeholder": "Swann",
-      "font_family": "Montserrat",
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5
-    },
-    {
-      "lineHeight": 1.12,
-      "font_size": 135,
-      "color": "#ffffff",
-      "multiline": true,
-      "id": "k2461xt1",
-      "label": "Texte secondaire",
-      "order": 2,
-      "x": 1274,
-      "y": 550,
-      "width": 407,
-      "height": 151,
-      "shape": "rectangle",
-      "placeholder": "4 ans",
-      "font_family": "Montserrat",
+      "placeholder": "Swann\n4 ans",
+      "font_family": "Pacifico",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -164,18 +143,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-route-petites-voitures-50-60-deco.webp",
       "zones": {
         "k2461xt0": {
-          "x": 1254,
-          "y": 439,
-          "width": 449,
-          "height": 131,
-          "font_size": 117
-        },
-        "k2461xt1": {
-          "x": 1274,
-          "y": 551,
-          "width": 407,
-          "height": 151,
-          "font_size": 135
+          "x": 1319,
+          "y": 455,
+          "width": 319,
+          "height": 196,
+          "font_size": 99
         },
         "k2461xt2": {
           "x": 193,
@@ -192,18 +164,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-route-petites-voitures-50-60.webp",
         "zones": {
           "k2461xt0": {
-            "x": 1254,
-            "y": 439,
-            "width": 449,
-            "height": 131,
-            "font_size": 117
-          },
-          "k2461xt1": {
-            "x": 1274,
-            "y": 551,
-            "width": 407,
-            "height": 151,
-            "font_size": 135
+            "x": 1319,
+            "y": 455,
+            "width": 319,
+            "height": 196,
+            "font_size": 99
           },
           "k2461xt2": {
             "x": 193,

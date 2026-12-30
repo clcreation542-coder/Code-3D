@@ -93,20 +93,41 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 190,
+      "lineHeight": 1.2,
+      "font_size": 302,
       "color": "#b3282d",
       "multiline": true,
       "id": "k2252xt0",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 258,
-      "width": 700,
-      "height": 624,
+      "x": 1323,
+      "y": 315,
+      "width": 308,
+      "height": 235,
       "shape": "rectangle",
-      "placeholder": "Loup\n35 ans",
-      "font_family": "Montserrat",
+      "placeholder": "35",
+      "font_family": "Playfair Display",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 134,
+      "color": "#b3282d",
+      "multiline": true,
+      "id": "k2252xt0d",
+      "label": "Texte devant (2)",
+      "order": 3,
+      "x": 1298,
+      "y": 576,
+      "width": 359,
+      "height": 273,
+      "shape": "rectangle",
+      "placeholder": "ans\nLoup",
+      "font_family": "Playfair Display",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -157,11 +178,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-corde-mousquetons-et-prises-d-escalade-50-60-deco.webp",
       "zones": {
         "k2252xt0": {
-          "x": 1138,
-          "y": 35,
-          "width": 680,
-          "height": 1070,
-          "font_size": 201
+          "x": 1304,
+          "y": 279,
+          "width": 349,
+          "height": 267,
+          "font_size": 347
         },
         "k2252xt1": {
           "x": 193,
@@ -175,6 +196,13 @@
           "y": 382,
           "width": 555,
           "height": 597
+        },
+        "k2252xt0d": {
+          "x": 1275,
+          "y": 578,
+          "width": 407,
+          "height": 310,
+          "font_size": 154
         }
       },
       "rotation_y": 6.14,
@@ -184,11 +212,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-corde-mousquetons-et-prises-d-escalade-50-60.webp",
         "zones": {
           "k2252xt0": {
-            "x": 1138,
-            "y": 18,
-            "width": 680,
-            "height": 1104,
-            "font_size": 201
+            "x": 1304,
+            "y": 279,
+            "width": 349,
+            "height": 267,
+            "font_size": 347
           },
           "k2252xt1": {
             "x": 193,
@@ -202,6 +230,13 @@
             "y": 382,
             "width": 555,
             "height": 597
+          },
+          "k2252xt0d": {
+            "x": 1275,
+            "y": 578,
+            "width": 407,
+            "height": 310,
+            "font_size": 154
           }
         },
         "rotation_y": 6.14

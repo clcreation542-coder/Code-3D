@@ -93,41 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 118,
+      "lineHeight": 1,
+      "font_size": 102,
       "color": "#66805f",
       "multiline": true,
       "id": "k2012xt0",
       "label": "Texte du haut",
       "order": 1,
-      "x": 1233,
-      "y": 409,
-      "width": 488,
-      "height": 140,
+      "x": 1324,
+      "y": 399,
+      "width": 342,
+      "height": 285,
       "shape": "rectangle",
-      "placeholder": "Solveen",
-      "font_family": "Lora",
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5
-    },
-    {
-      "lineHeight": 1.3,
-      "font_size": 68,
-      "color": "#66805f",
-      "multiline": true,
-      "id": "k2012xt9",
-      "label": "Texte du bas",
-      "order": 2,
-      "x": 1327,
-      "y": 549,
-      "width": 328,
-      "height": 185,
-      "shape": "rectangle",
-      "placeholder": "Baptême\n13.06.27",
-      "font_family": "Lora",
+      "placeholder": "Baptême\nde\nSolveen",
+      "font_family": "Allura",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -178,11 +157,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-couronne-eucalyptus-et-ourson-50-60.webp",
       "zones": {
         "k2012xt0": {
-          "x": 1215,
-          "y": 398,
-          "width": 522,
-          "height": 150,
-          "font_size": 126
+          "x": 1313,
+          "y": 384,
+          "width": 364,
+          "height": 303,
+          "font_size": 109
         },
         "k2012xt1": {
           "x": 193,
@@ -196,13 +175,6 @@
           "y": 292,
           "width": 555,
           "height": 555
-        },
-        "k2012xt9": {
-          "x": 1316,
-          "y": 547,
-          "width": 351,
-          "height": 198,
-          "font_size": 73
         }
       },
       "rotation_y": 6.14,

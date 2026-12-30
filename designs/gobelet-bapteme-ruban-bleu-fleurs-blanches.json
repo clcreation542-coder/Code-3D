@@ -93,19 +93,19 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1,
-      "font_size": 106,
+      "lineHeight": 1.08,
+      "font_size": 131,
       "color": "#1f4a7a",
       "multiline": true,
       "id": "my6b6mcommn5",
       "label": "Texte devant",
       "order": 1,
-      "x": 1147,
-      "y": 428,
-      "width": 660,
-      "height": 282,
+      "x": 1182,
+      "y": 436,
+      "width": 591,
+      "height": 263,
       "shape": "rectangle",
-      "placeholder": "Marius\n23 mai 2027",
+      "placeholder": "Baptême de\nMarius",
       "font_family": "Dancing Script",
       "align": "center",
       "rotation": 0,
@@ -144,10 +144,11 @@
       "choix": true,
       "zones": {
         "my6b6mcommn5": {
-          "x": 1147,
-          "y": 428,
-          "width": 660,
-          "height": 282
+          "x": 1167,
+          "y": 432,
+          "width": 620,
+          "height": 276,
+          "font_size": 138
         },
         "my6b6mco7r1f": {
           "x": 162,

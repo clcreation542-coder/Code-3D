@@ -93,16 +93,16 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1,
-      "font_size": 138,
+      "lineHeight": 0.94,
+      "font_size": 162,
       "color": "#2f4424",
       "multiline": true,
       "id": "my6b6p3gxkag",
       "label": "Texte devant",
       "order": 1,
-      "x": 1147,
-      "y": 424,
-      "width": 660,
+      "x": 1254,
+      "y": 423,
+      "width": 447,
       "height": 290,
       "shape": "rectangle",
       "placeholder": "Hélène\n70 ans",
@@ -144,10 +144,11 @@
       "choix": true,
       "zones": {
         "my6b6p3gxkag": {
-          "x": 1147,
-          "y": 424,
-          "width": 660,
-          "height": 290
+          "x": 1254,
+          "y": 426,
+          "width": 446,
+          "height": 290,
+          "font_size": 162
         },
         "my6b6p3glwu5": {
           "x": 162,

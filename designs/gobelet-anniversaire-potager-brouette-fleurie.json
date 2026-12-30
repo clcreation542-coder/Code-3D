@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 190,
+      "lineHeight": 1.2,
+      "font_size": 254,
       "color": "#3f6b22",
       "multiline": true,
       "id": "tzmy6nr20otk8i",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 736,
+      "x": 1316,
+      "y": 245,
+      "width": 323,
+      "height": 223,
       "shape": "rectangle",
-      "placeholder": "Claudine\n68 ans",
+      "placeholder": "68",
+      "font_family": "Dancing Script",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 113,
+      "color": "#3f6b22",
+      "multiline": true,
+      "id": "tzmy6nr20otk8id",
+      "label": "Texte devant (2)",
+      "order": 3,
+      "x": 1273,
+      "y": 487,
+      "width": 408,
+      "height": 206,
+      "shape": "rectangle",
+      "placeholder": "ans\nClaudine",
       "font_family": "Dancing Script",
       "align": "center",
       "rotation": 0,
@@ -156,11 +177,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-potager-brouette-fleurie-50-60-deco.webp",
       "zones": {
         "tzmy6nr20otk8i": {
-          "x": 1138,
-          "y": 24,
-          "width": 680,
-          "height": 1100,
-          "font_size": 238
+          "x": 1295,
+          "y": 324,
+          "width": 366,
+          "height": 253,
+          "font_size": 291
         },
         "pz717dos": {
           "x": 216,
@@ -174,6 +195,13 @@
           "width": 600,
           "height": 1047,
           "font_size": 170
+        },
+        "tzmy6nr20otk8id": {
+          "x": 1246,
+          "y": 601,
+          "width": 463,
+          "height": 234,
+          "font_size": 129
         }
       },
       "choix": true,
@@ -182,11 +210,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-potager-brouette-fleurie-50-60.webp",
         "zones": {
           "tzmy6nr20otk8i": {
-            "x": 1138,
-            "y": -180,
-            "width": 680,
-            "height": 1304,
-            "font_size": 238
+            "x": 1295,
+            "y": 222,
+            "width": 366,
+            "height": 253,
+            "font_size": 291
           },
           "pz717dos": {
             "x": 216,
@@ -200,6 +228,13 @@
             "width": 600,
             "height": 1273,
             "font_size": 170
+          },
+          "tzmy6nr20otk8id": {
+            "x": 1246,
+            "y": 499,
+            "width": 463,
+            "height": 234,
+            "font_size": 129
           }
         }
       }

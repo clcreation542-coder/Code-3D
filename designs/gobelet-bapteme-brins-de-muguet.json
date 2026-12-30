@@ -93,20 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 190,
+      "lineHeight": 1.2,
+      "font_size": 131,
       "color": "#4d8035",
       "multiline": true,
       "id": "tzmy6nqzmhqmqf",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 756,
+      "x": 1182,
+      "y": 157,
+      "width": 591,
+      "height": 613,
       "shape": "rectangle",
-      "placeholder": "Baptême\nd’Armand\n8 mai 2027",
-      "font_family": "Tangerine",
+      "placeholder": "Baptême\nd’Armand\n8 mai\n2027",
+      "font_family": "Parisienne",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -115,7 +115,7 @@
     },
     {
       "lineHeight": 1.12,
-      "font_size": 170,
+      "font_size": 169,
       "color": "#4d8035",
       "multiline": true,
       "id": "tzmy6nqzmh0vfj",
@@ -127,7 +127,7 @@
       "height": 801,
       "shape": "rectangle",
       "placeholder": "Que du\nbonheur",
-      "font_family": "Tangerine",
+      "font_family": "Parisienne",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -156,11 +156,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-brins-de-muguet-50-60.webp",
       "zones": {
         "tzmy6nqzmhqmqf": {
-          "x": 1088,
-          "y": 13,
-          "width": 780,
-          "height": 978,
-          "font_size": 217
+          "x": 1159,
+          "y": 196,
+          "width": 638,
+          "height": 659,
+          "font_size": 141
         },
         "pz308dos": {
           "x": 216,
@@ -173,7 +173,7 @@
           "y": -16,
           "width": 600,
           "height": 1003,
-          "font_size": 170
+          "font_size": 169
         }
       },
       "rotation_y": 6.14,
@@ -181,11 +181,11 @@
         "plein": true,
         "zones": {
           "tzmy6nqzmhqmqf": {
-            "x": 1088,
-            "y": 13,
-            "width": 780,
-            "height": 978,
-            "font_size": 217
+            "x": 1159,
+            "y": 113,
+            "width": 638,
+            "height": 659,
+            "font_size": 141
           },
           "pz308dos": {
             "x": 216,
@@ -198,7 +198,7 @@
             "y": -16,
             "width": 600,
             "height": 1003,
-            "font_size": 170
+            "font_size": 169
           }
         },
         "rotation_y": 6.14,

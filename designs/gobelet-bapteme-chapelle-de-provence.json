@@ -93,20 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 139,
+      "lineHeight": 1.36,
+      "font_size": 166,
       "color": "#5f5a35",
       "multiline": true,
       "id": "tzmy6nc85mpl17",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 786,
+      "x": 1190,
+      "y": 184,
+      "width": 573,
+      "height": 605,
       "shape": "rectangle",
-      "placeholder": "Baptême de\nBlandine\n20 juin 2027",
-      "font_family": "Cormorant Garamond",
+      "placeholder": "Baptême\nde\nBlandine",
+      "font_family": "Great Vibes",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -115,7 +115,7 @@
     },
     {
       "lineHeight": 1.12,
-      "font_size": 170,
+      "font_size": 127,
       "color": "#5f5a35",
       "multiline": true,
       "id": "tzmy6nc85mysf5",
@@ -127,7 +127,7 @@
       "height": 871,
       "shape": "rectangle",
       "placeholder": "Merci de votre\nprésence",
-      "font_family": "Cormorant Garamond",
+      "font_family": "Great Vibes",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -156,11 +156,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-chapelle-de-provence-50-60-deco.webp",
       "zones": {
         "tzmy6nc85mpl17": {
-          "x": 1108,
-          "y": 18,
-          "width": 740,
-          "height": 1089,
-          "font_size": 174
+          "x": 1159,
+          "y": 249,
+          "width": 638,
+          "height": 672,
+          "font_size": 185
         },
         "pz288dos": {
           "x": 216,
@@ -173,7 +173,7 @@
           "y": 18,
           "width": 600,
           "height": 1126,
-          "font_size": 170
+          "font_size": 127
         }
       },
       "choix": true,
@@ -182,11 +182,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-chapelle-de-provence-50-60.webp",
         "zones": {
           "tzmy6nc85mpl17": {
-            "x": 1108,
-            "y": -180,
-            "width": 740,
-            "height": 1287,
-            "font_size": 174
+            "x": 1159,
+            "y": 153,
+            "width": 638,
+            "height": 672,
+            "font_size": 185
           },
           "pz288dos": {
             "x": 216,
@@ -199,7 +199,7 @@
             "y": -202,
             "width": 600,
             "height": 1346,
-            "font_size": 170
+            "font_size": 127
           }
         }
       }

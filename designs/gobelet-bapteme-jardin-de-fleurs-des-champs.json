@@ -93,20 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 145,
+      "lineHeight": 1.28,
+      "font_size": 176,
       "color": "#5a7f45",
       "multiline": true,
       "id": "tzmy6nc8fpt92g",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 757,
+      "x": 1182,
+      "y": 164,
+      "width": 591,
+      "height": 609,
       "shape": "rectangle",
-      "placeholder": "Baptême de\nLiselotte\n9 mai 2027",
-      "font_family": "Satisfy",
+      "placeholder": "Baptême\nde\nLiselotte",
+      "font_family": "Dancing Script",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -115,7 +115,7 @@
     },
     {
       "lineHeight": 1.12,
-      "font_size": 170,
+      "font_size": 138,
       "color": "#5a7f45",
       "multiline": true,
       "id": "tzmy6nc8fpkjfg",
@@ -127,7 +127,7 @@
       "height": 812,
       "shape": "rectangle",
       "placeholder": "Mille mercis",
-      "font_family": "Satisfy",
+      "font_family": "Dancing Script",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -156,11 +156,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-jardin-de-fleurs-des-champs-50-60.webp",
       "zones": {
         "tzmy6nc8fpt92g": {
-          "x": 1088,
-          "y": 26,
-          "width": 780,
-          "height": 1027,
-          "font_size": 165
+          "x": 1159,
+          "y": 220,
+          "width": 638,
+          "height": 659,
+          "font_size": 191
         },
         "pz309dos": {
           "x": 216,
@@ -173,7 +173,7 @@
           "y": -1,
           "width": 600,
           "height": 1063,
-          "font_size": 170
+          "font_size": 138
         }
       },
       "rotation_y": 6.14,
@@ -181,11 +181,11 @@
         "plein": true,
         "zones": {
           "tzmy6nc8fpt92g": {
-            "x": 1088,
-            "y": 26,
-            "width": 780,
-            "height": 1027,
-            "font_size": 165
+            "x": 1159,
+            "y": 130,
+            "width": 638,
+            "height": 659,
+            "font_size": 191
           },
           "pz309dos": {
             "x": 216,
@@ -198,7 +198,7 @@
             "y": -1,
             "width": 600,
             "height": 1063,
-            "font_size": 170
+            "font_size": 138
           }
         },
         "rotation_y": 6.14,

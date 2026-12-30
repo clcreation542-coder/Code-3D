@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 159,
+      "lineHeight": 1.2,
+      "font_size": 275,
       "color": "#27406b",
       "multiline": true,
       "id": "k2093xt0",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 70,
-      "width": 700,
-      "height": 706,
+      "x": 1292,
+      "y": 182,
+      "width": 370,
+      "height": 233,
       "shape": "rectangle",
-      "placeholder": "Gwenola\n50 ans",
+      "placeholder": "50",
+      "font_family": "Lora",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 122,
+      "color": "#27406b",
+      "multiline": true,
+      "id": "k2093xt0d",
+      "label": "Texte devant (2)",
+      "order": 3,
+      "x": 1197,
+      "y": 437,
+      "width": 560,
+      "height": 228,
+      "shape": "rectangle",
+      "placeholder": "ans\nGwenola",
       "font_family": "Lora",
       "align": "center",
       "rotation": 0,
@@ -157,11 +178,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bretagne-phare-hortensias-50-60-deco.webp",
       "zones": {
         "k2093xt0": {
-          "x": 1138,
-          "y": -9,
-          "width": 680,
-          "height": 1015,
-          "font_size": 155
+          "x": 1274,
+          "y": 232,
+          "width": 408,
+          "height": 257,
+          "font_size": 305
         },
         "k2093xt1": {
           "x": 193,
@@ -175,6 +196,13 @@
           "y": 137,
           "width": 555,
           "height": 555
+        },
+        "k2093xt0d": {
+          "x": 1169,
+          "y": 515,
+          "width": 618,
+          "height": 251,
+          "font_size": 136
         }
       },
       "rotation_y": 6.14,
@@ -184,11 +212,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bretagne-phare-hortensias-50-60.webp",
         "zones": {
           "k2093xt0": {
-            "x": 1138,
-            "y": -170,
-            "width": 680,
-            "height": 1176,
-            "font_size": 155
+            "x": 1274,
+            "y": 152,
+            "width": 408,
+            "height": 257,
+            "font_size": 305
           },
           "k2093xt1": {
             "x": 193,
@@ -202,6 +230,13 @@
             "y": 137,
             "width": 555,
             "height": 555
+          },
+          "k2093xt0d": {
+            "x": 1169,
+            "y": 435,
+            "width": 618,
+            "height": 251,
+            "font_size": 136
           }
         },
         "rotation_y": 6.14

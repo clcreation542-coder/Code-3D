@@ -93,20 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 190,
+      "lineHeight": 1.2,
+      "font_size": 182,
       "color": "#4f7d8c",
       "multiline": true,
       "id": "tzmy6nqyt2loyy",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 741,
+      "x": 1182,
+      "y": 174,
+      "width": 591,
+      "height": 586,
       "shape": "rectangle",
-      "placeholder": "Baptême de\nNinon\n29 mai 2027",
-      "font_family": "Italianno",
+      "placeholder": "Baptême\nde\nNinon",
+      "font_family": "Allura",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -115,7 +115,7 @@
     },
     {
       "lineHeight": 1.12,
-      "font_size": 170,
+      "font_size": 118,
       "color": "#4f7d8c",
       "multiline": true,
       "id": "tzmy6nqyt2mit4",
@@ -127,7 +127,7 @@
       "height": 811,
       "shape": "rectangle",
       "placeholder": "Tout en douceur",
-      "font_family": "Italianno",
+      "font_family": "Allura",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -156,11 +156,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-cygnes-et-nenuphars-50-60-deco.webp",
       "zones": {
         "tzmy6nqyt2loyy": {
-          "x": 1108,
-          "y": -2,
-          "width": 740,
-          "height": 1056,
-          "font_size": 238
+          "x": 1159,
+          "y": 217,
+          "width": 638,
+          "height": 633,
+          "font_size": 197
         },
         "pz272dos": {
           "x": 216,
@@ -173,7 +173,7 @@
           "y": -2,
           "width": 600,
           "height": 1056,
-          "font_size": 170
+          "font_size": 118
         }
       },
       "choix": true,
@@ -182,11 +182,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-cygnes-et-nenuphars-50-60.webp",
         "zones": {
           "tzmy6nqyt2loyy": {
-            "x": 1108,
-            "y": -180,
-            "width": 740,
-            "height": 1234,
-            "font_size": 238
+            "x": 1159,
+            "y": 131,
+            "width": 638,
+            "height": 633,
+            "font_size": 197
           },
           "pz272dos": {
             "x": 216,
@@ -199,7 +199,7 @@
             "y": -202,
             "width": 600,
             "height": 1256,
-            "font_size": 170
+            "font_size": 118
           }
         }
       }

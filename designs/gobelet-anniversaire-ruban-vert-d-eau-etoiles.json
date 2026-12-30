@@ -94,19 +94,19 @@
   "text_zones": [
     {
       "lineHeight": 1,
-      "font_size": 134,
+      "font_size": 151,
       "color": "#1f5a48",
       "multiline": true,
       "id": "my6b6nxil4ad",
       "label": "Texte devant",
       "order": 1,
-      "x": 1147,
-      "y": 428,
-      "width": 660,
-      "height": 282,
+      "x": 1310,
+      "y": 425,
+      "width": 335,
+      "height": 283,
       "shape": "rectangle",
       "placeholder": "Lou\n5 ans",
-      "font_family": "Montserrat",
+      "font_family": "Satisfy",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -115,7 +115,7 @@
     },
     {
       "lineHeight": 1,
-      "font_size": 155,
+      "font_size": 130,
       "color": "#1f5a48",
       "multiline": true,
       "id": "my6b6nxise8y",
@@ -127,7 +127,7 @@
       "height": 282,
       "shape": "rectangle",
       "placeholder": "Merci\nles copains",
-      "font_family": "Montserrat",
+      "font_family": "Satisfy",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -144,10 +144,11 @@
       "choix": true,
       "zones": {
         "my6b6nxil4ad": {
-          "x": 1147,
-          "y": 428,
-          "width": 660,
-          "height": 282
+          "x": 1309,
+          "y": 427,
+          "width": 337,
+          "height": 285,
+          "font_size": 152
         },
         "my6b6nxise8y": {
           "x": 162,

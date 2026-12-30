@@ -93,20 +93,41 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 163,
+      "lineHeight": 1.2,
+      "font_size": 267,
       "color": "#b3231d",
       "multiline": true,
       "id": "tzmy6nr01hu81a",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 708,
+      "x": 1333,
+      "y": 223,
+      "width": 288,
+      "height": 222,
       "shape": "rectangle",
-      "placeholder": "Ludovic\n38 ans",
-      "font_family": "Montserrat",
+      "placeholder": "38",
+      "font_family": "Satisfy",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 119,
+      "color": "#b3231d",
+      "multiline": true,
+      "id": "tzmy6nr01hu81ad",
+      "label": "Texte devant (2)",
+      "order": 3,
+      "x": 1267,
+      "y": 465,
+      "width": 420,
+      "height": 235,
+      "shape": "rectangle",
+      "placeholder": "ans\nLudovic",
+      "font_family": "Satisfy",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -115,7 +136,7 @@
     },
     {
       "lineHeight": 1.12,
-      "font_size": 170,
+      "font_size": 132,
       "color": "#b3231d",
       "multiline": true,
       "id": "tzmy6nr01hnsme",
@@ -127,7 +148,7 @@
       "height": 790,
       "shape": "rectangle",
       "placeholder": "Au feu\nles copains !",
-      "font_family": "Montserrat",
+      "font_family": "Satisfy",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -156,11 +177,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-caserne-de-pompiers-50-60-deco.webp",
       "zones": {
         "tzmy6nr01hu81a": {
-          "x": 1138,
-          "y": 17,
-          "width": 680,
-          "height": 1018,
-          "font_size": 204
+          "x": 1315,
+          "y": 267,
+          "width": 326,
+          "height": 252,
+          "font_size": 306
         },
         "pz701dos": {
           "x": 216,
@@ -173,7 +194,14 @@
           "y": 17,
           "width": 600,
           "height": 1048,
-          "font_size": 170
+          "font_size": 132
+        },
+        "tzmy6nr01hu81ad": {
+          "x": 1240,
+          "y": 545,
+          "width": 477,
+          "height": 267,
+          "font_size": 136
         }
       },
       "choix": true,
@@ -182,11 +210,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-caserne-de-pompiers-50-60.webp",
         "zones": {
           "tzmy6nr01hu81a": {
-            "x": 1138,
-            "y": -180,
-            "width": 680,
-            "height": 1215,
-            "font_size": 204
+            "x": 1315,
+            "y": 168,
+            "width": 326,
+            "height": 252,
+            "font_size": 306
           },
           "pz701dos": {
             "x": 216,
@@ -199,7 +227,14 @@
             "y": -202,
             "width": 600,
             "height": 1267,
-            "font_size": 170
+            "font_size": 132
+          },
+          "tzmy6nr01hu81ad": {
+            "x": 1240,
+            "y": 446,
+            "width": 477,
+            "height": 267,
+            "font_size": 136
           }
         }
       }

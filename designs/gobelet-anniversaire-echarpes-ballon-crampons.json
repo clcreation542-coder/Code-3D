@@ -93,41 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 257,
+      "lineHeight": 1.08,
+      "font_size": 217,
       "color": "#1f3f7a",
       "multiline": true,
       "id": "k2436xt0",
       "label": "Texte principal",
       "order": 1,
-      "x": 1123,
-      "y": 283,
-      "width": 710,
-      "height": 288,
+      "x": 1183,
+      "y": 320,
+      "width": 591,
+      "height": 425,
       "shape": "rectangle",
-      "placeholder": "Enzo",
-      "font_family": "Montserrat",
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5
-    },
-    {
-      "lineHeight": 1.12,
-      "font_size": 196,
-      "color": "#1f3f7a",
-      "multiline": true,
-      "id": "k2436xt1",
-      "label": "Texte secondaire",
-      "order": 2,
-      "x": 1151,
-      "y": 543,
-      "width": 654,
-      "height": 220,
-      "shape": "rectangle",
-      "placeholder": "16 ans",
-      "font_family": "Montserrat",
+      "placeholder": "Enzo\n16 ans",
+      "font_family": "Dancing Script",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -178,18 +157,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-echarpes-ballon-crampons-50-60-deco.webp",
       "zones": {
         "k2436xt0": {
-          "x": 1122,
-          "y": 282,
-          "width": 712,
-          "height": 289,
-          "font_size": 258
-        },
-        "k2436xt1": {
-          "x": 1150,
-          "y": 544,
-          "width": 657,
-          "height": 221,
-          "font_size": 197
+          "x": 1159,
+          "y": 300,
+          "width": 638,
+          "height": 459,
+          "font_size": 235
         },
         "k2436xt2": {
           "x": 193,
@@ -212,18 +184,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-echarpes-ballon-crampons-50-60.webp",
         "zones": {
           "k2436xt0": {
-            "x": 1122,
-            "y": 282,
-            "width": 712,
-            "height": 289,
-            "font_size": 258
-          },
-          "k2436xt1": {
-            "x": 1150,
-            "y": 544,
-            "width": 657,
-            "height": 221,
-            "font_size": 197
+            "x": 1159,
+            "y": 304,
+            "width": 638,
+            "height": 459,
+            "font_size": 235
           },
           "k2436xt2": {
             "x": 193,

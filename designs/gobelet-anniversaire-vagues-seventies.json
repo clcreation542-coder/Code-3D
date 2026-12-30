@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 190,
+      "lineHeight": 1.2,
+      "font_size": 346,
       "color": "#9c3a0c",
       "multiline": true,
       "id": "tzmy6nr7wrioqg",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 731,
+      "x": 1261,
+      "y": 196,
+      "width": 432,
+      "height": 225,
       "shape": "rectangle",
-      "placeholder": "Patrick\n54 ans",
+      "placeholder": "54",
+      "font_family": "Pacifico",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 154,
+      "color": "#9c3a0c",
+      "multiline": true,
+      "id": "tzmy6nr7wrioqgd",
+      "label": "Texte devant (2)",
+      "order": 3,
+      "x": 1202,
+      "y": 453,
+      "width": 549,
+      "height": 291,
+      "shape": "rectangle",
+      "placeholder": "ans\nPatrick",
       "font_family": "Pacifico",
       "align": "center",
       "rotation": 0,
@@ -156,11 +177,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-vagues-seventies-50-60.webp",
       "zones": {
         "tzmy6nr7wrioqg": {
-          "x": 1088,
-          "y": -145,
-          "width": 780,
-          "height": 1124,
-          "font_size": 217
+          "x": 1235,
+          "y": 117,
+          "width": 485,
+          "height": 253,
+          "font_size": 392
         },
         "pz865dos": {
           "x": 216,
@@ -174,6 +195,13 @@
           "width": 600,
           "height": 1178,
           "font_size": 170
+        },
+        "tzmy6nr7wrioqgd": {
+          "x": 1169,
+          "y": 409,
+          "width": 618,
+          "height": 327,
+          "font_size": 174
         }
       },
       "rotation_y": 6.14

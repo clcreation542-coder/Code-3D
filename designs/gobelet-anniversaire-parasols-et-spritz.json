@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 190,
+      "lineHeight": 1.2,
+      "font_size": 267,
       "color": "#b23a34",
       "multiline": true,
       "id": "tzmy6nr63wiso6",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 720,
+      "x": 1335,
+      "y": 229,
+      "width": 284,
+      "height": 221,
       "shape": "rectangle",
-      "placeholder": "Nadège\n48 ans",
+      "placeholder": "48",
+      "font_family": "Satisfy",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 119,
+      "color": "#b23a34",
+      "multiline": true,
+      "id": "tzmy6nr63wiso6d",
+      "label": "Texte devant (2)",
+      "order": 3,
+      "x": 1286,
+      "y": 471,
+      "width": 382,
+      "height": 270,
+      "shape": "rectangle",
+      "placeholder": "ans\nNadège",
       "font_family": "Satisfy",
       "align": "center",
       "rotation": 0,
@@ -156,11 +177,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-parasols-et-spritz-50-60-deco.webp",
       "zones": {
         "tzmy6nr63wiso6": {
-          "x": 1138,
-          "y": 22,
-          "width": 680,
-          "height": 1025,
-          "font_size": 238
+          "x": 1317,
+          "y": 276,
+          "width": 322,
+          "height": 251,
+          "font_size": 306
         },
         "pz806dos": {
           "x": 216,
@@ -174,6 +195,13 @@
           "width": 600,
           "height": 1020,
           "font_size": 170
+        },
+        "tzmy6nr63wiso6d": {
+          "x": 1262,
+          "y": 553,
+          "width": 433,
+          "height": 307,
+          "font_size": 136
         }
       },
       "choix": true,
@@ -182,11 +210,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-parasols-et-spritz-50-60.webp",
         "zones": {
           "tzmy6nr63wiso6": {
-            "x": 1138,
-            "y": -180,
-            "width": 680,
-            "height": 1227,
-            "font_size": 238
+            "x": 1317,
+            "y": 175,
+            "width": 322,
+            "height": 251,
+            "font_size": 306
           },
           "pz806dos": {
             "x": 216,
@@ -200,6 +228,13 @@
             "width": 600,
             "height": 1244,
             "font_size": 170
+          },
+          "tzmy6nr63wiso6d": {
+            "x": 1262,
+            "y": 452,
+            "width": 433,
+            "height": 307,
+            "font_size": 136
           }
         }
       }

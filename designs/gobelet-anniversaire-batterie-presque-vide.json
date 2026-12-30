@@ -94,19 +94,19 @@
   "text_zones": [
     {
       "lineHeight": 1.12,
-      "font_size": 107,
+      "font_size": 84,
       "color": "#3a3230",
       "multiline": false,
       "id": "k2274xt0",
       "label": "Texte au-dessus du dessin",
       "order": 1,
-      "x": 1108,
-      "y": 172,
-      "width": 740,
-      "height": 134,
+      "x": 1155,
+      "y": 187,
+      "width": 646,
+      "height": 103,
       "shape": "rectangle",
       "placeholder": "Franz est à plat",
-      "font_family": "Jost",
+      "font_family": "Playfair Display",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -115,19 +115,19 @@
     },
     {
       "lineHeight": 1.12,
-      "font_size": 107,
+      "font_size": 106,
       "color": "#3a3230",
       "multiline": false,
       "id": "k2274xt9",
       "label": "Texte sous le dessin",
       "order": 2,
-      "x": 1108,
-      "y": 834,
-      "width": 740,
-      "height": 134,
+      "x": 1305,
+      "y": 854,
+      "width": 346,
+      "height": 94,
       "shape": "rectangle",
       "placeholder": "50 ans",
-      "font_family": "Jost",
+      "font_family": "Playfair Display",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -178,11 +178,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-batterie-presque-vide-50-60.webp",
       "zones": {
         "k2274xt0": {
-          "x": 1108,
-          "y": 118,
-          "width": 740,
-          "height": 142,
-          "font_size": 113
+          "x": 1114,
+          "y": 132,
+          "width": 728,
+          "height": 115,
+          "font_size": 96
         },
         "k2274xt1": {
           "x": 193,
@@ -198,11 +198,11 @@
           "height": 555
         },
         "k2274xt9": {
-          "x": 1108,
-          "y": 880,
-          "width": 740,
-          "height": 142,
-          "font_size": 113
+          "x": 1296,
+          "y": 902,
+          "width": 363,
+          "height": 98,
+          "font_size": 112
         }
       },
       "rotation_y": 6.14

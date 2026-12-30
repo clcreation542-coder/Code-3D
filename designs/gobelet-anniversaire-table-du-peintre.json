@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 190,
+      "lineHeight": 1.2,
+      "font_size": 267,
       "color": "#2d5f8f",
       "multiline": true,
       "id": "tzmy6nr0y891ob",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 701,
+      "x": 1332,
+      "y": 220,
+      "width": 290,
+      "height": 221,
       "shape": "rectangle",
-      "placeholder": "Coralie\n45 ans",
+      "placeholder": "45",
+      "font_family": "Satisfy",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 119,
+      "color": "#2d5f8f",
+      "multiline": true,
+      "id": "tzmy6nr0y891obd",
+      "label": "Texte devant (2)",
+      "order": 3,
+      "x": 1290,
+      "y": 461,
+      "width": 375,
+      "height": 234,
+      "shape": "rectangle",
+      "placeholder": "ans\nCoralie",
       "font_family": "Satisfy",
       "align": "center",
       "rotation": 0,
@@ -156,11 +177,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-table-du-peintre-50-60-deco.webp",
       "zones": {
         "tzmy6nr0y891ob": {
-          "x": 1138,
-          "y": 18,
-          "width": 680,
-          "height": 1086,
-          "font_size": 238
+          "x": 1314,
+          "y": 303,
+          "width": 328,
+          "height": 250,
+          "font_size": 306
         },
         "pz708dos": {
           "x": 216,
@@ -174,6 +195,13 @@
           "width": 600,
           "height": 1001,
           "font_size": 170
+        },
+        "tzmy6nr0y891obd": {
+          "x": 1265,
+          "y": 579,
+          "width": 425,
+          "height": 265,
+          "font_size": 136
         }
       },
       "choix": true,
@@ -182,11 +210,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-table-du-peintre-50-60.webp",
         "zones": {
           "tzmy6nr0y891ob": {
-            "x": 1138,
-            "y": -180,
-            "width": 680,
-            "height": 1284,
-            "font_size": 238
+            "x": 1314,
+            "y": 204,
+            "width": 328,
+            "height": 250,
+            "font_size": 306
           },
           "pz708dos": {
             "x": 216,
@@ -200,6 +228,13 @@
             "width": 600,
             "height": 1221,
             "font_size": 170
+          },
+          "tzmy6nr0y891obd": {
+            "x": 1265,
+            "y": 480,
+            "width": 425,
+            "height": 265,
+            "font_size": 136
           }
         }
       }

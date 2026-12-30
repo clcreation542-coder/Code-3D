@@ -34,19 +34,19 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.1,
-      "font_size": 170,
+      "lineHeight": 1.2,
+      "font_size": 330,
       "color": "#e8601c",
       "multiline": false,
       "id": "mw45p85m1aco",
       "label": "Zone de texte 1",
       "order": 1,
-      "x": 1187,
-      "y": 390,
-      "width": 580,
-      "height": 195,
+      "x": 1272,
+      "y": 298,
+      "width": 410,
+      "height": 213,
       "shape": "rectangle",
-      "placeholder": "Sophie",
+      "placeholder": "60",
       "font_family": "Pacifico",
       "align": "center",
       "rotation": 0,
@@ -57,20 +57,20 @@
       "stroke_print": 2.5
     },
     {
-      "lineHeight": 1.1,
-      "font_size": 130,
+      "lineHeight": 1.18,
+      "font_size": 147,
       "color": "#d94f8a",
-      "multiline": false,
+      "multiline": true,
       "id": "mw45p85m2hlu",
       "label": "Zone de texte 2",
       "order": 2,
-      "x": 1237,
-      "y": 600,
-      "width": 480,
-      "height": 150,
+      "x": 1243,
+      "y": 540,
+      "width": 468,
+      "height": 329,
       "shape": "rectangle",
-      "placeholder": "60 ans",
-      "font_family": "Josefin Sans",
+      "placeholder": "ans\nSophie",
+      "font_family": "Pacifico",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -123,17 +123,17 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-flower-power-sixties-50-60-deco.webp",
       "zones": {
         "mw45p85m1aco": {
-          "x": 1108,
-          "y": 299,
-          "width": 740,
-          "height": 300,
-          "font_size": 236
+          "x": 1235,
+          "y": 294,
+          "width": 486,
+          "height": 252,
+          "font_size": 396
         },
         "mw45p85m2hlu": {
-          "x": 1158,
-          "y": 671,
-          "width": 640,
-          "height": 220,
+          "x": 1200,
+          "y": 585,
+          "width": 556,
+          "height": 392,
           "font_size": 176
         },
         "mw45p85nydi9": {
@@ -157,17 +157,17 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-flower-power-sixties-50-60.webp",
         "zones": {
           "mw45p85m1aco": {
-            "x": 1108,
-            "y": 299,
-            "width": 740,
-            "height": 300,
-            "font_size": 236
+            "x": 1235,
+            "y": 294,
+            "width": 486,
+            "height": 252,
+            "font_size": 396
           },
           "mw45p85m2hlu": {
-            "x": 1158,
-            "y": 671,
-            "width": 640,
-            "height": 220,
+            "x": 1200,
+            "y": 585,
+            "width": 556,
+            "height": 392,
             "font_size": 176
           },
           "mw45p85nydi9": {

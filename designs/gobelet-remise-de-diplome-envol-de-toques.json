@@ -94,19 +94,19 @@
   "text_zones": [
     {
       "lineHeight": 1.08,
-      "font_size": 82,
+      "font_size": 90,
       "color": "#1b2a50",
       "multiline": true,
       "id": "my6f3jvnlnlr",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 274,
-      "width": 700,
-      "height": 592,
+      "x": 1239,
+      "y": 421,
+      "width": 475,
+      "height": 298,
       "shape": "rectangle",
       "placeholder": "Bravo\nSelma\nPromo 2027",
-      "font_family": "Montserrat",
+      "font_family": "Satisfy",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -115,7 +115,7 @@
     },
     {
       "lineHeight": 1.08,
-      "font_size": 170,
+      "font_size": 132,
       "color": "#1b2a50",
       "multiline": true,
       "id": "my6f3jvnlwwe",
@@ -127,7 +127,7 @@
       "height": 570,
       "shape": "rectangle",
       "placeholder": "Merci à\nmes proches",
-      "font_family": "Montserrat",
+      "font_family": "Satisfy",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -156,11 +156,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-remise-de-diplome-envol-de-toques-50-60.webp",
       "zones": {
         "my6f3jvnlnlr": {
-          "x": 1088,
-          "y": 80,
-          "width": 780,
-          "height": 980,
-          "font_size": 93
+          "x": 1210,
+          "y": 402,
+          "width": 535,
+          "height": 335,
+          "font_size": 102
         },
         "pz573dos": {
           "x": 216,
@@ -173,7 +173,7 @@
           "y": 88,
           "width": 600,
           "height": 965,
-          "font_size": 170
+          "font_size": 132
         }
       },
       "rotation_y": 6.14,
@@ -181,11 +181,11 @@
         "plein": true,
         "zones": {
           "my6f3jvnlnlr": {
-            "x": 1088,
-            "y": 80,
-            "width": 780,
-            "height": 980,
-            "font_size": 93
+            "x": 1210,
+            "y": 402,
+            "width": 535,
+            "height": 335,
+            "font_size": 102
           },
           "pz573dos": {
             "x": 216,
@@ -198,7 +198,7 @@
             "y": 88,
             "width": 600,
             "height": 965,
-            "font_size": 170
+            "font_size": 132
           }
         },
         "rotation_y": 6.14,

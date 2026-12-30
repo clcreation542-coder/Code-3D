@@ -93,40 +93,19 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 77,
+      "lineHeight": 1,
+      "font_size": 97,
       "color": "#6a4a8a",
       "multiline": true,
       "id": "k2474xt0",
       "label": "Texte principal",
       "order": 1,
-      "x": 1191,
-      "y": 479,
-      "width": 573,
-      "height": 86,
+      "x": 1268,
+      "y": 478,
+      "width": 420,
+      "height": 177,
       "shape": "rectangle",
-      "placeholder": "Baptême de Violette",
-      "font_family": "Allura",
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5
-    },
-    {
-      "lineHeight": 1.12,
-      "font_size": 70,
-      "color": "#6a4a8a",
-      "multiline": true,
-      "id": "k2474xt1",
-      "label": "Texte secondaire",
-      "order": 2,
-      "x": 1297,
-      "y": 571,
-      "width": 362,
-      "height": 78,
-      "shape": "rectangle",
-      "placeholder": "5 juin 2027",
+      "placeholder": "Baptême de\nViolette",
       "font_family": "Allura",
       "align": "center",
       "rotation": 0,
@@ -164,18 +143,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-bande-hortensias-lilas-50-60-deco.webp",
       "zones": {
         "k2474xt0": {
-          "x": 1191,
-          "y": 472,
-          "width": 573,
-          "height": 86,
-          "font_size": 77
-        },
-        "k2474xt1": {
-          "x": 1297,
-          "y": 564,
-          "width": 362,
-          "height": 78,
-          "font_size": 70
+          "x": 1268,
+          "y": 473,
+          "width": 419,
+          "height": 177,
+          "font_size": 97
         },
         "k2474xt2": {
           "x": 193,
@@ -192,18 +164,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-bande-hortensias-lilas-50-60.webp",
         "zones": {
           "k2474xt0": {
-            "x": 1191,
-            "y": 472,
-            "width": 573,
-            "height": 86,
-            "font_size": 77
-          },
-          "k2474xt1": {
-            "x": 1297,
-            "y": 564,
-            "width": 362,
-            "height": 78,
-            "font_size": 70
+            "x": 1268,
+            "y": 473,
+            "width": 419,
+            "height": 177,
+            "font_size": 97
           },
           "k2474xt2": {
             "x": 193,

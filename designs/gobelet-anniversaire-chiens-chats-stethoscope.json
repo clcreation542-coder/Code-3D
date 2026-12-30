@@ -93,19 +93,19 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 185,
+      "lineHeight": 1.2,
+      "font_size": 262,
       "color": "#5a3a26",
       "multiline": true,
       "id": "k2394xt0",
       "label": "Texte principal",
       "order": 1,
-      "x": 1116,
-      "y": 368,
-      "width": 725,
-      "height": 207,
+      "x": 1332,
+      "y": 355,
+      "width": 292,
+      "height": 217,
       "shape": "rectangle",
-      "placeholder": "Clémence",
+      "placeholder": "40",
       "font_family": "Satisfy",
       "align": "center",
       "rotation": 0,
@@ -114,19 +114,19 @@
       "stroke_print": 2.5
     },
     {
-      "lineHeight": 1.12,
-      "font_size": 213,
+      "lineHeight": 1.18,
+      "font_size": 116,
       "color": "#5a3a26",
       "multiline": true,
       "id": "k2394xt1",
       "label": "Texte secondaire",
       "order": 2,
-      "x": 1183,
-      "y": 589,
-      "width": 590,
-      "height": 239,
+      "x": 1246,
+      "y": 593,
+      "width": 464,
+      "height": 229,
       "shape": "rectangle",
-      "placeholder": "40 ans",
+      "placeholder": "ans\nClémence",
       "font_family": "Satisfy",
       "align": "center",
       "rotation": 0,
@@ -143,18 +143,18 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-chiens-chats-stethoscope-50-60-deco.webp",
       "zones": {
         "k2394xt0": {
-          "x": 1116,
-          "y": 368,
-          "width": 725,
-          "height": 207,
-          "font_size": 185
+          "x": 1310,
+          "y": 329,
+          "width": 336,
+          "height": 251,
+          "font_size": 306
         },
         "k2394xt1": {
-          "x": 1183,
-          "y": 589,
-          "width": 590,
-          "height": 239,
-          "font_size": 213
+          "x": 1209,
+          "y": 607,
+          "width": 538,
+          "height": 265,
+          "font_size": 136
         }
       },
       "rotation_y": 6.14,
@@ -164,18 +164,18 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-chiens-chats-stethoscope-50-60.webp",
         "zones": {
           "k2394xt0": {
-            "x": 1116,
-            "y": 368,
-            "width": 725,
-            "height": 207,
-            "font_size": 185
+            "x": 1310,
+            "y": 329,
+            "width": 336,
+            "height": 251,
+            "font_size": 306
           },
           "k2394xt1": {
-            "x": 1183,
-            "y": 589,
-            "width": 590,
-            "height": 239,
-            "font_size": 213
+            "x": 1209,
+            "y": 607,
+            "width": 538,
+            "height": 265,
+            "font_size": 136
           }
         },
         "rotation_y": 6.14

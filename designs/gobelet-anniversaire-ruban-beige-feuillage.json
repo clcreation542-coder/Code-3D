@@ -93,17 +93,17 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1,
-      "font_size": 134,
+      "lineHeight": 1.25,
+      "font_size": 133,
       "color": "#3f5a24",
       "multiline": true,
       "id": "my6b6rma3q8o",
       "label": "Texte devant",
       "order": 1,
-      "x": 1147,
-      "y": 428,
-      "width": 660,
-      "height": 282,
+      "x": 1263,
+      "y": 412,
+      "width": 428,
+      "height": 294,
       "shape": "rectangle",
       "placeholder": "Agnès\n60 ans",
       "font_family": "Parisienne",
@@ -144,10 +144,11 @@
       "choix": true,
       "zones": {
         "my6b6rma3q8o": {
-          "x": 1147,
-          "y": 428,
-          "width": 660,
-          "height": 282
+          "x": 1264,
+          "y": 415,
+          "width": 426,
+          "height": 292,
+          "font_size": 132
         },
         "my6b6rma7q0h": {
           "x": 162,

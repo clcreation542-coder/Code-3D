@@ -34,43 +34,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.1,
-      "font_size": 230,
+      "lineHeight": 1.28,
+      "font_size": 217,
       "color": "#5f7a61",
-      "multiline": false,
+      "multiline": true,
       "id": "mw47itaogdk8",
       "label": "Zone de texte 1",
       "order": 1,
-      "x": 1147,
-      "y": 330,
-      "width": 660,
-      "height": 220,
+      "x": 1182,
+      "y": 370,
+      "width": 591,
+      "height": 431,
       "shape": "rectangle",
-      "placeholder": "Nathalie",
+      "placeholder": "Nathalie\n50 ans",
       "font_family": "Italianno",
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "locked": false,
-      "curve": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5
-    },
-    {
-      "lineHeight": 1.1,
-      "font_size": 150,
-      "color": "#b8902e",
-      "multiline": false,
-      "id": "mw47itaosqvp",
-      "label": "Zone de texte 2",
-      "order": 2,
-      "x": 1217,
-      "y": 565,
-      "width": 520,
-      "height": 170,
-      "shape": "rectangle",
-      "placeholder": "50 ans",
-      "font_family": "Cormorant Garamond",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -123,18 +100,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-brins-d-eucalyptus-feuilles-d-or-50-60-deco.webp",
       "zones": {
         "mw47itaogdk8": {
-          "x": 1118,
-          "y": 182,
-          "width": 720,
-          "height": 322,
-          "font_size": 290
-        },
-        "mw47itaosqvp": {
-          "x": 1158,
-          "y": 723,
-          "width": 640,
-          "height": 210,
-          "font_size": 185
+          "x": 1159,
+          "y": 326,
+          "width": 638,
+          "height": 465,
+          "font_size": 235
         },
         "mw47itap1qa0": {
           "x": 193,
@@ -156,18 +126,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-brins-d-eucalyptus-feuilles-d-or-50-60.webp",
         "zones": {
           "mw47itaogdk8": {
-            "x": 1118,
-            "y": 174,
-            "width": 720,
-            "height": 330,
-            "font_size": 290
-          },
-          "mw47itaosqvp": {
-            "x": 1158,
-            "y": 723,
-            "width": 640,
-            "height": 210,
-            "font_size": 185
+            "x": 1159,
+            "y": 326,
+            "width": 638,
+            "height": 465,
+            "font_size": 235
           },
           "mw47itap1qa0": {
             "x": 193,

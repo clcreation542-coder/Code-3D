@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 190,
+      "lineHeight": 1.2,
+      "font_size": 212,
       "color": "#9a4227",
       "multiline": true,
       "id": "tzmy6o45558uz5",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 285,
-      "width": 700,
-      "height": 566,
+      "x": 1310,
+      "y": 374,
+      "width": 334,
+      "height": 207,
       "shape": "rectangle",
-      "placeholder": "Nathalie\n54 ans",
+      "placeholder": "54",
+      "font_family": "Parisienne",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 94,
+      "color": "#9a4227",
+      "multiline": true,
+      "id": "tzmy6o45558uz5d",
+      "label": "Texte devant (2)",
+      "order": 9,
+      "x": 1290,
+      "y": 594,
+      "width": 375,
+      "height": 175,
+      "shape": "rectangle",
+      "placeholder": "ans\nNathalie",
       "font_family": "Parisienne",
       "align": "center",
       "rotation": 0,
@@ -156,11 +177,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-dahlias-et-plumes-de-pampa-50-60-deco.webp",
       "zones": {
         "tzmy6o45558uz5": {
-          "x": 1088,
-          "y": 216,
-          "width": 780,
-          "height": 721,
-          "font_size": 208,
+          "x": 1289,
+          "y": 356,
+          "width": 379,
+          "height": 235,
+          "font_size": 243,
           "lineHeight": 1.43
         },
         "pz760dos": {
@@ -175,6 +196,13 @@
           "width": 600,
           "height": 721,
           "font_size": 170
+        },
+        "tzmy6o45558uz5d": {
+          "x": 1265,
+          "y": 608,
+          "width": 425,
+          "height": 198,
+          "font_size": 108
         }
       },
       "rotation_y": 6.14,
@@ -184,11 +212,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-dahlias-et-plumes-de-pampa-50-60.webp",
         "zones": {
           "tzmy6o45558uz5": {
-            "x": 1088,
-            "y": 112,
-            "width": 780,
-            "height": 920,
-            "font_size": 208,
+            "x": 1289,
+            "y": 351,
+            "width": 379,
+            "height": 235,
+            "font_size": 243,
             "lineHeight": 1.43
           },
           "pz760dos": {
@@ -203,6 +231,13 @@
             "width": 600,
             "height": 845,
             "font_size": 170
+          },
+          "tzmy6o45558uz5d": {
+            "x": 1265,
+            "y": 603,
+            "width": 425,
+            "height": 198,
+            "font_size": 108
           }
         },
         "rotation_y": 6.14

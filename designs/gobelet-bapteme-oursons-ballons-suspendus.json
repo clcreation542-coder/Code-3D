@@ -93,40 +93,19 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.195,
-      "font_size": 177,
+      "lineHeight": 1.08,
+      "font_size": 163,
       "color": "#4a6a88",
       "multiline": true,
       "id": "k2456xt0",
       "label": "Texte principal",
       "order": 1,
-      "x": 1122,
+      "x": 1187,
       "y": 302,
-      "width": 712,
-      "height": 425,
+      "width": 581,
+      "height": 676,
       "shape": "rectangle",
-      "placeholder": "Baptême\nd'Anatole",
-      "font_family": "Dancing Script",
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5
-    },
-    {
-      "lineHeight": 1.12,
-      "font_size": 105,
-      "color": "#4a6a88",
-      "multiline": true,
-      "id": "k2456xt1",
-      "label": "Texte secondaire",
-      "order": 2,
-      "x": 1150,
-      "y": 719,
-      "width": 656,
-      "height": 119,
-      "shape": "rectangle",
-      "placeholder": "16 mai 2027",
+      "placeholder": "Baptême\nd’Anatole\n16 mai\n2027",
       "font_family": "Dancing Script",
       "align": "center",
       "rotation": 0,
@@ -178,18 +157,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-oursons-ballons-suspendus-50-60-deco.webp",
       "zones": {
         "k2456xt0": {
-          "x": 1122,
-          "y": 276,
-          "width": 712,
-          "height": 466,
-          "font_size": 195
-        },
-        "k2456xt1": {
-          "x": 1150,
-          "y": 734,
-          "width": 656,
-          "height": 130,
-          "font_size": 116
+          "x": 1159,
+          "y": 217,
+          "width": 638,
+          "height": 744,
+          "font_size": 180
         },
         "k2456xt2": {
           "x": 193,
@@ -212,18 +184,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-oursons-ballons-suspendus-50-60.webp",
         "zones": {
           "k2456xt0": {
-            "x": 1122,
-            "y": 276,
-            "width": 712,
-            "height": 466,
-            "font_size": 195
-          },
-          "k2456xt1": {
-            "x": 1150,
-            "y": 734,
-            "width": 656,
-            "height": 130,
-            "font_size": 116
+            "x": 1159,
+            "y": 198,
+            "width": 638,
+            "height": 744,
+            "font_size": 180
           },
           "k2456xt2": {
             "x": 193,

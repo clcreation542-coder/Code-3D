@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 190,
+      "lineHeight": 1.2,
+      "font_size": 334,
       "color": "#b3301f",
       "multiline": true,
       "id": "tzmy6nr4swm0on",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 702,
+      "x": 1257,
+      "y": 190,
+      "width": 439,
+      "height": 218,
       "shape": "rectangle",
-      "placeholder": "Virginie\n44 ans",
+      "placeholder": "44",
+      "font_family": "Pacifico",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 149,
+      "color": "#b3301f",
+      "multiline": true,
+      "id": "tzmy6nr4swm0ond",
+      "label": "Texte devant (2)",
+      "order": 3,
+      "x": 1197,
+      "y": 439,
+      "width": 560,
+      "height": 333,
+      "shape": "rectangle",
+      "placeholder": "ans\nVirginie",
       "font_family": "Pacifico",
       "align": "center",
       "rotation": 0,
@@ -156,11 +177,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-caravane-au-bord-de-mer-50-60-deco.webp",
       "zones": {
         "tzmy6nr4swm0on": {
-          "x": 1138,
-          "y": -9,
-          "width": 680,
-          "height": 1053,
-          "font_size": 238
+          "x": 1236,
+          "y": 233,
+          "width": 484,
+          "height": 240,
+          "font_size": 371
         },
         "pz784dos": {
           "x": 216,
@@ -174,6 +195,13 @@
           "width": 600,
           "height": 1029,
           "font_size": 170
+        },
+        "tzmy6nr4swm0ond": {
+          "x": 1169,
+          "y": 509,
+          "width": 618,
+          "height": 367,
+          "font_size": 165
         }
       },
       "choix": true,
@@ -182,11 +210,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-caravane-au-bord-de-mer-50-60.webp",
         "zones": {
           "tzmy6nr4swm0on": {
-            "x": 1138,
-            "y": -180,
-            "width": 680,
-            "height": 1224,
-            "font_size": 238
+            "x": 1236,
+            "y": 148,
+            "width": 484,
+            "height": 240,
+            "font_size": 371
           },
           "pz784dos": {
             "x": 216,
@@ -200,6 +228,13 @@
             "width": 600,
             "height": 1222,
             "font_size": 170
+          },
+          "tzmy6nr4swm0ond": {
+            "x": 1169,
+            "y": 424,
+            "width": 618,
+            "height": 367,
+            "font_size": 165
           }
         }
       }

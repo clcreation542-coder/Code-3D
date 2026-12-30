@@ -93,40 +93,19 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 165,
+      "lineHeight": 0.94,
+      "font_size": 148,
       "color": "#b51f1c",
       "multiline": true,
       "id": "k2383xt0",
       "label": "Texte du haut",
       "order": 1,
-      "x": 1349,
-      "y": 381,
-      "width": 351,
-      "height": 193,
+      "x": 1283,
+      "y": 371,
+      "width": 536,
+      "height": 263,
       "shape": "rectangle",
-      "placeholder": "Wei",
-      "font_family": "Cinzel",
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5
-    },
-    {
-      "lineHeight": 1.12,
-      "font_size": 120,
-      "color": "#b51f1c",
-      "multiline": true,
-      "id": "k2383xt9",
-      "label": "Texte du bas",
-      "order": 2,
-      "x": 1294,
-      "y": 549,
-      "width": 451,
-      "height": 142,
-      "shape": "rectangle",
-      "placeholder": "60 ans",
+      "placeholder": "Wei\n60 ans",
       "font_family": "Cinzel",
       "align": "center",
       "rotation": 0,
@@ -178,11 +157,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-chine-pivoine-et-lanterne-50-60.webp",
       "zones": {
         "k2383xt0": {
-          "x": 1340,
-          "y": 368,
-          "width": 376,
-          "height": 206,
-          "font_size": 177
+          "x": 1259,
+          "y": 361,
+          "width": 569,
+          "height": 280,
+          "font_size": 158
         },
         "k2383xt1": {
           "x": 193,
@@ -196,13 +175,6 @@
           "y": 272,
           "width": 555,
           "height": 597
-        },
-        "k2383xt9": {
-          "x": 1281,
-          "y": 548,
-          "width": 483,
-          "height": 152,
-          "font_size": 128
         }
       },
       "rotation_y": 6.14,

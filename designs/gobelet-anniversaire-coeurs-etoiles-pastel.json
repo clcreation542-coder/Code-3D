@@ -98,8 +98,8 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1,
-      "multiline": false,
+      "lineHeight": 1.28,
+      "multiline": true,
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -109,35 +109,14 @@
       "id": "mw3icjzl3z1a",
       "label": "Zone de texte 1",
       "order": 1,
-      "x": 1245,
-      "y": 378,
-      "width": 460,
-      "height": 190,
-      "font_size": 150,
+      "x": 1234,
+      "y": 425,
+      "width": 482,
+      "height": 273,
+      "font_size": 126,
       "color": "#c2507e",
       "font_family": "Satisfy",
-      "placeholder": "Margaux"
-    },
-    {
-      "lineHeight": 1,
-      "multiline": false,
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5,
-      "shape": "rectangle",
-      "id": "mw3icjzlapro",
-      "label": "Zone de texte 2",
-      "order": 2,
-      "x": 1245,
-      "y": 578,
-      "width": 460,
-      "height": 110,
-      "font_size": 86,
-      "color": "#8a6bb0",
-      "font_family": "Quicksand",
-      "placeholder": "7 ans"
+      "placeholder": "Margaux\n7 ans"
     }
   ],
   "photo_zones": [],
@@ -148,18 +127,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-coeurs-etoiles-pastel-50-60.webp",
       "zones": {
         "mw3icjzl3z1a": {
-          "x": 1218,
-          "y": 370,
-          "width": 520,
-          "height": 240,
-          "font_size": 185
-        },
-        "mw3icjzlapro": {
-          "x": 1188,
-          "y": 620,
-          "width": 580,
-          "height": 140,
-          "font_size": 110
+          "x": 1159,
+          "y": 377,
+          "width": 638,
+          "height": 361,
+          "font_size": 169
         }
       },
       "rotation_y": -0.153,
@@ -167,18 +139,11 @@
         "plein": true,
         "zones": {
           "mw3icjzl3z1a": {
-            "x": 1218,
-            "y": 370,
-            "width": 520,
-            "height": 240,
-            "font_size": 185
-          },
-          "mw3icjzlapro": {
-            "x": 1188,
-            "y": 620,
-            "width": 580,
-            "height": 140,
-            "font_size": 110
+            "x": 1159,
+            "y": 388,
+            "width": 638,
+            "height": 361,
+            "font_size": 169
           }
         },
         "rotation_y": -0.153,

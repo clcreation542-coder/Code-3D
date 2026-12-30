@@ -34,19 +34,19 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.1,
-      "font_size": 190,
+      "lineHeight": 1.2,
+      "font_size": 303,
       "color": "#5f7a61",
       "multiline": false,
       "id": "mw47itaov81f",
       "label": "Zone de texte 1",
       "order": 1,
-      "x": 1147,
-      "y": 368,
-      "width": 660,
-      "height": 220,
+      "x": 1315,
+      "y": 323,
+      "width": 324,
+      "height": 198,
       "shape": "rectangle",
-      "placeholder": "Sylvie",
+      "placeholder": "50",
       "font_family": "Great Vibes",
       "align": "center",
       "rotation": 0,
@@ -57,20 +57,20 @@
       "stroke_print": 2.5
     },
     {
-      "lineHeight": 1.1,
-      "font_size": 150,
+      "lineHeight": 1.18,
+      "font_size": 135,
       "color": "#b8902e",
-      "multiline": false,
+      "multiline": true,
       "id": "mw47itaos51k",
       "label": "Zone de texte 2",
       "order": 2,
-      "x": 1217,
-      "y": 603,
-      "width": 520,
-      "height": 170,
+      "x": 1295,
+      "y": 547,
+      "width": 364,
+      "height": 274,
       "shape": "rectangle",
-      "placeholder": "50 ans",
-      "font_family": "Lora",
+      "placeholder": "ans\nSylvie",
+      "font_family": "Great Vibes",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -123,18 +123,18 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bandes-d-eucalyptus-fleurs-blanches-50-60-deco.webp",
       "zones": {
         "mw47itaov81f": {
-          "x": 1093,
-          "y": 291,
-          "width": 770,
-          "height": 301,
-          "font_size": 215
+          "x": 1274,
+          "y": 249,
+          "width": 409,
+          "height": 250,
+          "font_size": 390
         },
         "mw47itaos51k": {
-          "x": 1148,
-          "y": 622,
-          "width": 660,
-          "height": 206,
-          "font_size": 165
+          "x": 1248,
+          "y": 538,
+          "width": 461,
+          "height": 348,
+          "font_size": 173
         },
         "mw47itap100p": {
           "x": 193,
@@ -157,18 +157,18 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bandes-d-eucalyptus-fleurs-blanches-50-60.webp",
         "zones": {
           "mw47itaov81f": {
-            "x": 1093,
-            "y": 291,
-            "width": 770,
-            "height": 301,
-            "font_size": 215
+            "x": 1271,
+            "y": 265,
+            "width": 414,
+            "height": 253,
+            "font_size": 395
           },
           "mw47itaos51k": {
-            "x": 1148,
-            "y": 622,
-            "width": 660,
-            "height": 206,
-            "font_size": 165
+            "x": 1245,
+            "y": 558,
+            "width": 466,
+            "height": 353,
+            "font_size": 176
           },
           "mw47itap100p": {
             "x": 193,

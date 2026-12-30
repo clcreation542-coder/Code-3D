@@ -93,17 +93,17 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1,
-      "font_size": 134,
+      "lineHeight": 0.94,
+      "font_size": 157,
       "color": "#2c3a18",
       "multiline": true,
       "id": "my6b6r0rm2wj",
       "label": "Texte devant",
       "order": 1,
-      "x": 1147,
-      "y": 428,
-      "width": 660,
-      "height": 282,
+      "x": 1260,
+      "y": 421,
+      "width": 435,
+      "height": 290,
       "shape": "rectangle",
       "placeholder": "Benoît\n55 ans",
       "font_family": "Dancing Script",
@@ -144,10 +144,11 @@
       "choix": true,
       "zones": {
         "my6b6r0rm2wj": {
-          "x": 1147,
-          "y": 428,
-          "width": 660,
-          "height": 282
+          "x": 1260,
+          "y": 424,
+          "width": 434,
+          "height": 290,
+          "font_size": 157
         },
         "my6b6r0rm5wx": {
           "x": 162,

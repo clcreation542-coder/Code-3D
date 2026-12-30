@@ -93,20 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 90,
+      "lineHeight": 0.94,
+      "font_size": 101,
       "color": "#6d5a1e",
       "multiline": true,
       "id": "k2387xt0",
       "label": "Texte devant",
       "order": 1,
-      "x": 1239,
-      "y": 370,
-      "width": 471,
-      "height": 338,
+      "x": 1247,
+      "y": 404,
+      "width": 461,
+      "height": 307,
       "shape": "rectangle",
-      "placeholder": "Communion\nde Baptiste\n23 mai 2027",
-      "font_family": "Cormorant Garamond",
+      "placeholder": "Communion\nde\nBaptiste",
+      "font_family": "Dancing Script",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -157,11 +157,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-communion-couronne-de-vigne-et-calice-50-60.webp",
       "zones": {
         "k2387xt0": {
-          "x": 1217,
-          "y": 362,
-          "width": 513,
-          "height": 347,
-          "font_size": 96
+          "x": 1226,
+          "y": 381,
+          "width": 491,
+          "height": 324,
+          "font_size": 107
         },
         "k2387xt1": {
           "x": 193,

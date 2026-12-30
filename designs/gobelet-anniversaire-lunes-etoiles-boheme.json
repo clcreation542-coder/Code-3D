@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.08,
-      "font_size": 154,
+      "lineHeight": 1.2,
+      "font_size": 271,
       "color": "#a87420",
       "multiline": true,
       "id": "my6j537dwpx1",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 318,
-      "width": 700,
-      "height": 484,
+      "x": 1303,
+      "y": 324,
+      "width": 348,
+      "height": 215,
       "shape": "rectangle",
-      "placeholder": "Luna\n28 ans",
+      "placeholder": "28",
+      "font_family": "Cinzel",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 120,
+      "color": "#a87420",
+      "multiline": true,
+      "id": "my6j537dwpx1d",
+      "label": "Texte devant (2)",
+      "order": 2,
+      "x": 1289,
+      "y": 561,
+      "width": 377,
+      "height": 237,
+      "shape": "rectangle",
+      "placeholder": "ans\nLuna",
       "font_family": "Cinzel",
       "align": "center",
       "rotation": 0,
@@ -122,11 +143,18 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-lunes-etoiles-boheme-50-60.webp",
       "zones": {
         "my6j537dwpx1": {
-          "x": 1127,
-          "y": 270,
-          "width": 700,
-          "height": 600,
-          "font_size": 185
+          "x": 1273,
+          "y": 291,
+          "width": 408,
+          "height": 253,
+          "font_size": 322
+        },
+        "my6j537dwpx1d": {
+          "x": 1255,
+          "y": 573,
+          "width": 443,
+          "height": 278,
+          "font_size": 143
         }
       },
       "rotation_y": 6.14,
@@ -134,11 +162,18 @@
         "plein": true,
         "zones": {
           "my6j537dwpx1": {
-            "x": 1127,
-            "y": 270,
-            "width": 700,
-            "height": 600,
-            "font_size": 185
+            "x": 1273,
+            "y": 291,
+            "width": 408,
+            "height": 253,
+            "font_size": 322
+          },
+          "my6j537dwpx1d": {
+            "x": 1255,
+            "y": 573,
+            "width": 443,
+            "height": 278,
+            "font_size": 143
           }
         },
         "rotation_y": 6.14,

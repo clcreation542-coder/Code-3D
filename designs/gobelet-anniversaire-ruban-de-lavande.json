@@ -98,7 +98,7 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1,
+      "lineHeight": 0.94,
       "multiline": true,
       "align": "center",
       "rotation": 0,
@@ -108,14 +108,14 @@
       "shape": "rectangle",
       "color": "#3b1469",
       "font_family": "Style Script",
-      "font_size": 138,
-      "width": 660,
-      "height": 285,
-      "y": 425,
+      "font_size": 159,
+      "width": 393,
+      "height": 288,
+      "y": 420,
       "id": "my5xbpuapsnd1",
       "label": "Zone de texte 1",
       "order": 1,
-      "x": 1147,
+      "x": 1281,
       "placeholder": "Solène\n40 ans"
     },
     {
@@ -149,10 +149,11 @@
       "choix": true,
       "zones": {
         "my5xbpuapsnd1": {
-          "x": 1147,
-          "y": 425,
-          "width": 660,
-          "height": 285
+          "x": 1282,
+          "y": 422,
+          "width": 389,
+          "height": 285,
+          "font_size": 157
         },
         "my5xbpua1i6w2": {
           "x": 162,

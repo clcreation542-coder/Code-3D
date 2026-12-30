@@ -93,40 +93,19 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 0.87,
-      "font_size": 192,
+      "lineHeight": 1,
+      "font_size": 201,
       "color": "#a0505c",
       "multiline": true,
       "id": "k2498xt0",
       "label": "Texte principal",
       "order": 1,
-      "x": 1122,
-      "y": 338,
-      "width": 713,
-      "height": 334,
+      "x": 1191,
+      "y": 301,
+      "width": 574,
+      "height": 566,
       "shape": "rectangle",
-      "placeholder": "Océane\n& Killian",
-      "font_family": "Allura",
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5
-    },
-    {
-      "lineHeight": 1.12,
-      "font_size": 103,
-      "color": "#a0505c",
-      "multiline": true,
-      "id": "k2498xt1",
-      "label": "Texte secondaire",
-      "order": 2,
-      "x": 1151,
-      "y": 676,
-      "width": 654,
-      "height": 115,
-      "shape": "rectangle",
-      "placeholder": "24 juillet 2027",
+      "placeholder": "Océane\n&\nKillian",
       "font_family": "Allura",
       "align": "center",
       "rotation": 0,
@@ -178,18 +157,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-c-urs-suspendus-roses-50-60-deco.webp",
       "zones": {
         "k2498xt0": {
-          "x": 1124,
-          "y": 339,
-          "width": 708,
-          "height": 332,
-          "font_size": 191
-        },
-        "k2498xt1": {
-          "x": 1151,
-          "y": 676,
-          "width": 654,
-          "height": 115,
-          "font_size": 103
+          "x": 1159,
+          "y": 287,
+          "width": 638,
+          "height": 629,
+          "font_size": 224
         },
         "k2498xt2": {
           "x": 193,
@@ -212,18 +184,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-c-urs-suspendus-roses-50-60.webp",
         "zones": {
           "k2498xt0": {
-            "x": 1124,
-            "y": 339,
-            "width": 708,
-            "height": 332,
-            "font_size": 191
-          },
-          "k2498xt1": {
-            "x": 1151,
-            "y": 676,
-            "width": 654,
-            "height": 115,
-            "font_size": 103
+            "x": 1159,
+            "y": 270,
+            "width": 638,
+            "height": 629,
+            "font_size": 224
           },
           "k2498xt2": {
             "x": 193,

@@ -93,40 +93,19 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.36,
-      "font_size": 149,
+      "lineHeight": 1.28,
+      "font_size": 123,
       "color": "#6a4a30",
       "multiline": true,
       "id": "k2481xt0",
       "label": "Texte principal",
       "order": 1,
-      "x": 1138,
-      "y": 303,
-      "width": 681,
-      "height": 405,
+      "x": 1255,
+      "y": 345,
+      "width": 447,
+      "height": 444,
       "shape": "rectangle",
-      "placeholder": "Fanny\n& Corentin",
-      "font_family": "Satisfy",
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5
-    },
-    {
-      "lineHeight": 1.12,
-      "font_size": 84,
-      "color": "#6a4a30",
-      "multiline": true,
-      "id": "k2481xt1",
-      "label": "Texte secondaire",
-      "order": 2,
-      "x": 1167,
-      "y": 698,
-      "width": 622,
-      "height": 94,
-      "shape": "rectangle",
-      "placeholder": "4 septembre 2027",
+      "placeholder": "Fanny\n&\nCorentin",
       "font_family": "Satisfy",
       "align": "center",
       "rotation": 0,
@@ -143,18 +122,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-maries-a-velo-valises-50-60-deco.webp",
       "zones": {
         "k2481xt0": {
-          "x": 1117,
-          "y": 293,
-          "width": 722,
-          "height": 430,
-          "font_size": 158
-        },
-        "k2481xt1": {
-          "x": 1145,
-          "y": 712,
-          "width": 666,
-          "height": 101,
-          "font_size": 90
+          "x": 1207,
+          "y": 302,
+          "width": 542,
+          "height": 538,
+          "font_size": 150
         }
       },
       "rotation_y": 6.14,
@@ -164,18 +136,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-maries-a-velo-valises-50-60.webp",
         "zones": {
           "k2481xt0": {
-            "x": 1117,
-            "y": 293,
-            "width": 722,
-            "height": 430,
-            "font_size": 158
-          },
-          "k2481xt1": {
-            "x": 1145,
-            "y": 712,
-            "width": 666,
-            "height": 101,
-            "font_size": 90
+            "x": 1176,
+            "y": 234,
+            "width": 603,
+            "height": 600,
+            "font_size": 168
           }
         },
         "rotation_y": 6.14

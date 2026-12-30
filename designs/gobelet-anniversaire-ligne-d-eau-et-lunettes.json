@@ -93,20 +93,41 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 159,
+      "lineHeight": 1.2,
+      "font_size": 290,
       "color": "#1a6a94",
       "multiline": true,
       "id": "k2249xt0",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 70,
-      "width": 700,
-      "height": 731,
+      "x": 1324,
+      "y": 191,
+      "width": 305,
+      "height": 225,
       "shape": "rectangle",
-      "placeholder": "Coraline\n25 ans",
-      "font_family": "Montserrat",
+      "placeholder": "25",
+      "font_family": "Playfair Display",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 129,
+      "color": "#1a6a94",
+      "multiline": true,
+      "id": "k2249xt0d",
+      "label": "Texte devant (2)",
+      "order": 3,
+      "x": 1197,
+      "y": 440,
+      "width": 560,
+      "height": 241,
+      "shape": "rectangle",
+      "placeholder": "ans\nCoraline",
+      "font_family": "Playfair Display",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -157,11 +178,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ligne-d-eau-et-lunettes-50-60-deco.webp",
       "zones": {
         "k2249xt0": {
-          "x": 1138,
-          "y": 13,
-          "width": 680,
-          "height": 1018,
-          "font_size": 154
+          "x": 1310,
+          "y": 252,
+          "width": 336,
+          "height": 248,
+          "font_size": 322
         },
         "k2249xt1": {
           "x": 193,
@@ -175,6 +196,13 @@
           "y": 148,
           "width": 555,
           "height": 555
+        },
+        "k2249xt0d": {
+          "x": 1169,
+          "y": 528,
+          "width": 618,
+          "height": 266,
+          "font_size": 143
         }
       },
       "rotation_y": 6.14,
@@ -184,11 +212,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-ligne-d-eau-et-lunettes-50-60.webp",
         "zones": {
           "k2249xt0": {
-            "x": 1138,
-            "y": -170,
-            "width": 680,
-            "height": 1201,
-            "font_size": 154
+            "x": 1310,
+            "y": 160,
+            "width": 336,
+            "height": 248,
+            "font_size": 322
           },
           "k2249xt1": {
             "x": 193,
@@ -202,6 +230,13 @@
             "y": 148,
             "width": 555,
             "height": 555
+          },
+          "k2249xt0d": {
+            "x": 1169,
+            "y": 437,
+            "width": 618,
+            "height": 266,
+            "font_size": 143
           }
         },
         "rotation_y": 6.14

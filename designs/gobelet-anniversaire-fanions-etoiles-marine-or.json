@@ -93,20 +93,41 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.08,
-      "font_size": 165,
+      "lineHeight": 1.2,
+      "font_size": 302,
       "color": "#1d2c52",
       "multiline": true,
       "id": "my6f3jphf2x4",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 291,
-      "width": 700,
-      "height": 558,
+      "x": 1319,
+      "y": 312,
+      "width": 316,
+      "height": 241,
       "shape": "rectangle",
-      "placeholder": "Lilian\n18 ans",
-      "font_family": "Montserrat",
+      "placeholder": "18",
+      "font_family": "Playfair Display",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 134,
+      "color": "#1d2c52",
+      "multiline": true,
+      "id": "my6f3jphf2x4d",
+      "label": "Texte devant (2)",
+      "order": 3,
+      "x": 1279,
+      "y": 579,
+      "width": 396,
+      "height": 250,
+      "shape": "rectangle",
+      "placeholder": "ans\nLilian",
+      "font_family": "Playfair Display",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -115,7 +136,7 @@
     },
     {
       "lineHeight": 1.08,
-      "font_size": 170,
+      "font_size": 162,
       "color": "#1d2c52",
       "multiline": true,
       "id": "my6f3jpho5fb",
@@ -127,7 +148,7 @@
       "height": 558,
       "shape": "rectangle",
       "placeholder": "Enfin\nmajeur !",
-      "font_family": "Montserrat",
+      "font_family": "Playfair Display",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -156,11 +177,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-fanions-etoiles-marine-or-50-60.webp",
       "zones": {
         "my6f3jphf2x4": {
-          "x": 1088,
-          "y": 69,
-          "width": 780,
-          "height": 1002,
-          "font_size": 188
+          "x": 1299,
+          "y": 276,
+          "width": 357,
+          "height": 273,
+          "font_size": 347
         },
         "pz505dos": {
           "x": 216,
@@ -173,7 +194,14 @@
           "y": 77,
           "width": 600,
           "height": 987,
-          "font_size": 170
+          "font_size": 162
+        },
+        "my6f3jphf2x4d": {
+          "x": 1253,
+          "y": 582,
+          "width": 449,
+          "height": 283,
+          "font_size": 154
         }
       },
       "rotation_y": 6.14,
@@ -181,11 +209,11 @@
         "plein": true,
         "zones": {
           "my6f3jphf2x4": {
-            "x": 1088,
-            "y": 69,
-            "width": 780,
-            "height": 1002,
-            "font_size": 188
+            "x": 1299,
+            "y": 276,
+            "width": 357,
+            "height": 273,
+            "font_size": 347
           },
           "pz505dos": {
             "x": 216,
@@ -198,7 +226,14 @@
             "y": 77,
             "width": 600,
             "height": 987,
-            "font_size": 170
+            "font_size": 162
+          },
+          "my6f3jphf2x4d": {
+            "x": 1253,
+            "y": 582,
+            "width": 449,
+            "height": 283,
+            "font_size": 154
           }
         },
         "rotation_y": 6.14,

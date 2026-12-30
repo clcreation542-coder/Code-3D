@@ -93,40 +93,19 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.065,
-      "font_size": 176,
+      "lineHeight": 1,
+      "font_size": 166,
       "color": "#4a3c34",
       "multiline": true,
       "id": "k2485xt0",
       "label": "Texte principal",
       "order": 1,
-      "x": 1122,
-      "y": 335,
-      "width": 712,
-      "height": 375,
+      "x": 1207,
+      "y": 290,
+      "width": 543,
+      "height": 500,
       "shape": "rectangle",
-      "placeholder": "Mélanie\n& Florian",
-      "font_family": "Great Vibes",
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5
-    },
-    {
-      "lineHeight": 1.12,
-      "font_size": 132,
-      "color": "#4a3c34",
-      "multiline": true,
-      "id": "k2485xt1",
-      "label": "Texte secondaire",
-      "order": 2,
-      "x": 1172,
-      "y": 688,
-      "width": 613,
-      "height": 148,
-      "shape": "rectangle",
-      "placeholder": "28 août 2027",
+      "placeholder": "Mélanie\n&\nFlorian",
       "font_family": "Great Vibes",
       "align": "center",
       "rotation": 0,
@@ -178,18 +157,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlandes-bal-des-maries-50-60-deco.webp",
       "zones": {
         "k2485xt0": {
-          "x": 1124,
-          "y": 336,
-          "width": 708,
-          "height": 373,
-          "font_size": 175
-        },
-        "k2485xt1": {
-          "x": 1174,
-          "y": 688,
-          "width": 607,
-          "height": 147,
-          "font_size": 131
+          "x": 1165,
+          "y": 256,
+          "width": 626,
+          "height": 576,
+          "font_size": 192
         },
         "k2485xt2": {
           "x": 193,
@@ -212,18 +184,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-guirlandes-bal-des-maries-50-60.webp",
         "zones": {
           "k2485xt0": {
-            "x": 1124,
-            "y": 336,
-            "width": 708,
-            "height": 373,
-            "font_size": 175
-          },
-          "k2485xt1": {
-            "x": 1174,
-            "y": 688,
-            "width": 607,
-            "height": 147,
-            "font_size": 131
+            "x": 1165,
+            "y": 253,
+            "width": 626,
+            "height": 576,
+            "font_size": 192
           },
           "k2485xt2": {
             "x": 193,

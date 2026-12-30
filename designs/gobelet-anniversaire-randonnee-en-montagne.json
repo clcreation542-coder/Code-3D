@@ -93,20 +93,41 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 189,
+      "lineHeight": 1.2,
+      "font_size": 302,
       "color": "#3e5a2b",
       "multiline": true,
       "id": "tzmy6nr32fuc76",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 725,
+      "x": 1307,
+      "y": 180,
+      "width": 341,
+      "height": 283,
       "shape": "rectangle",
-      "placeholder": "Aurore\n36 ans",
-      "font_family": "Montserrat",
+      "placeholder": "36",
+      "font_family": "Playfair Display",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 134,
+      "color": "#3e5a2b",
+      "multiline": true,
+      "id": "tzmy6nr32fuc76d",
+      "label": "Texte devant (2)",
+      "order": 3,
+      "x": 1241,
+      "y": 488,
+      "width": 472,
+      "height": 251,
+      "shape": "rectangle",
+      "placeholder": "ans\nAurore",
+      "font_family": "Playfair Display",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -115,7 +136,7 @@
     },
     {
       "lineHeight": 1.12,
-      "font_size": 170,
+      "font_size": 107,
       "color": "#3e5a2b",
       "multiline": true,
       "id": "tzmy6nr32f41ye",
@@ -127,7 +148,7 @@
       "height": 769,
       "shape": "rectangle",
       "placeholder": "Tout là-haut",
-      "font_family": "Montserrat",
+      "font_family": "Playfair Display",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -156,11 +177,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-randonnee-en-montagne-50-60-deco.webp",
       "zones": {
         "tzmy6nr32fuc76": {
-          "x": 1138,
-          "y": 7,
-          "width": 680,
-          "height": 1097,
-          "font_size": 236
+          "x": 1285,
+          "y": 238,
+          "width": 386,
+          "height": 321,
+          "font_size": 347
         },
         "pz720dos": {
           "x": 216,
@@ -173,7 +194,14 @@
           "y": 7,
           "width": 600,
           "height": 1036,
-          "font_size": 170
+          "font_size": 107
+        },
+        "tzmy6nr32fuc76d": {
+          "x": 1209,
+          "y": 591,
+          "width": 537,
+          "height": 285,
+          "font_size": 154
         }
       },
       "choix": true,
@@ -182,11 +210,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-randonnee-en-montagne-50-60.webp",
         "zones": {
           "tzmy6nr32fuc76": {
-            "x": 1138,
-            "y": -180,
-            "width": 680,
-            "height": 1284,
-            "font_size": 236
+            "x": 1285,
+            "y": 144,
+            "width": 386,
+            "height": 321,
+            "font_size": 347
           },
           "pz720dos": {
             "x": 216,
@@ -199,7 +227,14 @@
             "y": -202,
             "width": 600,
             "height": 1245,
-            "font_size": 170
+            "font_size": 107
+          },
+          "tzmy6nr32fuc76d": {
+            "x": 1209,
+            "y": 498,
+            "width": 537,
+            "height": 285,
+            "font_size": 154
           }
         }
       }

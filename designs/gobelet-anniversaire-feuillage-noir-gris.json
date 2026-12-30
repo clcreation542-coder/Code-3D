@@ -93,20 +93,41 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.08,
-      "font_size": 143,
+      "lineHeight": 1.2,
+      "font_size": 302,
       "color": "#2b2b2b",
       "multiline": true,
       "id": "my6f3kftlpwd",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 273,
-      "width": 700,
-      "height": 594,
+      "x": 1299,
+      "y": 316,
+      "width": 356,
+      "height": 234,
       "shape": "rectangle",
-      "placeholder": "Sylvain\n50 ans",
-      "font_family": "Montserrat",
+      "placeholder": "50",
+      "font_family": "Playfair Display",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 134,
+      "color": "#2b2b2b",
+      "multiline": true,
+      "id": "my6f3kftlpwdd",
+      "label": "Texte devant (2)",
+      "order": 3,
+      "x": 1235,
+      "y": 576,
+      "width": 484,
+      "height": 274,
+      "shape": "rectangle",
+      "placeholder": "ans\nSylvain",
+      "font_family": "Playfair Display",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -115,7 +136,7 @@
     },
     {
       "lineHeight": 1.08,
-      "font_size": 170,
+      "font_size": 184,
       "color": "#2b2b2b",
       "multiline": true,
       "id": "my6f3kft4t4q",
@@ -127,7 +148,7 @@
       "height": 600,
       "shape": "rectangle",
       "placeholder": "Merci",
-      "font_family": "Montserrat",
+      "font_family": "Playfair Display",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -156,11 +177,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-feuillage-noir-gris-50-60.webp",
       "zones": {
         "my6f3kftlpwd": {
-          "x": 1088,
-          "y": 77,
-          "width": 780,
-          "height": 986,
-          "font_size": 163
+          "x": 1276,
+          "y": 280,
+          "width": 403,
+          "height": 265,
+          "font_size": 347
         },
         "pz747dos": {
           "x": 216,
@@ -173,7 +194,14 @@
           "y": 72,
           "width": 600,
           "height": 997,
-          "font_size": 170
+          "font_size": 184
+        },
+        "my6f3kftlpwdd": {
+          "x": 1203,
+          "y": 578,
+          "width": 551,
+          "height": 311,
+          "font_size": 154
         }
       },
       "rotation_y": 6.14,
@@ -181,11 +209,11 @@
         "plein": true,
         "zones": {
           "my6f3kftlpwd": {
-            "x": 1088,
-            "y": 77,
-            "width": 780,
-            "height": 986,
-            "font_size": 163
+            "x": 1276,
+            "y": 280,
+            "width": 403,
+            "height": 265,
+            "font_size": 347
           },
           "pz747dos": {
             "x": 216,
@@ -198,7 +226,14 @@
             "y": 72,
             "width": 600,
             "height": 997,
-            "font_size": 170
+            "font_size": 184
+          },
+          "my6f3kftlpwdd": {
+            "x": 1203,
+            "y": 578,
+            "width": 551,
+            "height": 311,
+            "font_size": 154
           }
         },
         "rotation_y": 6.14,

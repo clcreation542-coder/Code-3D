@@ -93,20 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 104,
+      "lineHeight": 1.42,
+      "font_size": 155,
       "color": "#33485c",
       "multiline": true,
       "id": "tzmy6nqz9pb5ep",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 750,
+      "x": 1182,
+      "y": 180,
+      "width": 591,
+      "height": 601,
       "shape": "rectangle",
-      "placeholder": "Baptême\nGauthier\n11 avril 2027",
-      "font_family": "Cinzel",
+      "placeholder": "Baptême\nde\nGauthier",
+      "font_family": "Parisienne",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -115,7 +115,7 @@
     },
     {
       "lineHeight": 1.12,
-      "font_size": 170,
+      "font_size": 134,
       "color": "#33485c",
       "multiline": true,
       "id": "tzmy6nqz9pfuzg",
@@ -127,7 +127,7 @@
       "height": 790,
       "shape": "rectangle",
       "placeholder": "La paix soit\navec vous",
-      "font_family": "Cinzel",
+      "font_family": "Parisienne",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -156,11 +156,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-riviere-agneau-et-colombes-50-60-deco.webp",
       "zones": {
         "tzmy6nqz9pb5ep": {
-          "x": 1138,
-          "y": 9,
-          "width": 680,
-          "height": 1079,
-          "font_size": 130
+          "x": 1159,
+          "y": 248,
+          "width": 638,
+          "height": 650,
+          "font_size": 168
         },
         "pz287dos": {
           "x": 216,
@@ -173,7 +173,7 @@
           "y": 9,
           "width": 600,
           "height": 1055,
-          "font_size": 170
+          "font_size": 134
         }
       },
       "choix": true,
@@ -182,11 +182,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-riviere-agneau-et-colombes-50-60.webp",
         "zones": {
           "tzmy6nqz9pb5ep": {
-            "x": 1138,
-            "y": -180,
-            "width": 680,
-            "height": 1268,
-            "font_size": 130
+            "x": 1159,
+            "y": 158,
+            "width": 638,
+            "height": 650,
+            "font_size": 168
           },
           "pz287dos": {
             "x": 216,
@@ -199,7 +199,7 @@
             "y": -202,
             "width": 600,
             "height": 1266,
-            "font_size": 170
+            "font_size": 134
           }
         }
       }

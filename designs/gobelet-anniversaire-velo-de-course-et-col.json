@@ -93,20 +93,41 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 176,
+      "lineHeight": 1.2,
+      "font_size": 267,
       "color": "#a81f1c",
       "multiline": true,
       "id": "k2246xt0",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 70,
-      "width": 700,
-      "height": 712,
+      "x": 1329,
+      "y": 199,
+      "width": 297,
+      "height": 221,
       "shape": "rectangle",
-      "placeholder": "Jérémy\n40 ans",
-      "font_family": "Montserrat",
+      "placeholder": "40",
+      "font_family": "Satisfy",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 119,
+      "color": "#a81f1c",
+      "multiline": true,
+      "id": "k2246xt0d",
+      "label": "Texte devant (2)",
+      "order": 3,
+      "x": 1282,
+      "y": 441,
+      "width": 391,
+      "height": 262,
+      "shape": "rectangle",
+      "placeholder": "ans\nJérémy",
+      "font_family": "Satisfy",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -157,11 +178,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-velo-de-course-et-col-50-60.webp",
       "zones": {
         "k2246xt0": {
-          "x": 1138,
-          "y": -170,
-          "width": 680,
-          "height": 1182,
-          "font_size": 171
+          "x": 1310,
+          "y": 162,
+          "width": 336,
+          "height": 251,
+          "font_size": 306
         },
         "k2246xt1": {
           "x": 193,
@@ -175,6 +196,13 @@
           "y": 112,
           "width": 555,
           "height": 597
+        },
+        "k2246xt0d": {
+          "x": 1256,
+          "y": 440,
+          "width": 444,
+          "height": 298,
+          "font_size": 136
         }
       },
       "rotation_y": 6.14

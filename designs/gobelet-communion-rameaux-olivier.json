@@ -93,20 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 89,
+      "lineHeight": 1.42,
+      "font_size": 126,
       "color": "#55633f",
       "multiline": true,
       "id": "tzmy6nc8cutu6h",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 770,
+      "x": 1182,
+      "y": 230,
+      "width": 591,
+      "height": 493,
       "shape": "rectangle",
-      "placeholder": "Communion de\nMadeleine\n30 mai 2027",
-      "font_family": "Lora",
+      "placeholder": "Communion\nde\nMadeleine",
+      "font_family": "Parisienne",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -115,7 +115,7 @@
     },
     {
       "lineHeight": 1.12,
-      "font_size": 170,
+      "font_size": 141,
       "color": "#55633f",
       "multiline": true,
       "id": "tzmy6nc8cukypw",
@@ -127,7 +127,7 @@
       "height": 824,
       "shape": "rectangle",
       "placeholder": "Merci pour\nce beau jour",
-      "font_family": "Lora",
+      "font_family": "Parisienne",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -156,11 +156,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-communion-rameaux-olivier-50-60.webp",
       "zones": {
         "tzmy6nc8cutu6h": {
-          "x": 1088,
-          "y": -10,
-          "width": 780,
-          "height": 1066,
-          "font_size": 101
+          "x": 1159,
+          "y": 257,
+          "width": 638,
+          "height": 530,
+          "font_size": 136
         },
         "pz296dos": {
           "x": 216,
@@ -173,7 +173,7 @@
           "y": 14,
           "width": 600,
           "height": 1051,
-          "font_size": 170
+          "font_size": 141
         }
       },
       "rotation_y": 6.14,
@@ -181,11 +181,11 @@
         "plein": true,
         "zones": {
           "tzmy6nc8cutu6h": {
-            "x": 1088,
-            "y": -10,
-            "width": 780,
-            "height": 1066,
-            "font_size": 101
+            "x": 1159,
+            "y": 186,
+            "width": 638,
+            "height": 530,
+            "font_size": 136
           },
           "pz296dos": {
             "x": 216,
@@ -198,7 +198,7 @@
             "y": 14,
             "width": 600,
             "height": 1051,
-            "font_size": 170
+            "font_size": 141
           }
         },
         "rotation_y": 6.14,

@@ -98,7 +98,7 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.05,
+      "lineHeight": 1,
       "multiline": true,
       "align": "center",
       "rotation": 0,
@@ -107,37 +107,16 @@
       "stroke_print": 2.5,
       "shape": "rectangle",
       "color": "#2f6b3a",
-      "font_family": "Quicksand",
-      "font_size": 149,
+      "font_family": "Satisfy",
+      "font_size": 139,
       "id": "my70dgjmel0e",
       "label": "Prénom",
       "order": 1,
-      "x": 1294,
-      "y": 388,
-      "width": 294,
-      "height": 158,
-      "placeholder": "Lina"
-    },
-    {
-      "lineHeight": 1.05,
-      "multiline": true,
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5,
-      "shape": "rectangle",
-      "color": "#2f6b3a",
-      "font_family": "Quicksand",
-      "font_size": 92.38,
-      "id": "my73xhilp8sm",
-      "label": "Âge ou date",
-      "order": 2,
-      "x": 1313,
-      "y": 549,
-      "width": 233,
-      "height": 99,
-      "placeholder": "4 ans"
+      "x": 1243,
+      "y": 386,
+      "width": 311,
+      "height": 262,
+      "placeholder": "Lina\n4 ans"
     },
     {
       "lineHeight": 1.05,
@@ -183,18 +162,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-panda-couronne-bambous-50-60.webp",
       "zones": {
         "my70dgjmel0e": {
-          "x": 1275,
-          "y": 388,
-          "width": 324,
-          "height": 171,
-          "font_size": 152
-        },
-        "my73xhilp8sm": {
-          "x": 1304,
-          "y": 558,
-          "width": 265,
-          "height": 107,
-          "font_size": 94
+          "x": 1228,
+          "y": 386,
+          "width": 333,
+          "height": 281,
+          "font_size": 150
         },
         "my70dgjm1qhe": {
           "x": 174,

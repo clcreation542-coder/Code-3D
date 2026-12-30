@@ -93,20 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 75,
+      "lineHeight": 1.42,
+      "font_size": 106,
       "color": "#6b5a2b",
       "multiline": true,
       "id": "tzmy6nc6usrp2p",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 775,
+      "x": 1182,
+      "y": 266,
+      "width": 591,
+      "height": 405,
       "shape": "rectangle",
       "placeholder": "Ma communion\nAnselme\n16 mai 2027",
-      "font_family": "Cinzel",
+      "font_family": "Great Vibes",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -115,7 +115,7 @@
     },
     {
       "lineHeight": 1.12,
-      "font_size": 170,
+      "font_size": 143,
       "color": "#6b5a2b",
       "multiline": true,
       "id": "tzmy6nc6us9fjm",
@@ -127,7 +127,7 @@
       "height": 840,
       "shape": "rectangle",
       "placeholder": "Merci d’être\nà mes côtés",
-      "font_family": "Cinzel",
+      "font_family": "Great Vibes",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -156,11 +156,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-communion-lys-blancs-epis-de-ble-50-60.webp",
       "zones": {
         "tzmy6nc6usrp2p": {
-          "x": 1088,
-          "y": 26,
-          "width": 780,
-          "height": 1002,
-          "font_size": 85
+          "x": 1159,
+          "y": 300,
+          "width": 638,
+          "height": 438,
+          "font_size": 115
         },
         "pz206dos": {
           "x": 216,
@@ -173,7 +173,7 @@
           "y": 33,
           "width": 600,
           "height": 1022,
-          "font_size": 170
+          "font_size": 143
         }
       },
       "rotation_y": 6.14,
@@ -181,11 +181,11 @@
         "plein": true,
         "zones": {
           "tzmy6nc6usrp2p": {
-            "x": 1088,
-            "y": 26,
-            "width": 780,
-            "height": 1002,
-            "font_size": 85
+            "x": 1159,
+            "y": 218,
+            "width": 638,
+            "height": 438,
+            "font_size": 115
           },
           "pz206dos": {
             "x": 216,
@@ -198,7 +198,7 @@
             "y": 33,
             "width": 600,
             "height": 1022,
-            "font_size": 170
+            "font_size": 143
           }
         },
         "rotation_y": 6.14,

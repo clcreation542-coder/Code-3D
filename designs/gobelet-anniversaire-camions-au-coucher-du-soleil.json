@@ -93,20 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 140,
+      "lineHeight": 1.42,
+      "font_size": 133,
       "color": "#a8321c",
       "multiline": true,
       "id": "tzmy6nr52k4gpn",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 720,
+      "x": 1182,
+      "y": 283,
+      "width": 591,
+      "height": 318,
       "shape": "rectangle",
       "placeholder": "Jean-Luc\n55 ans",
-      "font_family": "Montserrat",
+      "font_family": "Playfair Display",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -115,7 +115,7 @@
     },
     {
       "lineHeight": 1.12,
-      "font_size": 170,
+      "font_size": 99,
       "color": "#a8321c",
       "multiline": true,
       "id": "tzmy6nr52k7mdx",
@@ -127,7 +127,7 @@
       "height": 777,
       "shape": "rectangle",
       "placeholder": "Bonne route !",
-      "font_family": "Montserrat",
+      "font_family": "Playfair Display",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -156,11 +156,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-camions-au-coucher-du-soleil-50-60-deco.webp",
       "zones": {
         "tzmy6nr52k4gpn": {
-          "x": 1138,
-          "y": 2,
-          "width": 680,
-          "height": 1045,
-          "font_size": 175
+          "x": 1159,
+          "y": 357,
+          "width": 638,
+          "height": 343,
+          "font_size": 144
         },
         "pz786dos": {
           "x": 216,
@@ -173,7 +173,7 @@
           "y": 2,
           "width": 600,
           "height": 1049,
-          "font_size": 170
+          "font_size": 99
         }
       },
       "choix": true,
@@ -182,11 +182,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-camions-au-coucher-du-soleil-50-60.webp",
         "zones": {
           "tzmy6nr52k4gpn": {
-            "x": 1138,
-            "y": -180,
-            "width": 680,
-            "height": 1227,
-            "font_size": 175
+            "x": 1159,
+            "y": 273,
+            "width": 638,
+            "height": 343,
+            "font_size": 144
           },
           "pz786dos": {
             "x": 216,
@@ -199,7 +199,7 @@
             "y": -202,
             "width": 600,
             "height": 1253,
-            "font_size": 170
+            "font_size": 99
           }
         }
       }

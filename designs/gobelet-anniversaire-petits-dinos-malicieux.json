@@ -42,43 +42,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.1,
-      "font_size": 190,
+      "lineHeight": 1.36,
+      "font_size": 180,
       "color": "#e07a1f",
-      "multiline": false,
+      "multiline": true,
       "id": "mw46yehp93na",
       "label": "Zone de texte 1",
       "order": 1,
-      "x": 1187,
-      "y": 330,
-      "width": 580,
-      "height": 210,
+      "x": 1262,
+      "y": 353,
+      "width": 430,
+      "height": 418,
       "shape": "rectangle",
-      "placeholder": "Tom",
+      "placeholder": "Tom\n6 ans",
       "font_family": "Pacifico",
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "locked": false,
-      "curve": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5
-    },
-    {
-      "lineHeight": 1.1,
-      "font_size": 170,
-      "color": "#3b8a3e",
-      "multiline": false,
-      "id": "mw46yehp7myv",
-      "label": "Zone de texte 2",
-      "order": 2,
-      "x": 1237,
-      "y": 560,
-      "width": 480,
-      "height": 180,
-      "shape": "rectangle",
-      "placeholder": "6 ans",
-      "font_family": "Coming Soon",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -131,18 +108,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-petits-dinos-malicieux-50-60-deco.webp",
       "zones": {
         "mw46yehp93na": {
-          "x": 1128,
-          "y": 225,
-          "width": 700,
-          "height": 301,
-          "font_size": 270
-        },
-        "mw46yehp7myv": {
-          "x": 1178,
-          "y": 671,
-          "width": 600,
-          "height": 186,
-          "font_size": 205
+          "x": 1231,
+          "y": 302,
+          "width": 495,
+          "height": 481,
+          "font_size": 208
         },
         "mw46yehq3aja": {
           "x": 193,
@@ -164,18 +134,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-petits-dinos-malicieux-50-60.webp",
         "zones": {
           "mw46yehp93na": {
-            "x": 1128,
-            "y": 186,
-            "width": 700,
-            "height": 340,
-            "font_size": 270
-          },
-          "mw46yehp7myv": {
-            "x": 1178,
-            "y": 671,
-            "width": 600,
-            "height": 230,
-            "font_size": 205
+            "x": 1231,
+            "y": 312,
+            "width": 495,
+            "height": 481,
+            "font_size": 208
           },
           "mw46yehq3aja": {
             "x": 193,

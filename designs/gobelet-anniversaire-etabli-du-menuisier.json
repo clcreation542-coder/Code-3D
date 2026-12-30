@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 190,
+      "lineHeight": 1.2,
+      "font_size": 279,
       "color": "#6e4116",
       "multiline": true,
       "id": "tzmy6nr0iv92ip",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 709,
+      "x": 1296,
+      "y": 206,
+      "width": 363,
+      "height": 236,
       "shape": "rectangle",
-      "placeholder": "Gilles\n56 ans",
+      "placeholder": "56",
+      "font_family": "Lora",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 124,
+      "color": "#6e4116",
+      "multiline": true,
+      "id": "tzmy6nr0iv92ipd",
+      "label": "Texte devant (2)",
+      "order": 3,
+      "x": 1291,
+      "y": 465,
+      "width": 372,
+      "height": 231,
+      "shape": "rectangle",
+      "placeholder": "ans\nGilles",
       "font_family": "Lora",
       "align": "center",
       "rotation": 0,
@@ -156,11 +177,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-etabli-du-menuisier-50-60-deco.webp",
       "zones": {
         "tzmy6nr0iv92ip": {
-          "x": 1138,
-          "y": 18,
-          "width": 680,
-          "height": 1084,
-          "font_size": 238
+          "x": 1272,
+          "y": 281,
+          "width": 412,
+          "height": 268,
+          "font_size": 320
         },
         "pz705dos": {
           "x": 216,
@@ -174,6 +195,13 @@
           "width": 600,
           "height": 1055,
           "font_size": 170
+        },
+        "tzmy6nr0iv92ipd": {
+          "x": 1267,
+          "y": 578,
+          "width": 422,
+          "height": 263,
+          "font_size": 142
         }
       },
       "choix": true,
@@ -182,11 +210,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-etabli-du-menuisier-50-60.webp",
         "zones": {
           "tzmy6nr0iv92ip": {
-            "x": 1138,
-            "y": -180,
-            "width": 680,
-            "height": 1282,
-            "font_size": 238
+            "x": 1272,
+            "y": 182,
+            "width": 412,
+            "height": 268,
+            "font_size": 320
           },
           "pz705dos": {
             "x": 216,
@@ -200,6 +228,13 @@
             "width": 600,
             "height": 1275,
             "font_size": 170
+          },
+          "tzmy6nr0iv92ipd": {
+            "x": 1267,
+            "y": 479,
+            "width": 422,
+            "height": 263,
+            "font_size": 142
           }
         }
       }

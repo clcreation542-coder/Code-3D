@@ -93,41 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 158,
+      "lineHeight": 1.42,
+      "font_size": 157,
       "color": "#2b2b2e",
       "multiline": true,
       "id": "k2405xt0",
       "label": "Texte principal",
       "order": 1,
-      "x": 1122,
-      "y": 365,
-      "width": 712,
-      "height": 177,
+      "x": 1183,
+      "y": 342,
+      "width": 591,
+      "height": 391,
       "shape": "rectangle",
-      "placeholder": "Jérémie",
-      "font_family": "Montserrat",
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5
-    },
-    {
-      "lineHeight": 1.12,
-      "font_size": 181,
-      "color": "#2b2b2e",
-      "multiline": true,
-      "id": "k2405xt1",
-      "label": "Texte secondaire",
-      "order": 2,
-      "x": 1150,
-      "y": 517,
-      "width": 656,
-      "height": 203,
-      "shape": "rectangle",
-      "placeholder": "45 ans",
-      "font_family": "Montserrat",
+      "placeholder": "Jérémie\n45 ans",
+      "font_family": "Playfair Display",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -178,18 +157,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-cles-moteur-pneus-50-60-deco.webp",
       "zones": {
         "k2405xt0": {
-          "x": 1122,
-          "y": 366,
-          "width": 712,
-          "height": 177,
-          "font_size": 158
-        },
-        "k2405xt1": {
-          "x": 1150,
-          "y": 518,
-          "width": 656,
-          "height": 203,
-          "font_size": 181
+          "x": 1159,
+          "y": 326,
+          "width": 638,
+          "height": 422,
+          "font_size": 170
         },
         "k2405xt2": {
           "x": 193,
@@ -212,18 +184,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-cles-moteur-pneus-50-60.webp",
         "zones": {
           "k2405xt0": {
-            "x": 1122,
-            "y": 366,
-            "width": 712,
-            "height": 177,
-            "font_size": 158
-          },
-          "k2405xt1": {
-            "x": 1150,
-            "y": 518,
-            "width": 656,
-            "height": 203,
-            "font_size": 181
+            "x": 1159,
+            "y": 328,
+            "width": 638,
+            "height": 422,
+            "font_size": 170
           },
           "k2405xt2": {
             "x": 193,

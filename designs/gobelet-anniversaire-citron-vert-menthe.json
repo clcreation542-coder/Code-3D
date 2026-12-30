@@ -98,7 +98,7 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.05,
+      "lineHeight": 0.94,
       "multiline": true,
       "align": "center",
       "rotation": 0,
@@ -108,36 +108,15 @@
       "shape": "rectangle",
       "color": "#3d7a12",
       "font_family": "Pacifico",
-      "font_size": 107,
+      "font_size": 117,
       "id": "my70derqskp1",
       "label": "Prénom",
       "order": 1,
-      "x": 1306,
-      "y": 385,
-      "width": 406,
-      "height": 118,
-      "placeholder": "Maxime"
-    },
-    {
-      "lineHeight": 1.05,
-      "multiline": true,
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5,
-      "shape": "rectangle",
-      "color": "#3d7a12",
-      "font_family": "Pacifico",
-      "font_size": 66.34,
-      "id": "my73xff6n95f",
-      "label": "Âge ou date",
-      "order": 2,
-      "x": 1417,
-      "y": 505,
-      "width": 184,
-      "height": 72,
-      "placeholder": "30 ans"
+      "x": 1292,
+      "y": 375,
+      "width": 469,
+      "height": 228,
+      "placeholder": "Maxime\n30 ans"
     },
     {
       "lineHeight": 1.05,
@@ -183,18 +162,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-citron-vert-menthe-50-60.webp",
       "zones": {
         "my70derqskp1": {
-          "x": 1271,
-          "y": 424,
-          "width": 410,
-          "height": 148,
-          "font_size": 128
-        },
-        "my73xff6n95f": {
-          "x": 1341,
-          "y": 571,
-          "width": 270,
-          "height": 91,
-          "font_size": 80
+          "x": 1250,
+          "y": 369,
+          "width": 508,
+          "height": 247,
+          "font_size": 127
         },
         "my70derq8w3i": {
           "x": 214,

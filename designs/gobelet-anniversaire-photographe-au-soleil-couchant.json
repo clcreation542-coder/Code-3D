@@ -94,19 +94,19 @@
   "text_zones": [
     {
       "lineHeight": 1.12,
-      "font_size": 132,
+      "font_size": 146,
       "color": "#33291f",
       "multiline": false,
       "id": "k2291xt0",
       "label": "Texte au-dessus du dessin",
       "order": 1,
-      "x": 1108,
-      "y": 118,
-      "width": 740,
-      "height": 165,
+      "x": 1205,
+      "y": 106,
+      "width": 547,
+      "height": 189,
       "shape": "rectangle",
       "placeholder": "Fabrizio",
-      "font_family": "Jost",
+      "font_family": "Satisfy",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -115,19 +115,19 @@
     },
     {
       "lineHeight": 1.12,
-      "font_size": 112,
+      "font_size": 107,
       "color": "#33291f",
       "multiline": false,
       "id": "k2291xt9",
       "label": "Texte sous le dessin",
       "order": 2,
-      "x": 1108,
-      "y": 882,
-      "width": 740,
-      "height": 140,
+      "x": 1322,
+      "y": 901,
+      "width": 312,
+      "height": 101,
       "shape": "rectangle",
       "placeholder": "50 ans",
-      "font_family": "Jost",
+      "font_family": "Satisfy",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -178,11 +178,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-photographe-au-soleil-couchant-50-60-deco.webp",
       "zones": {
         "k2291xt0": {
-          "x": 1108,
-          "y": 29,
-          "width": 740,
-          "height": 206,
-          "font_size": 165
+          "x": 1166,
+          "y": 25,
+          "width": 624,
+          "height": 215,
+          "font_size": 167
         },
         "k2291xt1": {
           "x": 193,
@@ -198,11 +198,11 @@
           "height": 597
         },
         "k2291xt9": {
-          "x": 1108,
-          "y": 936,
-          "width": 740,
-          "height": 175,
-          "font_size": 140
+          "x": 1287,
+          "y": 963,
+          "width": 382,
+          "height": 122,
+          "font_size": 134
         }
       },
       "rotation_y": 6.14,
@@ -212,11 +212,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-photographe-au-soleil-couchant-50-60.webp",
         "zones": {
           "k2291xt0": {
-            "x": 1108,
-            "y": 29,
-            "width": 740,
-            "height": 206,
-            "font_size": 165
+            "x": 1166,
+            "y": 25,
+            "width": 624,
+            "height": 215,
+            "font_size": 167
           },
           "k2291xt1": {
             "x": 193,
@@ -232,11 +232,11 @@
             "height": 597
           },
           "k2291xt9": {
-            "x": 1108,
-            "y": 936,
-            "width": 740,
-            "height": 175,
-            "font_size": 140
+            "x": 1287,
+            "y": 963,
+            "width": 382,
+            "height": 122,
+            "font_size": 134
           }
         },
         "rotation_y": 6.14

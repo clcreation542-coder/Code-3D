@@ -43,22 +43,22 @@
   "text_zones": [
     {
       "lineHeight": 1.4,
-      "font_size": 250,
+      "font_size": 139,
       "color": "#42520a",
-      "multiline": false,
+      "multiline": true,
       "id": "mt07e8j8urap",
       "label": "Zone de texte 1",
       "order": 1,
-      "x": 551,
-      "y": 222,
-      "width": 868,
-      "height": 442,
+      "x": 665,
+      "y": 267,
+      "width": 640,
+      "height": 352,
       "shape": "rectangle",
       "placeholder": "Retraite de \nBrigitte",
       "font_family": "Dancing Script",
       "align": "center",
       "rotation": 0,
-      "max_chars": 15,
+      "max_chars": 0,
       "stroke_preview": 1.5,
       "stroke_print": 2.5
     },
@@ -92,11 +92,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-retraite-eucalyptus-champetre-50-60.webp",
       "zones": {
         "mt07e8j8urap": {
-          "x": 551,
-          "y": 227,
-          "width": 868,
-          "height": 480,
-          "font_size": 250
+          "x": 631,
+          "y": 272,
+          "width": 708,
+          "height": 390,
+          "font_size": 154
         },
         "mt07e8j8k0em": {
           "x": 750,

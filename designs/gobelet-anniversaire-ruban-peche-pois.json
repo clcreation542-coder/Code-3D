@@ -93,17 +93,17 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1,
-      "font_size": 134,
+      "lineHeight": 0.94,
+      "font_size": 153,
       "color": "#8f4522",
       "multiline": true,
       "id": "my6b6o0v3s9m",
       "label": "Texte devant",
       "order": 1,
-      "x": 1147,
-      "y": 428,
-      "width": 660,
-      "height": 282,
+      "x": 1296,
+      "y": 425,
+      "width": 361,
+      "height": 283,
       "shape": "rectangle",
       "placeholder": "Robin\n2 ans",
       "font_family": "Dancing Script",
@@ -144,10 +144,11 @@
       "choix": true,
       "zones": {
         "my6b6o0v3s9m": {
-          "x": 1147,
-          "y": 428,
-          "width": 660,
-          "height": 282
+          "x": 1297,
+          "y": 430,
+          "width": 359,
+          "height": 282,
+          "font_size": 152
         },
         "my6b6o0v61ks": {
           "x": 162,

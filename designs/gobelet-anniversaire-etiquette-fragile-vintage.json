@@ -93,41 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 150,
+      "lineHeight": 1.48,
+      "font_size": 72,
       "color": "#a3301f",
       "multiline": true,
       "id": "k2418xt0",
       "label": "Texte principal",
       "order": 1,
-      "x": 1111,
-      "y": 429,
-      "width": 735,
-      "height": 168,
+      "x": 1183,
+      "y": 479,
+      "width": 591,
+      "height": 183,
       "shape": "rectangle",
-      "placeholder": "FRAGILE",
-      "font_family": "Montserrat",
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5
-    },
-    {
-      "lineHeight": 1.12,
-      "font_size": 84,
-      "color": "#a3301f",
-      "multiline": true,
-      "id": "k2418xt1",
-      "label": "Texte secondaire",
-      "order": 2,
-      "x": 1142,
-      "y": 587,
-      "width": 671,
-      "height": 94,
-      "shape": "rectangle",
-      "placeholder": "Gérard, 60 ans",
-      "font_family": "Montserrat",
+      "placeholder": "FRAGILE Gérard\n60 ans",
+      "font_family": "Playfair Display",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -164,18 +143,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-etiquette-fragile-vintage-50-60-deco.webp",
       "zones": {
         "k2418xt0": {
-          "x": 1111,
-          "y": 430,
-          "width": 735,
-          "height": 168,
-          "font_size": 150
-        },
-        "k2418xt1": {
-          "x": 1142,
-          "y": 588,
-          "width": 671,
-          "height": 94,
-          "font_size": 84
+          "x": 1159,
+          "y": 473,
+          "width": 638,
+          "height": 197,
+          "font_size": 78
         },
         "k2418xt2": {
           "x": 193,
@@ -192,18 +164,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-etiquette-fragile-vintage-50-60.webp",
         "zones": {
           "k2418xt0": {
-            "x": 1111,
-            "y": 430,
-            "width": 735,
-            "height": 168,
-            "font_size": 150
-          },
-          "k2418xt1": {
-            "x": 1142,
-            "y": 588,
-            "width": 671,
-            "height": 94,
-            "font_size": 84
+            "x": 1159,
+            "y": 473,
+            "width": 638,
+            "height": 197,
+            "font_size": 78
           },
           "k2418xt2": {
             "x": 193,

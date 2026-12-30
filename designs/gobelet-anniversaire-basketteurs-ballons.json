@@ -93,41 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 242,
+      "lineHeight": 1.2,
+      "font_size": 189,
       "color": "#1f2a38",
       "multiline": true,
       "id": "k2535xt0",
       "label": "Texte principal",
       "order": 1,
-      "x": 1116,
-      "y": 341,
-      "width": 724,
-      "height": 271,
+      "x": 1183,
+      "y": 370,
+      "width": 591,
+      "height": 394,
       "shape": "rectangle",
-      "placeholder": "Malik",
-      "font_family": "Montserrat",
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5
-    },
-    {
-      "lineHeight": 1.12,
-      "font_size": 184,
-      "color": "#1f2a38",
-      "multiline": true,
-      "id": "k2535xt1",
-      "label": "Texte secondaire",
-      "order": 2,
-      "x": 1145,
-      "y": 586,
-      "width": 667,
-      "height": 206,
-      "shape": "rectangle",
-      "placeholder": "20 ans",
-      "font_family": "Montserrat",
+      "placeholder": "Malik\n20 ans",
+      "font_family": "Playfair Display",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -143,18 +122,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-basketteurs-ballons-50-60-deco.webp",
       "zones": {
         "k2535xt0": {
-          "x": 1116,
-          "y": 341,
-          "width": 724,
-          "height": 271,
-          "font_size": 242
-        },
-        "k2535xt1": {
-          "x": 1145,
-          "y": 586,
-          "width": 667,
-          "height": 206,
-          "font_size": 184
+          "x": 1159,
+          "y": 356,
+          "width": 638,
+          "height": 426,
+          "font_size": 205
         }
       },
       "rotation_y": 6.14,
@@ -164,18 +136,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-basketteurs-ballons-50-60.webp",
         "zones": {
           "k2535xt0": {
-            "x": 1116,
-            "y": 341,
-            "width": 724,
-            "height": 271,
-            "font_size": 242
-          },
-          "k2535xt1": {
-            "x": 1145,
-            "y": 586,
-            "width": 667,
-            "height": 206,
-            "font_size": 184
+            "x": 1159,
+            "y": 380,
+            "width": 638,
+            "height": 426,
+            "font_size": 205
           }
         },
         "rotation_y": 6.14

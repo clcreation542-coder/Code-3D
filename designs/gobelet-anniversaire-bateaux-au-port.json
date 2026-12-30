@@ -93,20 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 190,
+      "lineHeight": 1.14,
+      "font_size": 217,
       "color": "#1c4f86",
       "multiline": true,
       "id": "tzmy6nr49uf9zw",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 96,
-      "width": 700,
-      "height": 747,
+      "x": 1188,
+      "y": 240,
+      "width": 579,
+      "height": 430,
       "shape": "rectangle",
       "placeholder": "Yves\n62 ans",
-      "font_family": "Jost",
+      "font_family": "Satisfy",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -115,7 +115,7 @@
     },
     {
       "lineHeight": 1.12,
-      "font_size": 170,
+      "font_size": 155,
       "color": "#1c4f86",
       "multiline": true,
       "id": "tzmy6nr49usmzz",
@@ -127,7 +127,7 @@
       "height": 789,
       "shape": "rectangle",
       "placeholder": "Bon vent !",
-      "font_family": "Jost",
+      "font_family": "Satisfy",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -156,11 +156,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bateaux-au-port-50-60-deco.webp",
       "zones": {
         "tzmy6nr49uf9zw": {
-          "x": 1138,
-          "y": 17,
-          "width": 680,
-          "height": 1057,
-          "font_size": 238
+          "x": 1159,
+          "y": 316,
+          "width": 638,
+          "height": 474,
+          "font_size": 240
         },
         "pz781dos": {
           "x": 216,
@@ -173,7 +173,7 @@
           "y": 17,
           "width": 600,
           "height": 1046,
-          "font_size": 170
+          "font_size": 155
         }
       },
       "choix": true,
@@ -182,11 +182,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-bateaux-au-port-50-60.webp",
         "zones": {
           "tzmy6nr49uf9zw": {
-            "x": 1138,
-            "y": -180,
-            "width": 680,
-            "height": 1254,
-            "font_size": 238
+            "x": 1159,
+            "y": 221,
+            "width": 638,
+            "height": 474,
+            "font_size": 240
           },
           "pz781dos": {
             "x": 216,
@@ -199,7 +199,7 @@
             "y": -202,
             "width": 600,
             "height": 1265,
-            "font_size": 170
+            "font_size": 155
           }
         }
       }

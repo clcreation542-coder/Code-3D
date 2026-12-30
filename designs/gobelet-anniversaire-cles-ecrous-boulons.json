@@ -93,20 +93,41 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.08,
-      "font_size": 96,
+      "lineHeight": 1.2,
+      "font_size": 267,
       "color": "#3b3f45",
       "multiline": true,
       "id": "my6j53ep7c8j",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 307,
-      "width": 700,
-      "height": 484,
+      "x": 1332,
+      "y": 312,
+      "width": 290,
+      "height": 221,
       "shape": "rectangle",
-      "placeholder": "Gwenaël\n45 ans",
-      "font_family": "Unbounded",
+      "placeholder": "45",
+      "font_family": "Satisfy",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 119,
+      "color": "#3b3f45",
+      "multiline": true,
+      "id": "my6j53ep7c8jd",
+      "label": "Texte devant (2)",
+      "order": 2,
+      "x": 1265,
+      "y": 554,
+      "width": 425,
+      "height": 235,
+      "shape": "rectangle",
+      "placeholder": "ans\nGwenaël",
+      "font_family": "Satisfy",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -122,11 +143,18 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-cles-ecrous-boulons-50-60.webp",
       "zones": {
         "my6j53ep7c8j": {
-          "x": 1127,
-          "y": 270,
-          "width": 700,
-          "height": 600,
-          "font_size": 115
+          "x": 1316,
+          "y": 312,
+          "width": 328,
+          "height": 250,
+          "font_size": 306
+        },
+        "my6j53ep7c8jd": {
+          "x": 1239,
+          "y": 588,
+          "width": 482,
+          "height": 266,
+          "font_size": 136
         }
       },
       "rotation_y": 6.14,
@@ -134,11 +162,18 @@
         "plein": true,
         "zones": {
           "my6j53ep7c8j": {
-            "x": 1127,
-            "y": 270,
-            "width": 700,
-            "height": 600,
-            "font_size": 115
+            "x": 1313,
+            "y": 312,
+            "width": 328,
+            "height": 250,
+            "font_size": 306
+          },
+          "my6j53ep7c8jd": {
+            "x": 1236,
+            "y": 588,
+            "width": 482,
+            "height": 266,
+            "font_size": 136
           }
         },
         "rotation_y": 6.14,

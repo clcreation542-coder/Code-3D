@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 190,
+      "lineHeight": 1.2,
+      "font_size": 302,
       "color": "#a3221f",
       "multiline": true,
       "id": "k2109xt0",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 70,
-      "width": 700,
-      "height": 717,
+      "x": 1286,
+      "y": 181,
+      "width": 381,
+      "height": 221,
       "shape": "rectangle",
-      "placeholder": "Nour\n40 ans",
+      "placeholder": "40",
+      "font_family": "Playfair Display",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 134,
+      "color": "#a3221f",
+      "multiline": true,
+      "id": "k2109xt0d",
+      "label": "Texte devant (2)",
+      "order": 3,
+      "x": 1300,
+      "y": 428,
+      "width": 354,
+      "height": 251,
+      "shape": "rectangle",
+      "placeholder": "ans\nNour",
       "font_family": "Playfair Display",
       "align": "center",
       "rotation": 0,
@@ -157,11 +178,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-liban-cedre-grenades-50-60-deco.webp",
       "zones": {
         "k2109xt0": {
-          "x": 1138,
-          "y": 27,
-          "width": 680,
-          "height": 990,
-          "font_size": 219
+          "x": 1262,
+          "y": 239,
+          "width": 433,
+          "height": 251,
+          "font_size": 347
         },
         "k2109xt1": {
           "x": 193,
@@ -175,6 +196,13 @@
           "y": 135,
           "width": 555,
           "height": 555
+        },
+        "k2109xt0d": {
+          "x": 1278,
+          "y": 522,
+          "width": 401,
+          "height": 285,
+          "font_size": 154
         }
       },
       "rotation_y": 6.14,
@@ -184,11 +212,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-liban-cedre-grenades-50-60.webp",
         "zones": {
           "k2109xt0": {
-            "x": 1138,
-            "y": -170,
-            "width": 680,
-            "height": 1187,
-            "font_size": 219
+            "x": 1262,
+            "y": 141,
+            "width": 433,
+            "height": 251,
+            "font_size": 347
           },
           "k2109xt1": {
             "x": 193,
@@ -202,6 +230,13 @@
             "y": 135,
             "width": 555,
             "height": 555
+          },
+          "k2109xt0d": {
+            "x": 1278,
+            "y": 424,
+            "width": 401,
+            "height": 285,
+            "font_size": 154
           }
         },
         "rotation_y": 6.14

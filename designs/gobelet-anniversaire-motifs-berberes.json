@@ -98,7 +98,7 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.05,
+      "lineHeight": 1.2,
       "multiline": true,
       "align": "center",
       "rotation": 0,
@@ -107,16 +107,37 @@
       "stroke_print": 2.5,
       "shape": "rectangle",
       "color": "#0f4c81",
-      "font_family": "Josefin Sans",
-      "font_size": 118,
+      "font_family": "Playfair Display",
+      "font_size": 265,
       "id": "my70dfjme0mi",
       "label": "Texte dans le cercle",
       "order": 1,
-      "x": 1326,
-      "y": 427,
-      "width": 349,
-      "height": 250,
-      "placeholder": "Karim\n35 ans"
+      "x": 1392,
+      "y": 305,
+      "width": 274,
+      "height": 208,
+      "placeholder": "35"
+    },
+    {
+      "lineHeight": 1.18,
+      "multiline": true,
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5,
+      "shape": "rectangle",
+      "color": "#0f4c81",
+      "font_family": "Playfair Display",
+      "font_size": 118,
+      "id": "my70dfjme0mid",
+      "label": "Texte devant (2)",
+      "order": 3,
+      "x": 1339,
+      "y": 533,
+      "width": 379,
+      "height": 221,
+      "placeholder": "ans\nKarim"
     },
     {
       "lineHeight": 1.05,
@@ -162,11 +183,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-motifs-berberes-50-60.webp",
       "zones": {
         "my70dfjme0mi": {
-          "x": 1300,
-          "y": 425,
-          "width": 356,
-          "height": 293,
-          "font_size": 132
+          "x": 1392,
+          "y": 310,
+          "width": 290,
+          "height": 221,
+          "font_size": 282
         },
         "my70dfjmwl5t": {
           "x": 216,
@@ -180,6 +201,13 @@
           "width": 600,
           "height": 1545,
           "font_size": 170
+        },
+        "my70dfjme0mid": {
+          "x": 1336,
+          "y": 553,
+          "width": 401,
+          "height": 234,
+          "font_size": 126
         }
       },
       "rotation_y": 6.14,

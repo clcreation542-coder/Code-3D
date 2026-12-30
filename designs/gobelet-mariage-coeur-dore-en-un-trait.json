@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 78,
+      "lineHeight": 1.2,
+      "font_size": 75,
       "color": "#a67c1e",
       "multiline": true,
       "id": "k2147xt0",
       "label": "Texte devant",
       "order": 1,
-      "x": 1294,
-      "y": 405,
-      "width": 362,
-      "height": 310,
+      "x": 1192,
+      "y": 467,
+      "width": 560,
+      "height": 112,
       "shape": "rectangle",
-      "placeholder": "Ysaline\n& Romaric\n12.06.27",
+      "placeholder": "Ysaline & Romaric",
+      "font_family": "Great Vibes",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.2,
+      "font_size": 60,
+      "color": "#a67c1e",
+      "multiline": true,
+      "id": "k2147xt0d",
+      "label": "Texte devant (2)",
+      "order": 3,
+      "x": 1334,
+      "y": 568,
+      "width": 276,
+      "height": 73,
+      "shape": "rectangle",
+      "placeholder": "12 juin 2027",
       "font_family": "Great Vibes",
       "align": "center",
       "rotation": 0,
@@ -157,10 +178,10 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-mariage-coeur-dore-en-un-trait-50-60.webp",
       "zones": {
         "k2147xt0": {
-          "x": 1288,
-          "y": 395,
-          "width": 384,
-          "height": 330,
+          "x": 1162,
+          "y": 459,
+          "width": 618,
+          "height": 123,
           "font_size": 84
         },
         "k2147xt1": {
@@ -175,6 +196,13 @@
           "y": 272,
           "width": 555,
           "height": 597
+        },
+        "k2147xt0d": {
+          "x": 1320,
+          "y": 571,
+          "width": 304,
+          "height": 79,
+          "font_size": 67
         }
       },
       "rotation_y": 6.14,

@@ -93,41 +93,20 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 64,
+      "lineHeight": 1,
+      "font_size": 91,
       "color": "#3a6288",
       "multiline": true,
       "id": "k2476xt0",
       "label": "Texte principal",
       "order": 1,
-      "x": 1191,
-      "y": 510,
-      "width": 573,
-      "height": 72,
+      "x": 1280,
+      "y": 488,
+      "width": 396,
+      "height": 169,
       "shape": "rectangle",
-      "placeholder": "Baptême de Marceau",
-      "font_family": "Satisfy",
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5
-    },
-    {
-      "lineHeight": 1.12,
-      "font_size": 58,
-      "color": "#3a6288",
-      "multiline": true,
-      "id": "k2476xt1",
-      "label": "Texte secondaire",
-      "order": 2,
-      "x": 1336,
-      "y": 602,
-      "width": 285,
-      "height": 65,
-      "shape": "rectangle",
-      "placeholder": "2 mai 2027",
-      "font_family": "Satisfy",
+      "placeholder": "Baptême de\nMarceau",
+      "font_family": "Allura",
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -164,18 +143,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-bande-oursons-endormis-50-60-deco.webp",
       "zones": {
         "k2476xt0": {
-          "x": 1191,
-          "y": 510,
-          "width": 573,
-          "height": 72,
-          "font_size": 64
-        },
-        "k2476xt1": {
-          "x": 1336,
-          "y": 602,
-          "width": 285,
-          "height": 65,
-          "font_size": 58
+          "x": 1277,
+          "y": 486,
+          "width": 402,
+          "height": 172,
+          "font_size": 93
         },
         "k2476xt2": {
           "x": 193,
@@ -192,18 +164,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-bapteme-bande-oursons-endormis-50-60.webp",
         "zones": {
           "k2476xt0": {
-            "x": 1191,
-            "y": 510,
-            "width": 573,
-            "height": 72,
-            "font_size": 64
-          },
-          "k2476xt1": {
-            "x": 1336,
-            "y": 602,
-            "width": 285,
-            "height": 65,
-            "font_size": 58
+            "x": 1277,
+            "y": 486,
+            "width": 402,
+            "height": 172,
+            "font_size": 93
           },
           "k2476xt2": {
             "x": 193,

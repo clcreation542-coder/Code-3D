@@ -99,7 +99,7 @@
   "text_zones": [
     {
       "lineHeight": 1,
-      "multiline": false,
+      "multiline": true,
       "align": "center",
       "rotation": 0,
       "max_chars": 0,
@@ -109,35 +109,14 @@
       "id": "mw3icjzluwfu",
       "label": "Zone de texte 1",
       "order": 1,
-      "x": 1098,
-      "y": 432,
-      "width": 760,
-      "height": 180,
-      "font_size": 150,
+      "x": 1349,
+      "y": 441,
+      "width": 258,
+      "height": 217,
+      "font_size": 111,
       "color": "#8a6bb0",
       "font_family": "Dancing Script",
-      "placeholder": "Zoé"
-    },
-    {
-      "lineHeight": 1,
-      "multiline": false,
-      "align": "center",
-      "rotation": 0,
-      "max_chars": 0,
-      "stroke_preview": 1.5,
-      "stroke_print": 2.5,
-      "shape": "rectangle",
-      "id": "mw3icjzl1lui",
-      "label": "Zone de texte 2",
-      "order": 2,
-      "x": 1238,
-      "y": 622,
-      "width": 480,
-      "height": 74,
-      "font_size": 61,
-      "color": "#e58aa6",
-      "font_family": "Quicksand",
-      "placeholder": "5 ans"
+      "placeholder": "Zoé\n5 ans"
     },
     {
       "lineHeight": 1,
@@ -170,16 +149,11 @@
       "choix": true,
       "zones": {
         "mw3icjzluwfu": {
-          "x": 1098,
-          "y": 432,
-          "width": 760,
-          "height": 180
-        },
-        "mw3icjzl1lui": {
-          "x": 1238,
-          "y": 622,
-          "width": 480,
-          "height": 74
+          "x": 1350,
+          "y": 444,
+          "width": 256,
+          "height": 215,
+          "font_size": 110
         },
         "mw3icjzluhwq": {
           "x": 262,

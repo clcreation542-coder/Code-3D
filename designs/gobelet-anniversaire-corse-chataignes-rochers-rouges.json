@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 179,
+      "lineHeight": 1.2,
+      "font_size": 281,
       "color": "#6b3a22",
       "multiline": true,
       "id": "k2096xt0",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 70,
-      "width": 700,
-      "height": 718,
+      "x": 1286,
+      "y": 184,
+      "width": 382,
+      "height": 223,
       "shape": "rectangle",
-      "placeholder": "Letizia\n40 ans",
+      "placeholder": "40",
+      "font_family": "Cinzel",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 125,
+      "color": "#6b3a22",
+      "multiline": true,
+      "id": "k2096xt0d",
+      "label": "Texte devant (2)",
+      "order": 3,
+      "x": 1220,
+      "y": 430,
+      "width": 513,
+      "height": 243,
+      "shape": "rectangle",
+      "placeholder": "ans\nLetizia",
       "font_family": "Cinzel",
       "align": "center",
       "rotation": 0,
@@ -157,11 +178,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-corse-chataignes-rochers-rouges-50-60-deco.webp",
       "zones": {
         "k2096xt0": {
-          "x": 1138,
-          "y": 29,
-          "width": 680,
-          "height": 988,
-          "font_size": 174
+          "x": 1261,
+          "y": 244,
+          "width": 433,
+          "height": 253,
+          "font_size": 322
         },
         "k2096xt1": {
           "x": 193,
@@ -175,6 +196,13 @@
           "y": 124,
           "width": 555,
           "height": 597
+        },
+        "k2096xt0d": {
+          "x": 1186,
+          "y": 526,
+          "width": 584,
+          "height": 276,
+          "font_size": 143
         }
       },
       "rotation_y": 6.14,
@@ -184,11 +212,11 @@
         "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-corse-chataignes-rochers-rouges-50-60.webp",
         "zones": {
           "k2096xt0": {
-            "x": 1138,
-            "y": -170,
-            "width": 680,
-            "height": 1187,
-            "font_size": 174
+            "x": 1261,
+            "y": 145,
+            "width": 433,
+            "height": 253,
+            "font_size": 322
           },
           "k2096xt1": {
             "x": 193,
@@ -202,6 +230,13 @@
             "y": 124,
             "width": 555,
             "height": 597
+          },
+          "k2096xt0d": {
+            "x": 1186,
+            "y": 426,
+            "width": 584,
+            "height": 276,
+            "font_size": 143
           }
         },
         "rotation_y": 6.14

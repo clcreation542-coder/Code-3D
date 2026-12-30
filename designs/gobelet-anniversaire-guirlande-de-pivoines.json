@@ -93,19 +93,40 @@
   ],
   "text_zones": [
     {
-      "lineHeight": 1.12,
-      "font_size": 172,
+      "lineHeight": 1.2,
+      "font_size": 345,
       "color": "#8a2547",
       "multiline": true,
       "id": "my6f3l0xtg37",
       "label": "Texte devant",
       "order": 1,
-      "x": 1127,
-      "y": 349,
-      "width": 700,
-      "height": 442,
+      "x": 1300,
+      "y": 310,
+      "width": 353,
+      "height": 228,
       "shape": "rectangle",
-      "placeholder": "Mireille\n60 ans",
+      "placeholder": "60",
+      "font_family": "Great Vibes",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.18,
+      "font_size": 153,
+      "color": "#8a2547",
+      "multiline": true,
+      "id": "my6f3l0xtg37d",
+      "label": "Texte devant (2)",
+      "order": 3,
+      "x": 1219,
+      "y": 569,
+      "width": 515,
+      "height": 279,
+      "shape": "rectangle",
+      "placeholder": "ans\nMireille",
       "font_family": "Great Vibes",
       "align": "center",
       "rotation": 0,
@@ -156,11 +177,11 @@
       "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/gobelet-anniversaire-guirlande-de-pivoines-50-60.webp",
       "zones": {
         "my6f3l0xtg37": {
-          "x": 1088,
-          "y": 178,
-          "width": 780,
-          "height": 784,
-          "font_size": 196
+          "x": 1278,
+          "y": 273,
+          "width": 400,
+          "height": 259,
+          "font_size": 395
         },
         "pz821dos": {
           "x": 216,
@@ -174,6 +195,13 @@
           "width": 600,
           "height": 791,
           "font_size": 170
+        },
+        "my6f3l0xtg37d": {
+          "x": 1185,
+          "y": 571,
+          "width": 586,
+          "height": 317,
+          "font_size": 176
         }
       },
       "rotation_y": 6.14,
@@ -181,11 +209,11 @@
         "plein": true,
         "zones": {
           "my6f3l0xtg37": {
-            "x": 1088,
-            "y": 178,
-            "width": 780,
-            "height": 784,
-            "font_size": 196
+            "x": 1278,
+            "y": 273,
+            "width": 400,
+            "height": 259,
+            "font_size": 395
           },
           "pz821dos": {
             "x": 216,
@@ -199,6 +227,13 @@
             "width": 600,
             "height": 791,
             "font_size": 170
+          },
+          "my6f3l0xtg37d": {
+            "x": 1185,
+            "y": 571,
+            "width": 586,
+            "height": 317,
+            "font_size": 176
           }
         },
         "rotation_y": 6.14,
