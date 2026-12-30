@@ -1,0 +1,89 @@
+{
+  "id": "verre-a-vin-noel-guirlande-noel-myae8nsq26uw",
+  "name": "Verre à Vin Personnalisé – Noël Guirlande de Noël",
+  "shopify_handle": "verre-a-vin-noel-guirlande-noel",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": "https://clcreation542-coder.github.io/Code-3D/VerreAVin.glb",
+  "rotation_y": 3.1967827948015057,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/verre-a-vin-noel-guirlande-noel.webp",
+  "design": {
+    "x": 0,
+    "y": 0,
+    "width": 2220,
+    "height": 472
+  },
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.15,
+      "font_size": 116,
+      "color": "#a01f24",
+      "multiline": false,
+      "id": "vf145v0",
+      "label": "Texte côté 1",
+      "order": 1,
+      "x": 190,
+      "y": 50,
+      "width": 691,
+      "height": 115,
+      "shape": "rectangle",
+      "placeholder": "Famille Martin",
+      "font_family": "Great Vibes",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.15,
+      "font_size": 116,
+      "color": "#a01f24",
+      "multiline": false,
+      "id": "vf145v1",
+      "label": "Texte côté 2",
+      "order": 2,
+      "x": 1300,
+      "y": 50,
+      "width": 691,
+      "height": 115,
+      "shape": "rectangle",
+      "placeholder": "Famille Martin",
+      "font_family": "Great Vibes",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [],
+  "arch_zones": []
+}
