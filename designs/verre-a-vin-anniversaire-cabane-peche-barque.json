@@ -1,0 +1,89 @@
+{
+  "id": "verre-a-vin-anniversaire-cabane-peche-barque-myad8ud9s5mt",
+  "name": "Verre à Vin Personnalisé – Anniversaire Cabane de Pêche & Barque",
+  "shopify_handle": "verre-a-vin-anniversaire-cabane-peche-barque",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": "https://clcreation542-coder.github.io/Code-3D/VerreAVin.glb",
+  "rotation_y": 1.214183106657677,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/verre-a-vin-anniversaire-cabane-peche-barque.webp",
+  "design": {
+    "x": 0,
+    "y": 0,
+    "width": 2220,
+    "height": 472
+  },
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.15,
+      "font_size": 108,
+      "color": "#596515",
+      "multiline": false,
+      "id": "vf053v0",
+      "label": "Texte côté 1",
+      "order": 1,
+      "x": 54,
+      "y": 59,
+      "width": 684,
+      "height": 108,
+      "shape": "rectangle",
+      "placeholder": "Olivier 70 ans",
+      "font_family": "Parisienne",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.15,
+      "font_size": 108,
+      "color": "#596515",
+      "multiline": false,
+      "id": "vf053v1",
+      "label": "Texte côté 2",
+      "order": 2,
+      "x": 894,
+      "y": 11,
+      "width": 684,
+      "height": 108,
+      "shape": "rectangle",
+      "placeholder": "Olivier 70 ans",
+      "font_family": "Parisienne",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [],
+  "arch_zones": []
+}
