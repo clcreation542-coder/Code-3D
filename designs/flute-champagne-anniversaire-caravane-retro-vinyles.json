@@ -1,0 +1,90 @@
+{
+  "id": "flute-champagne-anniversaire-caravane-retro-vinyles-myboyasb7j4p",
+  "name": "Flûte à Champagne Personnalisée – Anniversaire Caravane Rétro & Vinyles",
+  "shopify_handle": "flute-champagne-anniversaire-caravane-retro-vinyles",
+  "gobelet_color": "#f5f0eb",
+  "gobelet_opacity": 1,
+  "model_url": "https://clcreation542-coder.github.io/Code-3D/FluteChampagne.glb",
+  "rotation_y": 3.6832206553206017,
+  "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/flute-champagne-anniversaire-caravane-retro-vinyles.webp",
+  "design": {
+    "x": 0,
+    "y": 0,
+    "width": 2091,
+    "height": 472
+  },
+  "active": true,
+  "variant_colors": [
+    {
+      "name": "Translucide",
+      "hex": "#f5f0eb",
+      "opacity": 1,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Blanc",
+      "hex": "#f0ede6",
+      "opacity": 0,
+      "visible": true,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    },
+    {
+      "name": "Noir",
+      "hex": "#121212",
+      "opacity": 1,
+      "visible": false,
+      "force_text_color": false,
+      "text_color_override": "#ffffff"
+    }
+  ],
+  "text_zones": [
+    {
+      "lineHeight": 1.15,
+      "font_size": 158,
+      "color": "#9b4b16",
+      "multiline": true,
+      "id": "vf69f0",
+      "label": "Texte côté 1",
+      "order": 1,
+      "x": 92,
+      "y": 12,
+      "width": 501,
+      "height": 305,
+      "shape": "rectangle",
+      "placeholder": "Nicolas\n70 ans",
+      "font_family": "Parisienne",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    },
+    {
+      "lineHeight": 1.15,
+      "font_size": 158,
+      "color": "#9b4b16",
+      "multiline": true,
+      "id": "vf69f1",
+      "label": "Texte côté 2",
+      "order": 2,
+      "x": 1151,
+      "y": 12,
+      "width": 501,
+      "height": 305,
+      "shape": "rectangle",
+      "placeholder": "Nicolas\n70 ans",
+      "font_family": "Parisienne",
+      "align": "center",
+      "rotation": 0,
+      "max_chars": 0,
+      "stroke_preview": 1.5,
+      "stroke_print": 2.5
+    }
+  ],
+  "photo_zones": [],
+  "arch_zones": [],
+  "kz_zone_h": 472
+}
