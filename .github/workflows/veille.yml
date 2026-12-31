@@ -1,0 +1,31 @@
+# Veilleur extérieur : si TOUT Cloudflare tombe, l'admin tombe aussi et ne peut plus prévenir.
+# Toutes les 15 minutes environ, GitHub regarde lui-même. Panne = un ticket « 🚨 » (mail au propriétaire), fermé tout seul au retour.
+name: Veille Cloudflare
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+permissions:
+  issues: write
+concurrency:
+  group: veille
+jobs:
+  regarder:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          R: ${{ github.repository }}
+          PROPRIO: ${{ github.repository_owner }}
+        run: |
+          repond() { for u in README.md designs-hd/index.json; do curl -fsS -o /dev/null --max-time 15 "https://code-3d.pages.dev/$u?veille=$RANDOM" || return 1; done; }
+          ok=non; for i in 1 2 3 4; do if repond; then ok=oui; break; fi; sleep 45; done
+          T="🚨 CLOUDFLARE EST EN PANNE"
+          N=$(gh issue list -R "$R" --state open --json number,title --jq ".[] | select(.title==\"$T\") | .number" | head -1)
+          if [ $ok = non ] && [ -z "$N" ]; then
+            gh issue create -R "$R" --title "$T" --assignee "$PROPRIO" --body "@$PROPRIO Cloudflare ne répond plus. Le site continue de vendre grâce au secours GitHub, mais les fichiers des gobelets faits pendant la panne seront moins nets : ne pas les envoyer à Wobz avant le retour. Ce ticket se ferme tout seul quand c'est rétabli."
+          elif [ $ok = oui ] && [ -n "$N" ]; then
+            gh issue close "$N" -R "$R" --comment "@$PROPRIO ✅ Cloudflare remarche. Refaire dans l'atelier les gobelets créés pendant la panne avant de les envoyer."
+          fi
+          echo "Cloudflare répond : $ok"

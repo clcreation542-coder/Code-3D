@@ -1,0 +1,47 @@
+# Vitrine de secours (github.io) : tout le dépôt SAUF les images haute définition (designs-hd).
+# Le site et l'admin lisent Cloudflare ; cette vitrine ne sert que si Cloudflare tombe en panne.
+# Les images HD restent dans ce dépôt : Cloudflare vient les chercher ici. Ne pas les supprimer.
+name: Vitrine de secours
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: vitrine
+  cancel-in-progress: true
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/designs-hd/
+            !/outils/
+            !/.github/
+      - name: Contrôle avant publication
+        run: |
+          rm -rf .git
+          test ! -d designs-hd
+          test -s designs.json && test -s configurateur-viewer.html && test -s configurateur-viewer-z40.html && test -s "Gobelet 25 33.glb"
+          test "$(find designs -type f | wc -l)" -gt 1000
+          echo "Taille : $(du -sm . | cut -f1) Mo (limite GitHub : 1024)"
+          test "$(du -sm . | cut -f1)" -lt 1024
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: pages
+        uses: actions/deploy-pages@v4
+        with:
+          timeout: 1200000
