@@ -1721,6 +1721,8 @@ function initThree() {
   const gobeletTexture    = new THREE.CanvasTexture(textureCanvas);
   gobeletTexture.wrapS    = THREE.RepeatWrapping;
   gobeletTexture.wrapT    = THREE.RepeatWrapping;
+  // KZ_BORD_NET (02/01/2027) : mojito et pichet, le bas du décor ne déborde plus en fin trait tout en haut. Aperçu seulement, fichier imprimeur inchangé.
+  try { if (/(VerreMojito|Pichet)\.glb/.test(modele3DCourant().url || '')) gobeletTexture.wrapT = THREE.ClampToEdgeWrapping; } catch (e) {}
   gobeletTexture.repeat.set(1, 1);
   gobeletTexture.offset.set(0, 0);
   gobeletTexture.flipY    = false;
