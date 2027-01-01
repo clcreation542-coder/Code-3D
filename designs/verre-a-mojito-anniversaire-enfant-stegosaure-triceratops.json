@@ -1,0 +1,89 @@
+{
+ "id": "verre-a-mojito-anniversaire-enfant-stegosaure-triceratops",
+ "name": "Verre à Mojito Personnalisé – Anniversaire Enfant Stégosaure & Tricératops",
+ "shopify_handle": "verre-a-mojito-anniversaire-enfant-stegosaure-triceratops",
+ "gobelet_color": "#f5f0eb",
+ "gobelet_opacity": 1,
+ "model_url": "https://clcreation542-coder.github.io/Code-3D/VerreMojito.glb",
+ "rotation_y": 3.4689,
+ "design_url": "https://clcreation542-coder.github.io/Code-3D/designs/verre-a-mojito-anniversaire-enfant-stegosaure-triceratops.webp",
+ "design": {
+  "x": 0,
+  "y": 0,
+  "width": 3043,
+  "height": 473
+ },
+ "active": true,
+ "variant_colors": [
+  {
+   "name": "Translucide",
+   "hex": "#f5f0eb",
+   "opacity": 1,
+   "visible": true,
+   "force_text_color": false,
+   "text_color_override": "#ffffff"
+  },
+  {
+   "name": "Blanc",
+   "hex": "#f0ede6",
+   "opacity": 0,
+   "visible": true,
+   "force_text_color": false,
+   "text_color_override": "#ffffff"
+  },
+  {
+   "name": "Noir",
+   "hex": "#121212",
+   "opacity": 1,
+   "visible": false,
+   "force_text_color": false,
+   "text_color_override": "#ffffff"
+  }
+ ],
+ "text_zones": [
+  {
+   "lineHeight": 1.15,
+   "font_size": 157,
+   "color": "#8e5e35",
+   "multiline": false,
+   "id": "t1",
+   "label": "Votre texte",
+   "order": 1,
+   "x": 65,
+   "y": 64,
+   "width": 618,
+   "height": 185,
+   "shape": "rectangle",
+   "placeholder": "Tom 6 ans",
+   "font_family": "Dancing Script",
+   "align": "center",
+   "rotation": 0,
+   "max_chars": 0,
+   "stroke_preview": 1.5,
+   "stroke_print": 2.5
+  },
+  {
+   "lineHeight": 1.15,
+   "font_size": 157,
+   "color": "#8e5e35",
+   "multiline": false,
+   "id": "t2",
+   "label": "Votre texte, de l’autre côté",
+   "order": 2,
+   "x": 1545,
+   "y": 44,
+   "width": 618,
+   "height": 185,
+   "shape": "rectangle",
+   "placeholder": "Tom 6 ans",
+   "font_family": "Dancing Script",
+   "align": "center",
+   "rotation": 0,
+   "max_chars": 0,
+   "stroke_preview": 1.5,
+   "stroke_print": 2.5
+  }
+ ],
+ "photo_zones": [],
+ "arch_zones": []
+}
